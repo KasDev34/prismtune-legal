@@ -165,6 +165,9 @@ footer p { margin: 4px 0; }
 .spot { display: flex; align-items: center; flex-wrap: wrap; gap: 14px 18px; max-width: 580px; padding: 14px 16px; border-radius: 26px;
         background: linear-gradient(120deg, color-mix(in srgb, var(--violet) 16%, transparent), color-mix(in srgb, var(--pink) 9%, transparent)), var(--glass); }
 .spot img { width: 52px; height: 52px; border-radius: 14px; flex: none; }
+.spot-icons { display: flex; flex: none; }
+.spot-icons img + img { margin-left: -14px; box-shadow: -4px 0 12px rgba(0, 0, 0, .5); }
+.spot .stores { width: 100%; gap: 10px; }
 .spot-txt { flex: 1; min-width: 150px; display: flex; flex-direction: column; }
 .spot .kicker { font-size: .75rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--pink); }
 .spot strong { font-size: 1.1rem; }
