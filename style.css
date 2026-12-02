@@ -87,11 +87,23 @@ footer p { margin: 4px 0; }
 
 /* Boutons des stores (ajout 2026-12-02) */
 .stores { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; }
-.stores .new { flex-basis: 100%; color: var(--text); font-weight: 600; }
-.store { display: inline-flex; align-items: center; gap: 10px; background: #fff; color: #000; text-decoration: none;
-         border-radius: 12px; padding: 8px 16px 8px 12px; font-weight: 700; font-size: 1.15rem; line-height: 1.05; }
-.store small { display: block; font-size: .68rem; font-weight: 500; }
-.store:hover { box-shadow: 0 0 24px color-mix(in srgb, var(--cyan) 45%, transparent); }
+.store { display: inline-flex; align-items: center; gap: 14px; padding: 10px 18px 10px 20px; border-radius: 999px;
+         color: var(--text); text-decoration: none; font-weight: 700; font-size: 1.05rem; line-height: 1.15;
+         border: 1.5px solid transparent;
+         background: linear-gradient(var(--surface2), var(--surface2)) padding-box,
+                     linear-gradient(90deg, var(--cyan), var(--violet), var(--pink)) border-box;
+         transition: box-shadow .2s, transform .2s; }
+.store small { display: block; font-size: .72rem; font-weight: 500; color: var(--muted); letter-spacing: .02em; }
+.store .arr { color: var(--cyan); font-size: 1.2rem; transition: transform .2s; }
+.store:hover { box-shadow: 0 0 28px color-mix(in srgb, var(--violet) 45%, transparent); transform: translateY(-1px); }
+.store:hover .arr { transform: translateX(3px); }
+.spot { display: flex; align-items: center; flex-wrap: wrap; gap: 14px 18px; max-width: 560px; padding: 14px 16px; border-radius: 20px;
+        background: linear-gradient(120deg, color-mix(in srgb, var(--violet) 14%, transparent), color-mix(in srgb, var(--pink) 8%, transparent)), var(--surface);
+        border: 1px solid var(--line); }
+.spot img { width: 52px; height: 52px; border-radius: 14px; flex: none; }
+.spot-txt { flex: 1; min-width: 150px; display: flex; flex-direction: column; }
+.spot .kicker { font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--pink); }
+.spot strong { font-size: 1.1rem; }
 .tags { display: flex; flex-wrap: wrap; gap: 6px; }
 .tag.live { border-color: color-mix(in srgb, var(--pink) 60%, transparent); color: var(--pink); }
 .tag.soon { border-color: color-mix(in srgb, var(--violet) 60%, transparent); color: var(--violet); }
