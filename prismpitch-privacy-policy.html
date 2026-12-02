@@ -6,14 +6,18 @@
 <title>PrismPitch Privacy Policy</title>
 <meta name="description" content="Privacy policy of PrismPitch, the offline tuner and metronome for Android and iPhone. Politique de confidentialité de PrismPitch.">
 <style>
-  :root {
-    --bg: #ffffff; --text: #1b1b22; --muted: #5d5d6b; --card: #f5f4fa; --line: #e3e1ee; --accent: #7a2cff; --accent2: #c2187e;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg: #0b0716; --text: #ecebf5; --muted: #a9a7bd; --card: #161126; --line: #2a2340; --accent: #b98aff; --accent2: #ff6fc0; }
-  }
+  /* Thème sombre du studio (direction « Aurore », 2026-12-02) */
+  :root { --bg: #05050b; --text: #f4f4fa; --muted: #a9acc4; --card: rgba(255,255,255,.045); --line: rgba(255,255,255,.1); --accent: #2de2ff; --accent2: #ff3d9a; color-scheme: dark; }
+  body::before, body::after { content: ""; position: fixed; z-index: -1; border-radius: 50%; pointer-events: none; filter: blur(110px); }
+  body::before { width: 560px; height: 560px; top: -220px; left: -200px; background: #a259ff; opacity: .35; }
+  body::after { width: 480px; height: 480px; top: 40vh; right: -240px; background: #2de2ff; opacity: .16; }
+  .studio { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 22px; padding: 8px 16px 8px 10px; border-radius: 999px; color: var(--text); text-decoration: none; font-weight: 700; background: var(--card); border: 1px solid var(--line); }
+  .studio::before { content: ""; width: 24px; height: 24px; border-radius: 8px; background: conic-gradient(from 200deg, #2de2ff, #a259ff, #ff3d9a, #2de2ff); }
+  h1 span { background: linear-gradient(90deg, #2de2ff, #a259ff, #ff3d9a) !important; -webkit-background-clip: text !important; background-clip: text !important; }
+  .summary { -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); border-radius: 20px !important; }
+  .langs a { -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
   * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  body { margin: 0; position: relative; isolation: isolate; overflow-x: hidden; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
   main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
   header { border-bottom: 1px solid var(--line); padding-bottom: 20px; margin-bottom: 8px; }
   h1 { font-size: 1.8rem; line-height: 1.25; margin: 0 0 6px; }
@@ -45,6 +49,7 @@
 <body>
 <main>
   <header>
+    <a class="studio" href="index.html">PrismTune Studio</a>
     <h1><span>PrismPitch</span> — Privacy Policy / Politique de confidentialité</h1>
     <p class="muted">Effective date / Date d'entrée en vigueur : 2 December 2026 / 2 décembre 2026 (previous version: 27 November 2026) · App: PrismPitch (Android and iPhone, <code>com.prismtune.pitch</code>)</p>
     <div class="langs"><a href="#en">English</a><a href="#fr">Français</a></div>
