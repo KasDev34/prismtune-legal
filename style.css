@@ -179,7 +179,16 @@ footer p { margin: 4px 0; }
             -webkit-backdrop-filter: none; backdrop-filter: none; }
 
 /* Langue affichée */
-html[lang="fr"] [lang="en"]:not(html), html[lang="en"] [lang="fr"]:not(html) { display: none !important; }
+/* Une langue affichée à la fois (fr, en, es, de, it, pt, ar) ; voir lang.js */
+html[lang="fr"] :is([lang="en"],[lang="es"],[lang="de"],[lang="it"],[lang="pt"],[lang="ar"]):not(html),
+html[lang="en"] :is([lang="fr"],[lang="es"],[lang="de"],[lang="it"],[lang="pt"],[lang="ar"]):not(html),
+html[lang="es"] :is([lang="fr"],[lang="en"],[lang="de"],[lang="it"],[lang="pt"],[lang="ar"]):not(html),
+html[lang="de"] :is([lang="fr"],[lang="en"],[lang="es"],[lang="it"],[lang="pt"],[lang="ar"]):not(html),
+html[lang="it"] :is([lang="fr"],[lang="en"],[lang="es"],[lang="de"],[lang="pt"],[lang="ar"]):not(html),
+html[lang="pt"] :is([lang="fr"],[lang="en"],[lang="es"],[lang="de"],[lang="it"],[lang="ar"]):not(html),
+html[lang="ar"] :is([lang="fr"],[lang="en"],[lang="es"],[lang="de"],[lang="it"],[lang="pt"]):not(html) { display: none !important; }
+[lang="ar"]:not(html) { direction: rtl; }
+.lang { flex-wrap: wrap; }
 
 @media (max-width: 820px) {
   .top { position: static; border-radius: 26px; padding: 12px 14px; }
