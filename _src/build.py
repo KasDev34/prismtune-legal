@@ -19,7 +19,7 @@ SITE = os.path.dirname(SRC)
 sys.path.insert(0, SRC)
 from meta import META, APPS  # noqa: E402
 
-BASE = "https://kasdev34.github.io/prismtune-legal/"
+BASE = "https://prismtunestudio.com/"
 LANGS = ["en", "fr", "es", "de", "it", "pt", "ar"]
 LOCALE = {"en": "en_US", "fr": "fr_FR", "es": "es_ES", "de": "de_DE", "it": "it_IT", "pt": "pt_BR", "ar": "ar_AR"}
 NAMES = {"en": "English", "fr": "Français", "es": "Español", "de": "Deutsch", "it": "Italiano", "pt": "Português", "ar": "العربية"}
