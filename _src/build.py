@@ -113,7 +113,8 @@ def lang_switch(page, lang):
     up = "" if lang == "en" else "../"
     links = []
     for l in LANGS:
-        href = up + ("" if l == "en" else l + "/") + ("index.html" if page == "index" else page + ".html")
+        href = up + ("" if l == "en" else l + "/") + ("" if page == "index" else page + ".html")
+        href = href or "./"
         cur = ' aria-current="true"' if l == lang else ""
         links.append(f'        <a href="{href}" hreflang="{l}" title="{NAMES[l]}"{cur}>{l.upper()}</a>')
     return ('<div class="lang" role="navigation" aria-label="Langue / Language">\n' + "\n".join(links) + "\n      </div>")
