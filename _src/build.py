@@ -141,6 +141,9 @@ def build(page, lang):
     if lang != "en":
         s = re.sub(r'(src|href)="(img/|style\.css|lang\.js|privacy-policy|prism\w+-privacy-policy)',
                    r'\1="../\2', s)
+    # pages françaises : ouvrir directement la partie française des politiques de confidentialité
+    if lang == "fr":
+        s = re.sub(r'href="(\.\./(?:prism\w+-)?privacy-policy\.html)"', r'href="\1#fr"', s)
     # lang.js dans l'en-tête (redirection éventuelle avant l'affichage, page anglaise seulement)
     js = "lang.js?v=2" if lang == "en" else "../lang.js?v=2"
     s = re.sub(r'\s*<script src="(\.\./)?lang\.js[^"]*"></script>', "", s)
