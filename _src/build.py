@@ -90,7 +90,7 @@ def head_block(page, lang):
 
 def schema(page, lang):
     org = {"@type": "Organization", "name": "PrismTune Studio", "url": BASE,
-           "logo": BASE + "img/studio-icon.png", "email": "prismtune.studio@gmail.com"}
+           "logo": BASE + "img/studio-icon.png", "email": "contact@prismtunestudio.com"}
     if page == "index":
         apps = [{"@type": "MobileApplication", "name": a["name"], "url": url(lang, p)} for p, a in APPS.items()]
         return {"@context": "https://schema.org", "@graph": [
