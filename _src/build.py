@@ -20,14 +20,55 @@ sys.path.insert(0, SRC)
 from meta import META, APPS  # noqa: E402
 
 BASE = "https://prismtunestudio.com/"
-LANGS = ["en", "fr", "es", "de", "it", "pt", "ar"]
-LOCALE = {"en": "en_US", "fr": "fr_FR", "es": "es_ES", "de": "de_DE", "it": "it_IT", "pt": "pt_BR", "ar": "ar_AR"}
-NAMES = {"en": "English", "fr": "Français", "es": "Español", "de": "Deutsch", "it": "Italiano", "pt": "Português", "ar": "العربية"}
+LANGS = ["en", "fr", "es", "de", "it", "pt", "ar", "nl", "pl", "ru", "tr", "id", "ja", "ko", "zh"]
+# Langues fabriquées depuis l'anglais avec _src/i18n/<langue>.json (texte anglais → traduction)
+I18N = LANGS[7:]
+LOCALE = {"en": "en_US", "fr": "fr_FR", "es": "es_ES", "de": "de_DE", "it": "it_IT", "pt": "pt_BR", "ar": "ar_AR", "nl": "nl_NL", "pl": "pl_PL", "ru": "ru_RU",
+          "tr": "tr_TR", "id": "id_ID", "ja": "ja_JP", "ko": "ko_KR", "zh": "zh_CN"}
+NAMES = {"en": "English", "fr": "Français", "es": "Español", "de": "Deutsch", "it": "Italiano", "pt": "Português", "ar": "العربية", "nl": "Nederlands", "pl": "Polski", "ru": "Русский",
+         "tr": "Türkçe", "id": "Indonesia", "ja": "日本語", "ko": "한국어", "zh": "简体中文"}
 SHOT = {"en": "screenshot", "fr": "capture d'écran", "es": "captura de pantalla", "de": "Screenshot", "it": "schermata",
-        "pt": "captura de tela", "ar": "لقطة شاشة"}
+        "pt": "captura de tela", "ar": "لقطة شاشة", "nl": "screenshot", "pl": "zrzut ekranu", "ru": "снимок экрана", "tr": "ekran görüntüsü", "id": "tangkapan layar",
+        "ja": "スクリーンショット", "ko": "스크린샷", "zh": "截图"}
 SCREEN = {"en": "{} screen", "fr": "Écran de {}", "es": "Pantalla de {}", "de": "{}-Bildschirm", "it": "Schermata di {}",
-          "pt": "Tela do {}", "ar": "شاشة {}"}
+          "pt": "Tela do {}", "ar": "شاشة {}", "nl": "Scherm van {}", "pl": "Ekran {}", "ru": "Экран {}", "tr": "{} ekranı", "id": "Layar {}", "ja": "{}の画面", "ko": "{} 화면", "zh": "{} 界面"}
 PAGES = ["index", "prismtune", "prismpractice", "prismpitch", "prismflow"]
+
+
+def localize(s, lang, page):
+    """Passe la version anglaise d'une page source dans une autre langue (_src/i18n)."""
+    d = json.load(open(os.path.join(SRC, "i18n", lang + ".json"), encoding="utf-8"))
+    out, pos = [], 0
+    for m in re.finditer(r'<(\w+)\b[^>]*\blang="en"[^>]*>', s):
+        tag = m.group(1)
+        if m.start() < pos or tag == "html":
+            continue
+        head = m.group(0).replace('lang="en"', f'lang="{lang}"')
+        if tag == "img":  # capture ou badge dans la langue si le fichier existe
+            def local(x):
+                new = re.sub(r"-en(\.\w+)$", rf"-{lang}\1", x.group(1))
+                return f'src="{new if os.path.exists(os.path.join(SITE, new)) else x.group(1)}"'
+            out += [s[pos:m.start()], re.sub(r'src="([^"]+)"', local, head)]
+            pos = m.end()
+            continue
+        i, depth = m.end(), 1
+        pat = re.compile(r"<(/?)" + tag + r"\b[^>]*>")
+        while depth:
+            n = pat.search(s, i)
+            depth += -1 if n.group(1) else 1
+            i = n.end()
+        inner = s[m.end():n.start()]
+        if re.search(r"<(?:div|ul|li|h\d|p|figure|span|em)\b", inner):
+            inner = re.sub(r">([^<>]+)<", lambda x: ">" + x.group(1).replace(x.group(1).strip(), d.get(x.group(1).strip(), x.group(1).strip())) + "<" if x.group(1).strip() else x.group(0), ">" + inner + "<")[1:-1]
+            inner = re.sub(r'src="(img/[^"]+)-en(\.\w+)"', lambda x: f'src="{x.group(1)}-{lang}{x.group(2)}"' if os.path.exists(os.path.join(SITE, f"{x.group(1)}-{lang}{x.group(2)}")) else x.group(0), inner)
+        else:
+            inner = d.get(inner.strip(), inner)
+        out += [s[pos:m.start()], head, inner]
+        pos = n.start()
+    out.append(s[pos:])
+    for p in META:
+        META[p].setdefault(lang, tuple(d.get(x, x) for x in META[p]["en"]))
+    return "".join(out)
 
 
 def url(lang, page):
@@ -116,12 +157,14 @@ def lang_switch(page, lang):
         href = up + ("" if l == "en" else l + "/") + ("" if page == "index" else page + ".html")
         href = href or "./"
         cur = ' aria-current="true"' if l == lang else ""
-        links.append(f'        <a href="{href}" hreflang="{l}" title="{NAMES[l]}"{cur}>{l.upper()}</a>')
-    return ('<div class="lang" role="navigation" aria-label="Langue / Language">\n' + "\n".join(links) + "\n      </div>")
+        links.append(f'          <a href="{href}" hreflang="{l}"{cur}>{NAMES[l]}</a>')
+    return ('<details class="langs"><summary aria-label="Language">' + NAMES[lang] + '</summary><div class="lang">\n' + "\n".join(links) + "\n      </div></details>")
 
 
 def build(page, lang):
     s = open(os.path.join(SRC, page + ".html"), encoding="utf-8").read()
+    if lang in I18N:
+        s = localize(s, lang, page)
     s = strip_other_langs(s, lang)
     # en-tête : on remplace titre, description, canonical et Open Graph par le bloc de la langue
     s = re.sub(r"<title>.*?</title>\s*", "", s, flags=re.S)
@@ -139,13 +182,13 @@ def build(page, lang):
     s = re.sub(r'alt="(Prism\w+) screen"', lambda m: f'alt="{SCREEN[lang].format(m.group(1))}"', s)
     # chemins : les pages de langue sont un dossier plus bas
     if lang != "en":
-        s = re.sub(r'(src|href)="(img/|style\.css|lang\.js|privacy-policy|prism\w+-privacy-policy)',
+        s = re.sub(r'(src|href)="(img/|video/|home\.|app\.|style\.css|lang\.js|privacy-policy|prism\w+-privacy-policy)',
                    r'\1="../\2', s)
     # pages françaises : ouvrir directement la partie française des politiques de confidentialité
     if lang == "fr":
         s = re.sub(r'href="(\.\./(?:prism\w+-)?privacy-policy\.html)"', r'href="\1#fr"', s)
     # lang.js dans l'en-tête (redirection éventuelle avant l'affichage, page anglaise seulement)
-    js = "lang.js?v=2" if lang == "en" else "../lang.js?v=2"
+    js = "lang.js?v=3" if lang == "en" else "../lang.js?v=3"
     s = re.sub(r'\s*<script src="(\.\./)?lang\.js[^"]*"></script>', "", s)
     s = s.replace("</head>", f'<script src="{js}"></script>\n</head>', 1)
     if lang == "ar":

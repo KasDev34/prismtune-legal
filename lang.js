@@ -2,7 +2,7 @@
 // - Un clic sur une langue est mémorisé (même mémoire sur toutes les pages).
 // - Sur une page anglaise de la racine, sans choix mémorisé, on ouvre la page dans la langue du téléphone.
 (function () {
-  var LANGS = ['fr', 'en', 'es', 'de', 'it', 'pt', 'ar'];
+  var LANGS = ['fr', 'en', 'es', 'de', 'it', 'pt', 'ar', 'nl', 'pl', 'ru', 'tr', 'id', 'ja', 'ko', 'zh'];
   var saved = null;
   try { saved = localStorage.getItem('pt-lang'); } catch (e) {}
   if (document.documentElement.getAttribute('data-root') === '1') {

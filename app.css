@@ -1,0 +1,63 @@
+/* Pages des apps, style Cristal (11/12/2026) */
+.page::after, .page .wrap::before { display: none; }
+.page::before { position: fixed; inset: 0; width: auto; height: auto; border-radius: 0; filter: none; opacity: 1; animation: none; z-index: -2; background: radial-gradient(70% 70% at 88% 8%, #7fb0c6, transparent 70%), radial-gradient(60% 60% at 0 0, #4c7489, transparent 70%), radial-gradient(80% 70% at 20% 105%, #5c8ca3, transparent 70%), linear-gradient(160deg, #2c4352, #1d2c37 55%, #2a4150); }
+.page h1, .page h2, .page h3 { font-family: "Avenir Next", "Segoe UI Variable Display", system-ui, sans-serif; font-weight: 700; }
+.page .grad { background: none; color: inherit; }
+.page .lead, .page .sub, .page .card p, .page .plan .price, .page footer { color: #d3e0e7; }
+.page section { padding: 48px 0; }
+.page section > h2::before, .page .privacy > h2::before { display: none; }
+.page .hero { padding: 48px 0 40px; }
+.page .badges { gap: 4px 0; } .page .badges li { border: 0; background: none; padding: 0; -webkit-backdrop-filter: none; backdrop-filter: none; }
+.page .badges li::before { content: none; }
+.page .badges li + li::before { content: "·"; margin: 0 10px; color: inherit; }
+.page .soon { background: none; border: 0; padding: 0; -webkit-backdrop-filter: none; backdrop-filter: none; font-weight: 500; }
+.page .dot { display: none; }
+.page .phone { aspect-ratio: 9 / 19.5; width: min(290px, 70vw); background: #05080b; border: 0; animation: none; box-shadow: 0 0 0 1px #ffffff59, 0 0 0 9px #ffffff1f, 0 40px 90px #0008; }
+.page .phone video { width: 100%; height: 100%; object-fit: cover; display: block; background: url(video/astrolabe.jpg) center/cover; }
+.page .gallery img { aspect-ratio: 9 / 19.5; border: 0; box-shadow: 0 0 0 1px #ffffff40, 0 24px 50px #0006; }
+.page .gallery figure:hover img { transform: none; box-shadow: 0 0 0 1px #ffffff80, 0 24px 50px #0006; }
+.page .cards { gap: 34px 40px; }
+.page .card { background: none; border: 0; border-top: 1px solid #ffffff40; border-radius: 0; padding: 18px 0 0; overflow: visible; -webkit-backdrop-filter: none; backdrop-filter: none; }
+.page .card:hover { transform: none; } .page .card::after { display: none; }
+.page .plans { gap: 0; border-radius: 40px; overflow: hidden; background: linear-gradient(150deg, #ffffff30, #ffffff0a 50%, #ffffff1f); box-shadow: inset 0 1px 1px #ffffff99, inset 0 -1px 1px #ffffff40, 0 18px 50px #0004; }
+.page .plan, .page .plan.pro { background: none; border: 0; border-radius: 0; box-shadow: none; padding: 36px 40px; -webkit-backdrop-filter: none; backdrop-filter: none; }
+.page .plan.pro { background: #ffffff17; }
+.page .plan li::before, .page .plan.pro li::before { color: #fff; }
+.page .privacy { background: none; border: 0; padding: 0; max-width: 46em; -webkit-backdrop-filter: none; backdrop-filter: none; }
+.page .privacy a { color: #fff; }
+@media (max-width: 820px) {
+  .page .gallery { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px; margin: 0 -20px; padding: 0 20px 30px; scrollbar-width: none; }
+  .page .gallery figure { flex: 0 0 62%; scroll-snap-align: center; }
+  .page .plan { padding: 28px 24px; }
+}
+/* Visualizer en mouvement posé dans le téléphone de la première fiche */
+.clip { position: relative; }
+.clip video { position: absolute; left: 12.4%; top: 21.6%; width: 75.2%; height: 75.9%; object-fit: cover; border-radius: 14px; background: #05080b url(video/abysse.jpg) center/cover; }
+/* Toutes les fonctions : les thèmes à gauche, un seul panneau de verre à droite */
+.feat + .feat { margin-top: 30px; }
+.feat h3 { margin: 0 0 16px; font-size: 1.3rem; }
+.feat ul { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 22px 40px; }
+.feat li { display: block; }
+.feat b { display: block; font-size: 1.06rem; line-height: 1.35; color: #fff; }
+.feat span { display: block; margin-top: 3px; font-size: .93rem; line-height: 1.45; color: #c6d5dd; }
+.feat em + em { margin-inline-start: 6px; }
+.feat em { display: inline-block; margin-top: 6px; padding: 1px 9px; border-radius: 99px; background: #eaf3f7; color: #14222b; font: 700 .74rem/1.6 system-ui, sans-serif; }
+.feats.on { display: grid; grid-template-columns: 250px 1fr; gap: 34px; align-items: start; }
+.fmenu { grid-column: 1; grid-row: 1; display: flex; flex-direction: column; gap: 2px; }
+.fmenu button { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 18px; border: 0; border-radius: 99px; background: none; color: #c6d5dd; font: 600 1.08rem/1.25 "Avenir Next", system-ui, sans-serif; text-align: start; cursor: pointer; transition: background .25s, color .25s; }
+.fmenu button:hover { color: #fff; }
+.fmenu button[aria-selected="true"] { color: #fff; background: #ffffff2e; box-shadow: inset 0 1px 1px #ffffffa0, inset 0 -8px 16px #ffffff14; }
+.fmenu i { font-style: normal; font-size: .85rem; opacity: .65; }
+.feats.on .feat { grid-column: 2; grid-row: 1; align-self: stretch; visibility: hidden; opacity: 0; margin: 0; padding: 36px 40px; border-radius: 40px; transition: opacity .25s;
+  background: linear-gradient(150deg, #ffffff2b, #ffffff0a 50%, #ffffff1c); box-shadow: inset 0 1px 1px #ffffff99, inset 0 -1px 1px #ffffff40, 0 18px 50px #0004; }
+.feats.on .feat.show { visibility: visible; opacity: 1; }
+.feats.on .feat h3 { display: none; }
+@media (max-width: 820px) {
+  .feats.on { display: block; }
+  .fmenu { flex-direction: row; overflow-x: auto; scrollbar-width: none; margin: 0 -20px 16px; padding: 0 20px; }
+  .fmenu::-webkit-scrollbar { display: none; }
+  .fmenu button { flex: none; padding: 9px 16px; font-size: .98rem; }
+  .feats.on .feat { display: none; padding: 26px 24px; border-radius: 30px; }
+  .feats.on .feat.show { display: block; }
+  .feat ul { grid-template-columns: 1fr; gap: 18px; }
+}
