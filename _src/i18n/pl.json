@@ -210,7 +210,6 @@
 "Unlimited named loops (\"Chorus\", \"Solo\"…)": "Nieograniczone pętle z nazwami (np. „Refren”, „Solo”…)",
 "Unlimited markers": "Nieograniczone znaczniki",
 "Automatic speed-up at each loop": "Automatyczne przyspieszanie przy każdej pętli",
-"Count-in at the song's tempo, tap tempo": "Odliczanie w tempie utworu, tap tempo",
 "Fine pitch tuning in cents": "Dokładne strojenie w centach",
 "Your songs stay with you": "Twoje utwory zostają u Ciebie",
 "PrismPractice works fully offline: your songs never leave your phone.": "PrismPractice działa w pełni offline: Twoje utwory nigdy nie opuszczają telefonu.",
@@ -358,5 +357,6 @@
 "Supports an ad-free, tracking-free player": "Wspiera odtwarzacz bez reklam i śledzenia",
 "Unlimited set list (3 songs in the free version) and 3 more click sounds: wood block, cowbell, drum (iPhone)": "Nieograniczona setlista (3 utwory w wersji darmowej) i 3 dodatkowe dźwięki kliknięcia: drewienko, dzwonek, bęben (iPhone)",
 "Every chord type (maj7, m7, sus2, sus4) and every position (iPhone)": "Wszystkie rodzaje akordów (maj7, m7, sus2, sus4) i wszystkie pozycje (iPhone)",
-"Ear training: “Notes by ear”, all 12 intervals and every note in pitch training (iPhone)": "Słuch: ćwiczenie „Nuty na słuch”, wszystkie 12 interwałów i wszystkie dźwięki w treningu intonacji (iPhone)"
+"Ear training: “Notes by ear”, all 12 intervals and every note in pitch training (iPhone)": "Słuch: ćwiczenie „Nuty na słuch”, wszystkie 12 interwałów i wszystkie dźwięki w treningu intonacji (iPhone)",
+"Count-in before each loop, at the song's tempo": "Odliczanie przed każdą pętlą, w tempie utworu"
 }

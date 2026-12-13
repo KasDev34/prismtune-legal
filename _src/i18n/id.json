@@ -210,7 +210,6 @@
 "Unlimited named loops (\"Chorus\", \"Solo\"…)": "Loop bernama tanpa batas (\"Chorus\", \"Solo\"…)",
 "Unlimited markers": "Penanda tanpa batas",
 "Automatic speed-up at each loop": "Percepatan otomatis di setiap loop",
-"Count-in at the song's tempo, tap tempo": "Hitungan awal sesuai tempo lagu, tap tempo",
 "Fine pitch tuning in cents": "Penalaan nada halus dalam satuan cents",
 "Your songs stay with you": "Lagu Anda tetap milik Anda",
 "PrismPractice works fully offline: your songs never leave your phone.": "PrismPractice bekerja sepenuhnya secara offline: lagu Anda tidak pernah meninggalkan ponsel Anda.",
@@ -358,5 +357,6 @@
 "Supports an ad-free, tracking-free player": "Mendukung pemutar bebas iklan dan pelacakan",
 "Unlimited set list (3 songs in the free version) and 3 more click sounds: wood block, cowbell, drum (iPhone)": "Setlist tanpa batas (3 lagu di versi gratis) dan 3 suara klik tambahan: balok kayu, lonceng sapi, drum (iPhone)",
 "Every chord type (maj7, m7, sus2, sus4) and every position (iPhone)": "Semua jenis akord (maj7, m7, sus2, sus4) dan semua posisi (iPhone)",
-"Ear training: “Notes by ear”, all 12 intervals and every note in pitch training (iPhone)": "Telinga: latihan “Nada dengan telinga”, ke-12 interval, dan semua nada dalam latihan nada (iPhone)"
+"Ear training: “Notes by ear”, all 12 intervals and every note in pitch training (iPhone)": "Telinga: latihan “Nada dengan telinga”, ke-12 interval, dan semua nada dalam latihan nada (iPhone)",
+"Count-in before each loop, at the song's tempo": "Hitung mundur sebelum setiap pengulangan, sesuai tempo lagu"
 }

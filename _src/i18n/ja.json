@@ -210,7 +210,6 @@
 "Unlimited named loops (\"Chorus\", \"Solo\"…)": "無制限の名前付きループ（「コーラス」「ソロ」など）",
 "Unlimited markers": "マーカー無制限",
 "Automatic speed-up at each loop": "各ループで自動加速",
-"Count-in at the song's tempo, tap tempo": "曲のテンポによるカウントイン、タップ・テンポ",
 "Fine pitch tuning in cents": "セント単位での細かなピッチ調整",
 "Your songs stay with you": "曲は手元に残ります",
 "PrismPractice works fully offline: your songs never leave your phone.": "PrismPracticeは完全オフラインで動作します：曲は一切外部に送信されません。",
@@ -358,5 +357,6 @@
 "Supports an ad-free, tracking-free player": "広告も追跡もないプレーヤーを応援できます",
 "Unlimited set list (3 songs in the free version) and 3 more click sounds: wood block, cowbell, drum (iPhone)": "セットリスト無制限（無料版は3曲）、クリック音を3種類追加：ウッドブロック、カウベル、ドラム（iPhone）",
 "Every chord type (maj7, m7, sus2, sus4) and every position (iPhone)": "すべてのコードタイプ（maj7、m7、sus2、sus4）とすべてのポジション（iPhone）",
-"Ear training: “Notes by ear”, all 12 intervals and every note in pitch training (iPhone)": "耳トレ：「音名の聞き取り」、全12音程、ピッチトレーニングの全音（iPhone）"
+"Ear training: “Notes by ear”, all 12 intervals and every note in pitch training (iPhone)": "耳トレ：「音名の聞き取り」、全12音程、ピッチトレーニングの全音（iPhone）",
+"Count-in before each loop, at the song's tempo": "各ループの前に、曲のテンポでカウントイン"
 }

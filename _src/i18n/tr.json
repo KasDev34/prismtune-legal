@@ -210,7 +210,6 @@
 "Unlimited named loops (\"Chorus\", \"Solo\"…)": "İsimsiz sınırsız döngü (\"Kor\", \"Solo\"…)",
 "Unlimited markers": "Sınırsız işaretçi",
 "Automatic speed-up at each loop": "Her döngüde otomatik hız artışı",
-"Count-in at the song's tempo, tap tempo": "Şarkının temposuna göre giriş sayımı, dokunmatik tempo",
 "Fine pitch tuning in cents": "Sant cinsinden hassas akort",
 "Your songs stay with you": "Şarkıların sende kalır",
 "PrismPractice works fully offline: your songs never leave your phone.": "PrismPractice tamamen çevrimdışı çalışır: şarkılarınız telefonunuzdan asla ayrılmaz.",
@@ -358,5 +357,6 @@
 "Supports an ad-free, tracking-free player": "Reklamsız, izleme içermeyen oynatıcıyı destekler",
 "Unlimited set list (3 songs in the free version) and 3 more click sounds: wood block, cowbell, drum (iPhone)": "Sınırsız sahne listesi (ücretsiz sürümde 3 şarkı) ve 3 ek tık sesi: ahşap blok, inek çanı, davul (iPhone)",
 "Every chord type (maj7, m7, sus2, sus4) and every position (iPhone)": "Tüm akor türleri (maj7, m7, sus2, sus4) ve tüm pozisyonlar (iPhone)",
-"Ear training: “Notes by ear”, all 12 intervals and every note in pitch training (iPhone)": "Kulak: “Kulakla notalar” alıştırması, 12 aralığın tamamı ve entonasyon eğitiminde tüm notalar (iPhone)"
+"Ear training: “Notes by ear”, all 12 intervals and every note in pitch training (iPhone)": "Kulak: “Kulakla notalar” alıştırması, 12 aralığın tamamı ve entonasyon eğitiminde tüm notalar (iPhone)",
+"Count-in before each loop, at the song's tempo": "Şarkının temposunda her döngü öncesi sayaç"
 }

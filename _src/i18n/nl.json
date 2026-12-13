@@ -210,7 +210,6 @@
 "Unlimited named loops (\"Chorus\", \"Solo\"…)": "Onbeperkt benoemde loops (\"Chorus\", \"Solo\"…)",
 "Unlimited markers": "Onbeperkte markers",
 "Automatic speed-up at each loop": "Automatische versnelling bij elke loop",
-"Count-in at the song's tempo, tap tempo": "Count-in op het tempowoord van het nummer, tap tempo",
 "Fine pitch tuning in cents": "Fijne toonhoogte-instelling in cents",
 "Your songs stay with you": "Je nummers blijven bij jou",
 "PrismPractice works fully offline: your songs never leave your phone.": "PrismPractice werkt volledig offline: je nummers verlaten nooit je telefoon.",
@@ -358,5 +357,6 @@
 "Supports an ad-free, tracking-free player": "Steunt een speler zonder advertenties of tracking",
 "Unlimited set list (3 songs in the free version) and 3 more click sounds: wood block, cowbell, drum (iPhone)": "Onbeperkte setlist (3 nummers in de gratis versie) en 3 extra klikgeluiden: houtblok, koebel, trommel (iPhone)",
 "Every chord type (maj7, m7, sus2, sus4) and every position (iPhone)": "Alle akkoordtypes (maj7, m7, sus2, sus4) en alle posities (iPhone)",
-"Ear training: “Notes by ear”, all 12 intervals and every note in pitch training (iPhone)": "Gehoor: de oefening ‘Noten op gehoor’, alle 12 intervallen en alle noten in de toonhoogtetraining (iPhone)"
+"Ear training: “Notes by ear”, all 12 intervals and every note in pitch training (iPhone)": "Gehoor: de oefening ‘Noten op gehoor’, alle 12 intervallen en alle noten in de toonhoogtetraining (iPhone)",
+"Count-in before each loop, at the song's tempo": "Aftelling voor elke lus, op het tempo van het nummer"
 }

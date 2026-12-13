@@ -210,7 +210,6 @@
 "Unlimited named loops (\"Chorus\", \"Solo\"…)": "이름 지정된 구간 반복 무제한 (\"후렴\", \"솔로\"…)",
 "Unlimited markers": "마커 무제한",
 "Automatic speed-up at each loop": "구간 반복 시 자동 속도 증가",
-"Count-in at the song's tempo, tap tempo": "노래 템포에 맞춘 카운트인, 탭 템포",
 "Fine pitch tuning in cents": "센트 단위의 정밀 피치 튜닝",
 "Your songs stay with you": "내 곡은 내 기기에만",
 "PrismPractice works fully offline: your songs never leave your phone.": "PrismPractice는 완전 오프라인으로 작동합니다: 노래가 휴대폰을 벗어나지 않습니다.",
@@ -358,5 +357,6 @@
 "Supports an ad-free, tracking-free player": "광고 및 추적 없는 플레이어 지원",
 "Unlimited set list (3 songs in the free version) and 3 more click sounds: wood block, cowbell, drum (iPhone)": "무제한 세트리스트(무료 버전 3곡)와 클릭음 3종 추가: 우드 블록, 카우벨, 드럼 (iPhone)",
 "Every chord type (maj7, m7, sus2, sus4) and every position (iPhone)": "모든 코드 종류(maj7, m7, sus2, sus4)와 모든 포지션 (iPhone)",
-"Ear training: “Notes by ear”, all 12 intervals and every note in pitch training (iPhone)": "청음: ‘음이름 듣기’ 연습, 12개 음정 전체, 음정 훈련의 모든 음 (iPhone)"
+"Ear training: “Notes by ear”, all 12 intervals and every note in pitch training (iPhone)": "청음: ‘음이름 듣기’ 연습, 12개 음정 전체, 음정 훈련의 모든 음 (iPhone)",
+"Count-in before each loop, at the song's tempo": "곡의 템포로 각 루프 전에 카운트인"
 }

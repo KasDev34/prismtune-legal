@@ -209,7 +209,6 @@
 "Unlimited named loops (\"Chorus\", \"Solo\"…)": "Безлимитные именованные петли (например, «Припев», «Соло»)",
 "Unlimited markers": "Безлимитные маркеры",
 "Automatic speed-up at each loop": "Автоматическое ускорение после каждой петли",
-"Count-in at the song's tempo, tap tempo": "Отсчёт в темпе песни, тап-темп",
 "Fine pitch tuning in cents": "Точная настройка в центах",
 "Your songs stay with you": "Ваши песни остаются у вас",
 "PrismPractice works fully offline: your songs never leave your phone.": "PrismPractice работает полностью офлайн: ваши песни никогда не покидают телефон.",
@@ -358,5 +357,6 @@
 "Supports an ad-free, tracking-free player": "Поддержка плеера без рекламы и слежки",
 "Unlimited set list (3 songs in the free version) and 3 more click sounds: wood block, cowbell, drum (iPhone)": "Неограниченный сет-лист (3 песни в бесплатной версии) и ещё 3 звука щелчка: деревянный блок, колокольчик, барабан (iPhone)",
 "Every chord type (maj7, m7, sus2, sus4) and every position (iPhone)": "Все типы аккордов (maj7, m7, sus2, sus4) и все позиции (iPhone)",
-"Ear training: “Notes by ear”, all 12 intervals and every note in pitch training (iPhone)": "Слух: упражнение «Ноты на слух», все 12 интервалов и все ноты в тренировке интонирования (iPhone)"
+"Ear training: “Notes by ear”, all 12 intervals and every note in pitch training (iPhone)": "Слух: упражнение «Ноты на слух», все 12 интервалов и все ноты в тренировке интонирования (iPhone)",
+"Count-in before each loop, at the song's tempo": "Отсчёт перед каждым повтором в темпе песни"
 }
