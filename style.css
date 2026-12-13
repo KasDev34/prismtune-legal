@@ -115,6 +115,9 @@ section > h2::before, .privacy > h2::before { content: ""; display: block; width
 .plan li { margin: 8px 0; padding-left: 28px; position: relative; }
 .plan li::before { content: "✓"; position: absolute; left: 0; top: 0; width: 20px; text-align: center; color: var(--amber); font-weight: 800; }
 .plan.pro li::before { color: var(--crimson); }
+.plan.pass { grid-column: 1 / -1; }
+.plan.pass ul { columns: 2; column-gap: 40px; }
+.plan.pass li { break-inside: avoid; }
 .privacy { border-radius: 28px; padding: 32px; }
 .privacy ul { margin: 12px 0 16px; padding-left: 20px; }
 .privacy li { margin: 4px 0; }
@@ -201,6 +204,7 @@ html[lang="ar"] :is([lang="fr"],[lang="en"],[lang="es"],[lang="de"],[lang="it"],
   section { padding: 52px 0; }
   .gallery { grid-template-columns: repeat(2, 1fr); gap: 12px; }
   .cards, .plans, .apps { grid-template-columns: 1fr; }
+  .plan.pass ul { columns: 1; }
   .plan, .privacy { padding: 24px; }
   body::before { width: 420px; height: 420px; }
   body::after { width: 360px; height: 360px; }
