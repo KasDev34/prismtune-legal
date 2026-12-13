@@ -373,5 +373,6 @@
 "Drag A and B on the waveform: the loop snaps to the start of the note": "将 A 和 B 拖放到波形上：循环会自动对齐到音符的起音",
 "Vocals and bass adjust from 25 to 100%, and you can listen to the left or right side only": "人声和贝斯可在 25% 至 100% 之间调节，还可以只听左声道或右声道",
 "Your progress per song: the highest speed you have held shows on the home screen": "每首曲目的进度：您坚持住的最高速度会显示在主屏幕上",
-"Share your session (loops, markers, settings) in one file, without an account: it opens on the same song": "把您的练习设置（循环、标记、设置）作为文件分享，无需账户：在同一首曲目上打开"
+"Share your session (loops, markers, settings) in one file, without an account: it opens on the same song": "把您的练习设置（循环、标记、设置）作为文件分享，无需账户：在同一首曲目上打开",
+"Chord chart for the whole song, editable with a long press, with the scale to improvise": "整首曲目的和弦表，长按即可修正，并显示即兴用的音阶"
 }

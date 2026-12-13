@@ -373,5 +373,6 @@
 "Drag A and B on the waveform: the loop snaps to the start of the note": "波形上でAとBをドラッグ：ループが音の頭に自動で合わせられます",
 "Vocals and bass adjust from 25 to 100%, and you can listen to the left or right side only": "ボーカルとベースは25%から100%に調整可能で、左または右のチャンネルのみを聴くことができます",
 "Your progress per song: the highest speed you have held shows on the home screen": "曲ごとの進捗：維持された最高速度がホーム画面に表示されます",
-"Share your session (loops, markers, settings) in one file, without an account: it opens on the same song": "セッション（ループ、マーカー、設定）をアカウントなしで1つのファイルとして共有：同じ曲で開きます"
+"Share your session (loops, markers, settings) in one file, without an account: it opens on the same song": "セッション（ループ、マーカー、設定）をアカウントなしで1つのファイルとして共有：同じ曲で開きます",
+"Chord chart for the whole song, editable with a long press, with the scale to improvise": "曲全体のコード表。長押しで修正でき、アドリブ用のスケールも表示"
 }
