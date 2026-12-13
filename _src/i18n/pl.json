@@ -145,11 +145,9 @@
 "The full player": "Pełny odtwarzacz",
 "6 visualizers to choose from": "6 wizualizatorów do wyboru",
 "5 radio stations": "5 stacji radiowych",
-"720p video export (Android)": "Eksport wideo w 720p (Android)",
 "€4.99, one-time purchase": "€4.99, zakup jednorazowy",
 "All 52 visualizers, including 13 Signature 3D scenes": "Wszystkie 52 wizualizatory, w tym 13 Signature 3D scenes",
 "Radio from all over the world": "Radio z całego świata",
-"1080p video export without logo (Android)": "Eksport wideo w 1080p bez logo (Android)",
 "Android Auto and bit-perfect USB audio": "Android Auto i dźwięk USB bit-perfect",
 "Parametric equalizer": "Ekwalizator parametryczny",
 "Custom colors and unlimited presets": "Dowolne kolory i nieograniczone preset-y",
@@ -349,5 +347,13 @@
 "Shortcuts from Siri or the app icon, and a home screen widget on Android": "Skróty z Siri lub ikony aplikacji oraz widżet na Androidzie",
 "Sleep timer that can stop at the end of the song": "Wyłącznik czasowy, który może zatrzymać się na końcu utworu",
 "15 languages": "15 języków",
-"Visualizers full screen on your TV (AirPlay, wireless display or HDMI), with your phone as the remote": "Wizualizacje na pełnym ekranie telewizora (AirPlay, ekran bezprzewodowy lub HDMI), a telefon służy jako pilot"
+"Visualizers full screen on your TV (AirPlay, wireless display or HDMI), with your phone as the remote": "Wizualizacje na pełnym ekranie telewizora (AirPlay, ekran bezprzewodowy lub HDMI), a telefon służy jako pilot",
+"720p video clips with a small logo": "Klipy wideo 720p z małym logo",
+"Radio from all over the world: search, trends, every station": "Radio z całego świata: wyszukiwanie, trendy i wszystkie stacje",
+"Add a radio station by its link": "Dodawanie stacji przez link",
+"1080p video clips, no logo": "Klipy wideo 1080p bez logo",
+"Every effect as a live wallpaper (Android)": "Każdy efekt jako tapeta na żywo (Android)",
+"Android Auto and bit-perfect USB audio (Android)": "Android Auto i dźwięk USB bit-perfect (Android)",
+"Future themes and visualizer packs included": "Przyszłe motywy i pakiety wizualizatorów wliczone",
+"Supports an ad-free, tracking-free player": "Wspiera odtwarzacz bez reklam i śledzenia"
 }

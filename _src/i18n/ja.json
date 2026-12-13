@@ -145,11 +145,9 @@
 "The full player": "プレイヤーの全機能",
 "6 visualizers to choose from": "選べる6つのビジュアライザー",
 "5 radio stations": "5つのラジオステーション",
-"720p video export (Android)": "720pビデオエクスポート（Android）",
 "€4.99, one-time purchase": "€4.99、一回限りの購入",
 "All 52 visualizers, including 13 Signature 3D scenes": "全52種類のビジュアライザー（Signature 3Dシーン13種を含む）",
 "Radio from all over the world": "世界中のラジオステーション",
-"1080p video export without logo (Android)": "ロゴなしの1080pビデオエクスポート（Android）",
 "Android Auto and bit-perfect USB audio": "Android AutoおよびビットパーフェクトUSBオーディオ",
 "Parametric equalizer": "パラメトリックイコライザー",
 "Custom colors and unlimited presets": "カスタムカラーと無制限のプリセット",
@@ -349,5 +347,13 @@
 "Shortcuts from Siri or the app icon, and a home screen widget on Android": "Siriやアプリアイコンからのショートカット、Androidはホーム画面ウィジェットも",
 "Sleep timer that can stop at the end of the song": "曲の終わりで止められるスリープタイマー",
 "15 languages": "15言語",
-"Visualizers full screen on your TV (AirPlay, wireless display or HDMI), with your phone as the remote": "ビジュアライザーをテレビに全画面表示（AirPlay、ワイヤレスディスプレイ、HDMI）。スマホはリモコンに"
+"Visualizers full screen on your TV (AirPlay, wireless display or HDMI), with your phone as the remote": "ビジュアライザーをテレビに全画面表示（AirPlay、ワイヤレスディスプレイ、HDMI）。スマホはリモコンに",
+"720p video clips with a small logo": "小さなロゴ付き720pビデオクリップ",
+"Radio from all over the world: search, trends, every station": "世界中のラジオ：検索、トレンド、すべてのステーション",
+"Add a radio station by its link": "リンクからラジオステーションを追加",
+"1080p video clips, no logo": "ロゴなしの1080pビデオクリップ",
+"Every effect as a live wallpaper (Android)": "すべてのエフェクトをライブ壁紙として（Android）",
+"Android Auto and bit-perfect USB audio (Android)": "Android AutoとビットパーフェクトUSBオーディオ（Android）",
+"Future themes and visualizer packs included": "今後のテーマとビジュアライザーパックも含まれます",
+"Supports an ad-free, tracking-free player": "広告も追跡もないプレーヤーを応援できます"
 }

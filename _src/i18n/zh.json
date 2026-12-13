@@ -145,11 +145,9 @@
 "The full player": "完整的播放器",
 "6 visualizers to choose from": "6 款可选视觉化效果",
 "5 radio stations": "5 个电台频道",
-"720p video export (Android)": "720p 视频导出（Android）",
 "€4.99, one-time purchase": "€4.99，一次性购买",
 "All 52 visualizers, including 13 Signature 3D scenes": "全部 52 款视觉化效果，含 13 款标志性 3D 场景",
 "Radio from all over the world": "来自全球的电台频道",
-"1080p video export without logo (Android)": "Android端导出1080p视频且无水印",
 "Android Auto and bit-perfect USB audio": "支持Android Auto及USB无损音频输出",
 "Parametric equalizer": "参数均衡器",
 "Custom colors and unlimited presets": "自定义颜色与无限预设方案",
@@ -349,5 +347,13 @@
 "Shortcuts from Siri or the app icon, and a home screen widget on Android": "可通过 Siri 或应用图标快捷启动，Android 另有桌面小组件",
 "Sleep timer that can stop at the end of the song": "可在歌曲结束时停止的睡眠定时器",
 "15 languages": "15 种语言",
-"Visualizers full screen on your TV (AirPlay, wireless display or HDMI), with your phone as the remote": "在电视上全屏显示可视化效果（AirPlay、无线显示或 HDMI），手机就是遥控器"
+"Visualizers full screen on your TV (AirPlay, wireless display or HDMI), with your phone as the remote": "在电视上全屏显示可视化效果（AirPlay、无线显示或 HDMI），手机就是遥控器",
+"720p video clips with a small logo": "带小标志的720p视频剪辑",
+"Radio from all over the world: search, trends, every station": "全球电台：搜索、趋势、所有频道",
+"Add a radio station by its link": "通过链接添加电台",
+"1080p video clips, no logo": "无标志的1080p视频剪辑",
+"Every effect as a live wallpaper (Android)": "所有效果作为动态壁纸（Android）",
+"Android Auto and bit-perfect USB audio (Android)": "Android Auto 和比特完美 USB 音频（Android）",
+"Future themes and visualizer packs included": "包含今后的主题和可视化效果包",
+"Supports an ad-free, tracking-free player": "支持无广告、无追踪的播放器"
 }

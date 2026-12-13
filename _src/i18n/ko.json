@@ -145,11 +145,9 @@
 "The full player": "플레이어 전체 기능",
 "6 visualizers to choose from": "6가지 시각화 효과 중 선택",
 "5 radio stations": "5개 라디오 스테이션",
-"720p video export (Android)": "720p 비디오 내보내기 (Android)",
 "€4.99, one-time purchase": "€4.99, 일회성 구매",
 "All 52 visualizers, including 13 Signature 3D scenes": "모든 52가지 시각화 효과, Signature 3D 장면 13개 포함",
 "Radio from all over the world": "전 세계 라디오 스테이션",
-"1080p video export without logo (Android)": "로고 없는 1080p 비디오 내보내기 (안드로이드)",
 "Android Auto and bit-perfect USB audio": "Android Auto 및 비트 완벽 USB 오디오",
 "Parametric equalizer": "파라메트릭 이퀄라이저",
 "Custom colors and unlimited presets": "맞춤 색상 및 무제한 프리셋",
@@ -349,5 +347,13 @@
 "Shortcuts from Siri or the app icon, and a home screen widget on Android": "Siri나 앱 아이콘 바로가기, Android 홈 화면 위젯",
 "Sleep timer that can stop at the end of the song": "곡이 끝날 때 멈출 수 있는 수면 타이머",
 "15 languages": "15개 언어",
-"Visualizers full screen on your TV (AirPlay, wireless display or HDMI), with your phone as the remote": "TV에서 비주얼라이저를 전체 화면으로 (AirPlay, 무선 디스플레이 또는 HDMI), 휴대폰은 리모컨으로"
+"Visualizers full screen on your TV (AirPlay, wireless display or HDMI), with your phone as the remote": "TV에서 비주얼라이저를 전체 화면으로 (AirPlay, 무선 디스플레이 또는 HDMI), 휴대폰은 리모컨으로",
+"720p video clips with a small logo": "작은 로고가 있는 720p 비디오 클립",
+"Radio from all over the world: search, trends, every station": "전 세계 라디오: 검색, 트렌드, 모든 스테이션",
+"Add a radio station by its link": "링크로 라디오 스테이션 추가",
+"1080p video clips, no logo": "로고 없는 1080p 비디오 클립",
+"Every effect as a live wallpaper (Android)": "모든 효과를 라이브 배경화면으로 (Android)",
+"Android Auto and bit-perfect USB audio (Android)": "Android Auto 및 비트 퍼펙트 USB 오디오 (Android)",
+"Future themes and visualizer packs included": "향후 테마 및 시각화 효과 팩 포함",
+"Supports an ad-free, tracking-free player": "광고 및 추적 없는 플레이어 지원"
 }

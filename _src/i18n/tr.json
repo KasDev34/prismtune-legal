@@ -145,11 +145,9 @@
 "The full player": "Tam müzik çalar",
 "6 visualizers to choose from": "6 görselleştirici arasından seçim yap",
 "5 radio stations": "5 radyo istasyonu",
-"720p video export (Android)": "720p video dışa aktarma (Android)",
 "€4.99, one-time purchase": "€4.99, tek seferlik satın alma",
 "All 52 visualizers, including 13 Signature 3D scenes": "13 Signature 3D sahne dahil tüm 52 görselleştirici",
 "Radio from all over the world": "Dünya genelinden radyo",
-"1080p video export without logo (Android)": "Logosuz 1080p video dışa aktarma (Android)",
 "Android Auto and bit-perfect USB audio": "Android Auto ve bit-perfect USB ses",
 "Parametric equalizer": "Parametrik eşitleyici",
 "Custom colors and unlimited presets": "Özel renkler ve sınırsız ön ayar",
@@ -349,5 +347,13 @@
 "Shortcuts from Siri or the app icon, and a home screen widget on Android": "Siri veya uygulama simgesinden kısayollar, Android'de ana ekran widget'ı",
 "Sleep timer that can stop at the end of the song": "Şarkının sonunda durabilen uyku zamanlayıcısı",
 "15 languages": "15 dil",
-"Visualizers full screen on your TV (AirPlay, wireless display or HDMI), with your phone as the remote": "Görselleştiriciler TV'nizde tam ekran (AirPlay, kablosuz ekran veya HDMI), telefonunuz kumanda olur"
+"Visualizers full screen on your TV (AirPlay, wireless display or HDMI), with your phone as the remote": "Görselleştiriciler TV'nizde tam ekran (AirPlay, kablosuz ekran veya HDMI), telefonunuz kumanda olur",
+"720p video clips with a small logo": "Küçük logolu 720p video klipler",
+"Radio from all over the world: search, trends, every station": "Dünya genelinden radyo: arama, trendler, tüm istasyonlar",
+"Add a radio station by its link": "Bağlantıyla radyo istasyonu ekleme",
+"1080p video clips, no logo": "Logosuz 1080p video klipler",
+"Every effect as a live wallpaper (Android)": "Her efekt canlı duvar kağıdı olarak (Android)",
+"Android Auto and bit-perfect USB audio (Android)": "Android Auto ve bit-perfect USB ses (Android)",
+"Future themes and visualizer packs included": "Gelecekteki temalar ve görselleştirici paketleri dahil",
+"Supports an ad-free, tracking-free player": "Reklamsız, izleme içermeyen oynatıcıyı destekler"
 }

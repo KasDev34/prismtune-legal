@@ -145,11 +145,9 @@
 "The full player": "Полный плеер",
 "6 visualizers to choose from": "6 визуализаторов на выбор",
 "5 radio stations": "5 радиостанций",
-"720p video export (Android)": "Экспорт видео в разрешении 720p (Android)",
 "€4.99, one-time purchase": "€4.99, разовый платеж",
 "All 52 visualizers, including 13 Signature 3D scenes": "Все 52 визуализатора, включая 13 авторских 3D-сцен",
 "Radio from all over the world": "Радио со всего мира",
-"1080p video export without logo (Android)": "Экспорт видео в 1080p без логотипа (Android)",
 "Android Auto and bit-perfect USB audio": "Поддержка Android Auto и битово точный USB-аудио",
 "Parametric equalizer": "Параметрический эквалайзер",
 "Custom colors and unlimited presets": "Произвольные цвета и неограниченное число пресетов",
@@ -349,5 +347,13 @@
 "Shortcuts from Siri or the app icon, and a home screen widget on Android": "Быстрые команды через Siri или значок приложения и виджет на Android",
 "Sleep timer that can stop at the end of the song": "Таймер сна, который может остановиться в конце песни",
 "15 languages": "15 языков",
-"Visualizers full screen on your TV (AirPlay, wireless display or HDMI), with your phone as the remote": "Визуализации на весь экран телевизора (AirPlay, беспроводной дисплей или HDMI), а телефон служит пультом"
+"Visualizers full screen on your TV (AirPlay, wireless display or HDMI), with your phone as the remote": "Визуализации на весь экран телевизора (AirPlay, беспроводной дисплей или HDMI), а телефон служит пультом",
+"720p video clips with a small logo": "Видеоклипы 720p с небольшим логотипом",
+"Radio from all over the world: search, trends, every station": "Радио со всего мира: поиск, тренды и все станции",
+"Add a radio station by its link": "Добавление станции по ссылке",
+"1080p video clips, no logo": "Видеоклипы 1080p без логотипа",
+"Every effect as a live wallpaper (Android)": "Каждый эффект как живые обои (Android)",
+"Android Auto and bit-perfect USB audio (Android)": "Android Auto и бит-в-бит вывод звука по USB (Android)",
+"Future themes and visualizer packs included": "Будущие темы и пакеты визуализаторов включены",
+"Supports an ad-free, tracking-free player": "Поддержка плеера без рекламы и слежки"
 }
