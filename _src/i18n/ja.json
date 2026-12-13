@@ -369,5 +369,9 @@
 "Video soundscapes: rain on the window, fireside, moonlit sea… one tap to fall asleep": "映像のサウンドスケープ：窓の雨、暖炉のそば、月夜の海…タップひとつで眠りへ",
 "Night screen: black, the time in very dim red, nothing lights up the room": "ナイト画面：黒い画面に、ごく淡い赤の時刻。部屋を照らしません",
 "Bedtime reminder: every evening, one tap starts your sounds": "就寝リマインダー：毎晩、タップひとつでサウンドを再生",
-"Your own sound: add a file from your phone (lullaby, recording…) to your mixes": "自分の音：スマホのファイル（子守唄、録音など）をミックスに追加"
+"Your own sound: add a file from your phone (lullaby, recording…) to your mixes": "自分の音：スマホのファイル（子守唄、録音など）をミックスに追加",
+"Drag A and B on the waveform: the loop snaps to the start of the note": "波形上でAとBをドラッグ：ループが音の頭に自動で合わせられます",
+"Vocals and bass adjust from 25 to 100%, and you can listen to the left or right side only": "ボーカルとベースは25%から100%に調整可能で、左または右のチャンネルのみを聴くことができます",
+"Your progress per song: the highest speed you have held shows on the home screen": "曲ごとの進捗：維持された最高速度がホーム画面に表示されます",
+"Share your session (loops, markers, settings) in one file, without an account: it opens on the same song": "セッション（ループ、マーカー、設定）をアカウントなしで1つのファイルとして共有：同じ曲で開きます"
 }
