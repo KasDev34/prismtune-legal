@@ -376,5 +376,6 @@
 "Share your session (loops, markers, settings) in one file, without an account: it opens on the same song": "セッション（ループ、マーカー、設定）をアカウントなしで1つのファイルとして共有：同じ曲で開きます",
 "Chord chart for the whole song, editable with a long press, with the scale to improvise": "曲全体のコード表。長押しで修正でき、アドリブ用のスケールも表示",
 "Suggested guitar capo, with direct access to the PrismPitch tuner": "ギターのおすすめカポ位置と、PrismPitchチューナーへの直接アクセス",
-"On-device AI instrument separation: mute the vocals, drums, bass or the rest": "端末上のAIで楽器を分離：ボーカル、ドラム、ベース、その他をミュート"
+"On-device AI instrument separation: mute the vocals, drums, bass or the rest": "端末上のAIで楽器を分離：ボーカル、ドラム、ベース、その他をミュート",
+"Record yourself over the song, then listen back with it from the same spot": "曲に重ねて自分を録音し、同じ位置から曲と一緒に聴き返せます"
 }

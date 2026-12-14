@@ -376,5 +376,6 @@
 "Share your session (loops, markers, settings) in one file, without an account: it opens on the same song": "把您的练习设置（循环、标记、设置）作为文件分享，无需账户：在同一首曲目上打开",
 "Chord chart for the whole song, editable with a long press, with the scale to improvise": "整首曲目的和弦表，长按即可修正，并显示即兴用的音阶",
 "Suggested guitar capo, with direct access to the PrismPitch tuner": "吉他变调夹建议，并可直接打开 PrismPitch 调音器",
-"On-device AI instrument separation: mute the vocals, drums, bass or the rest": "在手机上用 AI 分离乐器：静音人声、鼓、贝斯或其他部分"
+"On-device AI instrument separation: mute the vocals, drums, bass or the rest": "在手机上用 AI 分离乐器：静音人声、鼓、贝斯或其他部分",
+"Record yourself over the song, then listen back with it from the same spot": "跟着曲子录下自己，再从同一位置和曲子一起回放"
 }
