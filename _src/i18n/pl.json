@@ -375,5 +375,6 @@
 "Your progress per song: the highest speed you have held shows on the home screen": "Twój postęp na utwór: najwyższa utrzymywana prędkość jest wyświetlana na ekranie głównym",
 "Share your session (loops, markers, settings) in one file, without an account: it opens on the same song": "Udostępnij swoją sesję (pętle, znaczniki, ustawienia) w jednym pliku, bez konta: otwiera się na tym samym utworze",
 "Chord chart for the whole song, editable with a long press, with the scale to improvise": "Siatka akordów całego utworu, do poprawienia długim dotknięciem, ze skalą do improwizacji",
-"Suggested guitar capo, with direct access to the PrismPitch tuner": "Sugerowany kapodaster do gitary i bezpośredni dostęp do stroika PrismPitch"
+"Suggested guitar capo, with direct access to the PrismPitch tuner": "Sugerowany kapodaster do gitary i bezpośredni dostęp do stroika PrismPitch",
+"On-device AI instrument separation: mute the vocals, drums, bass or the rest": "Rozdzielanie instrumentów przez AI na telefonie: wycisz wokal, perkusję, bas lub resztę"
 }

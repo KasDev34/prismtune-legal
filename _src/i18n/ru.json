@@ -375,5 +375,6 @@
 "Your progress per song: the highest speed you have held shows on the home screen": "Ваш прогресс по каждому треку: максимальная скорость, которую вы держите, видна на главном экране",
 "Share your session (loops, markers, settings) in one file, without an account: it opens on the same song": "Поделитесь своей сессией (петли, маркеры, настройки) в одном файле без аккаунта: она открывается на той же композиции",
 "Chord chart for the whole song, editable with a long press, with the scale to improvise": "Сетка аккордов всего трека с правкой долгим нажатием и гаммой для импровизации",
-"Suggested guitar capo, with direct access to the PrismPitch tuner": "Рекомендуемый каподастр для гитары и быстрый переход к тюнеру PrismPitch"
+"Suggested guitar capo, with direct access to the PrismPitch tuner": "Рекомендуемый каподастр для гитары и быстрый переход к тюнеру PrismPitch",
+"On-device AI instrument separation: mute the vocals, drums, bass or the rest": "Разделение инструментов с ИИ прямо на телефоне: отключайте вокал, ударные, бас или остальное"
 }

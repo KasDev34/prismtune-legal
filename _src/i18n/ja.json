@@ -375,5 +375,6 @@
 "Your progress per song: the highest speed you have held shows on the home screen": "曲ごとの進捗：維持された最高速度がホーム画面に表示されます",
 "Share your session (loops, markers, settings) in one file, without an account: it opens on the same song": "セッション（ループ、マーカー、設定）をアカウントなしで1つのファイルとして共有：同じ曲で開きます",
 "Chord chart for the whole song, editable with a long press, with the scale to improvise": "曲全体のコード表。長押しで修正でき、アドリブ用のスケールも表示",
-"Suggested guitar capo, with direct access to the PrismPitch tuner": "ギターのおすすめカポ位置と、PrismPitchチューナーへの直接アクセス"
+"Suggested guitar capo, with direct access to the PrismPitch tuner": "ギターのおすすめカポ位置と、PrismPitchチューナーへの直接アクセス",
+"On-device AI instrument separation: mute the vocals, drums, bass or the rest": "端末上のAIで楽器を分離：ボーカル、ドラム、ベース、その他をミュート"
 }
