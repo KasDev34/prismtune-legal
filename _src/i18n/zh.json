@@ -377,5 +377,6 @@
 "Chord chart for the whole song, editable with a long press, with the scale to improvise": "整首曲目的和弦表，长按即可修正，并显示即兴用的音阶",
 "Suggested guitar capo, with direct access to the PrismPitch tuner": "吉他变调夹建议，并可直接打开 PrismPitch 调音器",
 "On-device AI instrument separation: mute the vocals, drums, bass or the rest": "在手机上用 AI 分离乐器：静音人声、鼓、贝斯或其他部分",
-"Record yourself over the song, then listen back with it from the same spot": "跟着曲子录下自己，再从同一位置和曲子一起回放"
+"Record yourself over the song, then listen back with it from the same spot": "跟着曲子录下自己，再从同一位置和曲子一起回放",
+"Play along: with headphones, the app listens to your chords and tells you if you're in tune; auto speed-up only rises after a loop played right": "跟我一起弹：戴上耳机，应用会听你的和弦并告诉你是否正确；只有一遍弹对后才会自动提速"
 }

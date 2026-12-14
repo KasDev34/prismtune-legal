@@ -377,5 +377,6 @@
 "Chord chart for the whole song, editable with a long press, with the scale to improvise": "Parçanın tamamı için akor tablosu, uzun basarak düzeltilebilir, doğaçlama için dizisiyle",
 "Suggested guitar capo, with direct access to the PrismPitch tuner": "Gitar için önerilen kapo ve PrismPitch akort cihazına doğrudan erişim",
 "On-device AI instrument separation: mute the vocals, drums, bass or the rest": "Telefonda yapay zekâ ile enstrüman ayırma: vokali, davulu, bası veya geri kalanı kapatın",
-"Record yourself over the song, then listen back with it from the same spot": "Parçanın üzerine kendinizi kaydedin, sonra aynı yerden onunla birlikte dinleyin"
+"Record yourself over the song, then listen back with it from the same spot": "Parçanın üzerine kendinizi kaydedin, sonra aynı yerden onunla birlikte dinleyin",
+"Play along: with headphones, the app listens to your chords and tells you if you're in tune; auto speed-up only rises after a loop played right": "Benimle çal: kulaklıkla uygulama akorlarınızı dinler ve doğru olup olmadığını söyler; hız yalnızca doğru çalınan bir turdan sonra artar"
 }
