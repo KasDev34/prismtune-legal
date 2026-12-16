@@ -387,5 +387,11 @@
 "Name your markers: intro, verse, chorus, solo…": "为标记命名：前奏、主歌、副歌、独奏…",
 "Keep your last 3 takes and compare them": "保留最近 3 次录音并比较",
 "Alarm and bedtime reminder on the days you choose": "在你选择的日子响铃并提醒就寝",
-"Sleep timer with any duration, up to 8 hours": "任意时长的睡眠定时，最长 8 小时"
+"Sleep timer with any duration, up to 8 hours": "任意时长的睡眠定时，最长 8 小时",
+"Video ambiances in full screen, controls fade away": "全屏视频氛围，控制按钮自动隐藏",
+"+15 min: extend the sleep timer in one tap": "+15 分钟：一键延长睡眠定时",
+"Pitch training uses notes in your own vocal range": "音准练习会在你的音域内选音",
+"Your training streak: days in a row": "连续记录：连续练习的天数",
+"The tuner vibrates gently when the note is in tune": "音准时调音器会轻轻振动",
+"Share your vocal range result": "分享你的音域结果"
 }

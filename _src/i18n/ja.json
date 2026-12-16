@@ -387,5 +387,11 @@
 "Name your markers: intro, verse, chorus, solo…": "マーカーに名前を：イントロ、Aメロ、サビ、ソロ…",
 "Keep your last 3 takes and compare them": "直近3テイクを残して聴き比べ",
 "Alarm and bedtime reminder on the days you choose": "選んだ曜日にアラームと就寝リマインダー",
-"Sleep timer with any duration, up to 8 hours": "好きな長さのスリープタイマー（最大8時間）"
+"Sleep timer with any duration, up to 8 hours": "好きな長さのスリープタイマー（最大8時間）",
+"Video ambiances in full screen, controls fade away": "映像の環境音を全画面で。操作ボタンは自動で消えます",
+"+15 min: extend the sleep timer in one tap": "+15分：ワンタップでスリープタイマーを延長",
+"Pitch training uses notes in your own vocal range": "音程トレーニングはあなたの音域内の音を選びます",
+"Your training streak: days in a row": "連続記録：続けて練習した日数",
+"The tuner vibrates gently when the note is in tune": "音が合うとチューナーが軽く振動します",
+"Share your vocal range result": "音域の結果を共有"
 }

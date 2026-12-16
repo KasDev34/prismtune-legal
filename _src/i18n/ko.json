@@ -387,5 +387,11 @@
 "Name your markers: intro, verse, chorus, solo…": "마커에 이름 붙이기: 인트로, 벌스, 후렴, 솔로…",
 "Keep your last 3 takes and compare them": "최근 3개 테이크를 보관하고 비교",
 "Alarm and bedtime reminder on the days you choose": "원하는 요일에 알람과 취침 알림",
-"Sleep timer with any duration, up to 8 hours": "원하는 시간의 수면 타이머(최대 8시간)"
+"Sleep timer with any duration, up to 8 hours": "원하는 시간의 수면 타이머(최대 8시간)",
+"Video ambiances in full screen, controls fade away": "전체 화면 영상 분위기, 조작 버튼은 저절로 사라짐",
+"+15 min: extend the sleep timer in one tap": "+15분: 한 번 탭으로 수면 타이머 연장",
+"Pitch training uses notes in your own vocal range": "음정 연습이 내 음역 안의 음을 골라 줍니다",
+"Your training streak: days in a row": "연속 기록: 연속 연습 일수",
+"The tuner vibrates gently when the note is in tune": "음이 맞으면 튜너가 살짝 진동합니다",
+"Share your vocal range result": "음역 결과 공유"
 }
