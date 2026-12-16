@@ -393,5 +393,8 @@
 "Pitch training uses notes in your own vocal range": "音程トレーニングはあなたの音域内の音を選びます",
 "Your training streak: days in a row": "連続記録：続けて練習した日数",
 "The tuner vibrates gently when the note is in tune": "音が合うとチューナーが軽く振動します",
-"Share your vocal range result": "音域の結果を共有"
+"Share your vocal range result": "音域の結果を共有",
+"Reworked visualizers: HyperTunnel and Steel Sea follow the music more closely": "ビジュアライザーを改良：HyperTunnel と Steel Sea が音楽により細かく反応",
+"Previous / next arrows in full screen to switch visualizer with one tap": "全画面に前へ／次へボタン：ワンタップでビジュアライザーを切り替え",
+"Video clip export fixed": "ビデオクリップの書き出しを修正"
 }

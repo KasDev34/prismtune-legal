@@ -393,5 +393,8 @@
 "Pitch training uses notes in your own vocal range": "음정 연습이 내 음역 안의 음을 골라 줍니다",
 "Your training streak: days in a row": "연속 기록: 연속 연습 일수",
 "The tuner vibrates gently when the note is in tune": "음이 맞으면 튜너가 살짝 진동합니다",
-"Share your vocal range result": "음역 결과 공유"
+"Share your vocal range result": "음역 결과 공유",
+"Reworked visualizers: HyperTunnel and Steel Sea follow the music more closely": "비주얼라이저 개선: HyperTunnel과 Steel Sea가 음악을 더 세밀하게 따라갑니다",
+"Previous / next arrows in full screen to switch visualizer with one tap": "전체 화면의 이전 / 다음 화살표로 한 번에 비주얼라이저 전환",
+"Video clip export fixed": "비디오 클립 내보내기 수정"
 }

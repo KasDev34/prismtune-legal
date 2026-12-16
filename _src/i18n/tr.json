@@ -393,5 +393,8 @@
 "Pitch training uses notes in your own vocal range": "Ses doğruluğu egzersizi notaları kendi ses aralığından seçer",
 "Your training streak: days in a row": "Serin: üst üste çalışma günleri",
 "The tuner vibrates gently when the note is in tune": "Akort aleti nota doğru olduğunda hafifçe titreşir",
-"Share your vocal range result": "Ses aralığı sonucunu paylaş"
+"Share your vocal range result": "Ses aralığı sonucunu paylaş",
+"Reworked visualizers: HyperTunnel and Steel Sea follow the music more closely": "Yenilenen görselleştiriciler: HyperTunnel ve Steel Sea müziği daha yakından takip ediyor",
+"Previous / next arrows in full screen to switch visualizer with one tap": "Tam ekranda önceki / sonraki okları ile tek dokunuşla görselleştirici değiştirin",
+"Video clip export fixed": "Video klip dışa aktarma düzeltildi"
 }

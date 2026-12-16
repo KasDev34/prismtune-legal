@@ -393,5 +393,8 @@
 "Pitch training uses notes in your own vocal range": "Ćwiczenie intonacji wybiera dźwięki z Twojej skali głosu",
 "Your training streak: days in a row": "Twoja seria: dni ćwiczeń z rzędu",
 "The tuner vibrates gently when the note is in tune": "Tuner delikatnie wibruje, gdy dźwięk jest czysty",
-"Share your vocal range result": "Udostępnij wynik swojej skali głosu"
+"Share your vocal range result": "Udostępnij wynik swojej skali głosu",
+"Reworked visualizers: HyperTunnel and Steel Sea follow the music more closely": "Odświeżone wizualizacje: HyperTunnel i Steel Sea dokładniej podążają za muzyką",
+"Previous / next arrows in full screen to switch visualizer with one tap": "Strzałki poprzedni / następny na pełnym ekranie, by zmienić wizualizację jednym dotknięciem",
+"Video clip export fixed": "Naprawiono eksport klipów wideo"
 }

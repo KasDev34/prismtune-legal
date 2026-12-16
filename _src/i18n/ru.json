@@ -393,5 +393,8 @@
 "Pitch training uses notes in your own vocal range": "Упражнение на точность берёт ноты из вашего диапазона",
 "Your training streak: days in a row": "Ваша серия: дни занятий подряд",
 "The tuner vibrates gently when the note is in tune": "Тюнер слегка вибрирует, когда нота точная",
-"Share your vocal range result": "Поделитесь результатом своего диапазона"
+"Share your vocal range result": "Поделитесь результатом своего диапазона",
+"Reworked visualizers: HyperTunnel and Steel Sea follow the music more closely": "Обновлённые визуализации: HyperTunnel и Steel Sea точнее следуют за музыкой",
+"Previous / next arrows in full screen to switch visualizer with one tap": "Стрелки «назад / вперёд» в полноэкранном режиме: смена визуализации одним касанием",
+"Video clip export fixed": "Исправлен экспорт видеоклипов"
 }
