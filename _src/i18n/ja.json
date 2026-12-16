@@ -381,5 +381,11 @@
 "Play along: with headphones, the app listens to your chords and tells you if you're in tune; auto speed-up only rises after a loop played right": "一緒に弾こう：イヤホンをつけると、アプリがコードを聴いて合っているか教えます。スピードアップは正しく弾けたループの後だけ",
 "Android: available on Google Play": "Android：Google Playで配信中",
 "PrismTune is already on Google Play. The other apps are being tested and will follow once testing is complete.": "PrismTuneはすでにGoogle Playで配信中です。ほかのアプリはテスト中で、テスト完了後に配信されます。",
-"Available on Android": "Androidで利用可能"
+"Available on Android": "Androidで利用可能",
+"Undo after removing a song from a playlist or the queue": "プレイリストや再生待ちから曲を削除した後に元に戻せます",
+"Your progress: pitch score week by week and your widest vocal range": "上達の記録：週ごとの音程スコアと最も広い音域",
+"Name your markers: intro, verse, chorus, solo…": "マーカーに名前を：イントロ、Aメロ、サビ、ソロ…",
+"Keep your last 3 takes and compare them": "直近3テイクを残して聴き比べ",
+"Alarm and bedtime reminder on the days you choose": "選んだ曜日にアラームと就寝リマインダー",
+"Sleep timer with any duration, up to 8 hours": "好きな長さのスリープタイマー（最大8時間）"
 }
