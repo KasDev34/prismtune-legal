@@ -396,5 +396,10 @@
 "Share your vocal range result": "音域の結果を共有",
 "Reworked visualizers: HyperTunnel and Steel Sea follow the music more closely": "ビジュアライザーを改良：HyperTunnel と Steel Sea が音楽により細かく反応",
 "Previous / next arrows in full screen to switch visualizer with one tap": "全画面に前へ／次へボタン：ワンタップでビジュアライザーを切り替え",
-"Video clip export fixed": "ビデオクリップの書き出しを修正"
+"Video clip export fixed": "ビデオクリップの書き出しを修正",
+"Sync the visualizers to the sound, handy with Bluetooth headphones": "ビジュアライザーをサウンドに同期、Bluetoothイヤホンに便利",
+"Merge several playlists into a new one, without duplicates": "重複なしで複数のプレイリストを新しいものに結合",
+"Mono audio, for listening with a single earbud": "片方のイヤホンで聴くためのモノラル音声",
+"The equalizer switches by itself with the output: speaker, headphones, Bluetooth or USB": "出力（スピーカー、ヘッドホン、Bluetooth、USB）に応じてイコライザーが自動切替",
+"Save up to 20 queues and pick them up again at the same song and second": "最大20件のキューを保存し、同じ曲・秒から再開可能"
 }

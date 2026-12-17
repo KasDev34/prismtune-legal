@@ -396,5 +396,10 @@
 "Share your vocal range result": "Ses aralığı sonucunu paylaş",
 "Reworked visualizers: HyperTunnel and Steel Sea follow the music more closely": "Yenilenen görselleştiriciler: HyperTunnel ve Steel Sea müziği daha yakından takip ediyor",
 "Previous / next arrows in full screen to switch visualizer with one tap": "Tam ekranda önceki / sonraki okları ile tek dokunuşla görselleştirici değiştirin",
-"Video clip export fixed": "Video klip dışa aktarma düzeltildi"
+"Video clip export fixed": "Video klip dışa aktarma düzeltildi",
+"Sync the visualizers to the sound, handy with Bluetooth headphones": "Görselleştiricileri sese senkronize edin, Bluetooth kulaklıklarla kullanışlı",
+"Merge several playlists into a new one, without duplicates": "Birden fazla çalma listesini yinelenmeyen öğeler olmadan yeni bir listeyle birleştirin",
+"Mono audio, for listening with a single earbud": "Tek kulaklık ile dinlemek için mono ses",
+"The equalizer switches by itself with the output: speaker, headphones, Bluetooth or USB": "Ekolayzör çıkışa göre kendiliğinden değişir: hoparlör, kulaklık, Bluetooth veya USB",
+"Save up to 20 queues and pick them up again at the same song and second": "20'ye kadar kuyruk kaydedin ve aynı şarkıdan ve saniyeden devam edin"
 }

@@ -396,5 +396,10 @@
 "Share your vocal range result": "分享你的音域结果",
 "Reworked visualizers: HyperTunnel and Steel Sea follow the music more closely": "视觉效果改进：HyperTunnel 和 Steel Sea 更紧密地跟随音乐",
 "Previous / next arrows in full screen to switch visualizer with one tap": "全屏时的上一个 / 下一个箭头，一键切换视觉效果",
-"Video clip export fixed": "修复视频片段导出"
+"Video clip export fixed": "修复视频片段导出",
+"Sync the visualizers to the sound, handy with Bluetooth headphones": "将可视化器与声音同步，蓝牙耳机使用便捷",
+"Merge several playlists into a new one, without duplicates": "合并多个播放列表至新列表，无重复项",
+"Mono audio, for listening with a single earbud": "单声道音频，适合单耳佩戴使用",
+"The equalizer switches by itself with the output: speaker, headphones, Bluetooth or USB": "均衡器随输出设备（扬声器、耳机、蓝牙或USB）自动切换",
+"Save up to 20 queues and pick them up again at the same song and second": "保存最多20个播放队列，可从相同歌曲和精确秒数处恢复"
 }

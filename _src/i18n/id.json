@@ -396,5 +396,10 @@
 "Share your vocal range result": "Bagikan hasil jangkauan vokalmu",
 "Reworked visualizers: HyperTunnel and Steel Sea follow the music more closely": "Visualizer diperbarui: HyperTunnel dan Steel Sea mengikuti musik lebih dekat",
 "Previous / next arrows in full screen to switch visualizer with one tap": "Panah sebelumnya / berikutnya di layar penuh untuk ganti visualizer sekali ketuk",
-"Video clip export fixed": "Ekspor klip video diperbaiki"
+"Video clip export fixed": "Ekspor klip video diperbaiki",
+"Sync the visualizers to the sound, handy with Bluetooth headphones": "Sinkronkan visualizer dengan suara, berguna dengan headphone Bluetooth",
+"Merge several playlists into a new one, without duplicates": "Gabungkan beberapa playlist menjadi satu baru tanpa duplikat",
+"Mono audio, for listening with a single earbud": "Audio mono untuk mendengarkan dengan satu earbud",
+"The equalizer switches by itself with the output: speaker, headphones, Bluetooth or USB": "Equalizer beralih otomatis sesuai output: speaker, headphone, Bluetooth atau USB",
+"Save up to 20 queues and pick them up again at the same song and second": "Simpan hingga 20 antrian dan lanjutkan dari lagu dan detik yang sama"
 }

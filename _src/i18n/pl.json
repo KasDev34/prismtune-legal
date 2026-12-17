@@ -396,5 +396,10 @@
 "Share your vocal range result": "Udostępnij wynik swojej skali głosu",
 "Reworked visualizers: HyperTunnel and Steel Sea follow the music more closely": "Odświeżone wizualizacje: HyperTunnel i Steel Sea dokładniej podążają za muzyką",
 "Previous / next arrows in full screen to switch visualizer with one tap": "Strzałki poprzedni / następny na pełnym ekranie, by zmienić wizualizację jednym dotknięciem",
-"Video clip export fixed": "Naprawiono eksport klipów wideo"
+"Video clip export fixed": "Naprawiono eksport klipów wideo",
+"Sync the visualizers to the sound, handy with Bluetooth headphones": "Synchronizuj wizualizacje z dźwiękiem, przydatne ze słuchawkami Bluetooth",
+"Merge several playlists into a new one, without duplicates": "Połącz kilka playlist w jedną nową bez duplikatów",
+"Mono audio, for listening with a single earbud": "Dźwięk mono do słuchania jednym słuchawką",
+"The equalizer switches by itself with the output: speaker, headphones, Bluetooth or USB": "Korektor zmienia się automatycznie zgodnie z wyjściem: głośnik, słuchawki, Bluetooth lub USB",
+"Save up to 20 queues and pick them up again at the same song and second": "Zapisz do 20 kolejek i wznowij od tego samego utworu i sekundy"
 }
