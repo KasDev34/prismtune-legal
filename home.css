@@ -1,111 +1,33 @@
-/* Accueil du studio */
-.home::after, .home .wrap::before { display: none; }
-/* Fond Cristal : acier clair et lueurs, fixe derrière toute la page */
-.home::before { position: fixed; inset: 0; width: auto; height: auto; border-radius: 0; filter: none; opacity: 1; animation: none; z-index: -2;
-  background: radial-gradient(70% 70% at 88% 8%, #7fb0c6, transparent 70%), radial-gradient(60% 60% at 0 0, #4c7489, transparent 70%), radial-gradient(80% 70% at 20% 105%, #5c8ca3, transparent 70%), linear-gradient(160deg, #2c4352, #1d2c37 55%, #2a4150); }
-.home h1, .home h2, .home h3 { font-family: "Avenir Next", "Segoe UI Variable Display", system-ui, sans-serif; font-weight: 700; }
-.home .wrap { max-width: none; }
-.home section, .home footer { max-width: 1080px; margin-inline: auto; }
-.home .top, .hero-full { font-family: "Avenir Next", "Segoe UI Variable Display", system-ui, sans-serif; }
-
-/* La barre de navigation retrouve son fond de verre au défilement. */
-.home .top { height: 56px; margin: 0 auto -56px; max-width: 1360px; width: min(100%, 94vw); flex-wrap: nowrap; }
-.home .top:not(.scrolled) {
-  color: #faefe7; background: transparent; border-color: transparent; box-shadow: none;
-  -webkit-backdrop-filter: none; backdrop-filter: none;
-}
-.top:not(.scrolled) .nav > a, .top:not(.scrolled) .langs summary { color: #eeded1; background: none; }
-.home .nav > a:hover, .home .langs summary:hover { color: white; background: #ffffff19; }
-.home .brand { white-space: nowrap; }
-.menu-toggle { display: none; }
-@media (max-width: 960px) {
-  .home .top { position: absolute; inset: 8px 20px auto; width: auto; padding: 0; margin: 0; }
-  .home .brand { font-size: .98rem; }
-  .home .brand img { width: 28px; height: 28px; border-radius: 7px; }
-  .menu-toggle { display: grid; place-content: center; gap: 6px; width: 44px; height: 44px; margin-right: -10px; background: none; border: 0; cursor: pointer; }
-  .menu-toggle::before, .menu-toggle::after { content: ""; width: 20px; height: 2px; background: #fff3ea; }
-  .menu-toggle[aria-expanded="true"]::before { transform: translateY(4px) rotate(45deg); }
-  .menu-toggle[aria-expanded="true"]::after { transform: translateY(-4px) rotate(-45deg); }
-  .menu-toggle[aria-expanded="false"] + .nav { display: none; }
-  .home .nav {
-    display: grid; position: absolute; top: 100%; right: 0; width: min(100%, 340px);
-    max-height: calc(100svh - 80px); overflow-y: auto; padding: 12px;
-    background: #1c1513; border-radius: 18px; box-shadow: 0 12px 40px #0008;
-  }
-  .home .nav > a, .home .langs summary { padding: 9px 14px; }
-  .home .langs { margin: 0; }
-  .home .langs .lang { position: static; width: 100%; border: 0; background: #ffffff0a; box-shadow: none; }
-  .home .langs .lang a { padding: 8px; }
-}
-
-/* Prism Spectrum : même cadrage pour l’image fixe et la boucle vidéo. */
-.hero-full {
-  --night: #110d0b;
-  --gutter: max(6.67vw, (100% - 1240px) / 2);
-  position: relative; isolation: isolate; display: flex; flex-direction: column;
-  min-height: 100vh; min-height: 100svh; margin-inline: -20px; padding: 100px var(--gutter) 26px;
-  color: #fbf0e9; background: var(--night);
-}
-.scene { position: absolute; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
-.spectrum {
-  position: absolute; top: 0; left: 68%; transform: translateX(-50%);
-  height: 100%; aspect-ratio: 1280 / 1180;
-  background: url(video/prism-spectrum-large.jpg) center/cover no-repeat;
-  -webkit-mask-image: linear-gradient(90deg, transparent, black 20% 91%, transparent);
-  mask-image: linear-gradient(90deg, transparent, black 20% 91%, transparent);
-}
-.scene video { display: block; width: 100%; height: 100%; object-fit: cover; }
-.scene video:not([src]) { display: none; }
-.scene::after {
-  content: ""; position: absolute; inset: 0;
-  background: linear-gradient(90deg, var(--night) 35%, transparent 65%),
-    linear-gradient(var(--night), transparent 16% 79%, #110d0bdb);
-}
-html[lang="ar"] .scene { transform: scaleX(-1); }
-.hero-copy { margin-block: auto; width: 52vw; max-width: 740px; padding-block: 24px; }
-.hero-player { display: inline-block; font-size: .92rem; color: #ff9a69; font-weight: 600; text-decoration: none; text-transform: uppercase; letter-spacing: .085em; }
+/* Accueil du studio : fond, navigation, titres et cadre communs aux pages des apps. */
+.hero-player { display: inline-block; margin-bottom: 14px; font-weight: 600; text-decoration: none; }
 .hero-player:hover { text-decoration: underline; text-underline-offset: .3em; }
-.hero-full h1 {
-  font-size: clamp(3rem, 6.25vw, 6.3rem); max-width: 7.6em; line-height: 1.02; letter-spacing: -.055em;
-  margin: 20px 0 24px; text-wrap: balance; overflow-wrap: anywhere;
+.home h1 { text-wrap: balance; overflow-wrap: anywhere; }
+.home .hero .sub { margin: 20px 0 0; }
+
+/* Prism Spectrum garde ses proportions dans le cadre du téléphone. */
+.home .phone { aspect-ratio: 1280 / 1180; }
+@media (min-width: 821px) {
+  .home .phone { width: min(100%, 460px); min-width: 0; }
 }
-.hero-full .lead { margin: 0; color: #eeddd1; font-size: clamp(1.12rem, 1.6vw, 1.5rem); font-weight: 500; line-height: 1.4; text-wrap: balance; }
-.hero-full .stores { margin-top: 32px; flex-wrap: nowrap; gap: 14px; }
-.hero-full .badge-store img { display: block; height: 52px; }
-.hero-detail { margin: 26px 0 0; color: #c9b5a7; font-size: .92rem; line-height: 1.45; }
-.dock { display: flex; gap: 24px; align-items: center; align-self: flex-start; }
-.dock a { display: flex; gap: 9px; align-items: center; color: #d3bfb1; font-size: .88rem; line-height: 1.3; min-height: 42px; text-decoration: none; }
-.dock a:first-child { color: #f0dfd1; font-weight: 600; }
-.dock a:hover, .dock a:focus-visible { color: white; text-decoration: underline; text-underline-offset: .25em; }
+.home .phone video { position: absolute; inset: 0; background: none; }
+.home .phone video:not([src]) { display: none; }
+
+.dock { display: flex; flex-wrap: wrap; gap: 0 24px; align-items: center; }
+.dock a { display: flex; gap: 9px; align-items: center; color: var(--muted); font-size: .93rem; min-height: 42px; text-decoration: none; }
+.dock a:first-child { color: var(--text); font-weight: 600; }
+.dock a:hover, .dock a:focus-visible { color: var(--text); text-decoration: underline; text-underline-offset: .25em; }
 .dock img { border-radius: 6px; }
-.dock .drop { display: none; }
-:lang(ar) .hero-player, :lang(ar) .hero-full h1 { letter-spacing: normal; }
-:lang(ar) .hero-full h1 { line-height: 1.25; }
 @media (max-width: 820px) {
-  .hero-full { --gutter: max(20px, (100vw - 480px) / 2); padding: 0 var(--gutter) 17px; }
-  .scene { position: relative; flex: 1 0 200px; margin: 0 calc(-1 * var(--gutter)) -24px; }
-  .spectrum { left: 50%; }
-  .scene::after { background: linear-gradient(#110d0b88, transparent 19% 54%, var(--night) 100%); }
-  .hero-copy { margin: 0; padding: 0; width: 100%; }
-  .hero-player { font-size: .74rem; }
-  .hero-full h1 { font-size: clamp(2.3rem, 12.35vw, 3.75rem); margin: 10px 0 14px; }
-  .hero-full .lead { font-size: clamp(.94rem, 4.5vw, 1.2rem); }
-  .hero-full .stores { margin-top: 20px; gap: 10px; }
-  .hero-full .badge-store img { height: min(46px, 11.55vw, (100vw - 50px) / 7.16); }
-  .hero-detail { margin-top: 17px; font-size: .79rem; }
-  .dock { margin-top: 30px; gap: 0 10px; align-self: stretch; justify-content: space-between; flex-wrap: wrap; }
+  /* Ancrer les quinze langues à la largeur du menu, même quand les liens passent à la ligne. */
+  .home .nav { position: relative; }
+  .home .langs { position: static; }
+  /* Les deux badges les plus larges occupent ensemble 7,15 fois leur hauteur. */
+  .home .hero .stores { gap: 10px; }
+  .home .hero .badge-store img { height: min(48px, (100vw - 50px) / 7.16); }
+  .dock { gap: 0 10px; justify-content: space-between; }
   .dock a { gap: 6px; font-size: clamp(.66rem, 3.2vw, .88rem); }
   .dock a:first-child { flex-basis: 100%; min-height: 24px; }
   .dock img { width: clamp(20px, 6.6vw, 28px); height: auto; }
-}
-@media (max-height: 680px) {
-  .hero-full h1 { font-size: min(5.5vw, 4.25rem); margin-block: 10px; }
-  .hero-full .stores, .hero-detail, .dock { margin-top: 14px; }
-  .hero-copy { padding-block: 0; }
-}
-@media (max-width: 820px) and (max-height: 680px) {
-  .hero-full h1 { font-size: min(11vw, 2.7rem); }
-  .hero-full { padding-bottom: 8px; }
 }
 
 /* Panneau de verre des apps */
@@ -114,8 +36,6 @@ html[lang="ar"] .scene { transform: scaleX(-1); }
   box-shadow: inset 0 1px 1px #ffffff99, inset 0 -1px 1px #ffffff40, 0 18px 50px #0007; }
 .drop { position: absolute; top: 9px; left: 0; border-radius: 31px; background: #ffffff2e; box-shadow: inset 0 1px 1px #ffffffa0, inset 0 -8px 16px #ffffff14; transition: transform .5s cubic-bezier(.3, 1.35, .5, 1), width .3s; }
 /* Les quatre apps : un seul panneau de verre, on glisse ou on touche un onglet */
-.home section { padding: 44px 0; }
-.home section > h2::before { display: none; }
 .tabs { position: relative; display: inline-flex; padding: 6px; border-radius: 99px; margin: 0 0 20px; max-width: 100%; }
 .tabs a { position: relative; z-index: 1; display: flex; align-items: center; gap: 9px; padding: 9px 18px 9px 10px; border-radius: 99px; color: #fff; font-weight: 600; text-decoration: none; }
 .tabs img { width: 30px; height: 30px; border-radius: 8px; }
@@ -148,11 +68,9 @@ html[lang="ar"] .scene { transform: scaleX(-1); }
   .home .app .shot { height: 250px; margin-top: 22px; }
   .qa { grid-template-columns: 1fr; }
 }
-.home { display: flow-root; }
 .home .app:first-child .shot img { width: 124%; max-width: none; margin: -54% -12% 0; }
 @media (max-width: 820px) { .tabs .drop { display: block; border-radius: 20px; } }
 /* Nos engagements : quatre phrases en grand, les prix à côté */
-.home section > h2 { font-size: clamp(1.7rem, 3.4vw, 2.3rem); }
 .vow { display: grid; grid-template-columns: 1.1fr 1fr; gap: 56px; align-items: center; margin-top: 22px; }
 .big p { margin: 0; font: 700 clamp(2rem, 4.3vw, 3.3rem)/1.16 "Avenir Next", system-ui, sans-serif; letter-spacing: -.03em; color: #fff; }
 .price { border-radius: 40px; padding: 12px 36px; }

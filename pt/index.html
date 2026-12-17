@@ -35,7 +35,8 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "name": "PrismTune Studio", "url": "https://prismtunestudio.com/", "logo": "https://prismtunestudio.com/img/studio-icon.png", "email": "contact@prismtunestudio.com", "@id": "https://prismtunestudio.com/#studio"}, {"@type": "WebSite", "name": "PrismTune Studio", "url": "https://prismtunestudio.com/pt/", "inLanguage": "pt", "publisher": {"@id": "https://prismtunestudio.com/#studio"}}, {"@type": "ItemList", "itemListElement": [{"position": 1, "@type": "ListItem", "item": {"@type": "MobileApplication", "name": "PrismTune", "url": "https://prismtunestudio.com/pt/prismtune.html"}}, {"position": 2, "@type": "ListItem", "item": {"@type": "MobileApplication", "name": "PrismPractice", "url": "https://prismtunestudio.com/pt/prismpractice.html"}}, {"position": 3, "@type": "ListItem", "item": {"@type": "MobileApplication", "name": "PrismPitch", "url": "https://prismtunestudio.com/pt/prismpitch.html"}}, {"position": 4, "@type": "ListItem", "item": {"@type": "MobileApplication", "name": "PrismFlow", "url": "https://prismtunestudio.com/pt/prismflow.html"}}]}]}</script>
 <link rel="icon" href="../img/studio-icon.png?v=2">
 <link rel="stylesheet" href="../style.css?v=20261211g">
-<link rel="stylesheet" href="../home.css?v=20261217a">
+<link rel="stylesheet" href="../app.css?v=4">
+<link rel="stylesheet" href="../home.css?v=20261217b">
 <style>
   .downloads { display: grid; grid-template-columns: 2fr repeat(3, 1fr); gap: 24px; margin-top: 32px; }
   .downloads .stores { margin-top: 8px; }
@@ -44,13 +45,12 @@
 </style>
 <script src="../lang.js?v=3"></script>
 </head>
-<body class="home">
+<body class="page home">
 <div class="wrap">
 
   <header class="top">
     <a class="brand" href="./"><img src="../img/studio-icon.png?v=2" alt="" width="32" height="32">PrismTune Studio</a>
-    <button class="menu-toggle" type="button" aria-label="Menu" aria-controls="main-nav" aria-expanded="false"></button>
-    <nav class="nav" id="main-nav">
+    <nav class="nav">
       <a href="prismtune.html">PrismTune</a>
       <a href="prismpractice.html">PrismPractice</a>
       <a href="prismpitch.html">PrismPitch</a>
@@ -77,13 +77,8 @@
   </header>
 
   <main>
-    <div class="hero-full">
-      <div class="scene" aria-hidden="true">
-        <div class="spectrum">
-          <video muted loop playsinline preload="none" poster="/video/prism-spectrum-large.jpg" data-src="../video/prism-spectrum-large.mp4"></video>
-        </div>
-      </div>
-      <div class="hero-copy">
+    <div class="hero">
+      <div>
         <a class="hero-player" href="prismtune.html"><bdi>PrismTune</bdi> · Player de música</a>
         <h1>Sua música ganha vida.</h1>
         <p class="lead">Grátis. Sem anúncios. Sem conta.</p>
@@ -93,16 +88,20 @@
           <a class="badge-store" href="https://play.google.com/store/apps/details?id=com.prismtune.app" target="_blank" rel="noopener"><img lang="pt" src="../img/badges/gplay-pt.png" alt="Disponível no Google Play" height="48">
           </a>
         </div>
-        <p class="hero-detail">40 visualizadores e cenas 3D no iPhone e no Android.</p>
+        <p class="sub">40 visualizadores e cenas 3D no iPhone e no Android.</p>
       </div>
-      <nav class="dock" aria-label="Mais do estúdio">
-        <a href="#apps" data-app="0">Mais do estúdio</a>
-        <a href="#apps" data-app="1"><img src="../img/practice-icon.png?v=2" alt="" width="26" height="26">PrismPractice</a>
-        <a href="#apps" data-app="2"><img src="../img/pitch-icon.png?v=2" alt="" width="26" height="26">PrismPitch</a>
-        <a href="#apps" data-app="3"><img src="../img/flow-icon.png?v=2" alt="" width="26" height="26">PrismFlow</a>
-        <i class="drop"></i>
-      </nav>
+      <div class="phone">
+        <img src="../video/prism-spectrum-large.jpg" alt="Prism Spectrum" width="1280" height="1180">
+        <video muted loop playsinline preload="none" aria-hidden="true" data-src="../video/prism-spectrum-large.mp4"></video>
+      </div>
     </div>
+
+    <nav class="dock" aria-label="Mais do estúdio">
+      <a href="#apps" data-app="0">Mais do estúdio</a>
+      <a href="#apps" data-app="1"><img src="../img/practice-icon.png?v=2" alt="" width="26" height="26">PrismPractice</a>
+      <a href="#apps" data-app="2"><img src="../img/pitch-icon.png?v=2" alt="" width="26" height="26">PrismPitch</a>
+      <a href="#apps" data-app="3"><img src="../img/flow-icon.png?v=2" alt="" width="26" height="26">PrismFlow</a>
+    </nav>
 
     <section id="apps">
       
@@ -247,42 +246,6 @@
 
 </div>
 <script data-goatcounter="https://ksm.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-<script>
-  // Sur téléphone, le navigateur ne reçoit que l’image de la scène.
-  const spectrum = document.querySelector('.scene video');
-  const desktop = matchMedia('(min-width: 821px) and (hover: hover) and (prefers-reduced-motion: no-preference)');
-  function updateSpectrum() {
-    if (desktop.matches && !navigator.connection?.saveData) {
-      spectrum.src = spectrum.dataset.src;
-      spectrum.play().catch(() => spectrum.removeAttribute('src'));
-    } else if (spectrum.hasAttribute('src')) {
-      spectrum.removeAttribute('src');
-      spectrum.load();
-    }
-  }
-  updateSpectrum();
-  desktop.addEventListener('change', updateSpectrum);
-
-  const header = document.querySelector('.top');
-  const menu = header.querySelector('.menu-toggle');
-  function closeMenu() { menu.setAttribute('aria-expanded', 'false'); }
-  menu.addEventListener('click', () => menu.setAttribute('aria-expanded', menu.getAttribute('aria-expanded') !== 'true'));
-  document.addEventListener('click', e => {
-    if (!header.contains(e.target) || e.target.closest('a')) closeMenu();
-  });
-  header.addEventListener('focusout', e => {
-    if (e.relatedTarget && !header.contains(e.relatedTarget)) closeMenu();
-  });
-  header.addEventListener('keydown', e => {
-    if (e.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
-      closeMenu();
-      menu.focus();
-    }
-  });
-  function updateHeader() { header.classList.toggle('scrolled', window.scrollY > 24); }
-  updateHeader();
-  addEventListener('scroll', updateHeader, { passive: true });
-</script>
-<script src="../home.js?v=2"></script>
+<script src="../home.js?v=3"></script>
 </body>
 </html>
