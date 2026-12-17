@@ -429,5 +429,10 @@
 "practice.separation": "악기 분리",
 "practice.tracks": "iPhone에서 보컬, 베이스, 드럼 또는 나머지 파트를 음소거하거나 분리하세요.",
 "practice.chords": "코드와 테이크",
-"pitch.chords": "코드와 청음"
+"pitch.chords": "코드와 청음",
+"Move the whole loop to the previous or next passage, same length": "반복 구간 전체를 같은 길이로 이전 또는 다음 구간으로 이동",
+"Loop from one marker to the next with a long press": "길게 눌러 한 마커에서 다음 마커까지 반복",
+"Listen, then play it back: a silence as long as the passage after each loop": "듣고 나서 직접 따라 하기: 매 반복 후 구간 길이만큼 무음",
+"Count-in before the first loop too, at the song's tempo": "첫 루프 전에도 곡의 템포로 카운트인",
+"See where to put your fingers: guitar and ukulele chord diagrams": "손가락 위치 보기: 기타와 우쿨렐레 코드 다이어그램"
 }
