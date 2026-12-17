@@ -36,7 +36,6 @@
     });
   }
   tabs.forEach(function (a, i) { a.addEventListener('click', function (e) { e.preventDefault(); show(i, true); }); });
-  document.querySelectorAll('.dock a').forEach(function (a, i) { a.addEventListener('click', function () { show(i, false); }); });
   strip.addEventListener('scroll', function () {
     const i = Math.min(cards.length - 1, Math.round(Math.abs(strip.scrollLeft) / strip.clientWidth));
     if (i !== current) { current = i; markTab(); }
