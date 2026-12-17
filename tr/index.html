@@ -35,16 +35,22 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "name": "PrismTune Studio", "url": "https://prismtunestudio.com/", "logo": "https://prismtunestudio.com/img/studio-icon.png", "email": "contact@prismtunestudio.com", "@id": "https://prismtunestudio.com/#studio"}, {"@type": "WebSite", "name": "PrismTune Studio", "url": "https://prismtunestudio.com/tr/", "inLanguage": "tr", "publisher": {"@id": "https://prismtunestudio.com/#studio"}}, {"@type": "ItemList", "itemListElement": [{"position": 1, "@type": "ListItem", "item": {"@type": "MobileApplication", "name": "PrismTune", "url": "https://prismtunestudio.com/tr/prismtune.html"}}, {"position": 2, "@type": "ListItem", "item": {"@type": "MobileApplication", "name": "PrismPractice", "url": "https://prismtunestudio.com/tr/prismpractice.html"}}, {"position": 3, "@type": "ListItem", "item": {"@type": "MobileApplication", "name": "PrismPitch", "url": "https://prismtunestudio.com/tr/prismpitch.html"}}, {"position": 4, "@type": "ListItem", "item": {"@type": "MobileApplication", "name": "PrismFlow", "url": "https://prismtunestudio.com/tr/prismflow.html"}}]}]}</script>
 <link rel="icon" href="../img/studio-icon.png?v=2">
 <link rel="stylesheet" href="../style.css?v=20261211g">
-<link rel="stylesheet" href="../home.css?v=20261211h">
+<link rel="stylesheet" href="../home.css?v=20261217a">
+<style>
+  .downloads { display: grid; grid-template-columns: 2fr repeat(3, 1fr); gap: 24px; margin-top: 32px; }
+  .downloads .stores { margin-top: 8px; }
+  @media (max-width: 1040px) { .downloads { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 740px) { .downloads { grid-template-columns: 1fr; } }
+</style>
 <script src="../lang.js?v=3"></script>
 </head>
 <body class="home">
-<div class="scene" aria-hidden="true"><video autoplay muted loop playsinline><source src="../video/prism-spectrum-mobile.mp4" type="video/mp4" media="(max-width: 820px)"><source src="../video/prism-spectrum-large.mp4" type="video/mp4"></video></div>
 <div class="wrap">
 
   <header class="top">
     <a class="brand" href="./"><img src="../img/studio-icon.png?v=2" alt="" width="32" height="32">PrismTune Studio</a>
-    <nav class="nav">
+    <button class="menu-toggle" type="button" aria-label="Menü" aria-controls="main-nav" aria-expanded="false"></button>
+    <nav class="nav" id="main-nav">
       <a href="prismtune.html">PrismTune</a>
       <a href="prismpractice.html">PrismPractice</a>
       <a href="prismpitch.html">PrismPitch</a>
@@ -72,9 +78,30 @@
 
   <main>
     <div class="hero-full">
-      <h1 lang="tr">Müziğin,<br>artık izlenebilir.</h1>
-      <p class="lead" lang="tr">Dört uygulama: müzik ve huzur. Hesap yok, reklam yok.</p>
-      <nav class="dock glass" aria-label="Apps"><a href="#apps" data-app="0"><img src="../img/icon.png?v=2" alt="" width="50" height="50"><span><b><span lang="tr">Dinle</span></b><small>PrismTune</small></span></a><a href="#apps" data-app="1"><img src="../img/practice-icon.png?v=2" alt="" width="50" height="50"><span><b><span lang="tr">Çalış</span></b><small>PrismPractice</small></span></a><a href="#apps" data-app="2"><img src="../img/pitch-icon.png?v=2" alt="" width="50" height="50"><span><b><span lang="tr">Akort et</span></b><small>PrismPitch</small></span></a><a href="#apps" data-app="3"><img src="../img/flow-icon.png?v=2" alt="" width="50" height="50"><span><b><span lang="tr">Uyu</span></b><small>PrismFlow</small></span></a><i class="drop"></i></nav>
+      <div class="scene" aria-hidden="true">
+        <div class="spectrum">
+          <video muted loop playsinline preload="none" poster="/video/prism-spectrum-large.jpg" data-src="../video/prism-spectrum-large.mp4"></video>
+        </div>
+      </div>
+      <div class="hero-copy">
+        <a class="hero-player" href="prismtune.html"><bdi>PrismTune</bdi> · Müzik çalar</a>
+        <h1>Müziğin hayat buluyor.</h1>
+        <p class="lead">Ücretsiz. Reklamsız. Hesap gerekmez.</p>
+        <div class="stores">
+          <a class="badge-store" href="https://apps.apple.com/app/id6841170456" target="_blank" rel="noopener"><img lang="tr" src="../img/badges/white-tr.svg" alt="App Store’dan indirin" height="48">
+          </a>
+          <a class="badge-store" href="https://play.google.com/store/apps/details?id=com.prismtune.app" target="_blank" rel="noopener"><img lang="tr" src="../img/badges/gplay-tr.png" alt="Google Play’den alın" height="48">
+          </a>
+        </div>
+        <p class="hero-detail">iPhone ve Android’de 40 görselleştirici ve 3D sahneler.</p>
+      </div>
+      <nav class="dock" aria-label="Stüdyodan diğer uygulamalar">
+        <a href="#apps" data-app="0">Stüdyodan diğer uygulamalar</a>
+        <a href="#apps" data-app="1"><img src="../img/practice-icon.png?v=2" alt="" width="26" height="26">PrismPractice</a>
+        <a href="#apps" data-app="2"><img src="../img/pitch-icon.png?v=2" alt="" width="26" height="26">PrismPitch</a>
+        <a href="#apps" data-app="3"><img src="../img/flow-icon.png?v=2" alt="" width="26" height="26">PrismFlow</a>
+        <i class="drop"></i>
+      </nav>
     </div>
 
     <section id="apps">
@@ -91,8 +118,7 @@
             <div><h3>PrismTune</h3>
               <p class="kind" lang="tr">Müzik çalar ve görselleştiriciler</p></div>
           </div>
-          
-          <p class="desc" lang="tr">Telefonundaki müziği çal ve ses tepkili görselleştiricilerle canlanmasını izle.</p>
+          <p class="desc">6’sı ücretsiz 40 görselleştirici arasından seçim yapın ve müziğin ritmine uyan video klipler oluşturun.</p>
           <a class="more" lang="tr" href="prismtune.html">PrismTune'ı keşfet →</a>
           <div class="stores"><a class="badge-store" href="https://apps.apple.com/app/id6841170456" target="_blank" rel="noopener"><img lang="tr" src="../img/badges/white-tr.svg" alt="Download on the App Store" height="48"></a><a class="badge-store" href="https://play.google.com/store/apps/details?id=com.prismtune.app" target="_blank" rel="noopener"><img lang="tr" src="../img/badges/gplay-tr.png" alt="Get it on Google Play" height="48"></a></div>
         </div><div class="shot"><img lang="tr" src="../img/tune-cristal-tr.jpg" alt="" loading="lazy"></div></article>
@@ -142,13 +168,26 @@
         <div class="big"><p><span lang="tr">Hesap yok.</span></p><p><span lang="tr">Reklam yok.</span></p><p><span lang="tr">Takip yok.</span></p><p><span lang="tr">Abonelik gerekmez.</span></p></div>
         <div class="price glass"><div><div><h3><span lang="tr">Ücretsiz</span></h3><p><span lang="tr">Her uygulamanın temel özellikleri</span></p></div><strong><span lang="tr">€0</span></strong></div><div><div><h3><span lang="tr">Premium</span></h3><p><span lang="tr">Tek bir uygulama, tek bir satın alma</span></p></div><strong><span lang="tr">4,99 €’dan</span></strong></div><div><div><h3><span lang="tr">Studio Pass</span></h3><p><span lang="tr">Dört uygulamada Premium</span></p></div><strong><span lang="tr">2,99 €/ay<br>veya 14,99 €/yıl</span></strong></div></div>
       </div>
+      <div class="downloads">
+        <div role="group" aria-labelledby="download-PrismTune"><strong id="download-PrismTune">PrismTune</strong>
+          <div class="stores"><a class="badge-store" href="https://apps.apple.com/app/id6841170456" target="_blank" rel="noopener"><img lang="tr" src="../img/badges/white-tr.svg" alt="Download on the App Store" height="48"></a><a class="badge-store" href="https://play.google.com/store/apps/details?id=com.prismtune.app" target="_blank" rel="noopener"><img lang="tr" src="../img/badges/gplay-tr.png" alt="Get it on Google Play" height="48"></a></div>
+        </div>
+        <div role="group" aria-labelledby="download-PrismPractice"><strong id="download-PrismPractice">PrismPractice</strong>
+          <div class="stores"><a class="badge-store" href="https://apps.apple.com/app/id6841957527" target="_blank" rel="noopener"><img lang="tr" src="../img/badges/white-tr.svg" alt="Download on the App Store" height="48"></a></div>
+        </div>
+        <div role="group" aria-labelledby="download-PrismPitch"><strong id="download-PrismPitch">PrismPitch</strong>
+          <div class="stores"><a class="badge-store" href="https://apps.apple.com/app/id6841727010" target="_blank" rel="noopener"><img lang="tr" src="../img/badges/white-tr.svg" alt="Download on the App Store" height="48"></a></div>
+        </div>
+        <div role="group" aria-labelledby="download-PrismFlow"><strong id="download-PrismFlow">PrismFlow</strong>
+          <div class="stores"><a class="badge-store" href="https://apps.apple.com/app/id6842072084" target="_blank" rel="noopener"><img lang="tr" src="../img/badges/white-tr.svg" alt="Download on the App Store" height="48"></a></div>
+        </div>
+      </div>
       <div class="small"><div>
           <h3 lang="tr">Verilerin seninle kalır</h3>
           
           <p lang="tr">Uygulamalarımızda hesap, sunucu yok ve kullanımını takip etmiyoruz. Dosyaların ve ayarların telefonundan hiçbir zaman ayrılmaz.</p></div><div>
-          <h3 lang="tr">Senin dilinde</h3>
-          
-          <p lang="tr">İngilizce, Fransızca, İspanyolca, Portekizce, Almanca, İtalyanca ve Arapça.</p></div></div>
+          <h3 lang="tr">15 dil</h3>
+          <p>İngilizce, Arapça, Hollandaca, Fransızca, Almanca, Endonezce, İtalyanca, Japonca, Korece, Lehçe, Portekizce, Rusça, Basitleştirilmiş Çince, İspanyolca ve Türkçe.</p></div></div>
     </section>
 
     <section id="faq">
@@ -161,7 +200,7 @@
           <details name="faq"><summary><h3 lang="tr">Studio Pass’ı nasıl iptal ederim?</h3></summary><p lang="tr">Apple veya Google Play hesaplarındaki aboneliklerden istediğin zaman. Mevcut Premium satın almalara erişimin devam eder.</p></details>
           <details name="faq"><summary><h3 lang="tr">Hangi telefonlarla uyumlular?</h3></summary><p lang="tr">iOS 17 veya üzeri sürümle çalışan iPhone’lar ve Android 8 veya üzeri sürümle çalışan telefonlar.</p></details>
           <details name="faq"><summary><h3 lang="tr">PrismTune Spotify veya Apple Music çalar mı?</h3></summary><p lang="tr">Hayır. PrismTune, telefonunda kayıtlı sahip olduğun müzikleri ve internet radyosunu çalar.</p></details>
-          <details name="faq"><summary><h3 lang="tr">Mikrofon bir şey kaydediyor mu?</h3></summary><p lang="tr">Hayır. PrismPitch akort aleti ve PrismTune’nin mikrofon modu tarafından kullanılır. Ses telefonunda analiz edilir ve hemen unutulur.</p></details>
+          <details name="faq"><summary><h3 lang="tr">Mikrofon bir şey kaydediyor mu?</h3></summary><p>PrismPitch ve PrismTune, telefonunuzdaki sesi kaydetmeden analiz eder. PrismPractice’te bir kayıt alıp tekrar dinleyebilirsiniz.</p></details>
           <details name="faq"><summary><h3 lang="tr">Uygulamalar Google Play’de ne zaman olacak?</h3></summary><p lang="tr">PrismTune zaten Google Play’de. Diğer uygulamalar test ediliyor ve testler tamamlandığında gelecek.</p></details>
         </div>
       </div>
@@ -208,6 +247,42 @@
 
 </div>
 <script data-goatcounter="https://ksm.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+  // Sur téléphone, le navigateur ne reçoit que l’image de la scène.
+  const spectrum = document.querySelector('.scene video');
+  const desktop = matchMedia('(min-width: 821px) and (hover: hover) and (prefers-reduced-motion: no-preference)');
+  function updateSpectrum() {
+    if (desktop.matches && !navigator.connection?.saveData) {
+      spectrum.src = spectrum.dataset.src;
+      spectrum.play().catch(() => spectrum.removeAttribute('src'));
+    } else if (spectrum.hasAttribute('src')) {
+      spectrum.removeAttribute('src');
+      spectrum.load();
+    }
+  }
+  updateSpectrum();
+  desktop.addEventListener('change', updateSpectrum);
+
+  const header = document.querySelector('.top');
+  const menu = header.querySelector('.menu-toggle');
+  function closeMenu() { menu.setAttribute('aria-expanded', 'false'); }
+  menu.addEventListener('click', () => menu.setAttribute('aria-expanded', menu.getAttribute('aria-expanded') !== 'true'));
+  document.addEventListener('click', e => {
+    if (!header.contains(e.target) || e.target.closest('a')) closeMenu();
+  });
+  header.addEventListener('focusout', e => {
+    if (e.relatedTarget && !header.contains(e.relatedTarget)) closeMenu();
+  });
+  header.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
+      closeMenu();
+      menu.focus();
+    }
+  });
+  function updateHeader() { header.classList.toggle('scrolled', window.scrollY > 24); }
+  updateHeader();
+  addEventListener('scroll', updateHeader, { passive: true });
+</script>
 <script src="../home.js?v=2"></script>
 </body>
 </html>

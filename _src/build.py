@@ -6,16 +6,19 @@ Usage (depuis le dossier du site) : python3 -I _src/build.py
 - Chaque page : une seule langue, titre et description traduits (meta.py), liens hreflang, données schema.org,
   aperçu de partage (Open Graph / X), sélecteur de langue en liens.
 - Crée aussi sitemap.xml. Le dossier _src n'est pas publié par GitHub Pages (Jekyll ignore les dossiers « _ »).
-On modifie les textes dans _src/*.html (une copie par langue, attribut lang) puis on relance ce script.
+Les nouveaux textes {{clé}} viennent de i18n/<langue>.json. Les blocs lang existants restent pris en charge.
+PRISMTUNE_OUTPUT_DIR permet de vérifier les pages dans un dossier distinct, sans remplacer le site.
 """
 import html
 import json
 import os
 import re
 import sys
+from functools import lru_cache
 
 SRC = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.dirname(SRC)
+OUTPUT = os.environ.get("PRISMTUNE_OUTPUT_DIR") or SITE
 sys.path.insert(0, SRC)
 from meta import META, APPS  # noqa: E402
 
@@ -35,9 +38,18 @@ SCREEN = {"en": "{} screen", "fr": "Écran de {}", "es": "Pantalla de {}", "de":
 PAGES = ["index", "prismtune", "prismpractice", "prismpitch", "prismflow"]
 
 
+@lru_cache(maxsize=None)
+def translations(lang):
+    path = os.path.join(SRC, "i18n", lang + ".json")
+    if lang in LANGS[2:7] and not os.path.exists(path):
+        return {}
+    with open(path, encoding="utf-8") as f:
+        return json.load(f)
+
+
 def localize(s, lang, page):
     """Passe la version anglaise d'une page source dans une autre langue (_src/i18n)."""
-    d = json.load(open(os.path.join(SRC, "i18n", lang + ".json"), encoding="utf-8"))
+    d = translations(lang)
     out, pos = [], 0
     for m in re.finditer(r'<(\w+)\b[^>]*\blang="en"[^>]*>', s):
         tag = m.group(1)
@@ -166,6 +178,11 @@ def build(page, lang):
     if lang in I18N:
         s = localize(s, lang, page)
     s = strip_other_langs(s, lang)
+    # Les clés sont du texte brut. L'anglais sert de repli pendant la traduction.
+    strings = translations(lang)
+    if lang not in ("fr", "en"):
+        strings = {**translations("en"), **strings}
+    s = re.sub(r"\{\{([a-z0-9_.]+)\}\}", lambda m: html.escape(strings[m[1]], quote=False), s)
     # en-tête : on remplace titre, description, canonical et Open Graph par le bloc de la langue
     s = re.sub(r"<title>.*?</title>\s*", "", s, flags=re.S)
     s = re.sub(r'\s*<link rel="canonical"[^>]*>', "", s)
@@ -193,7 +210,7 @@ def build(page, lang):
     s = s.replace("</head>", f'<script src="{js}"></script>\n</head>', 1)
     if lang == "ar":
         s = s.replace('<main>', '<main dir="rtl">', 1)
-    folder = SITE if lang == "en" else os.path.join(SITE, lang)
+    folder = OUTPUT if lang == "en" else os.path.join(OUTPUT, lang)
     os.makedirs(folder, exist_ok=True)
     open(os.path.join(folder, page + ".html"), "w", encoding="utf-8").write(s)
 
@@ -210,7 +227,7 @@ def sitemap():
     for p in ["privacy-policy", "prismpractice-privacy-policy", "prismpitch-privacy-policy", "prismflow-privacy-policy"]:
         out.append(f"  <url><loc>{BASE}{p}.html</loc></url>")
     out.append("</urlset>")
-    open(os.path.join(SITE, "sitemap.xml"), "w", encoding="utf-8").write("\n".join(out) + "\n")
+    open(os.path.join(OUTPUT, "sitemap.xml"), "w", encoding="utf-8").write("\n".join(out) + "\n")
 
 
 if __name__ == "__main__":

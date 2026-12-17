@@ -35,16 +35,22 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "name": "PrismTune Studio", "url": "https://prismtunestudio.com/", "logo": "https://prismtunestudio.com/img/studio-icon.png", "email": "contact@prismtunestudio.com", "@id": "https://prismtunestudio.com/#studio"}, {"@type": "WebSite", "name": "PrismTune Studio", "url": "https://prismtunestudio.com/ar/", "inLanguage": "ar", "publisher": {"@id": "https://prismtunestudio.com/#studio"}}, {"@type": "ItemList", "itemListElement": [{"position": 1, "@type": "ListItem", "item": {"@type": "MobileApplication", "name": "PrismTune", "url": "https://prismtunestudio.com/ar/prismtune.html"}}, {"position": 2, "@type": "ListItem", "item": {"@type": "MobileApplication", "name": "PrismPractice", "url": "https://prismtunestudio.com/ar/prismpractice.html"}}, {"position": 3, "@type": "ListItem", "item": {"@type": "MobileApplication", "name": "PrismPitch", "url": "https://prismtunestudio.com/ar/prismpitch.html"}}, {"position": 4, "@type": "ListItem", "item": {"@type": "MobileApplication", "name": "PrismFlow", "url": "https://prismtunestudio.com/ar/prismflow.html"}}]}]}</script>
 <link rel="icon" href="../img/studio-icon.png?v=2">
 <link rel="stylesheet" href="../style.css?v=20261211g">
-<link rel="stylesheet" href="../home.css?v=20261211h">
+<link rel="stylesheet" href="../home.css?v=20261217a">
+<style>
+  .downloads { display: grid; grid-template-columns: 2fr repeat(3, 1fr); gap: 24px; margin-top: 32px; }
+  .downloads .stores { margin-top: 8px; }
+  @media (max-width: 1040px) { .downloads { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 740px) { .downloads { grid-template-columns: 1fr; } }
+</style>
 <script src="../lang.js?v=3"></script>
 </head>
 <body class="home">
-<div class="scene" aria-hidden="true"><video autoplay muted loop playsinline><source src="../video/prism-spectrum-mobile.mp4" type="video/mp4" media="(max-width: 820px)"><source src="../video/prism-spectrum-large.mp4" type="video/mp4"></video></div>
 <div class="wrap">
 
   <header class="top">
     <a class="brand" href="./"><img src="../img/studio-icon.png?v=2" alt="" width="32" height="32">PrismTune Studio</a>
-    <nav class="nav">
+    <button class="menu-toggle" type="button" aria-label="القائمة" aria-controls="main-nav" aria-expanded="false"></button>
+    <nav class="nav" id="main-nav">
       <a href="prismtune.html">PrismTune</a>
       <a href="prismpractice.html">PrismPractice</a>
       <a href="prismpitch.html">PrismPitch</a>
@@ -72,9 +78,30 @@
 
   <main dir="rtl">
     <div class="hero-full">
-      <h1 lang="ar" dir="rtl">موسيقاك،<br>للمشاهدة أيضًا.</h1>
-      <p class="lead" lang="ar" dir="rtl">أربعة تطبيقات للموسيقى والهدوء، بلا حساب ولا إعلانات.</p>
-      <nav class="dock glass" aria-label="Apps"><a href="#apps" data-app="0"><img src="../img/icon.png?v=2" alt="" width="50" height="50"><span><b><span lang="ar" dir="rtl">استمع</span></b><small>PrismTune</small></span></a><a href="#apps" data-app="1"><img src="../img/practice-icon.png?v=2" alt="" width="50" height="50"><span><b><span lang="ar" dir="rtl">تدرّب</span></b><small>PrismPractice</small></span></a><a href="#apps" data-app="2"><img src="../img/pitch-icon.png?v=2" alt="" width="50" height="50"><span><b><span lang="ar" dir="rtl">اضبط</span></b><small>PrismPitch</small></span></a><a href="#apps" data-app="3"><img src="../img/flow-icon.png?v=2" alt="" width="50" height="50"><span><b><span lang="ar" dir="rtl">نَم</span></b><small>PrismFlow</small></span></a><i class="drop"></i></nav>
+      <div class="scene" aria-hidden="true">
+        <div class="spectrum">
+          <video muted loop playsinline preload="none" poster="/video/prism-spectrum-large.jpg" data-src="../video/prism-spectrum-large.mp4"></video>
+        </div>
+      </div>
+      <div class="hero-copy">
+        <a class="hero-player" href="prismtune.html"><bdi>PrismTune</bdi> · مشغّل موسيقى</a>
+        <h1>موسيقاك تنبض بالحياة.</h1>
+        <p class="lead">مجانًا. بلا إعلانات. بلا حساب.</p>
+        <div class="stores">
+          <a class="badge-store" href="https://apps.apple.com/app/id6841170456" target="_blank" rel="noopener"><img lang="ar" src="../img/badges/white-en.svg" alt="التنزيل من App Store" height="48">
+          </a>
+          <a class="badge-store" href="https://play.google.com/store/apps/details?id=com.prismtune.app" target="_blank" rel="noopener"><img lang="ar" src="../img/badges/gplay-ar.png" alt="احصل عليه من Google Play" height="48">
+          </a>
+        </div>
+        <p class="hero-detail">40 مؤثرًا بصريًا ومشاهد ثلاثية الأبعاد على آيفون وأندرويد.</p>
+      </div>
+      <nav class="dock" aria-label="المزيد من الاستوديو">
+        <a href="#apps" data-app="0">المزيد من الاستوديو</a>
+        <a href="#apps" data-app="1"><img src="../img/practice-icon.png?v=2" alt="" width="26" height="26">PrismPractice</a>
+        <a href="#apps" data-app="2"><img src="../img/pitch-icon.png?v=2" alt="" width="26" height="26">PrismPitch</a>
+        <a href="#apps" data-app="3"><img src="../img/flow-icon.png?v=2" alt="" width="26" height="26">PrismFlow</a>
+        <i class="drop"></i>
+      </nav>
     </div>
 
     <section id="apps">
@@ -91,8 +118,7 @@
             <div><h3>PrismTune</h3>
               <p class="kind" lang="ar" dir="rtl">مشغّل موسيقى ومؤثرات بصرية</p></div>
           </div>
-          
-          <p class="desc" lang="ar" dir="rtl">شغّل موسيقى هاتفك وشاهدها تنبض بالحياة مع مؤثرات بصرية تتفاعل مع الصوت.</p>
+          <p class="desc">اختر من بين 40 مؤثرًا بصريًا، منها 6 مجانية، وأنشئ مقاطع فيديو تتماشى مع الإيقاع.</p>
           <a class="more" lang="ar" dir="rtl" href="prismtune.html">اكتشف PrismTune ←</a>
           <div class="stores"><a class="badge-store" href="https://apps.apple.com/app/id6841170456" target="_blank" rel="noopener"><img lang="ar" src="../img/badges/white-en.svg" alt="التنزيل من App Store" height="48"></a><a class="badge-store" href="https://play.google.com/store/apps/details?id=com.prismtune.app" target="_blank" rel="noopener"><img lang="ar" src="../img/badges/gplay-ar.png" alt="احصل عليه من Google Play" height="48"></a></div>
         </div><div class="shot"><img lang="ar" src="../img/tune-cristal-ar.jpg" alt="" loading="lazy"></div></article>
@@ -142,13 +168,26 @@
         <div class="big"><p><span lang="ar" dir="rtl">بلا حساب.</span></p><p><span lang="ar" dir="rtl">بلا إعلانات.</span></p><p><span lang="ar" dir="rtl">بلا تتبّع.</span></p><p><span lang="ar" dir="rtl">بلا اشتراك إلزامي.</span></p></div>
         <div class="price glass"><div><div><h3><span lang="ar" dir="rtl">مجاني</span></h3><p><span lang="ar" dir="rtl">أساسيات كل تطبيق</span></p></div><strong><span lang="ar" dir="rtl">0 €</span></strong></div><div><div><h3><span lang="ar" dir="rtl">Premium</span></h3><p><span lang="ar" dir="rtl">تطبيق كامل بعملية شراء واحدة</span></p></div><strong><span lang="ar" dir="rtl">من 4.99 €</span></strong></div><div><div><h3><span lang="ar" dir="rtl">Studio Pass</span></h3><p><span lang="ar" dir="rtl">Premium للتطبيقات الأربعة</span></p></div><strong><span lang="ar" dir="rtl">2.99 € شهريًا<br>أو 14.99 € سنويًا</span></strong></div></div>
       </div>
+      <div class="downloads">
+        <div role="group" aria-labelledby="download-PrismTune"><strong id="download-PrismTune">PrismTune</strong>
+          <div class="stores"><a class="badge-store" href="https://apps.apple.com/app/id6841170456" target="_blank" rel="noopener"><img lang="ar" src="../img/badges/white-en.svg" alt="التنزيل من App Store" height="48"></a><a class="badge-store" href="https://play.google.com/store/apps/details?id=com.prismtune.app" target="_blank" rel="noopener"><img lang="ar" src="../img/badges/gplay-ar.png" alt="احصل عليه من Google Play" height="48"></a></div>
+        </div>
+        <div role="group" aria-labelledby="download-PrismPractice"><strong id="download-PrismPractice">PrismPractice</strong>
+          <div class="stores"><a class="badge-store" href="https://apps.apple.com/app/id6841957527" target="_blank" rel="noopener"><img lang="ar" src="../img/badges/white-en.svg" alt="التنزيل من App Store" height="48"></a></div>
+        </div>
+        <div role="group" aria-labelledby="download-PrismPitch"><strong id="download-PrismPitch">PrismPitch</strong>
+          <div class="stores"><a class="badge-store" href="https://apps.apple.com/app/id6841727010" target="_blank" rel="noopener"><img lang="ar" src="../img/badges/white-en.svg" alt="التنزيل من App Store" height="48"></a></div>
+        </div>
+        <div role="group" aria-labelledby="download-PrismFlow"><strong id="download-PrismFlow">PrismFlow</strong>
+          <div class="stores"><a class="badge-store" href="https://apps.apple.com/app/id6842072084" target="_blank" rel="noopener"><img lang="ar" src="../img/badges/white-en.svg" alt="التنزيل من App Store" height="48"></a></div>
+        </div>
+      </div>
       <div class="small"><div>
           <h3 lang="ar" dir="rtl">بياناتك تبقى معك</h3>
           
           <p lang="ar" dir="rtl">تطبيقاتنا بلا حساب ولا خادم، ولا تتتبّع طريقة استخدامك لها. ملفاتك وإعداداتك لا تغادر هاتفك أبدًا.</p></div><div>
-          <h3 lang="ar" dir="rtl">بلغتك</h3>
-          
-          <p lang="ar" dir="rtl">الإنجليزية والفرنسية والإسبانية والبرتغالية والألمانية والإيطالية والعربية.</p></div></div>
+          <h3 lang="ar" dir="rtl">15 لغة</h3>
+          <p>الإنجليزية، العربية، الهولندية، الفرنسية، الألمانية، الإندونيسية، الإيطالية، اليابانية، الكورية، البولندية، البرتغالية، الروسية، الصينية المبسطة، الإسبانية والتركية.</p></div></div>
     </section>
 
     <section id="faq">
@@ -161,7 +200,7 @@
           <details name="faq"><summary><h3 lang="ar" dir="rtl">كيف أوقف باقة Studio Pass؟</h3></summary><p lang="ar" dir="rtl">في أي وقت، في اشتراكات حسابك على Apple أو Google Play. تبقى مشتريات Premium التي تمت سابقاً ملكاً لك.</p></details>
           <details name="faq"><summary><h3 lang="ar" dir="rtl">ما هي الهواتف المتوافقة؟</h3></summary><p lang="ar" dir="rtl">أجهزة iPhone تعمل بنظام iOS 17 أو أحدث، والهواتف التي تعمل بنظام Android الإصدار 8 أو أحدث.</p></details>
           <details name="faq"><summary><h3 lang="ar" dir="rtl">هل يشغّل PrismTune محتوى Spotify أو Apple Music؟</h3></summary><p lang="ar" dir="rtl">لا. يشغّل PrismTune الموسيقى التي تملكها والمحفوظة على هاتفك، إضافة إلى راديو الإنترنت.</p></details>
-          <details name="faq"><summary><h3 lang="ar" dir="rtl">هل يسجّل الميكروفون أي شيء؟</h3></summary><p lang="ar" dir="rtl">لا. يستخدمه مضبط PrismPitch ووضع الميكروفون في PrismTune. يُحلَّل الصوت على هاتفك ثم يُنسى فورًا.</p></details>
+          <details name="faq"><summary><h3 lang="ar" dir="rtl">هل يسجّل الميكروفون أي شيء؟</h3></summary><p>يحلل PrismPitch وPrismTune الصوت على هاتفك دون تسجيله. في PrismPractice، يمكنك تسجيل أداء والاستماع إليه مرة أخرى.</p></details>
           <details name="faq"><summary><h3 lang="ar" dir="rtl">متى تتوفر التطبيقات على Google Play؟</h3></summary><p lang="ar" dir="rtl">PrismTune متوفر بالفعل على Google Play. التطبيقات الأخرى قيد الاختبار وستصل بعد انتهائه.</p></details>
         </div>
       </div>
@@ -208,6 +247,42 @@
 
 </div>
 <script data-goatcounter="https://ksm.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+  // Sur téléphone, le navigateur ne reçoit que l’image de la scène.
+  const spectrum = document.querySelector('.scene video');
+  const desktop = matchMedia('(min-width: 821px) and (hover: hover) and (prefers-reduced-motion: no-preference)');
+  function updateSpectrum() {
+    if (desktop.matches && !navigator.connection?.saveData) {
+      spectrum.src = spectrum.dataset.src;
+      spectrum.play().catch(() => spectrum.removeAttribute('src'));
+    } else if (spectrum.hasAttribute('src')) {
+      spectrum.removeAttribute('src');
+      spectrum.load();
+    }
+  }
+  updateSpectrum();
+  desktop.addEventListener('change', updateSpectrum);
+
+  const header = document.querySelector('.top');
+  const menu = header.querySelector('.menu-toggle');
+  function closeMenu() { menu.setAttribute('aria-expanded', 'false'); }
+  menu.addEventListener('click', () => menu.setAttribute('aria-expanded', menu.getAttribute('aria-expanded') !== 'true'));
+  document.addEventListener('click', e => {
+    if (!header.contains(e.target) || e.target.closest('a')) closeMenu();
+  });
+  header.addEventListener('focusout', e => {
+    if (e.relatedTarget && !header.contains(e.relatedTarget)) closeMenu();
+  });
+  header.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
+      closeMenu();
+      menu.focus();
+    }
+  });
+  function updateHeader() { header.classList.toggle('scrolled', window.scrollY > 24); }
+  updateHeader();
+  addEventListener('scroll', updateHeader, { passive: true });
+</script>
 <script src="../home.js?v=2"></script>
 </body>
 </html>
