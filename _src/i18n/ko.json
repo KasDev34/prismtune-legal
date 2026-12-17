@@ -401,5 +401,15 @@
 "Merge several playlists into a new one, without duplicates": "중복 없이 여러 플레이리스트를 새 하나로 병합",
 "Mono audio, for listening with a single earbud": "단일 이어폰으로 듣기 위한 모노 오디오",
 "The equalizer switches by itself with the output: speaker, headphones, Bluetooth or USB": "출력(스피커, 헤드폰, 블루투스, USB)에 따라 이퀄라이저 자동 전환",
-"Save up to 20 queues and pick them up again at the same song and second": "최대 20개 대기열 저장 및 같은 곡·초에서 재개"
+"Save up to 20 queues and pick them up again at the same song and second": "최대 20개 대기열 저장 및 같은 곡·초에서 재개",
+"Sleep timer until a set time, or until your alarm": "지정 시간까지 또는 알람이 울릴 때까지 수면 타이머",
+"Breathing guided by a soft tone at each step": "단계마다 부드러운 소리로 안내하는 호흡",
+"Choose the fade-out: 1, 10 or 30 minutes": "페이드아웃 선택: 1, 10 또는 30분",
+"Your sounds under an audiobook or podcast": "오디오북이나 팟캐스트와 함께 듣는 소리",
+"Free focus session with a stopwatch": "스톱워치가 있는 자유 집중 세션",
+"One or two count-in bars before the metronome": "메트로놈 전에 1~2마디 카운트인",
+"Set the reference A by listening to your piano or ensemble": "피아노나 합주를 들어 기준음 라(A) 설정",
+"Hold any note to work on your pitch": "원하는 음을 지속음으로 울려 음정 연습",
+"Chord changes in time with the metronome": "메트로놈에 맞춘 코드 체인지",
+"The tuner adapts to room noise": "튜너가 주변 소음에 맞춰 조정됩니다"
 }

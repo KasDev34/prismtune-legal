@@ -401,5 +401,15 @@
 "Merge several playlists into a new one, without duplicates": "Birden fazla çalma listesini yinelenmeyen öğeler olmadan yeni bir listeyle birleştirin",
 "Mono audio, for listening with a single earbud": "Tek kulaklık ile dinlemek için mono ses",
 "The equalizer switches by itself with the output: speaker, headphones, Bluetooth or USB": "Ekolayzör çıkışa göre kendiliğinden değişir: hoparlör, kulaklık, Bluetooth veya USB",
-"Save up to 20 queues and pick them up again at the same song and second": "20'ye kadar kuyruk kaydedin ve aynı şarkıdan ve saniyeden devam edin"
+"Save up to 20 queues and pick them up again at the same song and second": "20'ye kadar kuyruk kaydedin ve aynı şarkıdan ve saniyeden devam edin",
+"Sleep timer until a set time, or until your alarm": "Belirli bir saate veya alarmınız çalana kadar uyku zamanlayıcısı",
+"Breathing guided by a soft tone at each step": "Her adımda yumuşak bir sesle yönlendirilen nefes",
+"Choose the fade-out: 1, 10 or 30 minutes": "Kısılma süresini seçin: 1, 10 veya 30 dakika",
+"Your sounds under an audiobook or podcast": "Sesleriniz, sesli kitap veya podcast ile birlikte",
+"Free focus session with a stopwatch": "Kronometreli serbest odaklanma oturumu",
+"One or two count-in bars before the metronome": "Metronomdan önce bir veya iki ölçü giriş sayımı",
+"Set the reference A by listening to your piano or ensemble": "Referans La'yı piyanonuzu veya topluluğunuzu dinleyerek ayarlayın",
+"Hold any note to work on your pitch": "Entonasyon çalışmak için seçtiğiniz uzun bir nota",
+"Chord changes in time with the metronome": "Metronom eşliğinde akor geçişleri",
+"The tuner adapts to room noise": "Akort cihazı oda gürültüsüne uyum sağlar"
 }

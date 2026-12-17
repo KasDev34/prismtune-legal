@@ -401,5 +401,15 @@
 "Merge several playlists into a new one, without duplicates": "重複なしで複数のプレイリストを新しいものに結合",
 "Mono audio, for listening with a single earbud": "片方のイヤホンで聴くためのモノラル音声",
 "The equalizer switches by itself with the output: speaker, headphones, Bluetooth or USB": "出力（スピーカー、ヘッドホン、Bluetooth、USB）に応じてイコライザーが自動切替",
-"Save up to 20 queues and pick them up again at the same song and second": "最大20件のキューを保存し、同じ曲・秒から再開可能"
+"Save up to 20 queues and pick them up again at the same song and second": "最大20件のキューを保存し、同じ曲・秒から再開可能",
+"Sleep timer until a set time, or until your alarm": "指定時刻まで、またはアラームが鳴るまでのスリープタイマー",
+"Breathing guided by a soft tone at each step": "各ステップで優しい音による呼吸ガイド",
+"Choose the fade-out: 1, 10 or 30 minutes": "フェードアウトを選択：1分、10分、30分",
+"Your sounds under an audiobook or podcast": "オーディオブックやポッドキャストと一緒にサウンドを再生",
+"Free focus session with a stopwatch": "ストップウォッチ付きのフリーフォーカスセッション",
+"One or two count-in bars before the metronome": "メトロノームの前に1〜2小節のカウントイン",
+"Set the reference A by listening to your piano or ensemble": "ピアノや合奏を聴いて基準のラ（A）を設定",
+"Hold any note to work on your pitch": "好きな音をロングトーンで鳴らして音程を練習",
+"Chord changes in time with the metronome": "メトロノームに合わせたコードチェンジ",
+"The tuner adapts to room noise": "チューナーが部屋の雑音に合わせて調整"
 }

@@ -401,5 +401,15 @@
 "Merge several playlists into a new one, without duplicates": "合并多个播放列表至新列表，无重复项",
 "Mono audio, for listening with a single earbud": "单声道音频，适合单耳佩戴使用",
 "The equalizer switches by itself with the output: speaker, headphones, Bluetooth or USB": "均衡器随输出设备（扬声器、耳机、蓝牙或USB）自动切换",
-"Save up to 20 queues and pick them up again at the same song and second": "保存最多20个播放队列，可从相同歌曲和精确秒数处恢复"
+"Save up to 20 queues and pick them up again at the same song and second": "保存最多20个播放队列，可从相同歌曲和精确秒数处恢复",
+"Sleep timer until a set time, or until your alarm": "定时睡眠至指定时间，或直到闹钟响起",
+"Breathing guided by a soft tone at each step": "每个阶段都有柔和提示音的呼吸练习",
+"Choose the fade-out: 1, 10 or 30 minutes": "选择淡出时间：1、10或30分钟",
+"Your sounds under an audiobook or podcast": "在有声书或播客下继续播放您的声音",
+"Free focus session with a stopwatch": "自由专注，秒表计时",
+"One or two count-in bars before the metronome": "节拍器开始前一到两小节预备拍",
+"Set the reference A by listening to your piano or ensemble": "聆听钢琴或乐团来设定基准 A 音",
+"Hold any note to work on your pitch": "任选一个长音来练习音准",
+"Chord changes in time with the metronome": "跟随节拍器的和弦转换",
+"The tuner adapts to room noise": "调音器会适应房间噪音"
 }

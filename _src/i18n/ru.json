@@ -401,5 +401,15 @@
 "Merge several playlists into a new one, without duplicates": "Объедините несколько плейлистов в один новый без дубликатов",
 "Mono audio, for listening with a single earbud": "Моно-аудио для прослушивания одним наушником",
 "The equalizer switches by itself with the output: speaker, headphones, Bluetooth or USB": "Эквалайзер переключается автоматически в зависимости от вывода: динамик, наушники, Bluetooth или USB",
-"Save up to 20 queues and pick them up again at the same song and second": "Сохраняйте до 20 очередей и возобновляйте с той же песни и секунды"
+"Save up to 20 queues and pick them up again at the same song and second": "Сохраняйте до 20 очередей и возобновляйте с той же песни и секунды",
+"Sleep timer until a set time, or until your alarm": "Таймер сна до заданного времени или до сигнала будильника",
+"Breathing guided by a soft tone at each step": "Дыхание с мягким звуковым сигналом на каждом этапе",
+"Choose the fade-out: 1, 10 or 30 minutes": "Выберите время затухания: 1, 10 или 30 минут",
+"Your sounds under an audiobook or podcast": "Ваши звуки вместе с аудиокнигой или подкастом",
+"Free focus session with a stopwatch": "Свободная сессия концентрации с секундомером",
+"One or two count-in bars before the metronome": "Один или два такта отсчёта перед метрономом",
+"Set the reference A by listening to your piano or ensemble": "Настройте эталонное Ля по вашему пианино или ансамблю",
+"Hold any note to work on your pitch": "Тянущаяся нота на выбор для работы над интонацией",
+"Chord changes in time with the metronome": "Смена аккордов в такт метроному",
+"The tuner adapts to room noise": "Тюнер учитывает шум в комнате"
 }
