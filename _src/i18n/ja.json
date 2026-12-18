@@ -442,5 +442,6 @@
 "VoiceOver and TalkBack announce the note and when it is in tune": "VoiceOverとTalkBackが音名と、音が合ったことを読み上げます",
 "Temperaments: just intonation, Pythagorean, meantone and sweetened guitar": "音律：純正律、ピタゴラス音律、中全音律、ギター補正",
 "Reference pitch to 0.1 Hz, from 392 to 480 Hz": "基準ピッチを0.1 Hz単位で、392〜480 Hz",
-"Home Screen widget: the current song, with play / pause, previous and next": "ホーム画面ウィジェット：再生中の曲を表示。再生 / 一時停止、前へ、次へ"
+"Home Screen widget: the current song, with play / pause, previous and next": "ホーム画面ウィジェット：再生中の曲を表示。再生 / 一時停止、前へ、次へ",
+"Home Screen widget: pick up your last song with its A–B loop": "ホーム画面のウィジェットから、前回の曲を同じA–Bループで練習再開"
 }

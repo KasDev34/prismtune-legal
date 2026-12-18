@@ -442,5 +442,6 @@
 "VoiceOver and TalkBack announce the note and when it is in tune": "VoiceOver와 TalkBack이 음이름과 음이 맞았을 때를 알려 줍니다",
 "Temperaments: just intonation, Pythagorean, meantone and sweetened guitar": "음률: 순정률, 피타고라스 음률, 중전음률, 기타 보정",
 "Reference pitch to 0.1 Hz, from 392 to 480 Hz": "기준 피치 0.1Hz 단위, 392~480Hz",
-"Home Screen widget: the current song, with play / pause, previous and next": "홈 화면 위젯: 재생 중인 곡과 재생 / 일시정지, 이전, 다음"
+"Home Screen widget: the current song, with play / pause, previous and next": "홈 화면 위젯: 재생 중인 곡과 재생 / 일시정지, 이전, 다음",
+"Home Screen widget: pick up your last song with its A–B loop": "홈 화면 위젯에서 마지막 곡의 A–B 구간을 그대로 이어서 연습하세요"
 }
