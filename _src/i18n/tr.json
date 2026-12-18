@@ -434,5 +434,13 @@
 "Loop from one marker to the next with a long press": "Uzun basarak bir işaretten sonrakine döngü kurun",
 "Listen, then play it back: a silence as long as the passage after each loop": "Dinle, sonra tekrar çal: her turdan sonra bölüm kadar sessizlik",
 "Count-in before the first loop too, at the song's tempo": "İlk döngüden önce de şarkının temposunda sayaç",
-"See where to put your fingers: guitar and ukulele chord diagrams": "Parmaklarını nereye koyacağını gör: gitar ve ukulele akord şemaları"
+"See where to put your fingers: guitar and ukulele chord diagrams": "Parmaklarını nereye koyacağını gör: gitar ve ukulele akord şemaları",
+"A new crystal tuner: the facets light up around your note, the same on iPhone and Android": "Yeni kristal akort aleti: yüzeyler notanızın çevresinde yanar, iPhone ve Android'de aynı",
+"Stage mode: huge note and tempo, the screen lights up when you are in tune, previous and next song in one tap": "Sahne modu: dev nota ve tempo, akort doğru olunca ekran yanar, önceki ve sonraki şarkı tek dokunuşla",
+"Check the strings again after guided tuning: only the ones that moved need retuning": "Rehberli akorttan sonra telleri yeniden kontrol edin: yalnızca kayan telleri yeniden akort etmeniz gerekir",
+"A quick start: choose your instrument and test the microphone in a few seconds": "Hızlı başlangıç: enstrümanınızı seçin ve mikrofonu birkaç saniyede test edin",
+"VoiceOver and TalkBack announce the note and when it is in tune": "VoiceOver ve TalkBack notayı ve akortlu olduğu anı söyler",
+"Temperaments: just intonation, Pythagorean, meantone and sweetened guitar": "Temperamanlar: saf entonasyon, Pisagor, ortalama ton ve yumuşatılmış gitar",
+"Reference pitch to 0.1 Hz, from 392 to 480 Hz": "0,1 Hz hassasiyetinde referans ses, 392 ile 480 Hz arası",
+"Home Screen widget: the current song, with play / pause, previous and next": "Ana ekran widget'ı: çalan şarkı; oynat / duraklat, önceki ve sonraki"
 }

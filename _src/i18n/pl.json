@@ -434,5 +434,13 @@
 "Loop from one marker to the next with a long press": "Zapętl od jednego znacznika do następnego długim przytrzymaniem",
 "Listen, then play it back: a silence as long as the passage after each loop": "Posłuchaj, potem powtórz: po każdym powtórzeniu cisza tak długa jak fragment",
 "Count-in before the first loop too, at the song's tempo": "Odliczanie także przed pierwszą pętlą, w tempie utworu",
-"See where to put your fingers: guitar and ukulele chord diagrams": "Zobacz, gdzie położyć palce: diagramy akordów na gitarę i ukulele"
+"See where to put your fingers: guitar and ukulele chord diagrams": "Zobacz, gdzie położyć palce: diagramy akordów na gitarę i ukulele",
+"A new crystal tuner: the facets light up around your note, the same on iPhone and Android": "Nowy kryształowy stroik: fasetki rozświetlają się wokół Twojego dźwięku, tak samo na iPhonie i Androidzie",
+"Stage mode: huge note and tempo, the screen lights up when you are in tune, previous and next song in one tap": "Tryb sceniczny: ogromna nuta i tempo, ekran rozświetla się, gdy dźwięk jest czysty, poprzedni i następny utwór jednym dotknięciem",
+"Check the strings again after guided tuning: only the ones that moved need retuning": "Sprawdź struny ponownie po prowadzonym strojeniu: poprawiasz tylko te, które się rozstroiły",
+"A quick start: choose your instrument and test the microphone in a few seconds": "Szybki start: wybierz instrument i sprawdź mikrofon w kilka sekund",
+"VoiceOver and TalkBack announce the note and when it is in tune": "VoiceOver i TalkBack ogłaszają dźwięk i moment, gdy jest nastrojony",
+"Temperaments: just intonation, Pythagorean, meantone and sweetened guitar": "Temperacje: strój naturalny, pitagorejska, średniotonowa i gitarowa łagodzona",
+"Reference pitch to 0.1 Hz, from 392 to 480 Hz": "Częstotliwość odniesienia co 0,1 Hz, od 392 do 480 Hz",
+"Home Screen widget: the current song, with play / pause, previous and next": "Widżet na ekran główny: bieżący utwór z odtwarzaniem / pauzą, poprzednim i następnym"
 }

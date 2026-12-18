@@ -434,5 +434,13 @@
 "Loop from one marker to the next with a long press": "长按即可从一个标记点循环到下一个",
 "Listen, then play it back: a silence as long as the passage after each loop": "先听，再自己重复：每次循环后，留出与该段等长的静音",
 "Count-in before the first loop too, at the song's tempo": "第一次循环前也按歌曲速度计数",
-"See where to put your fingers: guitar and ukulele chord diagrams": "查看手指位置：吉他和尤克里里和弦图"
+"See where to put your fingers: guitar and ukulele chord diagrams": "查看手指位置：吉他和尤克里里和弦图",
+"A new crystal tuner: the facets light up around your note, the same on iPhone and Android": "全新水晶调音器：晶面围绕您的音符亮起，iPhone 与 Android 完全一致",
+"Stage mode: huge note and tempo, the screen lights up when you are in tune, previous and next song in one tap": "舞台模式：超大音名和速度，音准时屏幕亮起，一键切换上一首和下一首",
+"Check the strings again after guided tuning: only the ones that moved need retuning": "引导调音后重新检查琴弦：只需重调跑音的琴弦",
+"A quick start: choose your instrument and test the microphone in a few seconds": "快速上手：选择乐器，几秒钟即可测试麦克风",
+"VoiceOver and TalkBack announce the note and when it is in tune": "VoiceOver 和 TalkBack 会播报音名以及音准时刻",
+"Temperaments: just intonation, Pythagorean, meantone and sweetened guitar": "律制：纯律、五度相生律、中全音律和吉他修正律",
+"Reference pitch to 0.1 Hz, from 392 to 480 Hz": "基准音高精确到 0.1 Hz，范围 392 至 480 Hz",
+"Home Screen widget: the current song, with play / pause, previous and next": "主屏幕小组件：显示当前歌曲，可播放 / 暂停、上一首和下一首"
 }

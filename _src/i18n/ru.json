@@ -434,5 +434,13 @@
 "Loop from one marker to the next with a long press": "Повтор от одного маркера до следующего долгим нажатием",
 "Listen, then play it back: a silence as long as the passage after each loop": "Послушать, затем повторить: после каждого повтора тишина длиной во фрагмент",
 "Count-in before the first loop too, at the song's tempo": "Отсчёт и перед первым повтором, в темпе песни",
-"See where to put your fingers: guitar and ukulele chord diagrams": "Смотрите, куда ставить пальцы: аппликатуры аккордов для гитары и укулеле"
+"See where to put your fingers: guitar and ukulele chord diagrams": "Смотрите, куда ставить пальцы: аппликатуры аккордов для гитары и укулеле",
+"A new crystal tuner: the facets light up around your note, the same on iPhone and Android": "Новый кристальный тюнер: грани загораются вокруг вашей ноты, одинаково на iPhone и Android",
+"Stage mode: huge note and tempo, the screen lights up when you are in tune, previous and next song in one tap": "Режим сцены: огромные нота и темп, экран загорается, когда звук чистый, предыдущая и следующая песня одним касанием",
+"Check the strings again after guided tuning: only the ones that moved need retuning": "Повторная проверка струн после настройки с подсказками: подстраивать нужно только те, что сбились",
+"A quick start: choose your instrument and test the microphone in a few seconds": "Быстрый старт: выберите инструмент и проверьте микрофон за несколько секунд",
+"VoiceOver and TalkBack announce the note and when it is in tune": "VoiceOver и TalkBack называют ноту и сообщают, когда она настроена",
+"Temperaments: just intonation, Pythagorean, meantone and sweetened guitar": "Темперации: чистый строй, пифагорейская, среднетоновая и смягчённая гитарная",
+"Reference pitch to 0.1 Hz, from 392 to 480 Hz": "Эталонный тон с шагом 0,1 Гц, от 392 до 480 Гц",
+"Home Screen widget: the current song, with play / pause, previous and next": "Виджет для экрана «Домой»: текущий трек, воспроизведение / пауза, назад и вперёд"
 }
