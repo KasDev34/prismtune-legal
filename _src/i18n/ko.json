@@ -443,5 +443,8 @@
 "Temperaments: just intonation, Pythagorean, meantone and sweetened guitar": "음률: 순정률, 피타고라스 음률, 중전음률, 기타 보정",
 "Reference pitch to 0.1 Hz, from 392 to 480 Hz": "기준 피치 0.1Hz 단위, 392~480Hz",
 "Home Screen widget: the current song, with play / pause, previous and next": "홈 화면 위젯: 재생 중인 곡과 재생 / 일시정지, 이전, 다음",
-"Home Screen widget: pick up your last song with its A–B loop": "홈 화면 위젯에서 마지막 곡의 A–B 구간을 그대로 이어서 연습하세요"
+"Home Screen widget: pick up your last song with its A–B loop": "홈 화면 위젯에서 마지막 곡의 A–B 구간을 그대로 이어서 연습하세요",
+"Mark passages as “Hard” or “Got it” and find what is left to practise": "구간에 '어려움' 또는 '완료' 표시를 하고 남은 연습 구간을 바로 찾아보세요",
+"All keys: the loop goes up a semitone on each pass": "모든 조성: 루프가 한 바퀴마다 반음씩 올라갑니다",
+"Polyrhythms on the metronome: 3 against 2, 4 against 3 and more": "메트로놈 폴리리듬: 3 대 2, 4 대 3 등"
 }

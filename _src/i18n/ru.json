@@ -443,5 +443,8 @@
 "Temperaments: just intonation, Pythagorean, meantone and sweetened guitar": "Темперации: чистый строй, пифагорейская, среднетоновая и смягчённая гитарная",
 "Reference pitch to 0.1 Hz, from 392 to 480 Hz": "Эталонный тон с шагом 0,1 Гц, от 392 до 480 Гц",
 "Home Screen widget: the current song, with play / pause, previous and next": "Виджет для экрана «Домой»: текущий трек, воспроизведение / пауза, назад и вперёд",
-"Home Screen widget: pick up your last song with its A–B loop": "Вернись к последнему треку с петлёй A–B через виджет на главном экране"
+"Home Screen widget: pick up your last song with its A–B loop": "Вернись к последнему треку с петлёй A–B через виджет на главном экране",
+"Mark passages as “Hard” or “Got it” and find what is left to practise": "Отмечайте фрагменты как «Сложно» или «Освоено» и находите, что ещё нужно отработать",
+"All keys: the loop goes up a semitone on each pass": "Все тональности: петля поднимается на полутон с каждым кругом",
+"Polyrhythms on the metronome: 3 against 2, 4 against 3 and more": "Полиритмы в метрономе: 3 против 2, 4 против 3 и другие"
 }

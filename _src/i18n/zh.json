@@ -443,5 +443,8 @@
 "Temperaments: just intonation, Pythagorean, meantone and sweetened guitar": "律制：纯律、五度相生律、中全音律和吉他修正律",
 "Reference pitch to 0.1 Hz, from 392 to 480 Hz": "基准音高精确到 0.1 Hz，范围 392 至 480 Hz",
 "Home Screen widget: the current song, with play / pause, previous and next": "主屏幕小组件：显示当前歌曲，可播放 / 暂停、上一首和下一首",
-"Home Screen widget: pick up your last song with its A–B loop": "从主屏幕小组件继续练习上一首曲目，保留原来的 A–B 循环"
+"Home Screen widget: pick up your last song with its A–B loop": "从主屏幕小组件继续练习上一首曲目，保留原来的 A–B 循环",
+"Mark passages as “Hard” or “Got it” and find what is left to practise": "将段落标记为“困难”或“已掌握”，快速找到还需练习的部分",
+"All keys: the loop goes up a semitone on each pass": "全调练习：每循环一次升高一个半音",
+"Polyrhythms on the metronome: 3 against 2, 4 against 3 and more": "节拍器复合节奏：3 对 2、4 对 3 等"
 }
