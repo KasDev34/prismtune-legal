@@ -480,5 +480,12 @@
 "Share a mix with a link: your friends listen for free": "Bir karışımı bağlantıyla paylaşın: arkadaşlarınız ücretsiz dinler",
 "Fractal God redesigned: a golden fractal crystal, engraved and glowing, that opens on every beat": "Fractal God yenilendi: her vuruşta açılan, işlemeli ve kor gibi parlayan altın bir fraktal kristal",
 "Liquid Soul redesigned: living matter lit from within, taking endless shapes with your music": "Liquid Soul yenilendi: içeriden aydınlanan, müziğinizle sonsuz şekle giren canlı bir madde",
-"Smoother visualizers: every effect now follows the sound on every single frame": "Daha akıcı görselleştiriciler: tüm efektler artık sesi her karede takip ediyor"
+"Smoother visualizers: every effect now follows the sound on every single frame": "Daha akıcı görselleştiriciler: tüm efektler artık sesi her karede takip ediyor",
+"Fixes: “Rate the app” opens the review page, and “What's new” appears after every update": "Düzeltmeler: “Uygulamayı değerlendir” inceleme sayfasını açar, “Yenilikler” her güncellemeden sonra görünür",
+"Fixes: some visualizers could stay frozen, plus various minor bugs": "Düzeltmeler: bazı görselleştiriciler donuk kalıyordu, ayrıca çeşitli küçük hatalar",
+"A new crystal tuner: the facets light up around your note": "Yeni kristal akort aleti: yüzeyler notanızın çevresinde yanar",
+"VoiceOver announces the note and when it is in tune": "VoiceOver notayı ve akortlu olduğu anı söyler",
+"On-device AI instrument separation: mute the vocals, drums, bass or the rest": "Telefonda yapay zekâ ile enstrüman ayırma: vokali, davulu, bası veya geri kalanı kapatın",
+"Home screen widget: pick up your last song and its A–B loop, change the tempo by ±5% and jump to the next loop without opening the app": "Ana ekran widget'ı: son şarkınıza A–B döngüsüyle devam edin, tempoyu ±%5 değiştirin ve uygulamayı açmadan sonraki döngüye geçin",
+"Fixed: in full screen, the title and play button are no longer hidden at the bottom": "Düzeltildi: tam ekranda başlık ve oynat düğmesi artık altta gizlenmiyor"
 }

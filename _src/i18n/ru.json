@@ -480,5 +480,12 @@
 "Share a mix with a link: your friends listen for free": "Поделитесь миксом по ссылке: друзья слушают бесплатно",
 "Fractal God redesigned: a golden fractal crystal, engraved and glowing, that opens on every beat": "Fractal God обновлён: золотой фрактальный кристалл с пылающей гравировкой раскрывается на каждый удар",
 "Liquid Soul redesigned: living matter lit from within, taking endless shapes with your music": "Liquid Soul обновлён: живая материя, светящаяся изнутри, принимает бесконечные формы под вашу музыку",
-"Smoother visualizers: every effect now follows the sound on every single frame": "Более плавные визуализации: теперь все эффекты следуют за звуком в каждом кадре"
+"Smoother visualizers: every effect now follows the sound on every single frame": "Более плавные визуализации: теперь все эффекты следуют за звуком в каждом кадре",
+"Fixes: “Rate the app” opens the review page, and “What's new” appears after every update": "Исправления: «Оценить приложение» открывает страницу отзывов, а «Что нового» появляется после каждого обновления",
+"Fixes: some visualizers could stay frozen, plus various minor bugs": "Исправления: некоторые визуализаторы зависали, а также разные мелкие ошибки",
+"A new crystal tuner: the facets light up around your note": "Новый кристальный тюнер: грани загораются вокруг вашей ноты",
+"VoiceOver announces the note and when it is in tune": "VoiceOver называет ноту и сообщает, когда она настроена",
+"On-device AI instrument separation: mute the vocals, drums, bass or the rest": "Разделение инструментов с ИИ прямо на телефоне: отключайте вокал, ударные, бас или остальное",
+"Home screen widget: pick up your last song and its A–B loop, change the tempo by ±5% and jump to the next loop without opening the app": "Виджет на главном экране: продолжайте последнюю песню с петлёй A–B, меняйте темп на ±5 % и переходите к следующей петле, не открывая приложение",
+"Fixed: in full screen, the title and play button are no longer hidden at the bottom": "Исправлено: в полноэкранном режиме название и кнопка воспроизведения больше не скрыты внизу"
 }

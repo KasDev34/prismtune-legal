@@ -480,5 +480,12 @@
 "Share a mix with a link: your friends listen for free": "Udostępnij miks linkiem: znajomi słuchają za darmo",
 "Fractal God redesigned: a golden fractal crystal, engraved and glowing, that opens on every beat": "Fractal God w nowej odsłonie: złoty kryształ fraktalny, grawerowany i rozżarzony, który otwiera się z każdym uderzeniem",
 "Liquid Soul redesigned: living matter lit from within, taking endless shapes with your music": "Liquid Soul w nowej odsłonie: żywa materia rozświetlona od środka, przybierająca nieskończone kształty w rytm muzyki",
-"Smoother visualizers: every effect now follows the sound on every single frame": "Płynniejsze wizualizacje: wszystkie efekty podążają teraz za dźwiękiem w każdej klatce"
+"Smoother visualizers: every effect now follows the sound on every single frame": "Płynniejsze wizualizacje: wszystkie efekty podążają teraz za dźwiękiem w każdej klatce",
+"Fixes: “Rate the app” opens the review page, and “What's new” appears after every update": "Poprawki: „Oceń aplikację” otwiera stronę opinii, a „Co nowego” pojawia się po każdej aktualizacji",
+"Fixes: some visualizers could stay frozen, plus various minor bugs": "Poprawki: niektóre wizualizacje się zawieszały, a także różne drobne błędy",
+"A new crystal tuner: the facets light up around your note": "Nowy kryształowy stroik: fasetki rozświetlają się wokół Twojego dźwięku",
+"VoiceOver announces the note and when it is in tune": "VoiceOver ogłasza dźwięk i moment, gdy jest nastrojony",
+"On-device AI instrument separation: mute the vocals, drums, bass or the rest": "Rozdzielanie instrumentów przez AI na telefonie: wycisz wokal, perkusję, bas lub resztę",
+"Home screen widget: pick up your last song and its A–B loop, change the tempo by ±5% and jump to the next loop without opening the app": "Widżet ekranu głównego: wróć do ostatniego utworu z pętlą A–B, zmień tempo o ±5 % i przejdź do następnej pętli bez otwierania aplikacji",
+"Fixed: in full screen, the title and play button are no longer hidden at the bottom": "Poprawiono: na pełnym ekranie tytuł i przycisk odtwarzania nie chowają się już na dole"
 }

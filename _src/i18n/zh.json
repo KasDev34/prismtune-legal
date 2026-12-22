@@ -480,5 +480,12 @@
 "Share a mix with a link: your friends listen for free": "用链接分享混音：朋友可免费收听",
 "Fractal God redesigned: a golden fractal crystal, engraved and glowing, that opens on every beat": "Fractal God 全新改版：刻纹炽热发光的金色分形水晶，随每个节拍绽放",
 "Liquid Soul redesigned: living matter lit from within, taking endless shapes with your music": "Liquid Soul 全新改版：由内而外发光的鲜活物质，随音乐变幻出无穷形态",
-"Smoother visualizers: every effect now follows the sound on every single frame": "可视化更流畅：所有效果现在每一帧都紧跟声音"
+"Smoother visualizers: every effect now follows the sound on every single frame": "可视化更流畅：所有效果现在每一帧都紧跟声音",
+"Fixes: “Rate the app” opens the review page, and “What's new” appears after every update": "修复：“为 App 评分”可打开评论页，“新功能”会在每次更新后显示",
+"Fixes: some visualizers could stay frozen, plus various minor bugs": "修复：部分可视化效果会卡住不动，以及多处小问题",
+"A new crystal tuner: the facets light up around your note": "全新水晶调音器：晶面围绕您的音符亮起",
+"VoiceOver announces the note and when it is in tune": "VoiceOver 会播报音名以及音准时刻",
+"On-device AI instrument separation: mute the vocals, drums, bass or the rest": "在手机上用 AI 分离乐器：静音人声、鼓、贝斯或其他部分",
+"Home screen widget: pick up your last song and its A–B loop, change the tempo by ±5% and jump to the next loop without opening the app": "主屏幕小组件：继续上次的歌曲和 A–B 循环，调整 ±5% 速度，无需打开 App 即可切到下一个循环",
+"Fixed: in full screen, the title and play button are no longer hidden at the bottom": "修复：全屏时标题和播放按钮不再被底部遮挡"
 }

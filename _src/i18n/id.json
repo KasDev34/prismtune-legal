@@ -480,5 +480,12 @@
 "Share a mix with a link: your friends listen for free": "Bagikan campuran lewat tautan: teman Anda mendengarkan gratis",
 "Fractal God redesigned: a golden fractal crystal, engraved and glowing, that opens on every beat": "Fractal God didesain ulang: kristal fraktal emas berukir dan membara yang terbuka di setiap ketukan",
 "Liquid Soul redesigned: living matter lit from within, taking endless shapes with your music": "Liquid Soul didesain ulang: materi hidup yang menyala dari dalam, dengan bentuk tak terbatas mengikuti musik Anda",
-"Smoother visualizers: every effect now follows the sound on every single frame": "Visualizer lebih mulus: semua efek kini mengikuti suara di setiap frame"
+"Smoother visualizers: every effect now follows the sound on every single frame": "Visualizer lebih mulus: semua efek kini mengikuti suara di setiap frame",
+"Fixes: “Rate the app” opens the review page, and “What's new” appears after every update": "Perbaikan: “Beri nilai aplikasi” membuka halaman ulasan, dan “Yang baru” muncul setelah setiap pembaruan",
+"Fixes: some visualizers could stay frozen, plus various minor bugs": "Perbaikan: beberapa visualizer bisa macet, serta berbagai bug kecil",
+"A new crystal tuner: the facets light up around your note": "Penyetem kristal baru: faset menyala di sekitar nada Anda",
+"VoiceOver announces the note and when it is in tune": "VoiceOver mengumumkan nada dan saat nada sudah laras",
+"On-device AI instrument separation: mute the vocals, drums, bass or the rest": "Pemisahan instrumen dengan AI di ponsel: matikan vokal, drum, bass, atau lainnya",
+"Home screen widget: pick up your last song and its A–B loop, change the tempo by ±5% and jump to the next loop without opening the app": "Widget layar utama: lanjutkan lagu terakhir dengan loop A–B, ubah tempo ±5 %, dan lompat ke loop berikutnya tanpa membuka aplikasi",
+"Fixed: in full screen, the title and play button are no longer hidden at the bottom": "Diperbaiki: di layar penuh, judul dan tombol putar tidak lagi tersembunyi di bawah"
 }
