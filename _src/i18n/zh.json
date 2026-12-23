@@ -490,5 +490,6 @@
 "Fixed: in full screen, the title and play button are no longer hidden at the bottom": "修复：全屏时标题和播放按钮不再被底部遮挡",
 "Prism Silk redesigned: a silk ribbon that dances to your music and never repeats itself": "Prism Silk 全新设计：一条随音乐起舞的丝绸缎带，舞姿永不重复",
 "Prism Crown redesigned: your music lights up a crystal crown whose light draws on the wall; in the chorus, its giant shadow appears": "Prism Crown 全新设计：音乐点亮水晶皇冠，光芒在墙上作画；副歌时，巨大的皇冠之影显现",
-"New visualizer, Prism Shard: a crystal glass cracks as the music builds, shatters on the chorus, then heals with gold": "新可视化效果 Prism Shard：音乐渐强时水晶杯出现裂纹，副歌时碎裂，再以金重新弥合"
+"New visualizer, Prism Shard: a crystal glass cracks as the music builds, shatters on the chorus, then heals with gold": "新可视化效果 Prism Shard：音乐渐强时水晶杯出现裂纹，副歌时碎裂，再以金重新弥合",
+"Fix: video clips line up more closely with the music": "修复：视频片段与音乐更加同步"
 }
