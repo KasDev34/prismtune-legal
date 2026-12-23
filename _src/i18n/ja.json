@@ -489,5 +489,6 @@
 "Home screen widget: pick up your last song and its A–B loop, change the tempo by ±5% and jump to the next loop without opening the app": "ホーム画面ウィジェット：前回の曲をA–Bループごと再開し、テンポを±5%変更、アプリを開かずに次のループへ",
 "Fixed: in full screen, the title and play button are no longer hidden at the bottom": "修正：全画面でタイトルと再生ボタンが下に隠れなくなりました",
 "Prism Silk redesigned: a silk ribbon that dances to your music and never repeats itself": "Prism Silkを一新：音楽に合わせて舞うシルクのリボン。同じ動きは二度とありません",
-"Prism Crown redesigned: your music lights up a crystal crown whose light draws on the wall; in the chorus, its giant shadow appears": "Prism Crownを一新：音楽がクリスタルの王冠を灯し、その光が壁に模様を描きます。サビでは巨大な影が現れます"
+"Prism Crown redesigned: your music lights up a crystal crown whose light draws on the wall; in the chorus, its giant shadow appears": "Prism Crownを一新：音楽がクリスタルの王冠を灯し、その光が壁に模様を描きます。サビでは巨大な影が現れます",
+"New visualizer, Prism Shard: a crystal glass cracks as the music builds, shatters on the chorus, then heals with gold": "新ビジュアライザー「Prism Shard」：音楽の高まりとともにクリスタルのグラスにひびが入り、サビで砕け、金で継がれてよみがえります"
 }
