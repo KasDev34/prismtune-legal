@@ -491,5 +491,8 @@
 "Prism Silk redesigned: a silk ribbon that dances to your music and never repeats itself": "Prism Silkを一新：音楽に合わせて舞うシルクのリボン。同じ動きは二度とありません",
 "Prism Crown redesigned: your music lights up a crystal crown whose light draws on the wall; in the chorus, its giant shadow appears": "Prism Crownを一新：音楽がクリスタルの王冠を灯し、その光が壁に模様を描きます。サビでは巨大な影が現れます",
 "New visualizer, Prism Shard: a crystal glass cracks as the music builds, shatters on the chorus, then heals with gold": "新ビジュアライザー「Prism Shard」：音楽の高まりとともにクリスタルのグラスにひびが入り、サビで砕け、金で継がれてよみがえります",
-"Fix: video clips line up more closely with the music": "修正：動画クリップと音楽のタイミングがより正確に"
+"Fix: video clips line up more closely with the music": "修正：動画クリップと音楽のタイミングがより正確に",
+"Fixes: saved work is better protected, more accurate loops and practice records, more reliable recording": "修正：保存した練習内容をより確実に保護、ループと記録がより正確に、録音がより安定",
+"Fixes: fairer rhythm exercise, smoother tempo changes, saved tunings and tempos are never replaced": "修正：リズム練習の判定がより公平に、テンポ変化がより滑らかに、保存したチューニングとテンポは上書きされません",
+"Fixes: more reliable sleep timer and alarm, focus sessions resume after a restart, your volumes are kept": "修正：スリープタイマーとアラームがより確実に、集中セッションは再起動後も再開、音量を保持"
 }
