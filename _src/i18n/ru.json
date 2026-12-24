@@ -494,5 +494,8 @@
 "Fix: video clips line up more closely with the music": "Исправление: видеоклипы точнее совпадают с музыкой",
 "Fixes: saved work is better protected, more accurate loops and practice records, more reliable recording": "Исправления: сохранённая работа лучше защищена, циклы и рекорды точнее, запись надёжнее",
 "Fixes: fairer rhythm exercise, smoother tempo changes, saved tunings and tempos are never replaced": "Исправления: более честное упражнение на ритм, ровнее смена темпа, сохранённые строи и темпы не заменяются",
-"Fixes: more reliable sleep timer and alarm, focus sessions resume after a restart, your volumes are kept": "Исправления: надёжнее таймер сна и будильник, сеанс концентрации продолжается после перезапуска, громкость сохраняется"
+"Fixes: more reliable sleep timer and alarm, focus sessions resume after a restart, your volumes are kept": "Исправления: надёжнее таймер сна и будильник, сеанс концентрации продолжается после перезапуска, громкость сохраняется",
+"The loop, drawn: every step of a lap, and your speed lap after lap": "Повтор на рисунке: каждый шаг круга и скорость, круг за кругом",
+"Exercises redesigned: swipe from one to the next along an arch and follow your progress": "Новый экран упражнений: листайте их по дуге и следите за своими успехами",
+"Awake in the middle of the night? Slide the moon down: your soundscape comes back very softly": "Проснулись среди ночи? Опустите луну вниз: ваша атмосфера вернётся совсем тихо"
 }

@@ -494,5 +494,8 @@
 "Fix: video clips line up more closely with the music": "修复：视频片段与音乐更加同步",
 "Fixes: saved work is better protected, more accurate loops and practice records, more reliable recording": "修复：更好地保护已保存的练习，循环和纪录更准确，录音更可靠",
 "Fixes: fairer rhythm exercise, smoother tempo changes, saved tunings and tempos are never replaced": "修复：节奏练习评分更公平，速度变化更平稳，已保存的调弦和速度不会被替换",
-"Fixes: more reliable sleep timer and alarm, focus sessions resume after a restart, your volumes are kept": "修复：睡眠定时器和闹钟更可靠，重启后可恢复专注，音量会保留"
+"Fixes: more reliable sleep timer and alarm, focus sessions resume after a restart, your volumes are kept": "修复：睡眠定时器和闹钟更可靠，重启后可恢复专注，音量会保留",
+"The loop, drawn: every step of a lap, and your speed lap after lap": "循环一目了然：一圈的每个步骤，以及逐圈的速度",
+"Exercises redesigned: swipe from one to the next along an arch and follow your progress": "练习页面全新设计：沿着拱形滑动切换练习，并查看进步",
+"Awake in the middle of the night? Slide the moon down: your soundscape comes back very softly": "半夜醒来？将月亮向下滑动，你的氛围会极轻声地回来"
 }

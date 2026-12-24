@@ -494,5 +494,8 @@
 "Fix: video clips line up more closely with the music": "修正：動画クリップと音楽のタイミングがより正確に",
 "Fixes: saved work is better protected, more accurate loops and practice records, more reliable recording": "修正：保存した練習内容をより確実に保護、ループと記録がより正確に、録音がより安定",
 "Fixes: fairer rhythm exercise, smoother tempo changes, saved tunings and tempos are never replaced": "修正：リズム練習の判定がより公平に、テンポ変化がより滑らかに、保存したチューニングとテンポは上書きされません",
-"Fixes: more reliable sleep timer and alarm, focus sessions resume after a restart, your volumes are kept": "修正：スリープタイマーとアラームがより確実に、集中セッションは再起動後も再開、音量を保持"
+"Fixes: more reliable sleep timer and alarm, focus sessions resume after a restart, your volumes are kept": "修正：スリープタイマーとアラームがより確実に、集中セッションは再起動後も再開、音量を保持",
+"The loop, drawn: every step of a lap, and your speed lap after lap": "ループが図で見える：1周の流れと、周ごとの速度",
+"Exercises redesigned: swipe from one to the next along an arch and follow your progress": "練習画面を一新：アーチに沿ってスワイプで切り替え、上達も確認できます",
+"Awake in the middle of the night? Slide the moon down: your soundscape comes back very softly": "夜中に目が覚めたら、月を下にスライド：いつもの音がとても小さく戻ってきます"
 }
