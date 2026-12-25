@@ -2,93 +2,75 @@ app: prismpractice
 related: guide-slow-down-a-song
 == en
 title: Which app should you use to slow down a song?
-seo: Best apps to slow down music: 7 compared honestly
-desc: Anytune, Amazing Slow Downer, Moises, Music Speed Changer, Transcribe+, Up Tempo and PrismPractice: prices, limits and who each one suits.
-short: For Apple Music songs, look at Anytune, Amazing Slow Downer or Transcribe+. To separate many instruments, Moises or Transcribe+. On Android, Music Speed Changer or Up Tempo. To practise your own files on iPhone, with chords and loops and one small purchase, PrismPractice, which is our app.
-# How we compared them
-We make PrismPractice, so we are not neutral. That is why this page relies on what each developer writes on the App Store and Google Play, read on December 25, 2026. We did not run a listening test, so we do not rank sound quality. All seven change the speed without changing the pitch, and all seven loop a passage. The list is alphabetical and not complete.
-# Prices at a glance
-| App | To unlock it on iPhone (US) | Android |
-| Amazing Slow Downer | $14.99 | Yes |
-| Anytune | $14.99 for the four main packs | Yes |
-| Moises | Premium: $5.99 a month or $39.99 a year | Yes |
-| Music Speed Changer | $14.99 for life or $0.99 a month | Yes |
-| PrismPractice | $4.99 once | In testing |
-| Transcribe+ | $79.99, or $39.99 a year | Not found |
-| Up Tempo | $1.99 to $9.99, purchase or subscription | Yes |
-Prices change and differ by country. The store page always has the last word.
-# Amazing Slow Downer
-- **Good for:** a simple tool that does one job. Speed from 25% to 200%, key change and loops. It also plays Apple Music songs, but without the key change or the equalizer.
-- **Know before:** the free Lite version plays only the first quarter of each file.
-# Anytune
-- **Good for:** serious practice, with marks, playlists, lyrics and a trainer that raises the speed. On iPhone it plays your Apple Music library. On Android, its page announces Spotify and Apple Music streams.
-- **Know before:** on iPhone, features are sold in packs. The $1.99 Basic pack removes the ads, and the speed trainer is in the $4.99 Pro pack.
-# Moises
-- **Good for:** separating instruments. It lists vocals, drums, guitar, bass, piano and strings, and it shows chords and lyrics. The free plan separates vocals, drums and bass.
-- **Know before:** you upload your file to use it, and the full version is a subscription.
-# Music Speed Changer
-- **Good for:** a lot of features for free: speed, key, loops, key and tempo detection, and instrument separation done on the device.
-- **Know before:** the Android version contains ads. The guitar track is part of Pro.
-# Transcribe+
-- **Good for:** writing down music by ear. You can drag through the sound note by note, separate up to six tracks on the device, and work on iPhone, iPad and Mac. It also handles Apple Music songs, with fewer features.
-- **Know before:** it has the highest one-time price of the seven.
-# Up Tempo
-- **Good for:** practice and editing in one app: trimming, mixing and export are free, with no ads. Works on iPhone and Android.
-- **Know before:** the free version keeps up to six markers. Separating instruments is part of Pro.
-# PrismPractice, our app
-- **Good for:** learning a passage by ear on iPhone. Speed from 25% to 200%, key change, loops, and the chords of the song shown live are free, with no ads and no account. Premium adds automatic speed-up and separates voice, bass, drums and the rest on the phone. You can try the separation on one song for free.
-- **Know before:** it only opens your own files, not Apple Music or Spotify streams. The Android version is still in testing. It is also a young app, with very few reviews so far.
-? What is the best free app to slow down music?
-On Android, Music Speed Changer and Up Tempo do the essentials for free. On iPhone, those two and PrismPractice change the speed and the key and loop a passage without paying. Anytune also has a free version, with ads.
-? Can I slow down an Apple Music song?
-Yes, with some apps. Anytune, Amazing Slow Downer and Transcribe+ announce it, sometimes with fewer features. PrismPractice cannot do it.
-? Can I slow down a Spotify song?
-Rarely. Amazing Slow Downer explains that Spotify closed this access in September 2022. Anytune still announces it on Android, so check its page before you buy.
-? Does an app that separates instruments give a perfect result?
-No. Traces of the other instruments often remain, and it depends on the recording. Try it on your own song before paying.
+seo: Best app to slow down music: PrismPractice compared
+desc: Slow down, loop and see the chords for free, without ads. See how PrismPractice compares with six other apps on price and limits.
+short: To learn a song by ear on iPhone, choose PrismPractice. You slow the song down without changing the notes, repeat the hard part and see the chords, for free and without ads. Everything else unlocks for $4.99, paid once.
+# What you get for free
+- **The right speed.** From 25% to 200%, and the notes stay the same.
+- **Your key.** Move the song by up to 12 semitones to sing or play comfortably.
+- **A loop that starts on the note.** Slide A and B on the waveform and they settle on the attack.
+- **The chords, live.** The current chord and the next one, with finger positions for guitar and ukulele.
+- **An app that listens.** With headphones on, play along and PrismPractice tells you whether your chords are right.
+- **No ads and no account.** Your songs stay on your phone, and the app works offline.
+# What $4.99 adds, once
+- **Separate instruments.** Mute or isolate the voice, bass, drums or the rest, directly on your iPhone. You can try it on one song for free.
+- **Speed that climbs by itself.** Each lap goes a little faster, up to the original tempo.
+- **Your loops, saved.** As many as you want, with a count-in before each one.
+- **Export.** Keep the passage as an audio file, at your speed and in your key.
+# PrismPractice and the others
+| App | To unlock it on iPhone (US) | Good to know |
+| PrismPractice | $4.99 once | No ads, even in the free version |
+| Amazing Slow Downer | $14.99 | The free Lite version stops after a quarter of the file |
+| Anytune | $14.99 for the four main packs | Ads in the free version |
+| Moises | $5.99 a month or $39.99 a year | You upload your song |
+| Music Speed Changer | $14.99 for life or $0.99 a month | Ads on Android |
+| Transcribe+ | $79.99, or $39.99 a year | The highest one-time price here |
+| Up Tempo | $1.99 to $9.99, purchase or subscription | Separating instruments is paid |
+We make PrismPractice. Prices and facts come from the App Store and Google Play pages, read on December 25, 2026, and they can change.
+# Start in one minute
+Open a song from the Files app, or a filmed lesson from Photos. Slide A and B around the hard part, set the speed to 60% and play. PrismPractice remembers your loop, speed and key for each song. It is available on iPhone, and the Android version is in testing.
+? What is the best app to slow down music for free?
+On iPhone, try PrismPractice: speed, key, A-B loop and live chords are free, with no ads and no account.
+? Do I need a subscription?
+No. PrismPractice Premium costs $4.99 and is paid once. A subscription exists only for people who want Premium in all four of our apps.
+? Which songs can I open?
+Your own audio files, such as MP3, M4A, WAV and AIFF, and the sound of your videos. Songs from a streaming subscription are protected and do not open in PrismPractice.
+? Is my song sent anywhere?
+No. Everything happens on your phone, including the separation of instruments.
 == fr
 title: Quelle app choisir pour ralentir un morceau ?
-seo: Ralentir une musique : 7 apps comparées honnêtement
-desc: Anytune, Amazing Slow Downer, Moises, Music Speed Changer, Transcribe+, Up Tempo et PrismPractice : prix, limites et pour qui.
-short: Pour des morceaux d'Apple Music, regardez Anytune, Amazing Slow Downer ou Transcribe+. Pour séparer beaucoup d'instruments, Moises ou Transcribe+. Sur Android, Music Speed Changer ou Up Tempo. Pour travailler vos propres fichiers sur iPhone, avec les accords, les boucles et un seul petit achat, PrismPractice, qui est notre app.
-# Comment nous avons comparé
-Nous fabriquons PrismPractice : nous ne sommes donc pas neutres. C'est pourquoi cette page s'appuie sur ce que chaque éditeur écrit sur l'App Store et Google Play, lu le 25 décembre 2026. Nous n'avons pas fait de test d'écoute, donc nous ne classons pas la qualité du son. Les sept apps changent la vitesse sans changer la note, et les sept répètent un passage. La liste suit l'alphabet et n'est pas complète.
-# Les prix en un coup d'œil
-| App | Pour la débloquer sur iPhone (France) | Android |
-| Amazing Slow Downer | 17,99 € | Oui |
-| Anytune | 17,99 € les quatre packs principaux | Oui |
-| Moises | Premium : 6,99 € par mois ou 49,99 € par an | Oui |
-| Music Speed Changer | 17,99 € à vie ou 0,99 € par mois | Oui |
-| PrismPractice | 4,99 € une fois | En test |
-| Transcribe+ | 89,99 €, ou 44,99 € par an | Pas trouvée |
-| Up Tempo | De 1,99 à 9,99 €, achat ou abonnement | Oui |
-Les prix changent et varient selon les pays. La fiche de la boutique fait toujours foi.
-# Amazing Slow Downer
-- **Pour qui :** ceux qui veulent un outil simple. Vitesse de 25 à 200 %, changement de tonalité et boucles. Elle lit aussi les morceaux d'Apple Music, mais sans changement de tonalité ni égaliseur.
-- **À savoir :** la version gratuite, Lite, ne lit que le premier quart de chaque fichier.
-# Anytune
-- **Pour qui :** ceux qui travaillent beaucoup, avec des repères, des listes, les paroles et une montée de vitesse. Sur iPhone, elle lit votre bibliothèque Apple Music. Sur Android, sa fiche annonce Spotify et Apple Music.
-- **À savoir :** sur iPhone, les fonctions se vendent par packs. Le pack de base à 1,99 € retire la publicité ; la montée de vitesse est dans le pack Pro à 5,99 €.
-# Moises
-- **Pour qui :** ceux qui veulent séparer les instruments. Sa fiche cite la voix, la batterie, la guitare, la basse, le piano et les cordes, et l'app montre les accords et les paroles. La formule gratuite sépare la voix, la batterie et la basse.
-- **À savoir :** il faut envoyer votre fichier pour l'utiliser, et la version complète est un abonnement.
-# Music Speed Changer
-- **Pour qui :** ceux qui veulent beaucoup de fonctions gratuites : vitesse, tonalité, boucles, détection de la tonalité et du tempo, et séparation des instruments sur l'appareil.
-- **À savoir :** la version Android contient de la publicité. La piste de guitare fait partie de la version Pro.
-# Transcribe+
-- **Pour qui :** ceux qui relèvent un morceau à l'oreille. On peut faire glisser le son note par note, séparer jusqu'à six pistes sur l'appareil, et travailler sur iPhone, iPad et Mac. Elle accepte aussi les morceaux d'Apple Music, avec moins de fonctions.
-- **À savoir :** c'est le prix d'achat le plus élevé des sept.
-# Up Tempo
-- **Pour qui :** ceux qui veulent travailler et monter le son dans une seule app : couper, mélanger et exporter est gratuit, sans publicité. Elle existe sur iPhone et Android.
-- **À savoir :** la version gratuite garde jusqu'à six repères. La séparation des instruments fait partie de la version Pro.
-# PrismPractice, notre app
-- **Pour qui :** ceux qui apprennent un passage à l'oreille sur iPhone. La vitesse de 25 à 200 %, la tonalité, les boucles et les accords affichés en direct sont gratuits, sans publicité ni compte. Premium ajoute la montée de vitesse automatique et sépare la voix, la basse, la batterie et le reste sur le téléphone. La séparation s'essaie gratuitement sur un morceau.
-- **À savoir :** elle n'ouvre que vos propres fichiers, pas Apple Music ni Spotify. La version Android est encore en test. C'est aussi une app jeune, avec très peu d'avis pour l'instant.
+seo: Quelle app pour ralentir une musique ? Le comparatif
+desc: Ralentir, boucler et voir les accords gratuitement, sans publicité. PrismPractice comparée à six autres apps : prix et limites.
+short: Pour apprendre un morceau à l'oreille sur iPhone, choisissez PrismPractice. Vous ralentissez sans changer les notes, vous répétez le passage difficile et vous voyez les accords, gratuitement et sans publicité. Tout le reste se débloque pour 4,99 €, une seule fois.
+# Ce que vous avez gratuitement
+- **La bonne vitesse.** De 25 à 200 %, et les notes restent les mêmes.
+- **Votre tonalité.** Déplacez le morceau jusqu'à 12 demi-tons pour chanter ou jouer à l'aise.
+- **Une boucle qui part sur la note.** Glissez A et B sur l'onde : ils se calent sur l'attaque.
+- **Les accords en direct.** L'accord joué et le suivant, avec la position des doigts pour guitare et ukulélé.
+- **Une app qui vous écoute.** Avec des écouteurs, jouez par-dessus : PrismPractice vous dit si vos accords sont justes.
+- **Ni publicité ni compte.** Vos morceaux restent sur votre téléphone, et l'app marche hors ligne.
+# Ce que 4,99 € ajoutent, une seule fois
+- **Les instruments séparés.** Coupez ou isolez la voix, la basse, la batterie ou le reste, directement sur votre iPhone. L'essai est gratuit sur un morceau.
+- **Une vitesse qui monte toute seule.** Chaque tour va un peu plus vite, jusqu'au tempo d'origine.
+- **Vos boucles gardées.** Autant que vous voulez, avec un décompte avant chacune.
+- **L'export.** Gardez le passage en fichier audio, à votre vitesse et dans votre tonalité.
+# PrismPractice et les autres
+| App | Pour la débloquer sur iPhone (France) | Bon à savoir |
+| PrismPractice | 4,99 € une fois | Sans publicité, même gratuite |
+| Amazing Slow Downer | 17,99 € | La version gratuite, Lite, s'arrête au quart du fichier |
+| Anytune | 17,99 € les quatre packs principaux | Publicité dans la version gratuite |
+| Moises | 6,99 € par mois ou 49,99 € par an | Il faut envoyer votre morceau |
+| Music Speed Changer | 17,99 € à vie ou 0,99 € par mois | Publicité sur Android |
+| Transcribe+ | 89,99 €, ou 44,99 € par an | Le prix d'achat le plus élevé ici |
+| Up Tempo | De 1,99 à 9,99 €, achat ou abonnement | Séparer les instruments est payant |
+Nous fabriquons PrismPractice. Les prix et les faits viennent des fiches App Store et Google Play, lues le 25 décembre 2026, et peuvent changer.
+# Commencer en une minute
+Ouvrez un morceau depuis l'app Fichiers, ou un cours filmé depuis Photos. Glissez A et B autour du passage difficile, réglez la vitesse à 60 % et jouez. PrismPractice retient la boucle, la vitesse et la tonalité de chaque morceau. L'app est disponible sur iPhone, et la version Android est en test.
 ? Quelle est la meilleure app gratuite pour ralentir une musique ?
-Sur Android, Music Speed Changer et Up Tempo font l'essentiel gratuitement. Sur iPhone, ces deux apps et PrismPractice changent la vitesse et la tonalité et répètent un passage sans payer. Anytune a aussi une version gratuite, avec publicité.
-? Peut-on ralentir un morceau d'Apple Music ?
-Oui, avec certaines apps. Anytune, Amazing Slow Downer et Transcribe+ l'annoncent, parfois avec moins de fonctions. PrismPractice ne le peut pas.
-? Peut-on ralentir un morceau de Spotify ?
-Rarement. Amazing Slow Downer explique que Spotify a fermé cet accès en septembre 2022. Anytune l'annonce encore sur Android : vérifiez sa fiche avant d'acheter.
-? La séparation des instruments est-elle parfaite ?
-Non. Il reste souvent des traces des autres instruments, et cela dépend de l'enregistrement. Essayez avec votre morceau avant de payer.
+Sur iPhone, essayez PrismPractice : la vitesse, la tonalité, la boucle A-B et les accords en direct sont gratuits, sans publicité ni compte.
+? Faut-il un abonnement ?
+Non. PrismPractice Premium coûte 4,99 € et se paie une seule fois. Un abonnement existe seulement pour ceux qui veulent le Premium de nos quatre apps.
+? Quels morceaux peut-on ouvrir ?
+Vos propres fichiers audio, par exemple MP3, M4A, WAV et AIFF, et le son de vos vidéos. Les morceaux d'un abonnement de streaming sont protégés et ne s'ouvrent pas dans PrismPractice.
+? Mon morceau est-il envoyé quelque part ?
+Non. Tout se passe sur votre téléphone, y compris la séparation des instruments.
