@@ -145,6 +145,8 @@ def head_block(page, lang):
         '<meta name="twitter:card" content="summary_large_image">',
         f'<script type="application/ld+json">{json.dumps(schema(page, lang), ensure_ascii=False)}</script>',
     ]
+    if page in APPS:  # bandeau App Store natif de Safari sur iPhone
+        lines.append(f'<meta name="apple-itunes-app" content="app-id={APPS[page]["store"].rsplit("/id", 1)[1]}">')
     return "\n".join(lines) + "\n"
 
 

@@ -153,7 +153,7 @@ def entest(lang):
     return x if lang == "de" else x[0].lower() + x[1:]
 
 
-def stores(app, lang):
+def stores(app, lang, scan=False):
     _, n, i, ios, android = next(x for x in APPS_LIST if x[0] == app)
     apple = lang if os.path.exists(os.path.join(os.path.dirname(SRC), "img", "badges", f"white-{lang}.svg")) else "en"
     out = f'<a class="badge-store" href="https://apps.apple.com/app/{ios}" target="_blank" rel="noopener"><img src="img/badges/white-{apple}.svg" alt="App Store" height="48"></a>'
@@ -161,6 +161,8 @@ def stores(app, lang):
         out += f'<span class="bientot">Android{": " if lang != "fr" else " : "}{entest(lang)}</span>'
     if android:
         out += f'<a class="badge-store" href="https://play.google.com/store/apps/details?id={android}" target="_blank" rel="noopener"><img src="img/badges/gplay-{lang}.png" alt="Google Play" height="48"></a>'
+    if scan:  # ordinateur seulement (site.css) ; l'adresse #get ouvre la bonne boutique sur le téléphone (studio.js)
+        out += f'<span class="scan"><img src="img/qr-{app}.svg" alt="" width="88" height="88" loading="lazy"><small>{e("get.scan", lang)}</small></span>'
     return f'<div class="stores">{out}</div>'
 
 
@@ -236,7 +238,7 @@ def heros(page, lang):
         return jour(a, lang)
     if a["scene"] == "corde":
         return tempo(a, lang)
-    mots = f'''<div class="mots seul"><h1>{e(k, lang)}</h1><p class="f">{nomme(a, k + ".t", lang)}</p>{stores(page, lang)}</div>'''
+    mots = f'''<div class="mots seul"><h1>{e(k, lang)}</h1><p class="f">{nomme(a, k + ".t", lang)}</p>{stores(page, lang, True)}</div>'''
     return scene([a["scene"]], mots, lang, "app " + a["cle"])
 
 
@@ -258,9 +260,24 @@ def jour(a, lang):
 
 def tempo(a, lang):
     txt = data(lang, t0="tap.title", t1="tap.3", t2="tap.2", t3="tap.1", res="tap.result", fait="tap.done")
-    return f'''<section class="frappe" {txt}><div class="tete"><p class="geant"><span>{e("tap.title", lang)}</span></p><div><h1>{nomme(a, "hero.prismpitch.t", lang)}</h1>{stores(a["id"], lang)}</div></div>
+    return f'''<section class="frappe" {txt}><div class="tete"><p class="geant"><span>{e("tap.title", lang)}</span></p><div><h1>{nomme(a, "hero.prismpitch.t", lang)}</h1>{stores(a["id"], lang, True)}</div></div>
       <button type="button" class="zone" aria-label="{esc(t("tap.title", lang))}"><canvas></canvas></button>
       <div class="bas"><p role="status">{e("tap.help", lang)}</p><button type="button" class="rejoue" disabled>{e("tap.replay", lang)}</button></div></section>'''
+
+
+def mur(page, lang):
+    """Mur de films : une ligne [fichier, nom, gratuit] par visualizer dans apps.json ; films faits par vf-tc/site-films.py."""
+    out = "".join(f'''<figure><img src="video/scenes/{f}.jpg" alt="" width="540" height="960" loading="lazy"><video data-src="video/scenes/{f}.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><figcaption><b lang="zxx">{n}</b><small{" class=libre" if libre else ""}>{e("wall.free", lang) if libre else "Premium"}</small></figcaption></figure>''' for f, n, libre in fiche(page)["films"])
+    return f'''<section class="mur"><div class="tete"><h2>{e("wall.title", lang)}</h2><p>{e("wall.text", lang)}</p><div class="fleches"><button type="button" data-d="-1" aria-label="{esc(t("wall.prev", lang))}"></button><button type="button" data-d="1" aria-label="{esc(t("wall.next", lang))}"></button></div></div><div class="films" tabindex="0" role="region" aria-label="{esc(t("wall.title", lang))}">{out}</div></section>'''
+
+
+def installer(page, lang):
+    """Barre du téléphone, montrée par studio.js quand aucun bouton de boutique n'est à l'écran."""
+    if page not in NAME:
+        return ""
+    a = fiche(page)
+    play = f"https://play.google.com/store/apps/details?id={a['android']}" if a["android"] else ""
+    return f'''<div class="prendre" hidden data-ios="https://apps.apple.com/app/{a["ios"]}" data-android="{play}" style="--ac:{a["accent"]}"><img src="{petite(a["icone"])}" alt="" width="44" height="44" loading="lazy"><p><b>{a["nom"]}</b><small>{e("get.free", lang)}</small></p><a href="#premium">{e("get.install", lang)}</a></div>'''
 
 
 def preuves(page, lang):
@@ -289,7 +306,7 @@ def guide(slug, lang):
 
 def fill(s, page, lang):
     """Remplace <!--bloc--> et [[clé]] dans une page source."""
-    blocks = {"accueil": lambda: accueil(lang), "rangs": lambda: rangs(lang), "heros": lambda: heros(page, lang), "preuves": lambda: preuves(page, lang), "entete": lambda: header(page, lang), "pied": lambda: footer(page, lang), "videos": lambda: videos(lang), "videos4": lambda: videos(lang, 4),
+    blocks = {"accueil": lambda: accueil(lang), "rangs": lambda: rangs(lang), "heros": lambda: heros(page, lang), "preuves": lambda: preuves(page, lang), "mur": lambda: mur(page, lang), "entete": lambda: header(page, lang), "pied": lambda: footer(page, lang) + installer(page, lang), "videos": lambda: videos(lang), "videos4": lambda: videos(lang, 4),
               "versions": lambda: news(lang), "versions2": lambda: news(lang, 3, True), "outils": lambda: tools(lang), "reseaux": lambda: social_links(lang),
               "stores-pitch": lambda: stores("prismpitch", lang), "fichiers": lambda: files(lang), "ecrans-pitch": lambda: screens("pitch", lang), "ecrans-practice": lambda: screens("practice", lang)}
     for k, f in blocks.items():
@@ -297,7 +314,7 @@ def fill(s, page, lang):
         if mark in s:
             s = s.replace(mark, f())
     s = re.sub(r"<!--guide-([\w-]+)-->", lambda m: guide(m[1], lang), s)
-    s = re.sub(r"<!--stores:(\w+)-->", lambda m: stores(m[1], lang), s)
+    s = re.sub(r"<!--stores:(\w+)-->", lambda m: stores(m[1], lang, True), s)
     for k in set(re.findall(r"\[\[([a-z0-9.]+)\]\]", s)):
         s = s.replace(f"[[{k}]]", esc(t(k, lang)))
     return s
