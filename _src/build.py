@@ -37,7 +37,12 @@ SHOT = {"en": "screenshot", "fr": "capture d'écran", "es": "captura de pantalla
         "ja": "スクリーンショット", "ko": "스크린샷", "zh": "截图"}
 SCREEN = {"en": "{} screen", "fr": "Écran de {}", "es": "Pantalla de {}", "de": "{}-Bildschirm", "it": "Schermata di {}",
           "pt": "Tela do {}", "ar": "شاشة {}", "nl": "Scherm van {}", "pl": "Ekran {}", "ru": "Экран {}", "tr": "{} ekranı", "id": "Layar {}", "ja": "{}の画面", "ko": "{} 화면", "zh": "{} 界面"}
-PAGES = ["index", "prismtune", "prismpractice", "prismpitch", "prismflow", *studio.PAGE_META]
+PAGES = ["index", *studio.NAME, *studio.PAGE_META]
+
+
+def langs_of(page):
+    """Langues d'une page : toutes, sauf si studio.PAGE_LANGS en donne moins (ex. un guide en deux langues)."""
+    return studio.PAGE_LANGS.get(page, LANGS)
 
 
 @lru_cache(maxsize=None)
@@ -125,7 +130,7 @@ def head_block(page, lang):
         f'<meta name="description" content="{d}">',
         f'<link rel="canonical" href="{url(lang, page)}">',
     ]
-    lines += [f'<link rel="alternate" hreflang="{l}" href="{url(l, page)}">' for l in LANGS]
+    lines += [f'<link rel="alternate" hreflang="{l}" href="{url(l, page)}">' for l in langs_of(page)]
     lines.append(f'<link rel="alternate" hreflang="x-default" href="{url("en", page)}">')
     lines += [
         '<meta property="og:type" content="website">',
@@ -162,11 +167,14 @@ def schema(page, lang):
                          "browserRequirements": "Web Audio", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}})
         return dict({"@context": "https://schema.org"}, **node)
     a = APPS[page]
+    android = next(x[4] for x in studio.APPS_LIST if x[0] == page)  # vide tant que l'app n'est pas publique sur Google Play
+    stores = [a["store"]] + ([f"https://play.google.com/store/apps/details?id={android}"] if android else [])
     return {"@context": "https://schema.org", "@type": "MobileApplication", "name": a["name"],
             "description": META[page][lang][1], "url": url(lang, page), "inLanguage": lang,
-            "operatingSystem": "iOS, Android", "applicationCategory": a["category"],
+            "operatingSystem": "iOS, Android" if android else "iOS", "sameAs": stores, "isAccessibleForFree": True, "applicationCategory": a["category"],
             "image": BASE + a["icon"], "screenshot": BASE + a["social"], "installUrl": a["store"],
-            "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
+            "offers": [{"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
+                       {"@type": "Offer", "name": a["name"] + " Premium", "price": "4.99", "priceCurrency": "EUR", "description": "One-time purchase"}],
             "author": org, "publisher": org}
 
 
@@ -174,7 +182,7 @@ def lang_switch(page, lang):
     """Sélecteur : un lien par langue (Google suit les liens, pas les boutons)."""
     up = "" if lang == "en" else "../"
     links = []
-    for l in LANGS:
+    for l in langs_of(page):
         href = up + ("" if l == "en" else l + "/") + ("" if page == "index" else page + ".html")
         href = href or "./"
         cur = ' aria-current="true"' if l == lang else ""
@@ -218,7 +226,7 @@ def build(page, lang):
     s = re.sub(r'alt="(Prism\w+) screen"', lambda m: f'alt="{SCREEN[lang].format(m.group(1))}"', s)
     # chemins : les pages de langue sont un dossier plus bas
     if lang != "en":
-        s = re.sub(r'(src|href)="(img/|video/|presse/|home\.|app\.|studio\.|outils-|style\.css|lang\.js|privacy-policy|prism\w+-privacy-policy)',
+        s = re.sub(r'(src|href|poster|data-src|data-base)="(img/|video/|presse/|js/|lieux/|polices/|site\.css|app\.js|studio\.js|outils-|lang\.js|privacy-policy|prism\w+-privacy-policy)',
                    r'\1="../\2', s)
     # pages françaises : ouvrir directement la partie française des politiques de confidentialité
     if lang == "fr":
@@ -226,10 +234,10 @@ def build(page, lang):
     # lang.js dans l'en-tête (redirection éventuelle avant l'affichage, page anglaise seulement)
     js = "lang.js?v=3" if lang == "en" else "../lang.js?v=3"
     s = re.sub(r'\s*<script src="(\.\./)?lang\.js[^"]*"></script>', "", s)
-    s = s.replace("</head>", f'<script src="{js}"></script>\n</head>', 1)
+    s = s.replace("</head>", f'<script src="{js}"></script>\n<script>document.documentElement.classList.add("js")</script>\n</head>', 1)
     s = keep_together(s, lang)
     if lang == "ar":
-        s = s.replace('<main>', '<main dir="rtl">', 1)
+        s = s.replace('<html lang="ar"', '<html lang="ar" dir="rtl"', 1)
     folder = OUTPUT if lang == "en" else os.path.join(OUTPUT, lang)
     os.makedirs(folder, exist_ok=True)
     open(os.path.join(folder, page + ".html"), "w", encoding="utf-8").write(s)
@@ -239,9 +247,9 @@ def sitemap():
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
     for page in PAGES:
-        for lang in LANGS:
+        for lang in langs_of(page):
             out.append(f"  <url><loc>{url(lang, page)}</loc>")
-            out += [f'    <xhtml:link rel="alternate" hreflang="{l}" href="{url(l, page)}"/>' for l in LANGS]
+            out += [f'    <xhtml:link rel="alternate" hreflang="{l}" href="{url(l, page)}"/>' for l in langs_of(page)]
             out.append(f'    <xhtml:link rel="alternate" hreflang="x-default" href="{url("en", page)}"/>')
             out.append("  </url>")
     for p in ["privacy-policy", "prismpractice-privacy-policy", "prismpitch-privacy-policy", "prismflow-privacy-policy"]:
@@ -252,7 +260,7 @@ def sitemap():
 
 if __name__ == "__main__":
     for p in PAGES:
-        for l in LANGS:
+        for l in langs_of(p):
             build(p, l)
     sitemap()
-    print("ok :", len(PAGES) * len(LANGS), "pages + sitemap.xml")
+    print("ok :", sum(len(langs_of(p)) for p in PAGES), "pages + sitemap.xml")

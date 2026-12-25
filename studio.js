@@ -25,4 +25,9 @@
       delete a.dataset.yt;
     });
   });
+  // Clips des pages d'apps : chargés et lus seulement quand on les voit, jamais si l'animation est réduite.
+  if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches && !(navigator.connection && navigator.connection.saveData)) {
+    const o = new IntersectionObserver(function (l) { l.forEach(function (e) { const v = e.target; if (e.isIntersecting) { if (!v.src) v.src = v.dataset.src; v.play().catch(function () {}); } else v.pause(); }); }, { threshold: .25 });
+    document.querySelectorAll('.preuve video').forEach(function (v) { o.observe(v); });
+  }
 })();

@@ -1,7 +1,9 @@
 """Ce que toutes les pages partagent : apps, réseaux sociaux, vidéos, versions, menu et pied de page.
 
 Pour faire évoluer le site, il suffit d'ajouter une ligne ici puis de relancer build.py :
-- nouvelle app      → APPS_LIST (et sa page source prism….html, sa fiche dans meta.py)
+- nouvelle app      → une ligne dans apps.json (accueil, menus, pied de page, plan du site), sa page source et ses textes
+- nouveau lieu      → une ligne dans moments.json (page PrismFlow)
+- page en quelques langues seulement (ex. un guide) → PAGE_LANGS
 - nouveau réseau    → SOCIAL (une adresse vide = réseau prêt mais pas affiché)
 - nouvelle vidéo    → VIDEOS (la première est la plus récente ; image img/videos/<nom>.jpg)
 - nouvelle version  → sorties.json (les phrases viennent du catalogue de fonctions, 15 langues)
@@ -15,12 +17,17 @@ import re
 SRC = os.path.dirname(os.path.abspath(__file__))
 esc = html.escape
 
-APPS_LIST = [
-    ("prismtune", "PrismTune", "img/icon.png?v=2", "id6841170456", "com.prismtune.app"),
-    ("prismpractice", "PrismPractice", "img/practice-icon.png?v=2", "id6841957527", ""),
-    ("prismpitch", "PrismPitch", "img/pitch-icon.png?v=2", "id6841727010", "com.prismtune.pitch"),
-    ("prismflow", "PrismFlow", "img/flow-icon.png?v=2", "id6842072084", "com.prismtune.flow"),
-]
+APPS = json.load(open(os.path.join(SRC, "apps.json"), encoding="utf-8"))
+MOMENTS = json.load(open(os.path.join(SRC, "moments.json"), encoding="utf-8"))
+
+
+def petite(icone):
+    """Icône légère (112 px, img/…-petite.webp) si elle existe, sinon l'icône d'origine."""
+    f = icone.split("?")[0][:-4] + "-petite.webp"
+    return f if os.path.exists(os.path.join(os.path.dirname(SRC), f)) else icone
+
+
+APPS_LIST = [(a["id"], a["nom"], petite(a["icone"]), a["ios"], a["android"]) for a in APPS]
 NAME = {p: n for p, n, *_ in APPS_LIST}
 
 SOCIAL = [
@@ -75,7 +82,7 @@ def header(page, lang):
     others = [("videos", "nav.videos"), ("news", "nav.news"), ("press", "nav.press")]
     burger = apps + '<hr>' + tools + "".join(f'<a href="{p}.html"{here(p)}><span><b>{e(k, lang)}</b></span></a>' for p, k in others) + f'<a href="./#contact"><span><b>{e("nav.contact", lang)}</b></span></a>'
     return f'''<header class="top">
-    <a class="brand" href="./"><img src="img/studio-icon.png?v=2" alt="" width="32" height="32">PrismTune Studio</a>
+    <a class="brand" href="./"><img src="{petite("img/studio-icon.png")}" alt="" width="32" height="32">PrismTune Studio</a>
     <nav class="nav">
       {menu("nav.menu", burger, False).replace('class="menu"', 'class="menu burger"')}
       {menu("nav.apps", apps, page in NAME)}
@@ -96,7 +103,7 @@ def footer(page, lang):
     return f'''<footer>
     <div class="foot">
       <div class="who">
-        <p class="brand"><img src="img/studio-icon.png?v=2" alt="" width="32" height="32">PrismTune Studio</p>
+        <p class="brand"><img src="{petite("img/studio-icon.png")}" alt="" width="32" height="32">PrismTune Studio</p>
         <p>{e("foot.tag", lang)}</p>
         <h2>{e("foot.follow", lang)}</h2>
         {social_links(lang)}
@@ -118,11 +125,14 @@ def videos(lang, n=None):
     return f'<div class="vids{"" if n else " all"}">{items}</div>'
 
 
-def news(lang, n=None):
+def news(lang, n=None, live=False):
     cat = {a: {x["id"]: x["texte"] for x in v} for a, v in json.load(open(os.path.join(SRC, "fonctions-site.json"), encoding="utf-8")).items()}
     out = []
     icon = {p: i for p, _, i, *_ in APPS_LIST}
-    for r in json.load(open(os.path.join(SRC, "sorties.json"), encoding="utf-8"))[:n]:
+    rows = json.load(open(os.path.join(SRC, "sorties.json"), encoding="utf-8"))
+    if live:  # accueil : seulement ce que l'on peut déjà télécharger
+        rows = [{k: v for k, v in r.items() if k not in ("iphone", "android") or v == "live"} for r in rows if "live" in (r.get("iphone"), r.get("android"))]
+    for r in rows[:n]:
         y, m, d = r["date"].split("-")
         states = "".join(f'<li class="{r[k]}"><b>{label}</b> {e("news." + r[k], lang)}</li>' for k, label in (("iphone", "iPhone, iPad" if r.get("ipad") else "iPhone"), ("android", "Android")) if r.get(k))
         lines = "".join(f"<li>{esc(cat[r['app']][i][CATALOGUE.get(lang, lang)], quote=False)}</li>" for i in (r["points"][:3] if n else r["points"]))
@@ -136,10 +146,17 @@ def tools(lang):
     return f'''<div class="toolpair"><a class="tuner" href="tuner.html"><span class="fan" dir="ltr" aria-hidden="true">{"<i></i>" * 9}</span><b>{e("nav.tuner", lang)}</b></a><a class="metro" href="metronome.html"><span class="bars" dir="ltr" aria-hidden="true"><i></i><i></i><i></i><i></i></span><b>{e("nav.metronome", lang)}</b></a></div>'''
 
 
+def entest(lang):
+    x = e("news.test", lang)
+    return x if lang == "de" else x[0].lower() + x[1:]
+
+
 def stores(app, lang):
     _, n, i, ios, android = next(x for x in APPS_LIST if x[0] == app)
     apple = lang if os.path.exists(os.path.join(os.path.dirname(SRC), "img", "badges", f"white-{lang}.svg")) else "en"
     out = f'<a class="badge-store" href="https://apps.apple.com/app/{ios}" target="_blank" rel="noopener"><img src="img/badges/white-{apple}.svg" alt="App Store" height="48"></a>'
+    if not android:
+        out += f'<span class="bientot">Android{": " if lang != "fr" else " : "}{entest(lang)}</span>'
     if android:
         out += f'<a class="badge-store" href="https://play.google.com/store/apps/details?id={android}" target="_blank" rel="noopener"><img src="img/badges/gplay-{lang}.png" alt="Google Play" height="48"></a>'
     return f'<div class="stores">{out}</div>'
@@ -154,19 +171,131 @@ def files(lang):
     size = lambda f: f"{os.path.getsize(os.path.join(os.path.dirname(SRC), 'presse', f)) / 1e6:.1f}".replace(".", "," if lang == "fr" else ".") + (" Mo" if lang == "fr" else " MB")
     out = f'<a href="presse/PrismTuneStudio-logos.zip"><img src="img/studio-icon.png?v=2" alt="" width="180" height="180" loading="lazy">{e("press.logos", lang)}<small>ZIP, {size("PrismTuneStudio-logos.zip")}</small></a>'
     for p, n, i, *_ in APPS_LIST:
-        out += f'<a href="presse/{n}-screenshots.zip"><img src="{i}" alt="" width="180" height="180" loading="lazy">{n}<small>{e("press.shots", lang)}. ZIP, {size(n + "-screenshots.zip")}</small></a>'
+        out += f'<a href="presse/{n}-screenshots.zip"><img src="{fiche(p)["icone"]}" alt="" width="180" height="180" loading="lazy">{n}<small>{e("press.shots", lang)}. ZIP, {size(n + "-screenshots.zip")}</small></a>'
     return f'<div class="files">{out}</div>'
+
+
+# ---------- Nouveau site (décembre 2026) : une scène, un son, quatre apps ----------
+def fiche(app):
+    return next(a for a in APPS if a["id"] == app)
+
+
+def local(name, lang):
+    """Image dans la langue si elle existe, sinon en anglais, sinon telle quelle."""
+    for f in (f"{name}-{lang}.jpg", f"{name}-en.jpg", f"{name}.jpg"):
+        if os.path.exists(os.path.join(os.path.dirname(SRC), f)):
+            return f
+    raise FileNotFoundError(name)
+
+
+def data(lang, **keys):
+    return " ".join(f'data-{k}="{esc(t(v, lang))}"' for k, v in keys.items())
+
+
+def largeur(lang):
+    """Longueur du verbe le plus long : la taille des grands mots s'y adapte, quelle que soit la langue ou l'app ajoutée."""
+    large = 1.6 if lang in ("ja", "ko", "zh") else .9 if lang == "ar" else 1
+    return max(5, round(max(len(t("verb." + a["id"], lang)) for a in APPS) * large, 1))
+
+
+def reglages(scenes, lang):
+    out = ""
+    if "pistes" in scenes:
+        parts = "".join(f'<button type="button" class="part" data-v="{i}" aria-pressed="true">{e(k, lang)}</button>' for i, k in enumerate(("part.bass", "part.mid", "part.high")))
+        out += f'''<div class="regl" data-s="pistes"><p>{e("speed", lang)}</p><div class="r vit" dir="ltr"><button type="button" data-r="1" aria-pressed="true">100&nbsp;%</button><button type="button" data-r=".75" aria-pressed="false">75&nbsp;%</button><button type="button" data-r=".5" aria-pressed="false">50&nbsp;%</button></div><div class="r voix">{parts}<button type="button" class="seule">{e("part.solo", lang)}</button></div></div>'''
+    if "corde" in scenes:
+        out += f'''<div class="regl" data-s="corde"><p role="status" class="dit">{e("string.low", lang)}</p><input type="range" dir="ltr" min="-45" max="45" value="-34" aria-label="{esc(t("string.label", lang))}"></div>'''
+    return out
+
+
+def scene(scenes, mots, lang, cls=""):
+    """La scène : dessins, lueur, grands mots et réglages. Tout le texte est dans la page, même sans JavaScript."""
+    plans = {"cristal": '<div class="vue" data-s="cristal"><canvas></canvas></div>', "pistes": '<div class="vue" data-s="pistes"><canvas></canvas></div>', "corde": '<div class="vue" data-s="corde"><canvas></canvas></div>',
+             "lieu": '<div class="vue" data-s="lieu"><video data-src="lieux/chalet.mp4" poster="lieux/chalet.jpg" muted loop playsinline preload="none"></video></div>'}
+    txt = data(lang, on="play.on", off="play.off", bas="string.low", haut="string.high", juste="string.ok", unite="string.unit", note="string.name", stop="anim.off", go="anim.on")
+    return f'''<section class="scene {cls}" data-scene="{scenes[0]}" {txt}>
+      <div class="vues" aria-hidden="true">{"".join(plans[x] for x in scenes)}<i class="lueur"></i></div>
+      {mots}
+      <div class="jeu">{reglages(scenes, lang)}<div class="boutons"><button type="button" class="ecoute"><i></i><span>{e("play.on", lang)}</span></button><button type="button" class="pause" aria-label="{esc(t("anim.off", lang))}"><i></i></button></div></div>
+    </section>'''
+
+
+def accueil(lang):
+    verbes = "".join(f'<a href="{a["id"]}.html" data-app="{a["id"]}" data-scene="{a["scene"]}" style="--ac:{a["accent"]}"><b>{e("verb." + a["id"], lang)}</b><small>{a["nom"]}</small></a>' for a in APPS)
+    fiches = "".join(f'''<div class="fiche" id="f-{a["id"]}"><p class="n">{a["nom"]}</p><p class="f">{e("line." + a["id"], lang)}</p>{stores(a["id"], lang)}<a class="plus" href="{a["id"]}.html">{e("more", lang)} {a["nom"]}</a></div>''' for a in APPS)
+    mots = f'''<div class="mots"><h1>{e("home.title", lang)}</h1><p class="aide">{e("home.how", lang)}</p><div class="verbes" style="--n:{largeur(lang)};--c:{len(APPS)}">{verbes}</div><div class="fiches">{fiches}</div></div>'''
+    vues = list(dict.fromkeys(a["scene"] for a in APPS))
+    return scene(vues, mots, lang) + f'<p class="morceau">{e("home.piece", lang)}</p>'
+
+
+def heros(page, lang):
+    a, k = fiche(page), "hero." + page
+    if a["scene"] == "lieu":
+        return jour(a, lang)
+    if a["scene"] == "corde":
+        return tempo(a, lang)
+    mots = f'''<div class="mots seul"><h1>{e(k, lang)}</h1><p class="f">{nomme(a, k + ".t", lang)}</p>{stores(page, lang)}</div>'''
+    return scene([a["scene"]], mots, lang, "app " + a["cle"])
+
+
+def nomme(a, key, lang):
+    """La phrase de présentation, avec le nom de l'app en gras là où il se trouve."""
+    return e(key, lang).replace(a["nom"], f'<b>{a["nom"]}</b>', 1)
+
+
+def jour(a, lang):
+    out = ""
+    for m in MOMENTS:
+        k = "day." + m["lieu"]
+        out += f'''<div class="mo" data-h="{m["h"]}" data-lieu="{m["lieu"]}" data-son="{m["son"]}"><button type="button" class="pt"><img src="lieux/{m["lieu"]}-p.jpg" alt="" loading="lazy"><span dir="ltr">{m["h"]}:00</span></button><img class="ph" src="lieux/{m["lieu"]}.jpg" alt="" loading="lazy"><div class="dit"><p class="heure"></p><h2>{e(k, lang)}</h2><p>{e(k + ".t", lang)}</p></div></div>'''
+    txt = data(lang, ici="day.now", on="day.listen", off="play.off", nuit="day.dark", lumiere="day.light")
+    return f'''<section class="jour" {txt}><div class="lieux">{out}</div><div class="noir"></div>
+      <div class="marque"><h1>{nomme(a, "hero.prismflow.t", lang)}</h1><div class="actes">{stores(a["id"], lang)}<button type="button" class="ecoute"><i></i><span>{e("day.listen", lang)}</span></button><button type="button" class="eteint">{e("day.dark", lang)}</button></div></div>
+    </section>'''
+
+
+def tempo(a, lang):
+    txt = data(lang, t0="tap.title", t1="tap.3", t2="tap.2", t3="tap.1", res="tap.result", fait="tap.done")
+    return f'''<section class="frappe" {txt}><div class="tete"><p class="geant"><span>{e("tap.title", lang)}</span></p><div><h1>{nomme(a, "hero.prismpitch.t", lang)}</h1>{stores(a["id"], lang)}</div></div>
+      <button type="button" class="zone" aria-label="{esc(t("tap.title", lang))}"><canvas></canvas></button>
+      <div class="bas"><p role="status">{e("tap.help", lang)}</p><button type="button" class="rejoue" disabled>{e("tap.replay", lang)}</button></div></section>'''
+
+
+def preuves(page, lang):
+    a, out = fiche(page), ""
+    for i, vues in enumerate(a["preuves"], 1):
+        k = f"proof.{a['cle']}.{i}"
+        img = "".join(f'<video data-src="{v}" poster="{v[:-4]}.jpg" aria-label="{esc(t(k, lang))}" width="552" height="1200" muted loop playsinline preload="none"></video>' if v.endswith(".mp4")
+                      else f'<img src="{local(v, lang)}" alt="{esc(t(k, lang))}" width="552" height="1200" loading="lazy">' for v in vues)
+        out += f'<div class="preuve n{len(vues)}"><div class="t"><h2>{e(k, lang)}</h2><p>{e(k + ".t", lang)}</p></div><div class="v">{img}</div></div>'
+    return f'<section class="preuves" style="--ac:{a["accent"]}">{out}</section>'
+
+
+def rangs(lang):
+    out = "".join(f'<a class="rang" href="{a["id"]}.html" style="--c:{a["accent"]};--e:{a["encre"]}"><h3>{a["nom"]}</h3><p>{e("kind." + a["id"], lang)}</p><img src="{local(a["ecran"], lang)}" alt="" width="552" height="1200" loading="lazy"></a>' for a in APPS)
+    return f'<section class="rangs" id="apps"><h2 class="cache">{e("home.apps", lang)}</h2>{out}</section>'
+
+
+def guide(slug, lang):
+    """Renvoi vers un guide (guides/<slug>.md) : anglais et français seulement, vide ailleurs."""
+    if lang not in ("en", "fr"):
+        return ""
+    texte = open(os.path.join(SRC, "guides", f"guide-{slug}.md"), encoding="utf-8").read().split(f"== {lang}\n")[1]
+    d = dict(re.findall(r"^(title|desc): (.*)$", texte.split("\n# ")[0], re.M))
+    return f'<section class="twoq"><div><h2><a href="guide-{slug}.html">{esc(d["title"], quote=False)}</a></h2></div><div><p>{esc(d["desc"], quote=False)}</p></div></section>'
 
 
 def fill(s, page, lang):
     """Remplace <!--bloc--> et [[clé]] dans une page source."""
-    blocks = {"entete": lambda: header(page, lang), "pied": lambda: footer(page, lang), "videos": lambda: videos(lang), "videos4": lambda: videos(lang, 4),
-              "versions": lambda: news(lang), "versions2": lambda: news(lang, 2), "outils": lambda: tools(lang), "reseaux": lambda: social_links(lang),
+    blocks = {"accueil": lambda: accueil(lang), "rangs": lambda: rangs(lang), "heros": lambda: heros(page, lang), "preuves": lambda: preuves(page, lang), "entete": lambda: header(page, lang), "pied": lambda: footer(page, lang), "videos": lambda: videos(lang), "videos4": lambda: videos(lang, 4),
+              "versions": lambda: news(lang), "versions2": lambda: news(lang, 3, True), "outils": lambda: tools(lang), "reseaux": lambda: social_links(lang),
               "stores-pitch": lambda: stores("prismpitch", lang), "fichiers": lambda: files(lang), "ecrans-pitch": lambda: screens("pitch", lang), "ecrans-practice": lambda: screens("practice", lang)}
     for k, f in blocks.items():
         mark = f"<!--{k}-->"
         if mark in s:
             s = s.replace(mark, f())
+    s = re.sub(r"<!--guide-([\w-]+)-->", lambda m: guide(m[1], lang), s)
+    s = re.sub(r"<!--stores:(\w+)-->", lambda m: stores(m[1], lang), s)
     for k in set(re.findall(r"\[\[([a-z0-9.]+)\]\]", s)):
         s = s.replace(f"[[{k}]]", esc(t(k, lang)))
     return s
@@ -176,6 +305,9 @@ def fill(s, page, lang):
 SUFFIX = " – PrismTune Studio"
 PAGE_META = {"videos": ("nav.videos", "vid.meta"), "news": ("nav.news", "news.sub"), "press": ("nav.press", "press.about"),
              "tuner": ("nav.tuner", "tuner.meta"), "metronome": ("nav.metronome", "metro.meta")}
+
+
+PAGE_LANGS = {}  # page → langues, quand elle n'existe pas dans les quinze (les guides ont leur propre outil : guides.py)
 
 
 def meta(page, lang):

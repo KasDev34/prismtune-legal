@@ -9,7 +9,7 @@
     var l = saved || (navigator.language || 'en').slice(0, 2).toLowerCase();
     if (l !== 'en' && LANGS.indexOf(l) >= 0) {
       var page = location.pathname.split('/').pop() || 'index.html';
-      location.replace(l + '/' + page + location.hash);
+      location.replace(l + '/' + page + location.search + location.hash);
       return;
     }
   }

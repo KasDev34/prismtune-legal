@@ -1,0 +1,9 @@
+[
+ {"h":3,"lieu":"aurore","son":"ollo"},
+ {"h":7,"lieu":"lac","son":"malar"},
+ {"h":10,"lieu":"cascade","son":"chute"},
+ {"h":14,"lieu":"jardin","son":"filet"},
+ {"h":18,"lieu":"ville","son":"rue"},
+ {"h":21,"lieu":"feu_camp","son":"braises"},
+ {"h":23,"lieu":"chalet","son":"cimes"}
+]

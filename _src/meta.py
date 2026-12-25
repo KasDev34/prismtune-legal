@@ -48,10 +48,7 @@ META = {
 },
 }
 
-# Données des apps pour Google (schema.org), identiques dans toutes les langues sauf la description.
-APPS = {
- "prismtune": {"name": "PrismTune", "category": "MultimediaApplication", "store": "https://apps.apple.com/app/id6841170456", "icon": "img/icon.png", "social": "img/social-prismtune.jpg"},
- "prismpractice": {"name": "PrismPractice", "category": "MultimediaApplication", "store": "https://apps.apple.com/app/id6841957527", "icon": "img/practice-icon.png", "social": "img/social-prismpractice.jpg"},
- "prismpitch": {"name": "PrismPitch", "category": "MultimediaApplication", "store": "https://apps.apple.com/app/id6841727010", "icon": "img/pitch-icon.png", "social": "img/social-prismpitch.jpg"},
- "prismflow": {"name": "PrismFlow", "category": "LifestyleApplication", "store": "https://apps.apple.com/app/id6842072084", "icon": "img/flow-icon.png", "social": "img/social-prismflow.jpg"},
-}
+# Données des apps pour Google (schema.org) : tirées de apps.json, la seule liste à modifier.
+import json as _json, os as _os  # noqa: E402
+APPS = {a["id"]: {"name": a["nom"], "category": a["categorie"], "store": "https://apps.apple.com/app/" + a["ios"], "icon": a["icone"].split("?")[0], "social": f"img/social-{a['id']}.jpg"}
+        for a in _json.load(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "apps.json"), encoding="utf-8"))}
