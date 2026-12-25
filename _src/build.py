@@ -162,7 +162,7 @@ def schema(page, lang):
     if page not in APPS:
         title, desc = studio.meta(page, lang)
         node = {"@type": "WebPage", "name": title, "description": desc, "url": url(lang, page), "inLanguage": lang, "publisher": org}
-        if page in ("tuner", "metronome"):
+        if page in studio.TOOLS:
             node.update({"@type": "WebApplication", "name": studio.t("nav." + page, lang), "applicationCategory": "MultimediaApplication", "operatingSystem": "Any",
                          "browserRequirements": "Web Audio", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}})
         return dict({"@context": "https://schema.org"}, **node)
@@ -226,7 +226,7 @@ def build(page, lang):
     s = re.sub(r'alt="(Prism\w+) screen"', lambda m: f'alt="{SCREEN[lang].format(m.group(1))}"', s)
     # chemins : les pages de langue sont un dossier plus bas
     if lang != "en":
-        s = re.sub(r'(src|href|poster|data-src|data-base)="(img/|video/|presse/|js/|lieux/|polices/|site\.css|app\.js|studio\.js|outils-|lang\.js|privacy-policy|prism\w+-privacy-policy)',
+        s = re.sub(r'(src|href|poster|data-src|data-base|data-demo)="(img/|audio/|video/|presse/|js/|lieux/|polices/|site\.css|app\.js|studio\.js|outils-|lang\.js|privacy-policy|prism\w+-privacy-policy)',
                    r'\1="../\2', s)
     # pages françaises : ouvrir directement la partie française des politiques de confidentialité
     if lang == "fr":

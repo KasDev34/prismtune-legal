@@ -1,10 +1,10 @@
 {
 "https://prismtunestudio.com/": [
-"5961529f01d2",
+"9e85da9ccf25",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/ar/": [
-"9ccda3fae281",
+"a681722163b5",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/ar/metronome.html": [
@@ -32,7 +32,11 @@
 "2026-12-25"
 ],
 "https://prismtunestudio.com/ar/prismtune.html": [
-"de11e733d5d6",
+"af52fe2bcb49",
+"2026-12-25"
+],
+"https://prismtunestudio.com/ar/slowdown.html": [
+"acc5db64556c",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/ar/tuner.html": [
@@ -40,11 +44,11 @@
 "2026-12-25"
 ],
 "https://prismtunestudio.com/ar/videos.html": [
-"6257e481f6e9",
+"ed0e3a1d33ca",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/de/": [
-"89f41276cbae",
+"8f244dcbccba",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/de/metronome.html": [
@@ -72,7 +76,11 @@
 "2026-12-25"
 ],
 "https://prismtunestudio.com/de/prismtune.html": [
-"2956b12a3070",
+"3cd6fc1f175d",
+"2026-12-25"
+],
+"https://prismtunestudio.com/de/slowdown.html": [
+"d08ec7a3b57a",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/de/tuner.html": [
@@ -80,11 +88,11 @@
 "2026-12-25"
 ],
 "https://prismtunestudio.com/de/videos.html": [
-"0358c2b8ce5f",
+"5f771ebabda0",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/es/": [
-"d884aef41c13",
+"8e9ea3f56e4d",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/es/metronome.html": [
@@ -112,7 +120,11 @@
 "2026-12-25"
 ],
 "https://prismtunestudio.com/es/prismtune.html": [
-"779a8b05bdd6",
+"ff4648efbd36",
+"2026-12-25"
+],
+"https://prismtunestudio.com/es/slowdown.html": [
+"c7b1ea9bb1f8",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/es/tuner.html": [
@@ -120,31 +132,35 @@
 "2026-12-25"
 ],
 "https://prismtunestudio.com/es/videos.html": [
-"e85616b704bc",
+"329d1a4dfa55",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/fr/": [
-"5f328cd0f389",
+"598fb6414f64",
+"2026-12-25"
+],
+"https://prismtunestudio.com/fr/guide-best-apps-slow-down-music.html": [
+"08ecaaa7b6db",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/fr/guide-brown-white-pink-noise.html": [
-"bc554fc6e664",
+"91c83883871c",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/fr/guide-offline-music-visualizer.html": [
-"b423744b9b7b",
+"02dc3251e1cd",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/fr/guide-slow-down-a-song.html": [
-"80d7eb68c783",
+"d35f69b62ceb",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/fr/guide-tune-a-guitar.html": [
-"ade5d41c9985",
+"6f8b137474ec",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/fr/guides.html": [
-"c191a45bd79c",
+"c2313a66dca1",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/fr/metronome.html": [
@@ -172,7 +188,11 @@
 "2026-12-25"
 ],
 "https://prismtunestudio.com/fr/prismtune.html": [
-"43f41150d5f4",
+"b36a97136d80",
+"2026-12-25"
+],
+"https://prismtunestudio.com/fr/slowdown.html": [
+"9d88750cba71",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/fr/tuner.html": [
@@ -180,31 +200,35 @@
 "2026-12-25"
 ],
 "https://prismtunestudio.com/fr/videos.html": [
-"767a0738b9ea",
+"28d741be794e",
+"2026-12-25"
+],
+"https://prismtunestudio.com/guide-best-apps-slow-down-music.html": [
+"ff016ed5db73",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/guide-brown-white-pink-noise.html": [
-"518587d513a9",
+"add1cf722b08",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/guide-offline-music-visualizer.html": [
-"5db238a8baf4",
+"d14573fd3977",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/guide-slow-down-a-song.html": [
-"0886aa697d2d",
+"288909dcf75a",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/guide-tune-a-guitar.html": [
-"93371fec6a1b",
+"42ea14ae8b9b",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/guides.html": [
-"19e455ed479b",
+"f541b95572ba",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/id/": [
-"e4318488ce7e",
+"a82b056d971d",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/id/metronome.html": [
@@ -232,7 +256,11 @@
 "2026-12-25"
 ],
 "https://prismtunestudio.com/id/prismtune.html": [
-"b6f2a6b7b205",
+"0908ca981e90",
+"2026-12-25"
+],
+"https://prismtunestudio.com/id/slowdown.html": [
+"24966b29bab7",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/id/tuner.html": [
@@ -240,11 +268,11 @@
 "2026-12-25"
 ],
 "https://prismtunestudio.com/id/videos.html": [
-"c83d79d5d19f",
+"ec94e07941b0",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/it/": [
-"5bd0b299c0a7",
+"205ccf61d637",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/it/metronome.html": [
@@ -272,7 +300,11 @@
 "2026-12-25"
 ],
 "https://prismtunestudio.com/it/prismtune.html": [
-"c66a066b473e",
+"8e14b6060af4",
+"2026-12-25"
+],
+"https://prismtunestudio.com/it/slowdown.html": [
+"3a9009ffdb29",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/it/tuner.html": [
@@ -280,11 +312,11 @@
 "2026-12-25"
 ],
 "https://prismtunestudio.com/it/videos.html": [
-"b596b693332f",
+"a44c2cb05da7",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/ja/": [
-"4477492188e9",
+"5d0e48b8ad0c",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/ja/metronome.html": [
@@ -312,7 +344,11 @@
 "2026-12-25"
 ],
 "https://prismtunestudio.com/ja/prismtune.html": [
-"d76934c32777",
+"7588f3619b1b",
+"2026-12-25"
+],
+"https://prismtunestudio.com/ja/slowdown.html": [
+"872bc0c97cb0",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/ja/tuner.html": [
@@ -320,11 +356,11 @@
 "2026-12-25"
 ],
 "https://prismtunestudio.com/ja/videos.html": [
-"2005367a72dc",
+"28a51b1d66d7",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/ko/": [
-"f048c6a05a9c",
+"32b9d6852ee1",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/ko/metronome.html": [
@@ -352,7 +388,11 @@
 "2026-12-25"
 ],
 "https://prismtunestudio.com/ko/prismtune.html": [
-"63fd05c06f55",
+"3750424c8b19",
+"2026-12-25"
+],
+"https://prismtunestudio.com/ko/slowdown.html": [
+"0f49d0c4b2e1",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/ko/tuner.html": [
@@ -360,7 +400,7 @@
 "2026-12-25"
 ],
 "https://prismtunestudio.com/ko/videos.html": [
-"d01b492ecc35",
+"07a98d1ab750",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/metronome.html": [
@@ -372,7 +412,7 @@
 "2026-12-25"
 ],
 "https://prismtunestudio.com/nl/": [
-"8eb0ba42773d",
+"42ce77a1ff64",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/nl/metronome.html": [
@@ -400,7 +440,11 @@
 "2026-12-25"
 ],
 "https://prismtunestudio.com/nl/prismtune.html": [
-"dd342e844171",
+"49fd6fb37d52",
+"2026-12-25"
+],
+"https://prismtunestudio.com/nl/slowdown.html": [
+"716fb3ca36cb",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/nl/tuner.html": [
@@ -408,11 +452,11 @@
 "2026-12-25"
 ],
 "https://prismtunestudio.com/nl/videos.html": [
-"18225a2ad907",
+"af2f9a547c78",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/pl/": [
-"33ecb600bfb3",
+"1b20cc37259b",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/pl/metronome.html": [
@@ -440,7 +484,11 @@
 "2026-12-25"
 ],
 "https://prismtunestudio.com/pl/prismtune.html": [
-"c11af6bf3f27",
+"d3137a22669b",
+"2026-12-25"
+],
+"https://prismtunestudio.com/pl/slowdown.html": [
+"800db498ab67",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/pl/tuner.html": [
@@ -448,7 +496,7 @@
 "2026-12-25"
 ],
 "https://prismtunestudio.com/pl/videos.html": [
-"7ea9d8fcdcdf",
+"c6fd1af3f338",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/press.html": [
@@ -480,7 +528,7 @@
 "2026-12-25"
 ],
 "https://prismtunestudio.com/prismtune.html": [
-"c3976281fe7c",
+"20592b12dd6b",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/privacy-policy.html": [
@@ -488,7 +536,7 @@
 "2026-12-25"
 ],
 "https://prismtunestudio.com/pt/": [
-"4b0abb6cb744",
+"45291a292d89",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/pt/metronome.html": [
@@ -516,7 +564,11 @@
 "2026-12-25"
 ],
 "https://prismtunestudio.com/pt/prismtune.html": [
-"693edb2d21db",
+"be625ab17cab",
+"2026-12-25"
+],
+"https://prismtunestudio.com/pt/slowdown.html": [
+"3add3b78b70a",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/pt/tuner.html": [
@@ -524,11 +576,11 @@
 "2026-12-25"
 ],
 "https://prismtunestudio.com/pt/videos.html": [
-"d46cc592ada8",
+"a329f4900486",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/ru/": [
-"4c5810d50f9a",
+"27f57401cfc0",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/ru/metronome.html": [
@@ -556,7 +608,11 @@
 "2026-12-25"
 ],
 "https://prismtunestudio.com/ru/prismtune.html": [
-"80df2bba1977",
+"2b131eb75ffb",
+"2026-12-25"
+],
+"https://prismtunestudio.com/ru/slowdown.html": [
+"9e3f8c42ee81",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/ru/tuner.html": [
@@ -564,11 +620,15 @@
 "2026-12-25"
 ],
 "https://prismtunestudio.com/ru/videos.html": [
-"c05fa4f92661",
+"004f4789f475",
+"2026-12-25"
+],
+"https://prismtunestudio.com/slowdown.html": [
+"07ba84c25676",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/tr/": [
-"39b1666011b1",
+"d5ed68ae69ea",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/tr/metronome.html": [
@@ -596,7 +656,11 @@
 "2026-12-25"
 ],
 "https://prismtunestudio.com/tr/prismtune.html": [
-"e1a5b0213e4b",
+"2f36308e2153",
+"2026-12-25"
+],
+"https://prismtunestudio.com/tr/slowdown.html": [
+"a23144b8cba7",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/tr/tuner.html": [
@@ -604,7 +668,7 @@
 "2026-12-25"
 ],
 "https://prismtunestudio.com/tr/videos.html": [
-"09f429225d6d",
+"e7ef88ff5bc4",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/tuner.html": [
@@ -612,11 +676,11 @@
 "2026-12-25"
 ],
 "https://prismtunestudio.com/videos.html": [
-"0f0333f2153b",
+"a3cb7f4967db",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/zh/": [
-"ff54a7b2e3ba",
+"8eb06f0290fa",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/zh/metronome.html": [
@@ -644,7 +708,11 @@
 "2026-12-25"
 ],
 "https://prismtunestudio.com/zh/prismtune.html": [
-"2bd956fd594e",
+"d819f7994704",
+"2026-12-25"
+],
+"https://prismtunestudio.com/zh/slowdown.html": [
+"36a52ac70dba",
 "2026-12-25"
 ],
 "https://prismtunestudio.com/zh/tuner.html": [
@@ -652,7 +720,7 @@
 "2026-12-25"
 ],
 "https://prismtunestudio.com/zh/videos.html": [
-"da3a0c723bdb",
+"b9670d82eb2d",
 "2026-12-25"
 ]
 }

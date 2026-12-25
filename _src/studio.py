@@ -43,6 +43,7 @@ SOCIAL = [
 
 # nom de l'image, YouTube, app, titre (langue neutre : œuvre ou nom)
 VIDEOS = [
+    ("corde", "pxhrcOL17eo", "prismpitch", "One string is out of tune"),
     ("epoques", "G68KSeje-18", "prismtune", "1978, 1984, 1998, 2026"),
     ("bourdon", "joO2qWkROmA", "prismpractice", "Flight of the Bumblebee"),
     ("options", "IZ3epY5aDpA", "prismtune", "Still got old MP3s?"),
@@ -54,6 +55,7 @@ VIDEOS = [
     ("shard", "uSEYaIPNSWw", "prismtune", "Prism Shard"),
 ]
 
+TOOLS = ("tuner", "metronome", "slowdown")  # outils gratuits en ligne : menu, pied de page, données
 LANGS = ["en", "fr", "es", "de", "it", "pt", "ar", "nl", "pl", "ru", "tr", "id", "ja", "ko", "zh"]
 T = json.load(open(os.path.join(SRC, "i18n", "commun.json"), encoding="utf-8"))
 CATALOGUE = {"pt": "pt-BR", "zh": "zh-Hans"}
@@ -77,7 +79,7 @@ def header(page, lang):
     here = lambda p: ' aria-current="page"' if p == page else ""
     apps = "".join(f'<a href="{p}.html"{here(p)}><img src="{i}" alt="" width="40" height="40"><span><b>{n}</b><small>{e("kind." + p, lang)}</small></span></a>'
                    for p, n, i, *_ in APPS_LIST)
-    tools = "".join(f'<a href="{p}.html"{here(p)}><span><b>{e("nav." + p, lang)}</b></span></a>' for p in ("tuner", "metronome"))
+    tools = "".join(f'<a href="{p}.html"{here(p)}><span><b>{e("nav." + p, lang)}</b></span></a>' for p in TOOLS)
     menu = lambda key, inner, on: f'<details class="menu"{" data-on" if on else ""}><summary>{e(key, lang)}</summary><div class="sheet">{inner}</div></details>'
     others = [("videos", "nav.videos"), ("news", "nav.news"), ("press", "nav.press")]
     burger = apps + '<hr>' + tools + "".join(f'<a href="{p}.html"{here(p)}><span><b>{e(k, lang)}</b></span></a>' for p, k in others) + f'<a href="./#contact"><span><b>{e("nav.contact", lang)}</b></span></a>'
@@ -86,7 +88,7 @@ def header(page, lang):
     <nav class="nav">
       {menu("nav.menu", burger, False).replace('class="menu"', 'class="menu burger"')}
       {menu("nav.apps", apps, page in NAME)}
-      {menu("nav.tools", tools, page in ("tuner", "metronome"))}
+      {menu("nav.tools", tools, page in TOOLS)}
       <a href="videos.html"{here("videos")}>{e("nav.videos", lang)}</a>
       <a href="news.html"{here("news")}>{e("nav.news", lang)}</a>
       <a href="./#contact">{e("nav.contact", lang)}</a>
@@ -109,7 +111,7 @@ def footer(page, lang):
         {social_links(lang)}
       </div>
       <div><h2>{e("nav.apps", lang)}</h2><ul>{apps}</ul></div>
-      <div><h2>{e("nav.tools", lang)}</h2><ul>{links([("tuner.html", "nav.tuner"), ("metronome.html", "nav.metronome")])}</ul></div>
+      <div><h2>{e("nav.tools", lang)}</h2><ul>{links([(p + ".html", "nav." + p) for p in TOOLS])}</ul></div>
       <div><h2>{e("foot.studio", lang)}</h2><ul>{links([("news.html", "nav.news"), ("videos.html", "nav.videos"), ("press.html", "nav.press")])}{guides}{links([("./#contact", "nav.contact")])}</ul></div>
       <div><h2>{e("foot.privacy", lang)}</h2><ul>{policies}</ul></div>
     </div>
@@ -143,7 +145,7 @@ def news(lang, n=None, live=False):
 
 
 def tools(lang):
-    return f'''<div class="toolpair"><a class="tuner" href="tuner.html"><span class="fan" dir="ltr" aria-hidden="true">{"<i></i>" * 9}</span><b>{e("nav.tuner", lang)}</b></a><a class="metro" href="metronome.html"><span class="bars" dir="ltr" aria-hidden="true"><i></i><i></i><i></i><i></i></span><b>{e("nav.metronome", lang)}</b></a></div>'''
+    return f'''<div class="toolpair"><a class="tuner" href="tuner.html"><span class="fan" dir="ltr" aria-hidden="true">{"<i></i>" * 9}</span><b>{e("nav.tuner", lang)}</b></a><a class="metro" href="metronome.html"><span class="bars" dir="ltr" aria-hidden="true"><i></i><i></i><i></i><i></i></span><b>{e("nav.metronome", lang)}</b></a><a class="slow" href="slowdown.html"><span class="etire" dir="ltr" aria-hidden="true">{"<i></i>" * 8}</span><b>{e("nav.slowdown", lang)}</b></a></div>'''
 
 
 def entest(lang):
@@ -304,7 +306,7 @@ def fill(s, page, lang):
 # Pages construites entièrement depuis la table commune : titre et description pour les moteurs de recherche.
 SUFFIX = " – PrismTune Studio"
 PAGE_META = {"videos": ("nav.videos", "vid.meta"), "news": ("nav.news", "news.sub"), "press": ("nav.press", "press.about"),
-             "tuner": ("nav.tuner", "tuner.meta"), "metronome": ("nav.metronome", "metro.meta")}
+             "tuner": ("nav.tuner", "tuner.meta"), "metronome": ("nav.metronome", "metro.meta"), "slowdown": ("nav.slowdown", "slow.meta")}
 
 
 PAGE_LANGS = {}  # page → langues, quand elle n'existe pas dans les quinze (les guides ont leur propre outil : guides.py)

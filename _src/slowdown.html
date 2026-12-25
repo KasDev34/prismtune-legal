@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>x</title>
+<link rel="preload" href="polices/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css?v=2">
+<link rel="icon" href="img/studio-icon.png?v=2">
+</head>
+<body class="page home p-slowdown">
+<div class="wrap">
+
+  <!--entete-->
+
+  <main>
+    <div class="title"><h1>[[nav.slowdown]]</h1><p class="lead">[[slow.sub]]</p></div>
+    <div class="bench slow" id="slow" data-play="[[slow.play]]" data-pause="[[slow.pause]]" data-bad="[[slow.bad]]" data-demo="audio/prelude.m4a">
+      <div class="vide">
+        <input type="file" id="fichier" class="cache" accept="audio/*,.mp3,.m4a,.wav,.flac,.ogg,.aac">
+        <label class="go-btn" for="fichier">[[slow.pick]]</label>
+        <p class="depot">[[slow.drop]]</p>
+        <button type="button" class="essai">[[slow.demo]]</button>
+      </div>
+      <div class="table" hidden>
+        <p class="titre"><b dir="auto"></b><label for="fichier">[[slow.other]]</label></p>
+        <div class="onde" dir="ltr" tabindex="0" role="slider" aria-label="[[slow.wave]]" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><canvas></canvas></div>
+        <div class="temps" dir="ltr"><span class="ici">0:00</span><p><button type="button" data-z="-1" aria-label="[[slow.out]]" disabled>−</button><button type="button" data-z="1" aria-label="[[slow.in]]">+</button></p><span class="fin">0:00</span></div>
+        <div class="acts"><button type="button" class="go-btn">[[slow.play]]</button><button type="button" class="tap" data-b="a">[[slow.a]]</button><button type="button" class="tap" data-b="b">[[slow.b]]</button><button type="button" class="tap" data-b="tout" disabled>[[slow.all]]</button></div>
+        <p class="quiet hint">[[slow.hint]]</p>
+        <div class="tempo" dir="ltr"><button type="button" class="step" data-d="-5" aria-label="[[metro.slower]]">−</button><p><output>75 %</output><span dir="auto">[[slow.speed]]</span></p><button type="button" class="step" data-d="5" aria-label="[[metro.faster]]">+</button></div>
+        <input class="slide" type="range" min="30" max="120" step="1" value="75" aria-label="[[slow.speed]]" dir="ltr">
+      </div>
+      <p class="say" role="status"></p>
+    </div>
+    <section class="twoq"><div><h2>[[slow.h1]]</h2><p>[[slow.a1]]</p></div><div><h2>[[slow.h2]]</h2><p>[[slow.a2]]</p></div></section>
+    <!--guide-slow-down-a-song-->
+    <!--guide-best-apps-slow-down-music-->
+    <section class="onphone">
+      <img src="img/practice-icon.png?v=2" alt="" width="96" height="96">
+      <div><h2>[[tools.app]]</h2><p>[[slow.app]]</p><!--stores:prismpractice--></div>
+    </section>
+  </main>
+
+  <!--pied-->
+</div>
+<script src="lang.js"></script>
+<script src="studio.js?v=2" defer></script>
+<script src="outils-ralentir.js?v=1" defer></script>
+<script data-goatcounter="https://ksm.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

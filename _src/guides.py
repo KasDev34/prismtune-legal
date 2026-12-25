@@ -157,7 +157,7 @@ def main():
     for p, n, _, ios, android in studio.APPS_LIST:
         txt.append(f"- [{n}]({B.url('en', p)}): {B.META[p]['en'][1]} App Store: https://apps.apple.com/app/{ios}" + (f" Google Play: https://play.google.com/store/apps/details?id={android}" if android else " Android: in testing"))
     txt += ["", "## Guides"] + [f"- [{g['en']['title']}]({B.url('en', g['slug'])}): {g['en']['desc']}" for g in tous]
-    txt += ["", "## Free tools", f"- [Online tuner]({B.url('en', 'tuner')})", f"- [Online metronome]({B.url('en', 'metronome')})", "", "## Contact", "- contact@prismtunestudio.com"]
+    txt += ["", "## Free tools", *[f"- [{studio.t('nav.' + p, 'en')}]({B.url('en', p)})" for p in studio.TOOLS], "", "## Contact", "- contact@prismtunestudio.com"]
     open(os.path.join(B.OUTPUT, "llms.txt"), "w", encoding="utf-8").write("\n".join(txt) + "\n")
     introuvable()
     dates()
