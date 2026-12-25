@@ -21,7 +21,7 @@ Keep it just loud enough to soften the sounds around you, and place the phone aw
 # What we can and cannot promise
 A steady sound can cover other noises. That is physics. Whether it helps you sleep or concentrate depends on you, and we make no health claim. If you often sleep badly, talk to a doctor.
 # What PrismFlow does, and what it does not
-PrismFlow gives you rain, waves and white, pink and brown noise for free, without ads, with a timer of up to 8 hours. The noises are generated on the phone, so there is no loop to notice, and they work offline. Premium, paid once, adds more nature recordings and lets you mix them. PrismFlow does not track your sleep, on purpose.
+The free version of PrismFlow gives you rain, waves and white, pink and brown noise for 5 minutes a day, without ads. The noises are generated on the phone, so there is no loop to notice, and they work offline. Premium, paid once, lets you listen all night, with a timer of up to 8 hours, adds more nature recordings and lets you mix them. PrismFlow does not track your sleep, on purpose.
 ? Is brown noise better than white noise?
 Not in general. It is deeper and often feels softer, but it covers voices less well. Choose by ear.
 ? Can noise play all night?
@@ -51,7 +51,7 @@ Réglez le son juste assez fort pour adoucir les bruits autour de vous, et posez
 # Ce que l'on peut promettre, ou non
 Un son régulier peut couvrir d'autres bruits. C'est de la physique. Qu'il vous aide à dormir ou à vous concentrer dépend de vous, et nous ne promettons aucun effet sur la santé. Si vous dormez souvent mal, parlez-en à un médecin.
 # Ce que PrismFlow fait, et ne fait pas
-PrismFlow propose gratuitement la pluie, les vagues et les bruits blanc, rose et brun, sans publicité, avec une minuterie jusqu'à 8 heures. Les bruits sont fabriqués par le téléphone : aucune boucle à remarquer, et pas besoin de connexion. Premium, payé une seule fois, ajoute d'autres enregistrements de nature et permet de les mélanger. PrismFlow ne surveille pas votre sommeil, et c'est voulu.
+La version gratuite de PrismFlow propose la pluie, les vagues et les bruits blanc, rose et brun, 5 minutes par jour, sans publicité. Les bruits sont fabriqués par le téléphone : aucune boucle à remarquer, et pas besoin de connexion. Premium, payé une seule fois, permet d'écouter toute la nuit, avec une minuterie jusqu'à 8 heures, ajoute d'autres enregistrements de nature et permet de les mélanger. PrismFlow ne surveille pas votre sommeil, et c'est voulu.
 ? Le bruit brun est-il meilleur que le bruit blanc ?
 Pas en général. Il est plus grave et paraît souvent plus doux, mais il couvre moins bien les voix. Choisissez à l'oreille.
 ? Peut-on laisser le bruit toute la nuit ?

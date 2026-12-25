@@ -1,4 +1,186 @@
 {
+"flow": [
+{
+"id": "ouverture-animee",
+"texte": {
+"en": "New opening: the moon rises over the wave",
+"fr": "Nouvelle ouverture : la lune se lève sur la vague",
+"de": "Neuer Auftakt: Der Mond geht über der Welle auf",
+"es": "Nueva apertura: la luna sale sobre la ola",
+"it": "Nuova apertura: la luna sorge sull’onda",
+"pt-BR": "Nova abertura: a lua nasce sobre a onda",
+"nl": "Nieuwe opening: de maan komt op boven de golf",
+"pl": "Nowe otwarcie: księżyc wschodzi nad falą",
+"ru": "Новая заставка: луна восходит над волной",
+"tr": "Yeni açılış: ay dalganın üzerinde yükseliyor",
+"id": "Pembuka baru: bulan terbit di atas ombak",
+"ar": "افتتاحية جديدة: القمر يطلع فوق الموجة",
+"ja": "新しいオープニング：波の上に月が昇ります",
+"ko": "새로운 오프닝: 파도 위로 달이 떠오릅니다",
+"zh-Hans": "全新开场：月亮从海浪上升起"
+}
+},
+{
+"id": "studio-pass-essai",
+"texte": {
+"en": "Studio Pass: Premium in our four apps, with a 3-day free trial on the yearly plan for new subscribers",
+"fr": "Studio Pass : Premium dans nos quatre apps, avec 3 jours d’essai gratuit sur la formule annuelle pour les nouveaux abonnés",
+"de": "Studio Pass: Premium in unseren vier Apps, mit 3 Gratistagen im Jahresabo für neue Abonnenten",
+"es": "Studio Pass: Premium en nuestras cuatro apps, con 3 días de prueba gratis en el plan anual para nuevos suscriptores",
+"it": "Studio Pass: Premium nelle nostre quattro app, con 3 giorni di prova gratuita sul piano annuale per i nuovi abbonati",
+"pt-BR": "Studio Pass: Premium nos nossos quatro apps, com 3 dias de teste grátis no plano anual para novos assinantes",
+"nl": "Studio Pass: Premium in onze vier apps, met 3 dagen gratis proberen op het jaarabonnement voor nieuwe abonnees",
+"pl": "Studio Pass: Premium w naszych czterech aplikacjach, z 3-dniowym bezpłatnym okresem próbnym planu rocznego dla nowych subskrybentów",
+"ru": "Studio Pass: Premium в наших четырёх приложениях, 3 дня бесплатно на годовом плане для новых подписчиков",
+"tr": "Studio Pass: dört uygulamamızda Premium, yeni abonelere yıllık planda 3 gün ücretsiz deneme",
+"id": "Studio Pass: Premium di empat aplikasi kami, dengan uji coba gratis 3 hari pada paket tahunan untuk pelanggan baru",
+"ar": "Studio Pass: ‏Premium في تطبيقاتنا الأربعة، مع تجربة مجانية لمدة 3 أيام على الخطة السنوية للمشتركين الجدد",
+"ja": "Studio Pass：4つのアプリすべてでPremium。年間プランは新規登録の方に3日間の無料トライアル付き",
+"ko": "Studio Pass: 네 가지 앱 모두에서 Premium, 신규 구독자는 연간 플랜 3일 무료 체험",
+"zh-Hans": "Studio Pass：我们四款应用全部享有 Premium，新订阅者可免费试用年度方案 3 天"
+}
+},
+{
+"id": "gratuit-5-minutes",
+"texte": {
+"en": "The free version now offers 5 minutes of listening a day. Already had the app? You keep listening without a time limit",
+"fr": "La version gratuite offre maintenant 5 minutes d’écoute par jour. Vous aviez déjà l’app ? Vous gardez l’écoute sans limite de temps",
+"de": "Die kostenlose Version bietet jetzt 5 Minuten Hörzeit am Tag. Du hattest die App schon? Du hörst weiter ohne Zeitlimit",
+"es": "La versión gratuita ofrece ahora 5 minutos de escucha al día. ¿Ya tenías la app? Sigues escuchando sin límite de tiempo",
+"it": "La versione gratuita offre ora 5 minuti di ascolto al giorno. Avevi già l’app? Continui ad ascoltare senza limiti di tempo",
+"pt-BR": "A versão grátis agora oferece 5 minutos de escuta por dia. Já tinha o app? Você continua ouvindo sem limite de tempo",
+"nl": "De gratis versie biedt nu 5 minuten luisteren per dag. Had je de app al? Dan blijf je luisteren zonder tijdslimiet",
+"pl": "Darmowa wersja oferuje teraz 5 minut słuchania dziennie. Masz już aplikację? Nadal słuchasz bez limitu czasu",
+"ru": "Бесплатная версия теперь даёт 5 минут прослушивания в день. Приложение уже было у вас? Вы и дальше слушаете без ограничения времени",
+"tr": "Ücretsiz sürüm artık günde 5 dakika dinleme sunuyor. Uygulama sizde zaten var mıydı? Süre sınırı olmadan dinlemeye devam edersiniz",
+"id": "Versi gratis kini menawarkan 5 menit mendengarkan per hari. Sudah punya aplikasinya? Anda tetap mendengarkan tanpa batas waktu",
+"ar": "تقدم النسخة المجانية الآن 5 دقائق استماع يوميًا. كان التطبيق لديك من قبل؟ تواصل الاستماع بلا حد زمني",
+"ja": "無料版で聴ける時間は1日5分になりました。すでにアプリをお使いの方は、これまでどおり時間制限なしで聴けます",
+"ko": "이제 무료 버전은 하루 5분 듣기를 제공합니다. 이미 앱을 사용 중이셨다면 계속 시간 제한 없이 들을 수 있습니다",
+"zh-Hans": "免费版现提供每天 5 分钟收听。之前已安装应用？您仍可不限时收听"
+}
+},
+{
+"id": "lieux-vivants",
+"texte": {
+"en": "12 living places: real video and real recordings, from a rainy chalet to the northern lights",
+"fr": "12 lieux vivants : vraies images et vrais sons, du chalet sous la pluie à l'aurore boréale",
+"es": "12 lugares vivos: imágenes y sonidos reales, del chalet bajo la lluvia a la aurora boreal",
+"pt-BR": "12 lugares vivos: imagens e sons reais, do chalé na chuva à aurora boreal",
+"de": "12 lebendige Orte: echte Bilder und echte Klänge, von der Hütte im Regen bis zum Polarlicht",
+"it": "12 luoghi vivi: immagini e suoni veri, dallo chalet sotto la pioggia all'aurora boreale",
+"ar": "12 مكانًا حيًا: صور وأصوات حقيقية، من الشاليه تحت المطر إلى الشفق القطبي",
+"nl": "12 levende plekken: echte beelden en echte geluiden, van chalet in de regen tot noorderlicht",
+"pl": "12 żywych miejsc: prawdziwe obrazy i dźwięki, od chaty w deszczu po zorzę polarną",
+"ru": "12 живых мест: настоящие съёмки и звуки, от шале под дождём до северного сияния",
+"tr": "12 canlı mekân: yağmurdaki dağ evinden kuzey ışıklarına, gerçek görüntü ve sesler",
+"id": "12 tempat hidup: gambar dan suara asli, dari pondok saat hujan hingga aurora borealis",
+"ja": "12の生きた場所：雨の山小屋からオーロラまで、本物の映像と音",
+"ko": "살아 있는 12곳: 비 내리는 산장부터 오로라까지, 실제 영상과 소리",
+"zh-Hans": "12 个鲜活场景：从雨中木屋到极光，真实影像与录音"
+}
+},
+{
+"id": "voyage-de-nuit",
+"texte": {
+"en": "Night journey: three places slowly melt into one another, and your night is shared in three",
+"fr": "Voyage de nuit : trois lieux se fondent l'un dans l'autre, la nuit se partage en trois",
+"es": "Viaje nocturno: tres lugares se funden uno en otro y la noche se reparte en tres",
+"pt-BR": "Viagem noturna: três lugares se fundem um no outro e a noite se divide em três",
+"de": "Nachtreise: drei Orte gehen langsam ineinander über, die Nacht wird in drei Teile geteilt",
+"it": "Viaggio notturno: tre luoghi sfumano l'uno nell'altro e la notte si divide in tre",
+"ar": "رحلة ليلية: ثلاثة أماكن يذوب أحدها في الآخر، وتُقسَّم الليلة إلى ثلاثة أجزاء",
+"nl": "Nachtreis: drie plekken vloeien in elkaar over, je nacht in drie delen",
+"pl": "Nocna podróż: trzy miejsca przenikają się nawzajem, a noc dzieli się na trzy części",
+"ru": "Ночное путешествие: три места перетекают одно в другое, ночь делится на три части",
+"tr": "Gece yolculuğu: üç mekân birbirine karışır, gece üçe bölünür",
+"id": "Perjalanan malam: tiga tempat saling melebur, malam dibagi tiga",
+"ja": "夜の旅：三つの場所がゆっくり溶け合い、夜を三つに分けます",
+"ko": "밤의 여행: 세 장소가 서로 스며들고 밤이 셋으로 나뉩니다",
+"zh-Hans": "夜之旅：三个场景缓缓相融，夜晚分为三段"
+}
+},
+{
+"id": "faconner-lieu",
+"texte": {
+"en": "Shape each place: rain, fire, wind, owl… every real sound has its own slider",
+"fr": "Façonnez chaque lieu : pluie, feu, vent, chouette… chaque son réel a son curseur",
+"es": "Dale forma a cada lugar: lluvia, fuego, viento, búho… cada sonido real tiene su control",
+"pt-BR": "Molde cada lugar: chuva, fogo, vento, coruja… cada som real tem seu controle",
+"de": "Gestalten Sie jeden Ort: Regen, Feuer, Wind, Eule… jeder echte Klang hat seinen Regler",
+"it": "Modella ogni luogo: pioggia, fuoco, vento, civetta… ogni suono vero ha il suo cursore",
+"ar": "شكّل كل مكان: مطر ونار وريح وبومة… لكل صوت حقيقي شريطه",
+"nl": "Geef elke plek vorm: regen, vuur, wind, uil… elk echt geluid heeft zijn eigen schuif",
+"pl": "Ukształtuj każde miejsce: deszcz, ogień, wiatr, sowa… każdy prawdziwy dźwięk ma swój suwak",
+"ru": "Настройте каждое место: дождь, огонь, ветер, сова… у каждого звука свой ползунок",
+"tr": "Her mekânı şekillendirin: yağmur, ateş, rüzgâr, baykuş… her gerçek sesin kendi ayarı var",
+"id": "Bentuk setiap tempat: hujan, api, angin, burung hantu… tiap suara asli punya penggesernya",
+"ja": "場所を自分好みに：雨、火、風、フクロウ…本物の音ひとつずつに調整バー",
+"ko": "장소를 내 취향대로: 비, 불, 바람, 올빼미… 실제 소리마다 조절 막대가 있습니다",
+"zh-Hans": "塑造每个场景：雨、火、风、猫头鹰……每种真实声音都有自己的滑块"
+}
+},
+{
+"id": "fermer-les-yeux",
+"texte": {
+"en": "Close your eyes: slide down and the image goes dark, the sound stays",
+"fr": "Fermer les yeux : glissez vers le bas, l'image s'éteint, le son reste",
+"es": "Cierra los ojos: desliza hacia abajo, la imagen se apaga y el sonido sigue",
+"pt-BR": "Feche os olhos: deslize para baixo, a imagem se apaga e o som continua",
+"de": "Augen schließen: nach unten wischen, das Bild erlischt, der Klang bleibt",
+"it": "Chiudi gli occhi: scorri verso il basso, l'immagine si spegne e il suono resta",
+"ar": "أغمض عينيك: اسحب للأسفل فتنطفئ الصورة ويبقى الصوت",
+"nl": "Ogen dicht: veeg omlaag, het beeld dooft, het geluid blijft",
+"pl": "Zamknij oczy: przesuń w dół, obraz gaśnie, dźwięk zostaje",
+"ru": "Закройте глаза: смахните вниз, изображение погаснет, звук останется",
+"tr": "Gözlerinizi kapatın: aşağı kaydırın, görüntü söner, ses kalır",
+"id": "Tutup mata: geser ke bawah, gambar padam, suara tetap ada",
+"ja": "目を閉じる：下へスワイプすると映像が消え、音だけが残ります",
+"ko": "눈 감기: 아래로 밀면 화면은 어두워지고 소리는 남습니다",
+"zh-Hans": "闭上双眼：向下滑动，画面熄灭，声音仍在"
+}
+},
+{
+"id": "widget-lieu",
+"texte": {
+"en": "A place on your home screen: its photo, and one tap to be there",
+"fr": "Un lieu sur votre écran d'accueil : sa photo, et un appui pour y être",
+"es": "Un lugar en tu pantalla de inicio: su foto, y un toque para estar allí",
+"pt-BR": "Um lugar na sua tela inicial: a foto dele, e um toque para estar lá",
+"de": "Ein Ort auf dem Home-Bildschirm: sein Foto, ein Tipp und Sie sind dort",
+"it": "Un luogo nella schermata Home: la sua foto, e un tocco per esserci",
+"ar": "مكان على شاشتك الرئيسية: صورته، وبلمسة واحدة أنت هناك",
+"nl": "Een plek op je beginscherm: de foto, en één tik en je bent er",
+"pl": "Miejsce na ekranie głównym: jego zdjęcie i jedno dotknięcie, by tam być",
+"ru": "Место на главном экране: его фото, и одно касание, чтобы оказаться там",
+"tr": "Ana ekranınızda bir mekân: fotoğrafı ve tek dokunuşla oradasınız",
+"id": "Satu tempat di layar utama: fotonya, dan sekali ketuk untuk berada di sana",
+"ja": "ホーム画面に場所を：写真に触れるだけで、もうそこに",
+"ko": "홈 화면에 장소를: 사진을 한 번 누르면 그곳입니다",
+"zh-Hans": "把场景放上主屏幕：一张照片，轻点即达"
+}
+},
+{
+"id": "grand-ecran-premium",
+"texte": {
+"en": "Big screens: two columns. New Premium page",
+"fr": "Grand écran : deux colonnes. Page Premium refaite",
+"es": "Pantalla grande: dos columnas. Nueva página Premium",
+"pt-BR": "Tela grande: duas colunas. Nova página Premium",
+"de": "Große Bildschirme: zwei Spalten. Neue Premium-Seite",
+"it": "Schermi grandi: due colonne. Nuova pagina Premium",
+"ar": "الشاشات الكبيرة: عمودان. صفحة Premium جديدة",
+"nl": "Grote schermen: twee kolommen. Nieuwe Premium-pagina",
+"pl": "Duże ekrany: dwie kolumny. Nowa strona Premium",
+"ru": "Большие экраны: две колонки. Новая страница Premium",
+"tr": "Büyük ekran: iki sütun. Yeni Premium sayfası",
+"id": "Layar besar: dua kolom. Halaman Premium baru",
+"ja": "大画面は2列表示に。Premiumページも一新",
+"ko": "큰 화면은 두 열로. 새로운 Premium 페이지",
+"zh-Hans": "大屏双栏显示。全新 Premium 页面"
+}
+}
+],
 "pitch": [
 {
 "id": "refonte-2",
@@ -360,128 +542,6 @@
 "ja": "新デザイン、大きな画面にも対応",
 "ko": "새 디자인, 큰 화면도 지원",
 "zh-Hans": "全新设计，也适配大屏幕"
-}
-}
-],
-"flow": [
-{
-"id": "lieux-vivants",
-"texte": {
-"en": "12 living places: real video and real recordings, from a rainy chalet to the northern lights",
-"fr": "12 lieux vivants : vraies images et vrais sons, du chalet sous la pluie à l'aurore boréale",
-"es": "12 lugares vivos: imágenes y sonidos reales, del chalet bajo la lluvia a la aurora boreal",
-"pt-BR": "12 lugares vivos: imagens e sons reais, do chalé na chuva à aurora boreal",
-"de": "12 lebendige Orte: echte Bilder und echte Klänge, von der Hütte im Regen bis zum Polarlicht",
-"it": "12 luoghi vivi: immagini e suoni veri, dallo chalet sotto la pioggia all'aurora boreale",
-"ar": "12 مكانًا حيًا: صور وأصوات حقيقية، من الشاليه تحت المطر إلى الشفق القطبي",
-"nl": "12 levende plekken: echte beelden en echte geluiden, van chalet in de regen tot noorderlicht",
-"pl": "12 żywych miejsc: prawdziwe obrazy i dźwięki, od chaty w deszczu po zorzę polarną",
-"ru": "12 живых мест: настоящие съёмки и звуки, от шале под дождём до северного сияния",
-"tr": "12 canlı mekân: yağmurdaki dağ evinden kuzey ışıklarına, gerçek görüntü ve sesler",
-"id": "12 tempat hidup: gambar dan suara asli, dari pondok saat hujan hingga aurora borealis",
-"ja": "12の生きた場所：雨の山小屋からオーロラまで、本物の映像と音",
-"ko": "살아 있는 12곳: 비 내리는 산장부터 오로라까지, 실제 영상과 소리",
-"zh-Hans": "12 个鲜活场景：从雨中木屋到极光，真实影像与录音"
-}
-},
-{
-"id": "voyage-de-nuit",
-"texte": {
-"en": "Night journey: three places slowly melt into one another, and your night is shared in three",
-"fr": "Voyage de nuit : trois lieux se fondent l'un dans l'autre, la nuit se partage en trois",
-"es": "Viaje nocturno: tres lugares se funden uno en otro y la noche se reparte en tres",
-"pt-BR": "Viagem noturna: três lugares se fundem um no outro e a noite se divide em três",
-"de": "Nachtreise: drei Orte gehen langsam ineinander über, die Nacht wird in drei Teile geteilt",
-"it": "Viaggio notturno: tre luoghi sfumano l'uno nell'altro e la notte si divide in tre",
-"ar": "رحلة ليلية: ثلاثة أماكن يذوب أحدها في الآخر، وتُقسَّم الليلة إلى ثلاثة أجزاء",
-"nl": "Nachtreis: drie plekken vloeien in elkaar over, je nacht in drie delen",
-"pl": "Nocna podróż: trzy miejsca przenikają się nawzajem, a noc dzieli się na trzy części",
-"ru": "Ночное путешествие: три места перетекают одно в другое, ночь делится на три части",
-"tr": "Gece yolculuğu: üç mekân birbirine karışır, gece üçe bölünür",
-"id": "Perjalanan malam: tiga tempat saling melebur, malam dibagi tiga",
-"ja": "夜の旅：三つの場所がゆっくり溶け合い、夜を三つに分けます",
-"ko": "밤의 여행: 세 장소가 서로 스며들고 밤이 셋으로 나뉩니다",
-"zh-Hans": "夜之旅：三个场景缓缓相融，夜晚分为三段"
-}
-},
-{
-"id": "faconner-lieu",
-"texte": {
-"en": "Shape each place: rain, fire, wind, owl… every real sound has its own slider",
-"fr": "Façonnez chaque lieu : pluie, feu, vent, chouette… chaque son réel a son curseur",
-"es": "Dale forma a cada lugar: lluvia, fuego, viento, búho… cada sonido real tiene su control",
-"pt-BR": "Molde cada lugar: chuva, fogo, vento, coruja… cada som real tem seu controle",
-"de": "Gestalten Sie jeden Ort: Regen, Feuer, Wind, Eule… jeder echte Klang hat seinen Regler",
-"it": "Modella ogni luogo: pioggia, fuoco, vento, civetta… ogni suono vero ha il suo cursore",
-"ar": "شكّل كل مكان: مطر ونار وريح وبومة… لكل صوت حقيقي شريطه",
-"nl": "Geef elke plek vorm: regen, vuur, wind, uil… elk echt geluid heeft zijn eigen schuif",
-"pl": "Ukształtuj każde miejsce: deszcz, ogień, wiatr, sowa… każdy prawdziwy dźwięk ma swój suwak",
-"ru": "Настройте каждое место: дождь, огонь, ветер, сова… у каждого звука свой ползунок",
-"tr": "Her mekânı şekillendirin: yağmur, ateş, rüzgâr, baykuş… her gerçek sesin kendi ayarı var",
-"id": "Bentuk setiap tempat: hujan, api, angin, burung hantu… tiap suara asli punya penggesernya",
-"ja": "場所を自分好みに：雨、火、風、フクロウ…本物の音ひとつずつに調整バー",
-"ko": "장소를 내 취향대로: 비, 불, 바람, 올빼미… 실제 소리마다 조절 막대가 있습니다",
-"zh-Hans": "塑造每个场景：雨、火、风、猫头鹰……每种真实声音都有自己的滑块"
-}
-},
-{
-"id": "fermer-les-yeux",
-"texte": {
-"en": "Close your eyes: slide down and the image goes dark, the sound stays",
-"fr": "Fermer les yeux : glissez vers le bas, l'image s'éteint, le son reste",
-"es": "Cierra los ojos: desliza hacia abajo, la imagen se apaga y el sonido sigue",
-"pt-BR": "Feche os olhos: deslize para baixo, a imagem se apaga e o som continua",
-"de": "Augen schließen: nach unten wischen, das Bild erlischt, der Klang bleibt",
-"it": "Chiudi gli occhi: scorri verso il basso, l'immagine si spegne e il suono resta",
-"ar": "أغمض عينيك: اسحب للأسفل فتنطفئ الصورة ويبقى الصوت",
-"nl": "Ogen dicht: veeg omlaag, het beeld dooft, het geluid blijft",
-"pl": "Zamknij oczy: przesuń w dół, obraz gaśnie, dźwięk zostaje",
-"ru": "Закройте глаза: смахните вниз, изображение погаснет, звук останется",
-"tr": "Gözlerinizi kapatın: aşağı kaydırın, görüntü söner, ses kalır",
-"id": "Tutup mata: geser ke bawah, gambar padam, suara tetap ada",
-"ja": "目を閉じる：下へスワイプすると映像が消え、音だけが残ります",
-"ko": "눈 감기: 아래로 밀면 화면은 어두워지고 소리는 남습니다",
-"zh-Hans": "闭上双眼：向下滑动，画面熄灭，声音仍在"
-}
-},
-{
-"id": "widget-lieu",
-"texte": {
-"en": "A place on your home screen: its photo, and one tap to be there",
-"fr": "Un lieu sur votre écran d'accueil : sa photo, et un appui pour y être",
-"es": "Un lugar en tu pantalla de inicio: su foto, y un toque para estar allí",
-"pt-BR": "Um lugar na sua tela inicial: a foto dele, e um toque para estar lá",
-"de": "Ein Ort auf dem Home-Bildschirm: sein Foto, ein Tipp und Sie sind dort",
-"it": "Un luogo nella schermata Home: la sua foto, e un tocco per esserci",
-"ar": "مكان على شاشتك الرئيسية: صورته، وبلمسة واحدة أنت هناك",
-"nl": "Een plek op je beginscherm: de foto, en één tik en je bent er",
-"pl": "Miejsce na ekranie głównym: jego zdjęcie i jedno dotknięcie, by tam być",
-"ru": "Место на главном экране: его фото, и одно касание, чтобы оказаться там",
-"tr": "Ana ekranınızda bir mekân: fotoğrafı ve tek dokunuşla oradasınız",
-"id": "Satu tempat di layar utama: fotonya, dan sekali ketuk untuk berada di sana",
-"ja": "ホーム画面に場所を：写真に触れるだけで、もうそこに",
-"ko": "홈 화면에 장소를: 사진을 한 번 누르면 그곳입니다",
-"zh-Hans": "把场景放上主屏幕：一张照片，轻点即达"
-}
-},
-{
-"id": "grand-ecran-premium",
-"texte": {
-"en": "Big screens: two columns. New Premium page",
-"fr": "Grand écran : deux colonnes. Page Premium refaite",
-"es": "Pantalla grande: dos columnas. Nueva página Premium",
-"pt-BR": "Tela grande: duas colunas. Nova página Premium",
-"de": "Große Bildschirme: zwei Spalten. Neue Premium-Seite",
-"it": "Schermi grandi: due colonne. Nuova pagina Premium",
-"ar": "الشاشات الكبيرة: عمودان. صفحة Premium جديدة",
-"nl": "Grote schermen: twee kolommen. Nieuwe Premium-pagina",
-"pl": "Duże ekrany: dwie kolumny. Nowa strona Premium",
-"ru": "Большие экраны: две колонки. Новая страница Premium",
-"tr": "Büyük ekran: iki sütun. Yeni Premium sayfası",
-"id": "Layar besar: dua kolom. Halaman Premium baru",
-"ja": "大画面は2列表示に。Premiumページも一新",
-"ko": "큰 화면은 두 열로. 새로운 Premium 페이지",
-"zh-Hans": "大屏双栏显示。全新 Premium 页面"
 }
 }
 ],

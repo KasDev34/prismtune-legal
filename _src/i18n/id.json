@@ -282,7 +282,7 @@
 "Rain, waves, wind, storm, wood fire, stream, summer night, rain on an umbrella, storm in a tent, beach, breeze, fireplace, mountain torrent": "Hujan, ombak, angin, badai, api kayu, aliran air, malam musim panas, hujan di payung, badai di tenda, pantai, angin sepoi-sepoi, perapian, banjir gunung",
 "White": "Putih",
 "Pink and brown noise, generated without any loop or gap": "Noise merah muda dan cokelat, dihasilkan tanpa loop atau jeda",
-"5 sounds free forever": "5 suara gratis selamanya",
+"5 sounds in the free version": "5 suara di versi gratis",
 "Rain, waves, white, pink and brown noise": "Hujan, ombak, noise putih, merah muda, dan cokelat",
 "Sleep timer from 15 minutes to 2 hours": "Timer tidur dari 15 menit hingga 2 jam",
 "The sound fades out gently over the last minute, then stops": "Suara meredup secara halus selama satu menit terakhir, lalu berhenti",
@@ -313,6 +313,8 @@
 "Two more slow visuals": "Dua visual lambat tambahan",
 "Stars and tide": "Bintang dan pasang surut",
 "5 calm sounds and sleep timer": "5 suara tenang dan timer tidur",
+"5 minutes of listening a day": "5 menit mendengarkan per hari",
+"Listening without limit, all night long": "Mendengarkan tanpa batas, sepanjang malam",
 "25 / 5 focus timer": "Timer fokus 25/5",
 "Calm 5 / 5 breathing": "Pernapasan tenang 5/5",
 "11 more sounds: storm, storm in a tent, beach, wind, breeze, wood fire, fireplace, stream, mountain torrent, summer night…": "11 suara tambahan: badai, badai di tenda, pantai, angin, sepoi-sepoi, api kayu, perapian, aliran air, sungai pegunungan, malam musim panas…",
@@ -477,7 +479,7 @@
 "Fixes: display, and the TV is freed when music is paused in the background": "Perbaikan: tampilan, dan TV dilepas saat musik dijeda di latar belakang",
 "Evening ritual: breathe while the sound rises and the picture fades to black": "Ritual malam: bernapas saat suara naik dan gambar meredup",
 "In the middle of the night: one dark button plays your last soundscape very softly": "Di tengah malam: satu tombol gelap memutar suasana dengan sangat pelan",
-"Share a mix with a link: your friends listen for free": "Bagikan campuran lewat tautan: teman Anda mendengarkan gratis",
+"Share a mix with a link": "Bagikan campuran lewat tautan",
 "Fractal God redesigned: a golden fractal crystal, engraved and glowing, that opens on every beat": "Fractal God didesain ulang: kristal fraktal emas berukir dan membara yang terbuka di setiap ketukan",
 "Liquid Soul redesigned: living matter lit from within, taking endless shapes with your music": "Liquid Soul didesain ulang: materi hidup yang menyala dari dalam, dengan bentuk tak terbatas mengikuti musik Anda",
 "Smoother visualizers: every effect now follows the sound on every single frame": "Visualizer lebih mulus: semua efek kini mengikuti suara di setiap frame",
@@ -532,5 +534,10 @@
 "Song lists for your rehearsals and concerts": "Daftar lagu untuk latihan dan konser",
 "Delayed start, speed by 1% and personal notes": "Mulai tertunda, kecepatan per 1%, dan catatan pribadi",
 "New visualizer, Prism Caliber: a watch wound by your song. The spring tightens, time stops, then it all opens on the chorus": "Visualizer baru, Prism Caliber: jam yang diputar oleh musikmu. Pegas menegang, waktu berhenti, lalu semuanya terbuka saat refrein",
-"Easier first steps: add your music or allow access to it right from the Listen screen": "Langkah awal lebih mudah: tambahkan musik atau izinkan akses langsung dari layar Dengarkan"
+"Easier first steps: add your music or allow access to it right from the Listen screen": "Langkah awal lebih mudah: tambahkan musik atau izinkan akses langsung dari layar Dengarkan",
+"New opening: the moon rises over the wave": "Pembuka baru: bulan terbit di atas ombak",
+"Studio Pass: Premium in our four apps, with a 3-day free trial on the yearly plan for new subscribers": "Studio Pass: Premium di empat aplikasi kami, dengan uji coba gratis 3 hari pada paket tahunan untuk pelanggan baru",
+"The free version now offers 5 minutes of listening a day. Already had the app? You keep listening without a time limit": "Versi gratis kini menawarkan 5 menit mendengarkan per hari. Sudah punya aplikasinya? Anda tetap mendengarkan tanpa batas waktu",
+"Fixed: the stop time stays visible when you pause": "Diperbaiki: waktu berhenti tetap terlihat saat dijeda",
+"Fixed: the app opens on your last choice, and play starts what you see": "Diperbaiki: aplikasi terbuka pada pilihan terakhir, dan tombol putar memulai yang terlihat"
 }
