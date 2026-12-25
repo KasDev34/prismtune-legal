@@ -179,7 +179,16 @@ def lang_switch(page, lang):
         href = href or "./"
         cur = ' aria-current="true"' if l == lang else ""
         links.append(f'          <a href="{href}" hreflang="{l}"{cur}>{NAMES[l]}</a>')
-    return ('<details class="langs"><summary aria-label="Language">' + NAMES[lang] + '</summary><div class="lang">\n' + "\n".join(links) + "\n      </div></details>")
+    return ('<details class="langs"><summary aria-label="Language"><span class="long">' + NAMES[lang] + '</span><span class="short">' + lang.upper() + '</span></summary><div class="lang">\n' + "\n".join(links) + "\n      </div></details>")
+
+
+def keep_together(s, lang):
+    """Espaces insécables : « 4,99 € », « 100 % » partout, et la ponctuation française, pour ne jamais couper à cet endroit."""
+    def text(m):
+        x = re.sub(r"(?<=\d) (?=[€%])", "\u00a0", m[0])
+        return re.sub(r" (?=[?!:;»])|(?<=«) ", "\u00a0", x) if lang == "fr" else x
+    parts = re.split(r"(<script\b.*?</script>|<style\b.*?</style>)", s, flags=re.S)
+    return "".join(p if i % 2 else re.sub(r"(?<=>)[^<>]+(?=<)", text, p) for i, p in enumerate(parts))
 
 
 def build(page, lang):
@@ -218,6 +227,7 @@ def build(page, lang):
     js = "lang.js?v=3" if lang == "en" else "../lang.js?v=3"
     s = re.sub(r'\s*<script src="(\.\./)?lang\.js[^"]*"></script>', "", s)
     s = s.replace("</head>", f'<script src="{js}"></script>\n</head>', 1)
+    s = keep_together(s, lang)
     if lang == "ar":
         s = s.replace('<main>', '<main dir="rtl">', 1)
     folder = OUTPUT if lang == "en" else os.path.join(OUTPUT, lang)

@@ -150,7 +150,7 @@ def screens(app, lang):
 
 def files(lang):
     """Dossier de presse : fabriqué par vf-tc/site-presse.py dans presse/."""
-    size = lambda f: f"{os.path.getsize(os.path.join(os.path.dirname(SRC), 'presse', f)) / 1e6:.1f} Mo" if lang == "fr" else f"{os.path.getsize(os.path.join(os.path.dirname(SRC), 'presse', f)) / 1e6:.1f} MB"
+    size = lambda f: f"{os.path.getsize(os.path.join(os.path.dirname(SRC), 'presse', f)) / 1e6:.1f}".replace(".", "," if lang == "fr" else ".") + (" Mo" if lang == "fr" else " MB")
     out = f'<a href="presse/PrismTuneStudio-logos.zip"><img src="img/studio-icon.png?v=2" alt="" width="180" height="180" loading="lazy">{e("press.logos", lang)}<small>ZIP, {size("PrismTuneStudio-logos.zip")}</small></a>'
     for p, n, i, *_ in APPS_LIST:
         out += f'<a href="presse/{n}-screenshots.zip"><img src="{i}" alt="" width="180" height="180" loading="lazy">{n}<small>{e("press.shots", lang)}. ZIP, {size(n + "-screenshots.zip")}</small></a>'

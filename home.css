@@ -53,7 +53,6 @@
 .home .tags { gap: 4px 18px; }
 .home .app .shot { justify-self: center; align-self: end; width: min(270px, 70vw); height: 400px; margin-top: 36px; overflow: hidden; border-radius: 34px 34px 0 0; box-shadow: 0 0 0 1px #ffffff40, 0 24px 60px #0007; }
 .home .app .shot img { width: 100%; display: block; }
-.home .app:first-child .shot img { width: 124%; max-width: none; margin: -54% -12% 0; }
 /* Engagements : du texte, pas de cartes */
 .home .cards { gap: 40px; }
 .home .card { background: none; border: 0; border-top: 1px solid #ffffff2b; border-radius: 0; padding: 22px 0 0; -webkit-backdrop-filter: none; backdrop-filter: none; }
@@ -68,7 +67,6 @@
   .home .app .shot { height: 250px; margin-top: 22px; }
   .qa { grid-template-columns: 1fr; }
 }
-.home .app:first-child .shot img { width: 124%; max-width: none; margin: -54% -12% 0; }
 @media (max-width: 820px) { .tabs .drop { display: block; border-radius: 20px; } }
 /* Nos engagements : quatre phrases en grand, les prix à côté */
 .vow { display: grid; grid-template-columns: 1.1fr 1fr; gap: 56px; align-items: center; margin-top: 22px; }

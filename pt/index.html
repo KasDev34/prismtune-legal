@@ -35,13 +35,13 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "name": "PrismTune Studio", "url": "https://prismtunestudio.com/", "logo": "https://prismtunestudio.com/img/studio-icon.png", "email": "contact@prismtunestudio.com", "sameAs": ["https://www.youtube.com/channel/UCeotnayKEzNgViLocr8URzA", "https://www.tiktok.com/@prismtune.studio"], "@id": "https://prismtunestudio.com/#studio"}, {"@type": "WebSite", "name": "PrismTune Studio", "url": "https://prismtunestudio.com/pt/", "inLanguage": "pt", "publisher": {"@id": "https://prismtunestudio.com/#studio"}}, {"@type": "ItemList", "itemListElement": [{"position": 1, "@type": "ListItem", "item": {"@type": "MobileApplication", "name": "PrismTune", "url": "https://prismtunestudio.com/pt/prismtune.html"}}, {"position": 2, "@type": "ListItem", "item": {"@type": "MobileApplication", "name": "PrismPractice", "url": "https://prismtunestudio.com/pt/prismpractice.html"}}, {"position": 3, "@type": "ListItem", "item": {"@type": "MobileApplication", "name": "PrismPitch", "url": "https://prismtunestudio.com/pt/prismpitch.html"}}, {"position": 4, "@type": "ListItem", "item": {"@type": "MobileApplication", "name": "PrismFlow", "url": "https://prismtunestudio.com/pt/prismflow.html"}}]}]}</script>
 <link rel="icon" href="../img/studio-icon.png?v=2">
 <link rel="stylesheet" href="../style.css?v=20261211g">
-<link rel="stylesheet" href="../app.css?v=4">
-<link rel="stylesheet" href="../studio.css?v=3">
-<link rel="stylesheet" href="../home.css?v=20261217b">
+<link rel="stylesheet" href="../app.css?v=5">
+<link rel="stylesheet" href="../studio.css?v=4">
+<link rel="stylesheet" href="../home.css?v=20261225">
 <style>
-  .downloads { display: grid; grid-template-columns: 2fr repeat(3, 1fr); gap: 24px; margin-top: 32px; }
-  .downloads .stores { margin-top: 8px; }
-  @media (max-width: 1040px) { .downloads { grid-template-columns: repeat(2, 1fr); } }
+  .downloads { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 32px; }
+  .downloads .stores { margin-top: 8px; flex-direction: column; align-items: flex-start; }
+  @media (max-width: 1040px) { .downloads { grid-template-columns: repeat(2, 1fr); } .downloads .stores { flex-direction: row; } }
   @media (max-width: 740px) { .downloads { grid-template-columns: 1fr; } }
 </style>
 <script src="../lang.js?v=3"></script>
@@ -58,7 +58,7 @@
       <a href="videos.html">Vídeos</a>
       <a href="news.html">Novidades</a>
       <a href="./#contact">Contato</a>
-      <details class="langs"><summary aria-label="Language">Português</summary><div class="lang">
+      <details class="langs"><summary aria-label="Language"><span class="long">Português</span><span class="short">PT</span></summary><div class="lang">
           <a href="../" hreflang="en">English</a>
           <a href="../fr/" hreflang="fr">Français</a>
           <a href="../es/" hreflang="es">Español</a>
@@ -122,7 +122,7 @@
           <p class="desc">Escolha entre 55 visualizadores, incluindo 6 gratuitos, e crie clipes de vídeo que acompanham o ritmo.</p>
           <a class="more" lang="pt" href="prismtune.html">Conheça o PrismTune →</a>
           <div class="stores"><a class="badge-store" href="https://apps.apple.com/app/id6841170456" target="_blank" rel="noopener"><img lang="pt" src="../img/badges/white-pt.svg" alt="Baixar na App Store" height="48"></a><a class="badge-store" href="https://play.google.com/store/apps/details?id=com.prismtune.app" target="_blank" rel="noopener"><img lang="pt" src="../img/badges/gplay-pt.png" alt="Disponível no Google Play" height="48"></a></div>
-        </div><div class="shot"><img lang="pt" src="../img/tune-cristal-pt.jpg" alt="" loading="lazy"></div></article>
+        </div><div class="shot"><img lang="pt" src="../img/tune-ecran-pt.jpg" alt="" loading="lazy"></div></article>
         <article class="app"><div class="txt">
           <span class="tags"><span class="tag live" lang="pt">Disponível no iPhone</span><span class="tag test" lang="pt">Em teste no Android</span></span>
           <div class="head">
@@ -227,7 +227,7 @@
           <details name="faq"><summary><h3 lang="pt">Quais telefones são compatíveis?</h3></summary><p lang="pt">iPhones com iOS 17 ou posterior, e telefones Android com versão 8 ou posterior.</p></details>
           <details name="faq"><summary><h3 lang="pt">O PrismTune toca Spotify ou Apple Music?</h3></summary><p lang="pt">Não. O PrismTune toca a música que é sua, salva no seu telefone, e rádios da Internet.</p></details>
           <details name="faq"><summary><h3 lang="pt">O microfone grava alguma coisa?</h3></summary><p>PrismPitch e PrismTune analisam o som no seu celular sem gravá-lo. No PrismPractice, você pode gravar uma tomada e ouvi-la depois.</p></details>
-          <details name="faq"><summary><h3 lang="pt">Quando os apps chegarão ao Google Play?</h3></summary><p lang="pt">O PrismTune, o PrismPitch e o PrismFlow já estão no Google Play. Os outros apps estão em teste e chegarão assim que ele terminar.</p></details>
+          <details name="faq"><summary><h3 lang="pt">Quando os apps chegarão ao Google Play?</h3></summary><p lang="pt">O PrismTune, o PrismPitch e o PrismFlow já estão no Google Play. O PrismPractice está em teste e chegará assim que ele terminar.</p></details>
         </div>
       </div>
     </section>
