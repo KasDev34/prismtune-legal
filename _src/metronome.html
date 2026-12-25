@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>x</title>
+<link rel="icon" href="img/studio-icon.png?v=2">
+<link rel="stylesheet" href="style.css?v=20261211g">
+<link rel="stylesheet" href="app.css?v=4">
+<link rel="stylesheet" href="home.css?v=20261217b">
+<link rel="stylesheet" href="studio.css?v=3">
+</head>
+<body class="page home p-metronome">
+<div class="wrap">
+
+  <!--entete-->
+
+  <main>
+    <div class="title"><h1>[[nav.metronome]]</h1><p class="lead">[[metro.sub]]</p></div>
+    <div class="bench metro" id="metro" data-start="[[metro.start]]" data-stop="[[tool.stop]]">
+      <div class="beats" dir="ltr"></div>
+      <div class="tempo" dir="ltr"><button type="button" class="step" data-d="-1" aria-label="[[metro.slower]]">−</button><p><input type="number" min="30" max="300" value="100" inputmode="numeric" aria-label="[[metro.bpm]]"><span dir="auto">[[metro.bpm]]</span></p><button type="button" class="step" data-d="1" aria-label="[[metro.faster]]">+</button></div>
+      <input class="slide" type="range" min="30" max="300" value="100" aria-label="[[metro.bpm]]" dir="ltr">
+      <div class="acts"><button type="button" class="go-btn">[[metro.start]]</button><button type="button" class="tap">[[metro.tap]]</button></div>
+      <div class="opts"><fieldset><legend>[[metro.beats]]</legend><div class="picks" data-k="beats"></div></fieldset><fieldset><legend>[[metro.sub2]]</legend><div class="picks" data-k="div"></div></fieldset></div>
+    </div>
+    <section class="onphone">
+      <img src="img/pitch-icon.png?v=2" alt="" width="96" height="96">
+      <div><h2>[[tools.app]]</h2><p>[[tools.apptext]]</p><!--stores-pitch--></div>
+    </section>
+  </main>
+
+  <!--pied-->
+</div>
+<script src="lang.js"></script>
+<script src="studio.js?v=1" defer></script>
+<script src="outils-metronome.js?v=1" defer></script>
+<script data-goatcounter="https://ksm.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>x</title>
+<link rel="icon" href="img/studio-icon.png?v=2">
+<link rel="stylesheet" href="style.css?v=20261211g">
+<link rel="stylesheet" href="app.css?v=4">
+<link rel="stylesheet" href="home.css?v=20261217b">
+<link rel="stylesheet" href="studio.css?v=3">
+</head>
+<body class="page home p-tuner">
+<div class="wrap">
+
+  <!--entete-->
+
+  <main>
+    <div class="title"><h1>[[nav.tuner]]</h1><p class="lead">[[tuner.sub]]</p></div>
+    <div class="bench" id="tuner" data-wait="[[tuner.wait]]" data-low="[[tuner.low]]" data-high="[[tuner.high]]" data-ok="[[tuner.ok]]" data-denied="[[tuner.denied]]" data-start="[[tuner.start]]" data-stop="[[tool.stop]]">
+      <div class="picks" role="group"><button type="button" data-i="guitar" aria-pressed="true">[[inst.guitar]]</button><button type="button" data-i="bass" aria-pressed="false">[[inst.bass]]</button><button type="button" data-i="ukulele" aria-pressed="false">[[inst.ukulele]]</button><button type="button" data-i="violin" aria-pressed="false">[[inst.violin]]</button><button type="button" data-i="any" aria-pressed="false">[[inst.any]]</button></div>
+      <div class="dial" dir="ltr"><svg viewBox="0 0 640 330" aria-hidden="true"></svg><p class="note"><b></b><sub></sub></p></div>
+      <p class="say" role="status">[[tuner.wait]]</p>
+      <p class="hz" dir="ltr"></p>
+      <button type="button" class="go-btn">[[tuner.start]]</button>
+      <div class="strings" dir="ltr"></div>
+      <p class="quiet hint">[[tuner.ref]]</p>
+    </div>
+    <section class="twoq"><div><h2>[[tuner.h1]]</h2><p>[[tuner.a1]]</p></div><div><h2>[[tuner.h2]]</h2><p>[[tuner.a2]]</p></div></section>
+    <section class="onphone">
+      <img src="img/pitch-icon.png?v=2" alt="" width="96" height="96">
+      <div><h2>[[tools.app]]</h2><p>[[tools.apptext]]</p><!--stores-pitch--></div>
+    </section>
+  </main>
+
+  <!--pied-->
+</div>
+<script src="lang.js"></script>
+<script src="studio.js?v=1" defer></script>
+<script src="outils-accordeur.js?v=1" defer></script>
+<script data-goatcounter="https://ksm.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

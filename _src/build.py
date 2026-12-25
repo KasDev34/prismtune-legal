@@ -5,6 +5,7 @@ Usage (depuis le dossier du site) : python3 -I _src/build.py
 - Autres langues : fr/, es/, de/, it/, pt/, ar/ (une adresse par langue, pour Google).
 - Chaque page : une seule langue, titre et description traduits (meta.py), liens hreflang, données schema.org,
   aperçu de partage (Open Graph / X), sélecteur de langue en liens.
+- Menu, pied de page, réseaux, vidéos, versions : studio.py (une seule liste pour tout le site).
 - Crée aussi sitemap.xml. Le dossier _src n'est pas publié par GitHub Pages (Jekyll ignore les dossiers « _ »).
 Les nouveaux textes {{clé}} viennent de i18n/<langue>.json. Les blocs lang existants restent pris en charge.
 PRISMTUNE_OUTPUT_DIR permet de vérifier les pages dans un dossier distinct, sans remplacer le site.
@@ -21,6 +22,7 @@ SITE = os.path.dirname(SRC)
 OUTPUT = os.environ.get("PRISMTUNE_OUTPUT_DIR") or SITE
 sys.path.insert(0, SRC)
 from meta import META, APPS  # noqa: E402
+import studio  # noqa: E402
 
 BASE = "https://prismtunestudio.com/"
 LANGS = ["en", "fr", "es", "de", "it", "pt", "ar", "nl", "pl", "ru", "tr", "id", "ja", "ko", "zh"]
@@ -35,7 +37,7 @@ SHOT = {"en": "screenshot", "fr": "capture d'écran", "es": "captura de pantalla
         "ja": "スクリーンショット", "ko": "스크린샷", "zh": "截图"}
 SCREEN = {"en": "{} screen", "fr": "Écran de {}", "es": "Pantalla de {}", "de": "{}-Bildschirm", "it": "Schermata di {}",
           "pt": "Tela do {}", "ar": "شاشة {}", "nl": "Scherm van {}", "pl": "Ekran {}", "ru": "Экран {}", "tr": "{} ekranı", "id": "Layar {}", "ja": "{}の画面", "ko": "{} 화면", "zh": "{} 界面"}
-PAGES = ["index", "prismtune", "prismpractice", "prismpitch", "prismflow"]
+PAGES = ["index", "prismtune", "prismpractice", "prismpitch", "prismflow", *studio.PAGE_META]
 
 
 @lru_cache(maxsize=None)
@@ -115,7 +117,7 @@ def strip_other_langs(s, lang):
 
 
 def head_block(page, lang):
-    title, desc = META[page][lang]
+    title, desc = META[page][lang] if page in META else studio.meta(page, lang)
     t, d = html.escape(title, quote=True), html.escape(desc, quote=True)
     social = BASE + (APPS[page]["social"] if page in APPS else "img/social-studio.jpg")
     lines = [
@@ -143,7 +145,7 @@ def head_block(page, lang):
 
 def schema(page, lang):
     org = {"@type": "Organization", "name": "PrismTune Studio", "url": BASE,
-           "logo": BASE + "img/studio-icon.png", "email": "contact@prismtunestudio.com"}
+           "logo": BASE + "img/studio-icon.png", "email": "contact@prismtunestudio.com", "sameAs": [u for _, u, _ in studio.SOCIAL if u]}
     if page == "index":
         apps = [{"@type": "MobileApplication", "name": a["name"], "url": url(lang, p)} for p, a in APPS.items()]
         return {"@context": "https://schema.org", "@graph": [
@@ -152,6 +154,13 @@ def schema(page, lang):
              "publisher": {"@id": BASE + "#studio"}},
             {"@type": "ItemList", "itemListElement": [dict(position=i + 1, **{"@type": "ListItem", "item": a})
                                                       for i, a in enumerate(apps)]}]}
+    if page not in APPS:
+        title, desc = studio.meta(page, lang)
+        node = {"@type": "WebPage", "name": title, "description": desc, "url": url(lang, page), "inLanguage": lang, "publisher": org}
+        if page in ("tuner", "metronome"):
+            node.update({"@type": "WebApplication", "name": studio.t("nav." + page, lang), "applicationCategory": "MultimediaApplication", "operatingSystem": "Any",
+                         "browserRequirements": "Web Audio", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}})
+        return dict({"@context": "https://schema.org"}, **node)
     a = APPS[page]
     return {"@context": "https://schema.org", "@type": "MobileApplication", "name": a["name"],
             "description": META[page][lang][1], "url": url(lang, page), "inLanguage": lang,
@@ -178,6 +187,7 @@ def build(page, lang):
     if lang in I18N:
         s = localize(s, lang, page)
     s = strip_other_langs(s, lang)
+    s = studio.fill(s, page, lang)  # menu, pied de page, vidéos, versions… communs à toutes les pages
     # Les clés sont du texte brut. L'anglais sert de repli pendant la traduction.
     strings = translations(lang)
     if lang not in ("fr", "en"):
@@ -199,7 +209,7 @@ def build(page, lang):
     s = re.sub(r'alt="(Prism\w+) screen"', lambda m: f'alt="{SCREEN[lang].format(m.group(1))}"', s)
     # chemins : les pages de langue sont un dossier plus bas
     if lang != "en":
-        s = re.sub(r'(src|href)="(img/|video/|home\.|app\.|style\.css|lang\.js|privacy-policy|prism\w+-privacy-policy)',
+        s = re.sub(r'(src|href)="(img/|video/|presse/|home\.|app\.|studio\.|outils-|style\.css|lang\.js|privacy-policy|prism\w+-privacy-policy)',
                    r'\1="../\2', s)
     # pages françaises : ouvrir directement la partie française des politiques de confidentialité
     if lang == "fr":

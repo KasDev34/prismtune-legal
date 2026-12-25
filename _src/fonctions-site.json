@@ -1,0 +1,690 @@
+{
+"pitch": [
+{
+"id": "refonte-2",
+"texte": {
+"en": "New design, clearer to read, also made for large screens",
+"fr": "Nouveau design, plus lisible, pensé aussi pour les grands écrans",
+"es": "Nuevo diseño, más legible, también para pantallas grandes",
+"pt-BR": "Novo design, mais legível, também para telas grandes",
+"de": "Neues Design, besser lesbar, auch für große Bildschirme",
+"it": "Nuovo design, più leggibile, anche per schermi grandi",
+"ar": "تصميم جديد أوضح للقراءة، ومناسب للشاشات الكبيرة أيضًا",
+"nl": "Nieuw ontwerp, beter leesbaar, ook voor grote schermen",
+"pl": "Nowy wygląd, czytelniejszy, także na duże ekrany",
+"ru": "Новый дизайн: читается легче, в том числе на больших экранах",
+"tr": "Yeni tasarım: daha okunaklı, büyük ekranlara da uygun",
+"id": "Desain baru, lebih mudah dibaca, juga untuk layar besar",
+"ja": "見やすくなった新デザイン、大きな画面にも対応",
+"ko": "더 읽기 쉬운 새 디자인, 큰 화면도 지원",
+"zh-Hans": "全新设计，更易读，也适配大屏幕"
+}
+},
+{
+"id": "gratte",
+"texte": {
+"en": "Strum all the strings: each one shows if it is in tune",
+"fr": "Grattez toutes les cordes : chacune montre si elle est juste",
+"es": "Rasguea todas las cuerdas: cada una muestra si está afinada",
+"pt-BR": "Toque todas as cordas: cada uma mostra se está afinada",
+"de": "Alle Saiten anschlagen: Jede zeigt, ob sie stimmt",
+"it": "Suona tutte le corde: ognuna mostra se è intonata",
+"ar": "مرّر على كل الأوتار: يُظهر كل وتر إن كان مضبوطًا",
+"nl": "Sla alle snaren aan: elke snaar toont of hij zuiver is",
+"pl": "Uderz wszystkie struny: każda pokaże, czy stroi",
+"ru": "Проведите по всем струнам: каждая покажет, настроена ли она",
+"tr": "Tüm tellere vurun: her biri akortlu olup olmadığını gösterir",
+"id": "Genjreng semua senar: tiap senar menunjukkan sudah pas atau belum",
+"ja": "全弦を一度に弾くと、弦ごとに合っているか表示",
+"ko": "모든 줄을 한 번에 치면 줄마다 맞는지 표시",
+"zh-Hans": "扫响所有弦：每根弦都显示是否已调准"
+}
+},
+{
+"id": "instruments-monde",
+"texte": {
+"en": "12 more instruments, from double bass to oud and shamisen",
+"fr": "12 instruments de plus, de la contrebasse à l'oud et au shamisen",
+"es": "12 instrumentos más, del contrabajo al laúd árabe y el shamisen",
+"pt-BR": "Mais 12 instrumentos, do contrabaixo ao alaúde árabe e ao shamisen",
+"de": "12 weitere Instrumente, vom Kontrabass bis Oud und Shamisen",
+"it": "12 strumenti in più, dal contrabbasso all'oud e allo shamisen",
+"ar": "12 آلة إضافية، من الكونترباص إلى العود والشاميسن",
+"nl": "12 extra instrumenten, van contrabas tot oed en shamisen",
+"pl": "12 nowych instrumentów, od kontrabasu po oud i shamisen",
+"ru": "Ещё 12 инструментов: от контрабаса до уда и сямисэна",
+"tr": "Kontrbastan uda ve şamisene 12 enstrüman daha",
+"id": "12 instrumen lagi, dari kontrabas hingga oud dan shamisen",
+"ja": "コントラバスからウード、三味線まで12の楽器を追加",
+"ko": "콘트라베이스부터 우드, 샤미센까지 악기 12종 추가",
+"zh-Hans": "新增 12 种乐器，从低音提琴到乌德琴和三味线"
+}
+},
+{
+"id": "grooves",
+"texte": {
+"en": "Drum grooves with the metronome: rock, funk, bossa nova…",
+"fr": "Des rythmes de batterie au métronome : rock, funk, bossa nova…",
+"es": "Ritmos de batería en el metrónomo: rock, funk, bossa nova…",
+"pt-BR": "Ritmos de bateria no metrônomo: rock, funk, bossa nova…",
+"de": "Drum-Grooves im Metronom: Rock, Funk, Bossa nova …",
+"it": "Groove di batteria nel metronomo: rock, funk, bossa nova…",
+"ar": "إيقاعات طبول مع المترونوم: روك وفانك وبوسا نوفا…",
+"nl": "Drumgrooves bij de metronoom: rock, funk, bossa nova…",
+"pl": "Rytmy perkusyjne w metronomie: rock, funk, bossa nova…",
+"ru": "Ритмы ударных в метрономе: рок, фанк, босанова…",
+"tr": "Metronomda davul ritimleri: rock, funk, bossa nova…",
+"id": "Irama drum di metronom: rock, funk, bossa nova…",
+"ja": "メトロノームにドラムのリズム：ロック、ファンク、ボサノヴァなど",
+"ko": "메트로놈에 드럼 리듬: 록, 펑크, 보사노바 등",
+"zh-Hans": "节拍器新增鼓点：摇滚、放克、波萨诺瓦等"
+}
+},
+{
+"id": "gammes-manche",
+"texte": {
+"en": "Scales across the whole neck, in your own tuning",
+"fr": "Les gammes sur tout le manche, dans votre accordage",
+"es": "Escalas en todo el mástil, en tu propia afinación",
+"pt-BR": "Escalas em todo o braço, na sua afinação",
+"de": "Skalen über das ganze Griffbrett, in deiner Stimmung",
+"it": "Scale su tutto il manico, nella tua accordatura",
+"ar": "السلالم على كامل العنق وفق ضبط آلتك",
+"nl": "Toonladders over de hele hals, in jouw stemming",
+"pl": "Skale na całym gryfie, w Twoim stroju",
+"ru": "Гаммы по всему грифу, в вашем строе",
+"tr": "Tüm sap boyunca, kendi akordunuzda gamlar",
+"id": "Tangga nada di seluruh leher, dalam setelan Anda",
+"ja": "あなたのチューニングで、指板全体にスケールを表示",
+"ko": "내 튜닝 그대로 지판 전체에 스케일 표시",
+"zh-Hans": "按你的调弦，在整个指板上显示音阶"
+}
+},
+{
+"id": "nom-accord",
+"texte": {
+"en": "Play a chord, the app names it",
+"fr": "Jouez un accord, l'app le nomme",
+"es": "Toca un acorde y la app te dice cuál es",
+"pt-BR": "Toque um acorde e o app diz qual é",
+"de": "Akkord spielen, die App nennt ihn",
+"it": "Suona un accordo, l'app ti dice qual è",
+"ar": "اعزف تآلفًا وسيخبرك التطبيق باسمه",
+"nl": "Speel een akkoord, de app noemt het",
+"pl": "Zagraj akord, a aplikacja go nazwie",
+"ru": "Сыграйте аккорд, приложение назовёт его",
+"tr": "Bir akor çalın, uygulama adını söylesin",
+"id": "Mainkan akor, aplikasi menyebut namanya",
+"ja": "コードを弾くと、アプリが名前を表示",
+"ko": "코드를 치면 앱이 이름을 알려 줍니다",
+"zh-Hans": "弹一个和弦，应用告诉你它的名字"
+}
+},
+{
+"id": "exercices-2",
+"texte": {
+"en": "New exercises: long tones, vibrato and chords by ear",
+"fr": "Nouveaux exercices : notes tenues, vibrato et accords à l'oreille",
+"es": "Nuevos ejercicios: notas largas, vibrato y acordes de oído",
+"pt-BR": "Novos exercícios: notas longas, vibrato e acordes de ouvido",
+"de": "Neue Übungen: lange Töne, Vibrato und Akkorde nach Gehör",
+"it": "Nuovi esercizi: note lunghe, vibrato e accordi a orecchio",
+"ar": "تمارين جديدة: نغمات طويلة واهتزاز وتآلفات بالسمع",
+"nl": "Nieuwe oefeningen: lange tonen, vibrato en akkoorden op gehoor",
+"pl": "Nowe ćwiczenia: długie dźwięki, wibrato i akordy na słuch",
+"ru": "Новые упражнения: долгие ноты, вибрато и аккорды на слух",
+"tr": "Yeni alıştırmalar: uzun sesler, vibrato ve kulakla akorlar",
+"id": "Latihan baru: nada panjang, vibrato, dan akor dengan telinga",
+"ja": "新しい練習：ロングトーン、ビブラート、コードの聞き取り",
+"ko": "새 연습: 롱톤, 비브라토, 코드 듣기",
+"zh-Hans": "新练习：长音、颤音和听辨和弦"
+}
+},
+{
+"id": "accorder-toucher",
+"texte": {
+"en": "Tune by touch, eyes closed, with vibrations",
+"fr": "Accordez au toucher, les yeux fermés, grâce aux vibrations",
+"es": "Afina al tacto, con los ojos cerrados, con vibraciones",
+"pt-BR": "Afine pelo tato, de olhos fechados, com vibrações",
+"de": "Nach Gefühl stimmen, mit geschlossenen Augen, per Vibration",
+"it": "Accorda al tatto, a occhi chiusi, con le vibrazioni",
+"ar": "اضبط باللمس بعينين مغمضتين، عبر الاهتزاز",
+"nl": "Stem op gevoel, met je ogen dicht, via trillingen",
+"pl": "Strój dotykiem, z zamkniętymi oczami, dzięki wibracjom",
+"ru": "Настройка на ощупь, с закрытыми глазами, по вибрации",
+"tr": "Gözler kapalı, titreşimle akort yapın",
+"id": "Setel dengan mata tertutup, lewat getaran",
+"ja": "目を閉じたまま、振動でチューニング",
+"ko": "눈을 감고 진동으로 조율",
+"zh-Hans": "闭着眼睛，靠振动调音"
+}
+},
+{
+"id": "mesures-2",
+"texte": {
+"en": "New time signatures: 3/8, 5/8, 9/8 and 11/8",
+"fr": "Nouvelles mesures : 3/8, 5/8, 9/8 et 11/8",
+"es": "Nuevos compases: 3/8, 5/8, 9/8 y 11/8",
+"pt-BR": "Novos compassos: 3/8, 5/8, 9/8 e 11/8",
+"de": "Neue Taktarten: 3/8, 5/8, 9/8 und 11/8",
+"it": "Nuovi tempi: 3/8, 5/8, 9/8 e 11/8",
+"ar": "موازين جديدة: 3/8 و5/8 و9/8 و11/8",
+"nl": "Nieuwe maatsoorten: 3/8, 5/8, 9/8 en 11/8",
+"pl": "Nowe metra: 3/8, 5/8, 9/8 i 11/8",
+"ru": "Новые размеры: 3/8, 5/8, 9/8 и 11/8",
+"tr": "Yeni ölçüler: 3/8, 5/8, 9/8 ve 11/8",
+"id": "Birama baru: 3/8, 5/8, 9/8, dan 11/8",
+"ja": "新しい拍子：3/8、5/8、9/8、11/8",
+"ko": "새 박자: 3/8, 5/8, 9/8, 11/8",
+"zh-Hans": "新拍号：3/8、5/8、9/8 和 11/8"
+}
+}
+],
+"practice": [
+{
+"id": "melangeur",
+"texte": {
+"en": "Live mixer: voice, drums, bass and the rest",
+"fr": "Mélangeur en direct : voix, batterie, basse et le reste",
+"es": "Mezclador en directo: voz, batería, bajo y el resto",
+"pt-BR": "Mixer ao vivo: voz, bateria, baixo e o resto",
+"de": "Live-Mixer: Stimme, Schlagzeug, Bass und der Rest",
+"it": "Mixer dal vivo: voce, batteria, basso e il resto",
+"ar": "مازج مباشر: الصوت والطبول والباص والباقي",
+"nl": "Live mixer: stem, drums, bas en de rest",
+"pl": "Mikser na żywo: głos, perkusja, bas i reszta",
+"ru": "Микшер в реальном времени: голос, ударные, бас и остальное",
+"tr": "Canlı mikser: vokal, davul, bas ve kalanlar",
+"id": "Mixer langsung: vokal, drum, bas, dan sisanya",
+"ja": "リアルタイムミキサー：ボーカル、ドラム、ベース、その他",
+"ko": "실시간 믹서: 보컬, 드럼, 베이스, 나머지",
+"zh-Hans": "实时混音：人声、鼓、贝斯和其他"
+}
+},
+{
+"id": "effacement",
+"texte": {
+"en": "A track that fades lap after lap, until you play alone",
+"fr": "Une piste s'efface tour après tour, jusqu'à ce que vous jouiez seul",
+"es": "Una pista que baja vuelta a vuelta, hasta que tocas sin ella",
+"pt-BR": "Uma faixa que some volta após volta, até você tocar sem ela",
+"de": "Eine Spur wird Runde für Runde leiser, bis du allein spielst",
+"it": "Una traccia che svanisce giro dopo giro, finché suoni senza",
+"ar": "مسار يخفت دورة بعد دورة حتى تعزف وحدك",
+"nl": "Een spoor dat ronde na ronde zachter wordt, tot je alleen speelt",
+"pl": "Ścieżka cichnie z każdym okrążeniem, aż grasz bez niej",
+"ru": "Дорожка затихает с каждым кругом, пока вы не сыграете без неё",
+"tr": "Her turda kısılan parça: sonunda tek başınıza çalarsınız",
+"id": "Trek yang memudar tiap putaran, sampai Anda main sendiri",
+"ja": "周回ごとに小さくなるトラック、最後はあなただけの演奏に",
+"ko": "반복할수록 작아지는 트랙, 마지막엔 혼자 연주",
+"zh-Hans": "音轨逐圈减弱，直到你独自演奏"
+}
+},
+{
+"id": "notes-jouees",
+"texte": {
+"en": "Bass tablature and voice notes, read from the song",
+"fr": "La tablature de basse et les notes de la voix, lues dans le morceau",
+"es": "Tablatura de bajo y notas de la voz, leídas de la canción",
+"pt-BR": "Tablatura de baixo e notas da voz, lidas da música",
+"de": "Bass-Tabulatur und Gesangsnoten, aus dem Song gelesen",
+"it": "Tablatura del basso e note della voce, lette dal brano",
+"ar": "تابلاتشر الباص ونغمات الصوت، مقروءة من المقطوعة",
+"nl": "Bastabs en zangnoten, uit het nummer gelezen",
+"pl": "Tabulatura basu i nuty głosu, odczytane z utworu",
+"ru": "Табулатура баса и ноты голоса прямо из песни",
+"tr": "Şarkıdan okunan bas tabı ve vokal notaları",
+"id": "Tab bas dan nada vokal, dibaca dari lagu",
+"ja": "曲から読み取ったベースのタブ譜とボーカルの音",
+"ko": "곡에서 읽어 낸 베이스 타브와 보컬 음",
+"zh-Hans": "从歌曲中读出贝斯谱和人声音符"
+}
+},
+{
+"id": "clic-cale",
+"texte": {
+"en": "A click that follows the song, even slowed down",
+"fr": "Un clic qui suit le morceau, même au ralenti",
+"es": "Un clic que sigue la canción, incluso ralentizada",
+"pt-BR": "Um clique que segue a música, mesmo desacelerada",
+"de": "Ein Klick, der dem Song folgt, auch verlangsamt",
+"it": "Un click che segue il brano, anche rallentato",
+"ar": "نقرة تتبع المقطوعة حتى عند إبطائها",
+"nl": "Een klik die het nummer volgt, ook vertraagd",
+"pl": "Klik, który podąża za utworem, nawet zwolnionym",
+"ru": "Щелчок следует за песней даже в замедлении",
+"tr": "Yavaşlatılsa da şarkıyı izleyen klik",
+"id": "Klik yang mengikuti lagu, meski diperlambat",
+"ja": "スローでも曲に合わせて鳴るクリック",
+"ko": "느리게 해도 곡을 따라가는 클릭",
+"zh-Hans": "节拍跟随歌曲，慢放也不脱拍"
+}
+},
+{
+"id": "boucle-mesures",
+"texte": {
+"en": "Loops by bars, and the same passage found elsewhere",
+"fr": "Boucles par mesures, et le même passage retrouvé ailleurs",
+"es": "Bucles por compases, y el mismo pasaje localizado en otra parte",
+"pt-BR": "Loops por compassos, e o mesmo trecho encontrado em outro ponto",
+"de": "Loops nach Takten, gleiche Stellen im Song gefunden",
+"it": "Loop per battute, e lo stesso passaggio trovato altrove",
+"ar": "تكرار بالموازير، والعثور على المقطع نفسه في مواضع أخرى",
+"nl": "Loops per maat, en dezelfde passage elders gevonden",
+"pl": "Pętle co do taktu i ten sam fragment znaleziony gdzie indziej",
+"ru": "Петли по тактам и поиск такого же фрагмента в песне",
+"tr": "Ölçüye göre döngüler; aynı pasaj başka yerde de bulunur",
+"id": "Loop per birama, dan bagian yang sama ditemukan di tempat lain",
+"ja": "小節単位のループ、同じフレーズを曲中から検索",
+"ko": "마디 단위 반복, 같은 구간을 다른 곳에서도 찾기",
+"zh-Hans": "按小节循环，并找出歌中相同的段落"
+}
+},
+{
+"id": "seance-guidee",
+"texte": {
+"en": "Guided session: your hardest passages, at the right speed",
+"fr": "Séance guidée : vos passages les plus durs, à la bonne vitesse",
+"es": "Sesión guiada: tus pasajes más difíciles, a la velocidad justa",
+"pt-BR": "Sessão guiada: seus trechos mais difíceis, na velocidade certa",
+"de": "Geführte Übung: deine schwersten Stellen im richtigen Tempo",
+"it": "Sessione guidata: i passaggi più difficili, alla velocità giusta",
+"ar": "جلسة موجّهة: أصعب مقاطعك بالسرعة المناسبة",
+"nl": "Begeleide sessie: je lastigste passages op het juiste tempo",
+"pl": "Sesja z planem: najtrudniejsze fragmenty w dobrym tempie",
+"ru": "Занятие с планом: самые трудные места в нужном темпе",
+"tr": "Rehberli çalışma: en zor pasajlar, doğru hızda",
+"id": "Sesi terpandu: bagian tersulit, dengan kecepatan yang pas",
+"ja": "ガイド練習：難しいフレーズをちょうどよい速さで",
+"ko": "안내 연습: 가장 어려운 구간을 알맞은 속도로",
+"zh-Hans": "引导练习：以合适的速度攻克最难的段落"
+}
+},
+{
+"id": "listes",
+"texte": {
+"en": "Song lists for your rehearsals and concerts",
+"fr": "Des listes de morceaux pour vos répétitions et concerts",
+"es": "Listas de canciones para ensayos y conciertos",
+"pt-BR": "Listas de músicas para ensaios e shows",
+"de": "Songlisten für Proben und Konzerte",
+"it": "Liste di brani per prove e concerti",
+"ar": "قوائم مقطوعات للتدريبات والحفلات",
+"nl": "Nummerlijsten voor repetities en concerten",
+"pl": "Listy utworów na próby i koncerty",
+"ru": "Списки песен для репетиций и концертов",
+"tr": "Prova ve konserler için şarkı listeleri",
+"id": "Daftar lagu untuk latihan dan konser",
+"ja": "リハーサルやライブのための曲リスト",
+"ko": "리허설과 공연을 위한 곡 목록",
+"zh-Hans": "排练和演出用的曲目列表"
+}
+},
+{
+"id": "confort-2",
+"texte": {
+"en": "Delayed start, speed by 1% and personal notes",
+"fr": "Départ différé, vitesse par 1 % et notes personnelles",
+"es": "Inicio retardado, velocidad al 1 % y notas personales",
+"pt-BR": "Início com atraso, velocidade de 1 em 1% e notas pessoais",
+"de": "Verzögerter Start, Tempo in 1-%-Schritten und eigene Notizen",
+"it": "Avvio ritardato, velocità all'1% e note personali",
+"ar": "بدء مؤجَّل، وسرعة بخطوة 1٪، وملاحظات شخصية",
+"nl": "Uitgestelde start, snelheid per 1% en eigen notities",
+"pl": "Opóźniony start, tempo co 1% i własne notatki",
+"ru": "Отложенный старт, скорость с шагом 1% и личные заметки",
+"tr": "Gecikmeli başlatma, %1 adımlı hız ve kişisel notlar",
+"id": "Mulai tertunda, kecepatan per 1%, dan catatan pribadi",
+"ja": "遅延スタート、1%刻みの速度、個人メモ",
+"ko": "지연 시작, 1% 단위 속도, 개인 메모",
+"zh-Hans": "延迟开始、1% 精细调速和个人笔记"
+}
+},
+{
+"id": "refonte-2",
+"texte": {
+"en": "New design, also made for large screens",
+"fr": "Nouveau design, pensé aussi pour les grands écrans",
+"es": "Nuevo diseño, también para pantallas grandes",
+"pt-BR": "Novo design, também para telas grandes",
+"de": "Neues Design, auch für große Bildschirme",
+"it": "Nuovo design, anche per schermi grandi",
+"ar": "تصميم جديد، مناسب للشاشات الكبيرة أيضًا",
+"nl": "Nieuw ontwerp, ook voor grote schermen",
+"pl": "Nowy wygląd, także na duże ekrany",
+"ru": "Новый дизайн, в том числе для больших экранов",
+"tr": "Yeni tasarım, büyük ekranlara da uygun",
+"id": "Desain baru, juga untuk layar besar",
+"ja": "新デザイン、大きな画面にも対応",
+"ko": "새 디자인, 큰 화면도 지원",
+"zh-Hans": "全新设计，也适配大屏幕"
+}
+}
+],
+"flow": [
+{
+"id": "lieux-vivants",
+"texte": {
+"en": "12 living places: real video and real recordings, from a rainy chalet to the northern lights",
+"fr": "12 lieux vivants : vraies images et vrais sons, du chalet sous la pluie à l'aurore boréale",
+"es": "12 lugares vivos: imágenes y sonidos reales, del chalet bajo la lluvia a la aurora boreal",
+"pt-BR": "12 lugares vivos: imagens e sons reais, do chalé na chuva à aurora boreal",
+"de": "12 lebendige Orte: echte Bilder und echte Klänge, von der Hütte im Regen bis zum Polarlicht",
+"it": "12 luoghi vivi: immagini e suoni veri, dallo chalet sotto la pioggia all'aurora boreale",
+"ar": "12 مكانًا حيًا: صور وأصوات حقيقية، من الشاليه تحت المطر إلى الشفق القطبي",
+"nl": "12 levende plekken: echte beelden en echte geluiden, van chalet in de regen tot noorderlicht",
+"pl": "12 żywych miejsc: prawdziwe obrazy i dźwięki, od chaty w deszczu po zorzę polarną",
+"ru": "12 живых мест: настоящие съёмки и звуки, от шале под дождём до северного сияния",
+"tr": "12 canlı mekân: yağmurdaki dağ evinden kuzey ışıklarına, gerçek görüntü ve sesler",
+"id": "12 tempat hidup: gambar dan suara asli, dari pondok saat hujan hingga aurora borealis",
+"ja": "12の生きた場所：雨の山小屋からオーロラまで、本物の映像と音",
+"ko": "살아 있는 12곳: 비 내리는 산장부터 오로라까지, 실제 영상과 소리",
+"zh-Hans": "12 个鲜活场景：从雨中木屋到极光，真实影像与录音"
+}
+},
+{
+"id": "voyage-de-nuit",
+"texte": {
+"en": "Night journey: three places slowly melt into one another, and your night is shared in three",
+"fr": "Voyage de nuit : trois lieux se fondent l'un dans l'autre, la nuit se partage en trois",
+"es": "Viaje nocturno: tres lugares se funden uno en otro y la noche se reparte en tres",
+"pt-BR": "Viagem noturna: três lugares se fundem um no outro e a noite se divide em três",
+"de": "Nachtreise: drei Orte gehen langsam ineinander über, die Nacht wird in drei Teile geteilt",
+"it": "Viaggio notturno: tre luoghi sfumano l'uno nell'altro e la notte si divide in tre",
+"ar": "رحلة ليلية: ثلاثة أماكن يذوب أحدها في الآخر، وتُقسَّم الليلة إلى ثلاثة أجزاء",
+"nl": "Nachtreis: drie plekken vloeien in elkaar over, je nacht in drie delen",
+"pl": "Nocna podróż: trzy miejsca przenikają się nawzajem, a noc dzieli się na trzy części",
+"ru": "Ночное путешествие: три места перетекают одно в другое, ночь делится на три части",
+"tr": "Gece yolculuğu: üç mekân birbirine karışır, gece üçe bölünür",
+"id": "Perjalanan malam: tiga tempat saling melebur, malam dibagi tiga",
+"ja": "夜の旅：三つの場所がゆっくり溶け合い、夜を三つに分けます",
+"ko": "밤의 여행: 세 장소가 서로 스며들고 밤이 셋으로 나뉩니다",
+"zh-Hans": "夜之旅：三个场景缓缓相融，夜晚分为三段"
+}
+},
+{
+"id": "faconner-lieu",
+"texte": {
+"en": "Shape each place: rain, fire, wind, owl… every real sound has its own slider",
+"fr": "Façonnez chaque lieu : pluie, feu, vent, chouette… chaque son réel a son curseur",
+"es": "Dale forma a cada lugar: lluvia, fuego, viento, búho… cada sonido real tiene su control",
+"pt-BR": "Molde cada lugar: chuva, fogo, vento, coruja… cada som real tem seu controle",
+"de": "Gestalten Sie jeden Ort: Regen, Feuer, Wind, Eule… jeder echte Klang hat seinen Regler",
+"it": "Modella ogni luogo: pioggia, fuoco, vento, civetta… ogni suono vero ha il suo cursore",
+"ar": "شكّل كل مكان: مطر ونار وريح وبومة… لكل صوت حقيقي شريطه",
+"nl": "Geef elke plek vorm: regen, vuur, wind, uil… elk echt geluid heeft zijn eigen schuif",
+"pl": "Ukształtuj każde miejsce: deszcz, ogień, wiatr, sowa… każdy prawdziwy dźwięk ma swój suwak",
+"ru": "Настройте каждое место: дождь, огонь, ветер, сова… у каждого звука свой ползунок",
+"tr": "Her mekânı şekillendirin: yağmur, ateş, rüzgâr, baykuş… her gerçek sesin kendi ayarı var",
+"id": "Bentuk setiap tempat: hujan, api, angin, burung hantu… tiap suara asli punya penggesernya",
+"ja": "場所を自分好みに：雨、火、風、フクロウ…本物の音ひとつずつに調整バー",
+"ko": "장소를 내 취향대로: 비, 불, 바람, 올빼미… 실제 소리마다 조절 막대가 있습니다",
+"zh-Hans": "塑造每个场景：雨、火、风、猫头鹰……每种真实声音都有自己的滑块"
+}
+},
+{
+"id": "fermer-les-yeux",
+"texte": {
+"en": "Close your eyes: slide down and the image goes dark, the sound stays",
+"fr": "Fermer les yeux : glissez vers le bas, l'image s'éteint, le son reste",
+"es": "Cierra los ojos: desliza hacia abajo, la imagen se apaga y el sonido sigue",
+"pt-BR": "Feche os olhos: deslize para baixo, a imagem se apaga e o som continua",
+"de": "Augen schließen: nach unten wischen, das Bild erlischt, der Klang bleibt",
+"it": "Chiudi gli occhi: scorri verso il basso, l'immagine si spegne e il suono resta",
+"ar": "أغمض عينيك: اسحب للأسفل فتنطفئ الصورة ويبقى الصوت",
+"nl": "Ogen dicht: veeg omlaag, het beeld dooft, het geluid blijft",
+"pl": "Zamknij oczy: przesuń w dół, obraz gaśnie, dźwięk zostaje",
+"ru": "Закройте глаза: смахните вниз, изображение погаснет, звук останется",
+"tr": "Gözlerinizi kapatın: aşağı kaydırın, görüntü söner, ses kalır",
+"id": "Tutup mata: geser ke bawah, gambar padam, suara tetap ada",
+"ja": "目を閉じる：下へスワイプすると映像が消え、音だけが残ります",
+"ko": "눈 감기: 아래로 밀면 화면은 어두워지고 소리는 남습니다",
+"zh-Hans": "闭上双眼：向下滑动，画面熄灭，声音仍在"
+}
+},
+{
+"id": "widget-lieu",
+"texte": {
+"en": "A place on your home screen: its photo, and one tap to be there",
+"fr": "Un lieu sur votre écran d'accueil : sa photo, et un appui pour y être",
+"es": "Un lugar en tu pantalla de inicio: su foto, y un toque para estar allí",
+"pt-BR": "Um lugar na sua tela inicial: a foto dele, e um toque para estar lá",
+"de": "Ein Ort auf dem Home-Bildschirm: sein Foto, ein Tipp und Sie sind dort",
+"it": "Un luogo nella schermata Home: la sua foto, e un tocco per esserci",
+"ar": "مكان على شاشتك الرئيسية: صورته، وبلمسة واحدة أنت هناك",
+"nl": "Een plek op je beginscherm: de foto, en één tik en je bent er",
+"pl": "Miejsce na ekranie głównym: jego zdjęcie i jedno dotknięcie, by tam być",
+"ru": "Место на главном экране: его фото, и одно касание, чтобы оказаться там",
+"tr": "Ana ekranınızda bir mekân: fotoğrafı ve tek dokunuşla oradasınız",
+"id": "Satu tempat di layar utama: fotonya, dan sekali ketuk untuk berada di sana",
+"ja": "ホーム画面に場所を：写真に触れるだけで、もうそこに",
+"ko": "홈 화면에 장소를: 사진을 한 번 누르면 그곳입니다",
+"zh-Hans": "把场景放上主屏幕：一张照片，轻点即达"
+}
+},
+{
+"id": "grand-ecran-premium",
+"texte": {
+"en": "Big screens: two columns. New Premium page",
+"fr": "Grand écran : deux colonnes. Page Premium refaite",
+"es": "Pantalla grande: dos columnas. Nueva página Premium",
+"pt-BR": "Tela grande: duas colunas. Nova página Premium",
+"de": "Große Bildschirme: zwei Spalten. Neue Premium-Seite",
+"it": "Schermi grandi: due colonne. Nuova pagina Premium",
+"ar": "الشاشات الكبيرة: عمودان. صفحة Premium جديدة",
+"nl": "Grote schermen: twee kolommen. Nieuwe Premium-pagina",
+"pl": "Duże ekrany: dwie kolumny. Nowa strona Premium",
+"ru": "Большие экраны: две колонки. Новая страница Premium",
+"tr": "Büyük ekran: iki sütun. Yeni Premium sayfası",
+"id": "Layar besar: dua kolom. Halaman Premium baru",
+"ja": "大画面は2列表示に。Premiumページも一新",
+"ko": "큰 화면은 두 열로. 새로운 Premium 페이지",
+"zh-Hans": "大屏双栏显示。全新 Premium 页面"
+}
+}
+],
+"tune": [
+{
+"id": "prism-groove",
+"texte": {
+"en": "New visualizer, Prism Groove: a diamond needle rides the record, and the chorus rises ahead like a wall",
+"fr": "Nouveau visualizer, Prism Groove : un diamant suit le sillon, et le refrain se dresse au loin comme un mur",
+"es": "Nuevo visualizador, Prism Groove: una aguja de diamante recorre el surco y el estribillo se alza a lo lejos como un muro",
+"pt-BR": "Novo visualizador, Prism Groove: uma agulha de diamante percorre o sulco e o refrão se ergue ao longe como um muro",
+"de": "Neue Visualisierung, Prism Groove: Eine Diamantnadel folgt der Rille, und der Refrain ragt vor ihr auf wie eine Wand",
+"it": "Nuovo visualizer, Prism Groove: una puntina di diamante segue il solco e il ritornello si alza in lontananza come un muro",
+"ar": "مؤثر بصري جديد، Prism Groove: إبرة من الألماس تسير في أخدود الأسطوانة، واللازمة ترتفع أمامها كالجدار",
+"nl": "Nieuwe visualizer, Prism Groove: een diamanten naald volgt de groef en het refrein rijst in de verte op als een muur",
+"pl": "Nowy wizualizer, Prism Groove: diamentowa igła sunie rowkiem płyty, a refren wyrasta przed nią jak ściana",
+"ru": "Новый визуализатор Prism Groove: алмазная игла идёт по дорожке, а припев вырастает впереди стеной",
+"tr": "Yeni görselleştirici Prism Groove: elmas iğne plağın izinde ilerler, nakarat ileride bir duvar gibi yükselir",
+"id": "Visualizer baru, Prism Groove: jarum berlian menyusuri alur piringan, dan refrein menjulang di depan bagai dinding",
+"ja": "新ビジュアライザー「Prism Groove」：ダイヤの針がレコードの溝を進み、行く手にサビが壁のようにそびえる",
+"ko": "새 비주얼라이저 Prism Groove: 다이아몬드 바늘이 레코드 홈을 따라가고, 후렴이 저 앞에 벽처럼 솟아오릅니다",
+"zh-Hans": "新可视化效果 Prism Groove：钻石唱针沿着唱片纹路前行，副歌如高墙在前方升起"
+}
+},
+{
+"id": "prism-gold",
+"texte": {
+"en": "New visualizer, Prism Gold: gold dust draws the sound on a drum, then bursts into the air on the chorus",
+"fr": "Nouveau visualizer, Prism Gold : la poudre d'or dessine le son sur un tambour, puis jaillit au refrain",
+"es": "Nuevo visualizador, Prism Gold: el polvo de oro dibuja el sonido sobre un tambor y salta por los aires en el estribillo",
+"pt-BR": "Novo visualizador, Prism Gold: o pó de ouro desenha o som sobre um tambor e salta pelo ar no refrão",
+"de": "Neue Visualisierung, Prism Gold: Goldstaub zeichnet den Klang auf eine Trommel und schießt im Refrain in die Luft",
+"it": "Nuovo visualizer, Prism Gold: la polvere d'oro disegna il suono su un tamburo, poi esplode in aria nel ritornello",
+"ar": "مؤثر بصري جديد، Prism Gold: غبار الذهب يرسم الصوت على طبل، ثم يتطاير في الهواء عند اللازمة",
+"nl": "Nieuwe visualizer, Prism Gold: goudstof tekent het geluid op een trommel en spat in het refrein de lucht in",
+"pl": "Nowy wizualizer, Prism Gold: złoty pył rysuje dźwięk na bębnie, a w refrenie wystrzela w górę",
+"ru": "Новый визуализатор Prism Gold: золотая пыль рисует звук на барабане, а в припеве взлетает в воздух",
+"tr": "Yeni görselleştirici Prism Gold: altın tozu davulun üzerinde sesi çizer, nakaratta havaya fışkırır",
+"id": "Visualizer baru, Prism Gold: serbuk emas melukis suara di atas drum, lalu menyembur ke udara saat refrein",
+"ja": "新ビジュアライザー「Prism Gold」：金の粉が太鼓の上に音の模様を描き、サビで宙に噴き上がる",
+"ko": "새 비주얼라이저 Prism Gold: 금가루가 북 위에 소리를 그리다가 후렴에서 공중으로 솟구칩니다",
+"zh-Hans": "新可视化效果 Prism Gold：金粉在鼓面上描绘声音，副歌时喷涌而起"
+}
+},
+{
+"id": "prism-avalanche",
+"texte": {
+"en": "New visualizer, Prism Avalanche: the snow cracks as the chorus nears, then the whole mountain gives way",
+"fr": "Nouveau visualizer, Prism Avalanche : la neige se fissure à l'approche du refrain, puis toute la montagne se décroche",
+"es": "Nuevo visualizador, Prism Avalanche: la nieve se agrieta al acercarse el estribillo y luego se desploma toda la montaña",
+"pt-BR": "Novo visualizador, Prism Avalanche: a neve racha quando o refrão se aproxima, depois a montanha inteira desaba",
+"de": "Neue Visualisierung, Prism Avalanche: Der Schnee reißt, wenn der Refrain naht, dann gibt der ganze Berg nach",
+"it": "Nuovo visualizer, Prism Avalanche: la neve si incrina all'avvicinarsi del ritornello, poi crolla tutta la montagna",
+"ar": "مؤثر بصري جديد، Prism Avalanche: الثلج يتشقق مع اقتراب اللازمة، ثم ينهار الجبل كله",
+"nl": "Nieuwe visualizer, Prism Avalanche: de sneeuw scheurt als het refrein nadert, dan komt de hele berg los",
+"pl": "Nowy wizualizer, Prism Avalanche: śnieg pęka, gdy zbliża się refren, a potem rusza cała góra",
+"ru": "Новый визуализатор Prism Avalanche: снег трескается с приближением припева, а затем срывается вся гора",
+"tr": "Yeni görselleştirici Prism Avalanche: nakarat yaklaşırken kar çatlar, sonra bütün dağ kopup gelir",
+"id": "Visualizer baru, Prism Avalanche: salju retak saat refrein mendekat, lalu seluruh gunung runtuh",
+"ja": "新ビジュアライザー「Prism Avalanche」：サビが近づくと雪に亀裂が走り、やがて山全体が崩れ落ちる",
+"ko": "새 비주얼라이저 Prism Avalanche: 후렴이 다가오면 눈에 금이 가고, 이내 산 전체가 무너져 내립니다",
+"zh-Hans": "新可视化效果 Prism Avalanche：副歌临近时雪面开裂，随后整座山轰然崩塌"
+}
+},
+{
+"id": "looks-objets",
+"texte": {
+"en": "Three complete looks to try before you buy: Hi-Fi 78 with its needle meters, Cassette 84 and Rack 98",
+"fr": "Trois looks complets à essayer avant d’acheter : Hi-Fi 78 et ses vumètres à aiguille, Cassette 84 et Rack 98",
+"es": "Tres aspectos completos para probar antes de comprar: Hi-Fi 78 con sus vúmetros de aguja, Cassette 84 y Rack 98",
+"de": "Drei komplette Looks zum Ausprobieren vor dem Kauf: Hi-Fi 78 mit Zeigerinstrumenten, Cassette 84 und Rack 98",
+"it": "Tre look completi da provare prima di acquistare: Hi-Fi 78 con i suoi VU meter a lancetta, Cassette 84 e Rack 98",
+"pt-BR": "Três visuais completos para testar antes de comprar: Hi-Fi 78 com seus medidores de ponteiro, Cassette 84 e Rack 98",
+"nl": "Drie complete looks om te proberen voor je koopt: Hi-Fi 78 met wijzermeters, Cassette 84 en Rack 98",
+"pl": "Trzy kompletne wyglądy do wypróbowania przed zakupem: Hi-Fi 78 ze wskaźnikami wychyłowymi, Cassette 84 i Rack 98",
+"tr": "Satın almadan önce deneyebileceğiniz üç eksiksiz görünüm: ibreli göstergeleriyle Hi-Fi 78, Cassette 84 ve Rack 98",
+"ru": "Три полных оформления, которые можно попробовать до покупки: Hi-Fi 78 со стрелочными индикаторами, Cassette 84 и Rack 98",
+"id": "Tiga tampilan lengkap yang bisa dicoba sebelum membeli: Hi-Fi 78 dengan meter jarumnya, Cassette 84, dan Rack 98",
+"ja": "購入前に試せる3つの本格的な外観：針式メーターのHi-Fi 78、Cassette 84、Rack 98",
+"ko": "구매 전에 체험할 수 있는 완성된 스타일 세 가지: 바늘 미터가 있는 Hi-Fi 78, Cassette 84, Rack 98",
+"zh-Hans": "三款可先试后买的完整外观：配有指针式电平表的 Hi-Fi 78、Cassette 84 和 Rack 98",
+"ar": "ثلاثة مظاهر كاملة يمكن تجربتها قبل الشراء: Hi-Fi 78 بمؤشراته ذات الإبرة، وCassette 84، وRack 98"
+}
+},
+{
+"id": "grands-ecrans",
+"texte": {
+"en": "Made for large screens: tablets and foldables get a two-column layout, and controls stay within reach",
+"fr": "Pensé pour les grands écrans : sur tablette et pliable, l'app s'affiche sur deux colonnes et les commandes restent à portée de main",
+"es": "Pensada para pantallas grandes: en tabletas y plegables, la app se muestra en dos columnas y los controles quedan siempre a mano",
+"de": "Für große Bildschirme gemacht: Auf Tablets und Foldables erscheint die App zweispaltig, und alle Bedienelemente bleiben griffbereit",
+"it": "Pensata per gli schermi grandi: su tablet e pieghevoli l'app si mostra su due colonne e i comandi restano a portata di mano",
+"pt-BR": "Feito para telas grandes: em tablets e dobráveis, o app aparece em duas colunas e os controles ficam sempre à mão",
+"ar": "مصمم للشاشات الكبيرة: على الأجهزة اللوحية والقابلة للطي يظهر التطبيق في عمودين وتبقى أزرار التحكم في متناول يدك",
+"nl": "Gemaakt voor grote schermen: op tablets en opvouwbare toestellen staat de app in twee kolommen en blijft de bediening binnen handbereik",
+"pl": "Stworzona z myślą o dużych ekranach: na tabletach i składanych urządzeniach aplikacja ma dwie kolumny, a przyciski są zawsze pod ręką",
+"ru": "Для больших экранов: на планшетах и складных устройствах приложение показывается в две колонки, а управление всегда под рукой",
+"tr": "Büyük ekranlar için: tabletlerde ve katlanabilir cihazlarda uygulama iki sütunda görünür, düğmeler hep elinizin altında kalır",
+"id": "Dibuat untuk layar besar: di tablet dan perangkat lipat, aplikasi tampil dalam dua kolom dan tombol tetap mudah dijangkau",
+"ja": "大画面に対応：タブレットや折りたたみ端末では2列で表示され、操作ボタンにもすぐ手が届きます",
+"ko": "큰 화면에 맞춘 디자인: 태블릿과 폴더블에서는 두 열로 표시되고 버튼은 항상 손 닿는 곳에 있습니다",
+"zh-Hans": "为大屏幕而设计：在平板和折叠屏上以双栏显示，操作按钮始终触手可及"
+}
+},
+{
+"id": "prism-shard",
+"texte": {
+"en": "New visualizer, Prism Shard: a crystal glass cracks as the music builds, shatters on the chorus, then heals with gold",
+"fr": "Nouveau visualizer, Prism Shard : un verre en cristal se fêle quand la musique monte, éclate au refrain, puis se ressoude à l'or",
+"es": "Nuevo visualizador, Prism Shard: una copa de cristal se agrieta cuando la música crece, estalla en el estribillo y se une de nuevo con oro",
+"de": "Neue Visualisierung, Prism Shard: Ein Kristallglas bekommt Risse, wenn sich die Musik steigert, zerspringt im Refrain und fügt sich mit Gold wieder zusammen",
+"it": "Nuovo visualizer, Prism Shard: un calice di cristallo si incrina quando la musica cresce, va in frantumi nel ritornello, poi si ricompone con l'oro",
+"pt-BR": "Novo visualizador, Prism Shard: uma taça de cristal racha quando a música cresce, se estilhaça no refrão e se refaz com ouro",
+"ar": "مؤثر بصري جديد، Prism Shard: كأس من الكريستال تتشقق مع تصاعد الموسيقى، وتتحطم عند اللازمة، ثم يلتحم زجاجها بالذهب",
+"nl": "Nieuwe visualizer, Prism Shard: een kristallen glas barst als de muziek aanzwelt, breekt in het refrein en heelt weer met goud",
+"pl": "Nowy wizualizer, Prism Shard: kryształowy kielich pokrywa się rysami, gdy muzyka narasta, pęka w refrenie, a potem spaja go złoto",
+"ru": "Новый визуализатор Prism Shard: хрустальный бокал трескается, когда музыка нарастает, разбивается в припеве, а затем срастается золотом",
+"tr": "Yeni görselleştirici Prism Shard: kristal kadeh müzik yükseldikçe çatlar, nakaratta paramparça olur, sonra altınla yeniden birleşir",
+"id": "Visualizer baru, Prism Shard: gelas kristal retak saat musik memuncak, pecah saat refrein, lalu menyatu kembali dengan emas",
+"ja": "新ビジュアライザー「Prism Shard」：音楽の高まりとともにクリスタルのグラスにひびが入り、サビで砕け、金で継がれてよみがえります",
+"ko": "새 비주얼라이저 Prism Shard: 음악이 고조되면 크리스털 잔에 금이 가고, 후렴에서 산산이 부서졌다가 금으로 다시 이어집니다",
+"zh-Hans": "新可视化效果 Prism Shard：音乐渐强时水晶杯出现裂纹，副歌时碎裂，再以金重新弥合"
+}
+},
+{
+"id": "prism-crown-sacre",
+"texte": {
+"en": "Prism Crown redesigned: your music lights up a crystal crown whose light draws on the wall; in the chorus, its giant shadow appears",
+"fr": "Prism Crown refait : la musique allume une couronne de cristal dont la lumière dessine sur le mur ; au refrain, son ombre géante apparaît",
+"es": "Prism Crown rediseñado: tu música enciende una corona de cristal cuya luz dibuja en la pared; en el estribillo aparece su sombra gigante",
+"de": "Prism Crown neu gestaltet: Deine Musik lässt eine Kristallkrone leuchten, deren Licht auf die Wand zeichnet; im Refrain erscheint ihr riesiger Schatten",
+"it": "Prism Crown rinnovato: la musica accende una corona di cristallo la cui luce disegna sul muro; nel ritornello appare la sua ombra gigante",
+"pt-BR": "Prism Crown refeito: sua música acende uma coroa de cristal cuja luz desenha na parede; no refrão, surge sua sombra gigante",
+"ar": "تصميم جديد لـ Prism Crown: موسيقاك تضيء تاجًا من الكريستال يرسم ضوؤه على الجدار، وفي اللازمة يظهر ظله العملاق",
+"nl": "Prism Crown vernieuwd: je muziek verlicht een kristallen kroon waarvan het licht op de muur tekent; in het refrein verschijnt zijn reusachtige schaduw",
+"pl": "Prism Crown w nowej odsłonie: muzyka rozświetla kryształową koronę, której światło rysuje na ścianie; w refrenie pojawia się jej ogromny cień",
+"ru": "Обновлённый Prism Crown: музыка зажигает хрустальную корону, её свет рисует на стене, а в припеве появляется её гигантская тень",
+"tr": "Prism Crown yenilendi: müziğin, ışığı duvara desenler çizen kristal bir tacı aydınlatır; nakaratta dev gölgesi belirir",
+"id": "Prism Crown didesain ulang: musik Anda menyalakan mahkota kristal yang cahayanya melukis di dinding; di bagian refrein, bayangan raksasanya muncul",
+"ja": "Prism Crownを一新：音楽がクリスタルの王冠を灯し、その光が壁に模様を描きます。サビでは巨大な影が現れます",
+"ko": "새로워진 Prism Crown: 음악이 크리스털 왕관을 밝히고 그 빛이 벽에 그림을 그립니다. 후렴에서는 거대한 그림자가 나타납니다",
+"zh-Hans": "Prism Crown 全新设计：音乐点亮水晶皇冠，光芒在墙上作画；副歌时，巨大的皇冠之影显现"
+}
+},
+{
+"id": "prism-silk-ruban",
+"texte": {
+"en": "Prism Silk redesigned: a silk ribbon that dances to your music and never repeats itself",
+"fr": "Prism Silk refait : un ruban de soie qui danse sur votre musique, sans jamais se répéter",
+"es": "Prism Silk rediseñado: una cinta de seda que baila con tu música sin repetirse nunca",
+"de": "Prism Silk neu gestaltet: ein Seidenband, das zu deiner Musik tanzt und sich nie wiederholt",
+"it": "Prism Silk rinnovato: un nastro di seta che danza sulla tua musica senza ripetersi mai",
+"pt-BR": "Prism Silk refeito: uma fita de seda que dança com a sua música sem nunca se repetir",
+"ar": "تصميم جديد لـ Prism Silk: شريط من الحرير يرقص على موسيقاك دون أن يتكرر أبدًا",
+"nl": "Prism Silk vernieuwd: een zijden lint dat danst op je muziek en zich nooit herhaalt",
+"pl": "Prism Silk w nowej odsłonie: jedwabna wstęga, która tańczy do Twojej muzyki i nigdy się nie powtarza",
+"ru": "Обновлённый Prism Silk: шёлковая лента танцует под вашу музыку и никогда не повторяется",
+"tr": "Prism Silk yenilendi: müziğinle dans eden ve kendini asla tekrarlamayan bir ipek kurdele",
+"id": "Prism Silk didesain ulang: pita sutra yang menari mengikuti musikmu tanpa pernah berulang",
+"ja": "Prism Silkを一新：音楽に合わせて舞うシルクのリボン。同じ動きは二度とありません",
+"ko": "새로워진 Prism Silk: 음악에 맞춰 춤추며 결코 반복되지 않는 실크 리본",
+"zh-Hans": "Prism Silk 全新设计：一条随音乐起舞的丝绸缎带，舞姿永不重复"
+}
+},
+{
+"id": "liquid-soul-lumiere",
+"texte": {
+"en": "Liquid Soul redesigned: living matter lit from within, taking endless shapes with your music",
+"fr": "Liquid Soul refait : une matière vivante éclairée de l'intérieur, aux formes infinies selon votre musique",
+"es": "Liquid Soul rediseñado: una materia viva iluminada por dentro, con formas infinitas según tu música",
+"de": "Liquid Soul neu gestaltet: lebendige, von innen leuchtende Materie, die mit deiner Musik endlos neue Formen annimmt",
+"it": "Liquid Soul rifatto: una materia viva illuminata dall'interno, con forme infinite che seguono la tua musica",
+"pt-BR": "Liquid Soul refeito: uma matéria viva iluminada por dentro, com formas infinitas ao som da sua música",
+"ar": "تصميم جديد لـ Liquid Soul: مادة حيّة مضاءة من الداخل تتخذ أشكالًا لا نهائية مع موسيقاك",
+"nl": "Liquid Soul vernieuwd: levende materie, van binnenuit verlicht, met eindeloze vormen op jouw muziek",
+"pl": "Liquid Soul w nowej odsłonie: żywa materia rozświetlona od środka, przybierająca nieskończone kształty w rytm muzyki",
+"ru": "Liquid Soul обновлён: живая материя, светящаяся изнутри, принимает бесконечные формы под вашу музыку",
+"tr": "Liquid Soul yenilendi: içeriden aydınlanan, müziğinizle sonsuz şekle giren canlı bir madde",
+"id": "Liquid Soul didesain ulang: materi hidup yang menyala dari dalam, dengan bentuk tak terbatas mengikuti musik Anda",
+"ja": "Liquid Soul を一新：内側から光る生きた物質が、音楽に合わせて無限に形を変えます",
+"ko": "새로워진 Liquid Soul: 안에서 빛나는 살아 있는 물질이 음악에 따라 끝없이 모습을 바꿉니다",
+"zh-Hans": "Liquid Soul 全新改版：由内而外发光的鲜活物质，随音乐变幻出无穷形态"
+}
+},
+{
+"id": "fractal-god-cristal",
+"texte": {
+"en": "Fractal God redesigned: a golden fractal crystal, engraved and glowing, that opens on every beat",
+"fr": "Fractal God refait : un cristal d'or fractal, gravé et incandescent, qui s'ouvre à chaque battement",
+"es": "Fractal God rediseñado: un cristal fractal de oro, grabado e incandescente, que se abre con cada golpe",
+"de": "Fractal God neu gestaltet: ein goldener fraktaler Kristall, graviert und glühend, der sich bei jedem Beat öffnet",
+"it": "Fractal God rifatto: un cristallo frattale d'oro, inciso e incandescente, che si apre a ogni battito",
+"pt-BR": "Fractal God refeito: um cristal fractal de ouro, gravado e incandescente, que se abre a cada batida",
+"ar": "تصميم جديد لـ Fractal God: بلّورة كسيرية ذهبية منقوشة ومتوهّجة تتفتّح مع كل نبضة",
+"nl": "Fractal God vernieuwd: een gouden fractaal kristal, gegraveerd en gloeiend, dat bij elke beat opengaat",
+"pl": "Fractal God w nowej odsłonie: złoty kryształ fraktalny, grawerowany i rozżarzony, który otwiera się z każdym uderzeniem",
+"ru": "Fractal God обновлён: золотой фрактальный кристалл с пылающей гравировкой раскрывается на каждый удар",
+"tr": "Fractal God yenilendi: her vuruşta açılan, işlemeli ve kor gibi parlayan altın bir fraktal kristal",
+"id": "Fractal God didesain ulang: kristal fraktal emas berukir dan membara yang terbuka di setiap ketukan",
+"ja": "Fractal God を一新：彫刻が赤く輝く黄金のフラクタル結晶が、ビートごとに開きます",
+"ko": "새로워진 Fractal God: 새겨진 무늬가 타오르는 황금빛 프랙탈 크리스털이 비트마다 열립니다",
+"zh-Hans": "Fractal God 全新改版：刻纹炽热发光的金色分形水晶，随每个节拍绽放"
+}
+}
+]
+}
