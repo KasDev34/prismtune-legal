@@ -543,5 +543,9 @@
 "New opening: the needle finds the note, then becomes the tuner’s crystal": "全新开场：指针找到音高，随后化为调音器的水晶",
 "Fixes: microphone access, text size and screen reader": "修复：麦克风权限、文字大小和屏幕朗读",
 "New opening: the logo takes shape in crystal, then settles on your song": "全新开场：标志化作水晶成形，随后落在您的歌曲上",
-"The free version now opens one song of your choice. Already had the app? You keep everything as before": "免费版现可打开任选的一首歌曲。之前已安装应用？您的一切保持不变"
+"The free version now opens one song of your choice. Already had the app? You keep everything as before": "免费版现可打开任选的一首歌曲。之前已安装应用？您的一切保持不变",
+"First song made easier: open a file straight from the home screen": "首次使用更简单：直接在主屏幕打开文件",
+"Separating the instruments: the button now says whether it’s free or Premium": "分离乐器：按钮现在会标明是免费还是 Premium",
+"Fixed: with very large text, the What’s new title was cut in the middle of a word": "已修复：使用超大文字时，新功能页的标题会在单词中间断开",
+"What’s new can now be read again at any time, in Settings": "现在可随时在设置中重新查看新功能"
 }

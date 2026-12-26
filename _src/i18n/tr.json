@@ -543,5 +543,9 @@
 "New opening: the needle finds the note, then becomes the tuner’s crystal": "Yeni açılış: ibre notayı bulur ve akort aletinin kristaline dönüşür",
 "Fixes: microphone access, text size and screen reader": "Düzeltmeler: mikrofon erişimi, metin boyutu ve ekran okuyucu",
 "New opening: the logo takes shape in crystal, then settles on your song": "Yeni açılış: logo kristalden şekillenir, sonra şarkınızın üzerine konar",
-"The free version now opens one song of your choice. Already had the app? You keep everything as before": "Ücretsiz sürüm artık seçtiğiniz bir şarkıyı açıyor. Uygulama sizde zaten var mıydı? Sizin için her şey eskisi gibi kalır"
+"The free version now opens one song of your choice. Already had the app? You keep everything as before": "Ücretsiz sürüm artık seçtiğiniz bir şarkıyı açıyor. Uygulama sizde zaten var mıydı? Sizin için her şey eskisi gibi kalır",
+"First song made easier: open a file straight from the home screen": "İlk şarkı daha kolay: ana ekrandan doğrudan bir dosya açın",
+"Separating the instruments: the button now says whether it’s free or Premium": "Enstrümanları ayırma: düğme artık ücretsiz mi Premium mu olduğunu söylüyor",
+"Fixed: with very large text, the What’s new title was cut in the middle of a word": "Düzeltildi: çok büyük metinde yenilikler başlığı kelimenin ortasından bölünüyordu",
+"What’s new can now be read again at any time, in Settings": "Yenilikler artık istediğiniz an Ayarlar’dan yeniden okunabiliyor"
 }

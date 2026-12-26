@@ -1,4 +1,5 @@
 [
+ {"app":"practice","version":"2.1","date":"2026-12-26","iphone":"review","ipad":true,"points":["ouverture-animee","studio-pass-essai","gratuit-un-morceau","premier-morceau-21","separation-claire-21","quoi-de-neuf-reglages-21","correctif-titre-21"]},
  {"app":"pitch","version":"2.1","date":"2026-12-26","iphone":"review","ipad":true,"android":"review","points":["ouverture-animee","studio-pass-essai"]},
  {"app":"flow","version":"2.1","date":"2026-12-26","iphone":"review","ipad":true,"android":"live","points":["ouverture-animee","studio-pass-essai","gratuit-5-minutes"]},
  {"app":"pitch","version":"2.0","date":"2026-12-25","iphone":"live","ipad":true,"android":"live","points":["refonte-2","gratte","instruments-monde","grooves","gammes-manche","nom-accord","exercices-2","accorder-toucher","mesures-2"]},

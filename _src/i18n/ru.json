@@ -543,5 +543,9 @@
 "New opening: the needle finds the note, then becomes the tuner’s crystal": "Новая заставка: стрелка находит ноту и превращается в кристалл тюнера",
 "Fixes: microphone access, text size and screen reader": "Исправления: доступ к микрофону, размер текста и экранный диктор",
 "New opening: the logo takes shape in crystal, then settles on your song": "Новая заставка: логотип складывается из кристалла и опускается на вашу песню",
-"The free version now opens one song of your choice. Already had the app? You keep everything as before": "Бесплатная версия теперь открывает одну песню на ваш выбор. Приложение уже было у вас? Для вас всё остаётся как раньше"
+"The free version now opens one song of your choice. Already had the app? You keep everything as before": "Бесплатная версия теперь открывает одну песню на ваш выбор. Приложение уже было у вас? Для вас всё остаётся как раньше",
+"First song made easier: open a file straight from the home screen": "Первая песня проще: откройте файл прямо с главного экрана",
+"Separating the instruments: the button now says whether it’s free or Premium": "Разделение инструментов: кнопка теперь сообщает, бесплатно это или Premium",
+"Fixed: with very large text, the What’s new title was cut in the middle of a word": "Исправлено: при очень крупном тексте заголовок новостей разрывался посреди слова",
+"What’s new can now be read again at any time, in Settings": "Новости теперь можно перечитать в любой момент в Настройках"
 }
