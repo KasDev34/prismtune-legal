@@ -9,10 +9,16 @@ import studio  # noqa: E402
 
 DATE = "2026-12-25"
 LANGS = ["en", "fr"]
+MOIS = "janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split()
 UI = {"en": {"h": "Guides", "sub": "Clear answers about music, practice, tuning and calm sounds.", "short": "The short answer", "faq": "Questions", "more": "Other guides", "get": "Try {}",
              "free": "Free, no account, no ads.", "by": "Written by PrismTune Studio, the makers of {}. Updated {}.", "date": "December 25, 2026", "seo": "Guides: music, practice, tuning, calm sounds – PrismTune Studio"},
       "fr": {"h": "Guides", "sub": "Des réponses claires sur la musique, le travail d'un morceau, l'accordage et les sons calmes.", "short": "La réponse courte", "faq": "Questions", "more": "Les autres guides", "get": "Essayer {}",
              "free": "Gratuit, sans compte, sans publicité.", "by": "Écrit par PrismTune Studio, qui fabrique {}. Mis à jour le {}.", "date": "25 décembre 2026", "seo": "Guides : musique, travail, accordage, sons calmes – PrismTune Studio"}}
+
+
+def jour(d, lang):
+    a, m, j = d.split("-")
+    return f"{int(j)} {MOIS[int(m) - 1]} {a}" if lang == "fr" else f"{datetime.date(2000, int(m), 1):%B} {int(j)}, {a}"
 
 
 def lire(path):
@@ -61,9 +67,9 @@ def stores(g, lang):
     return re.sub(r'(details\?id=[\w.]+)"', lambda m: m[1] + suite, studio.stores(g["app"], lang))
 
 
-def ecran(app, lang):
+def ecran(app, lang, vue="1"):
     a = app.removeprefix("prism")
-    return f"img/{a}-ecran-{lang}.jpg" if a == "tune" else f"img/{a}-ecran1-{lang}.jpg"
+    return f"img/{a}-ecran-{lang}.jpg" if a == "tune" else f"img/{a}-ecran{vue}-{lang}.jpg"
 
 
 def introuvable():
@@ -101,10 +107,10 @@ def corps(g, lang, tous):
     d, u = g[lang], UI[lang]
     name = studio.NAME[g["app"]]
     icon = next(i for p, _, i, *_ in studio.APPS_LIST if p == g["app"])
-    s = f'<div class="title"><h1>{ligne(d["title"])}</h1><p class="quiet">{u["by"].format(name, u["date"])}</p></div><div class="guide">'
+    s = f'<div class="title"><h1>{ligne(d["title"])}</h1><p class="quiet">{u["by"].format(name, jour(g.get("date", DATE), lang))}</p></div><div class="guide">'
     s += f'<section class="answer"><h2>{u["short"]}</h2><div><p>{ligne(d["short"])}</p></div></section>'
     for k, (t, lines) in enumerate(d["sections"]):
-        vue = f'<figure><img src="{ecran(g["app"], lang)}" alt="{name} : {html.escape(d["title"])}" loading="lazy" width="552" height="1200"></figure>' if k == len(d["sections"]) - 1 else ""
+        vue = f'<figure><img src="{ecran(g["app"], lang, g.get("vue", "1"))}" alt="{name} : {html.escape(d["title"])}" loading="lazy" width="552" height="1200"></figure>' if k == len(d["sections"]) - 1 else ""
         s += f"<section><h2>{ligne(t)}</h2><div>{vue}{bloc(lines)}</div></section>"
     s += f'<section><h2>{u["faq"]}</h2><div>' + "".join(f"<h3>{ligne(q)}</h3><p>{ligne(a)}</p>" for q, a in d["faq"]) + "</div></section></div>"
     s += f'<section class="onphone"><img src="{icon}" alt="" width="96" height="96"><div><h2>{u["get"].format(name)}</h2><p>{u["free"]} <a href="{g["app"]}.html">{name}</a></p>{stores(g, lang)}</div></section>'
@@ -130,7 +136,7 @@ def main():
         d = data[page][lang]
         clair = lambda x: re.sub(r"\[(.+?)\]\(.+?\)", r"\1", x)
         return {"@context": "https://schema.org", "@graph": [
-            {"@type": "Article", "headline": d["title"], "description": d["desc"], "inLanguage": lang, "datePublished": DATE, "dateModified": DATE, "author": org, "publisher": org,
+            {"@type": "Article", "headline": d["title"], "description": d["desc"], "inLanguage": lang, "datePublished": data[page].get("cree", data[page].get("date", DATE)), "dateModified": data[page].get("date", DATE), "author": org, "publisher": org,
              "mainEntityOfPage": B.url(lang, page), "image": B.BASE + B.APPS[data[page]["app"]]["social"], "about": {"@type": "MobileApplication", "name": studio.NAME[data[page]["app"]], "url": B.url(lang, data[page]["app"])}},
             {"@type": "FAQPage", "inLanguage": lang, "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": clair(a)}} for q, a in d["faq"]]}]}
     B.schema, B.LANGS = schema, LANGS

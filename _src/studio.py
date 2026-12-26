@@ -304,10 +304,20 @@ def guide(slug, lang):
     return f'<section class="twoq"><div><h2><a href="guide-{slug}.html">{esc(d["title"], quote=False)}</a></h2></div><div><p>{esc(d["desc"], quote=False)}</p></div></section>'
 
 
+def questions(page, lang):
+    """Questions fréquentes d'une app (questions.json, 15 langues), avec leurs données structurées."""
+    q = json.load(open(os.path.join(SRC, "questions.json"), encoding="utf-8"))
+    app = page.split("/")[-1].removesuffix(".html")
+    paires = [(q[k + ".q"][lang], q[k + ".a"][lang]) for k in (f"{app}.1", f"{app}.2", "tous")]
+    data = {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": lang, "mainEntity": [{"@type": "Question", "name": a, "acceptedAnswer": {"@type": "Answer", "text": b}} for a, b in paires]}
+    return (f'<section class="twoq questions"><div><h2>{esc(q["titre"][lang], quote=False)}</h2></div><div>' + "".join(f"<h3>{esc(a, quote=False)}</h3><p>{esc(b, quote=False)}</p>" for a, b in paires)
+            + f'</div></section><script type="application/ld+json">{json.dumps(data, ensure_ascii=False)}</script>')
+
+
 def fill(s, page, lang):
     """Remplace <!--bloc--> et [[clé]] dans une page source."""
     blocks = {"accueil": lambda: accueil(lang), "rangs": lambda: rangs(lang), "heros": lambda: heros(page, lang), "preuves": lambda: preuves(page, lang), "mur": lambda: mur(page, lang), "entete": lambda: header(page, lang), "pied": lambda: footer(page, lang) + installer(page, lang), "videos": lambda: videos(lang), "videos4": lambda: videos(lang, 4),
-              "versions": lambda: news(lang), "versions2": lambda: news(lang, 3, True), "outils": lambda: tools(lang), "reseaux": lambda: social_links(lang),
+              "versions": lambda: news(lang), "versions2": lambda: news(lang, 3, True), "outils": lambda: tools(lang), "questions": lambda: questions(page, lang), "reseaux": lambda: social_links(lang),
               "stores-pitch": lambda: stores("prismpitch", lang), "fichiers": lambda: files(lang), "ecrans-pitch": lambda: screens("pitch", lang), "ecrans-practice": lambda: screens("practice", lang)}
     for k, f in blocks.items():
         mark = f"<!--{k}-->"

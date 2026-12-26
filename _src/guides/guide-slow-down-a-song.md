@@ -1,5 +1,7 @@
 app: prismpractice
 related: slowdown
+date: 2026-12-26
+cree: 2026-12-25
 == en
 title: Slow down a song without changing its pitch
 seo: How to slow down a song without changing the pitch
@@ -18,13 +20,13 @@ At 50%, a 10-second passage lasts 20 seconds. A song at 140 beats per minute pla
 # Which songs can be slowed down
 You need the file itself: a purchased song, a ripped CD, a recording of your band or your teacher. Songs from a streaming subscription are protected, and PrismPractice cannot open them. See [how PrismPractice compares with other apps](guide-best-apps-slow-down-music.html).
 # What PrismPractice does, and what it does not
-PrismPractice changes the speed from 25% to 200%, transposes by up to 12 semitones and loops any passage between A and B. All of that is free, without ads, and works offline. Premium, paid once, adds automatic speed-up at each lap and separates the voice, bass and drums. It is available on iPhone and Android. On Android, the free version opens one song of your choice, and changing the key is part of Premium.
+PrismPractice changes the speed from 25% to 200%, transposes by up to 12 semitones and loops any passage between A and B. The free version opens one song of your choice, to slow down, loop and split into four tracks, without ads. Premium, paid once, opens all your songs and adds the key, the chords and automatic speed-up at each lap. It works offline, on iPhone and Android.
 ? What is the best speed to start with?
 The one at which you make no mistake. For many players it is between 50% and 70%.
 ? Can I change the key without changing the speed?
-Yes. Transposing moves every note by the same distance and keeps the tempo. It helps you sing in your range or match a capo.
+Yes. Transposing moves every note by the same distance and keeps the tempo. It helps you sing in your range or match a capo. See [how to change the key of a song](guide-change-the-key-of-a-song.html).
 ? Can I remove the voice or the bass to play along?
-Yes. PrismPractice can reduce the vocals for free. Separating voice, bass and drums on the phone is part of Premium. The result depends on the recording, and traces often remain.
+Yes. PrismPractice separates voice, bass, drums and the rest on the phone, free for one song. Traces often remain. See [how to remove the vocals](guide-remove-vocals-from-a-song.html).
 ? Does it work with YouTube?
 No. PrismPractice opens files stored on your phone.
 == fr
@@ -45,12 +47,12 @@ Ralentissez une cassette et la musique devient plus grave, car le son et la vite
 # Quels morceaux peut-on ralentir ?
 Il faut le fichier lui-même : un morceau acheté, un CD copié, un enregistrement de votre groupe ou de votre professeur. Les morceaux d'un abonnement de streaming sont protégés, et PrismPractice ne peut pas les ouvrir. Voyez [PrismPractice face aux autres apps](guide-best-apps-slow-down-music.html).
 # Ce que PrismPractice fait, et ne fait pas
-PrismPractice règle la vitesse de 25 à 200 %, transpose jusqu'à 12 demi-tons et boucle le passage de votre choix entre A et B. Tout cela est gratuit, sans publicité, et marche hors ligne. Premium, payé une seule fois, ajoute l'accélération automatique à chaque tour et sépare la voix, la basse et la batterie. L'app est disponible sur iPhone et Android. Sur Android, la version gratuite ouvre un morceau de votre choix, et changer la tonalité fait partie de Premium.
+PrismPractice règle la vitesse de 25 à 200 %, transpose jusqu'à 12 demi-tons et boucle le passage de votre choix entre A et B. La version gratuite ouvre un morceau de votre choix, à ralentir, boucler et séparer en quatre pistes, sans publicité. Premium, payé une seule fois, ouvre tous vos morceaux et ajoute la tonalité, les accords et l'accélération automatique à chaque tour. L'app marche hors ligne, sur iPhone et Android.
 ? À quelle vitesse faut-il commencer ?
 À celle où vous ne faites aucune faute. Pour beaucoup de musiciens, c'est entre 50 et 70 %.
 ? Peut-on changer la tonalité sans changer la vitesse ?
-Oui. Transposer déplace toutes les notes de la même distance et garde le tempo. C'est utile pour chanter dans sa voix ou s'accorder à un capo.
+Oui. Transposer déplace toutes les notes de la même distance et garde le tempo. C'est utile pour chanter dans sa voix ou s'accorder à un capo. Voyez [comment changer la tonalité](guide-change-the-key-of-a-song.html).
 ? Peut-on enlever la voix ou la basse pour jouer par-dessus ?
-Oui. PrismPractice peut atténuer la voix gratuitement. Séparer la voix, la basse et la batterie sur le téléphone fait partie de Premium. Le résultat dépend de l'enregistrement, et il reste souvent des traces.
+Oui. PrismPractice sépare la voix, la basse, la batterie et le reste sur le téléphone, gratuitement pour un morceau. Il reste souvent des traces. Voyez [comment enlever la voix](guide-remove-vocals-from-a-song.html).
 ? Est-ce que ça marche avec YouTube ?
 Non. PrismPractice ouvre les fichiers enregistrés sur votre téléphone.

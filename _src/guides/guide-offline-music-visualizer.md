@@ -1,5 +1,7 @@
 app: prismtune
 related: tuner
+date: 2026-12-26
+cree: 2026-12-25
 == en
 title: Play your own music files offline, with a visualizer
 seo: Offline music player with visualizer: MP3 and FLAC guide
@@ -16,6 +18,11 @@ Connect the phone by USB, choose file transfer, and copy the songs into the Musi
 MP3 and AAC files are small because part of the sound is removed. FLAC and ALAC keep everything and take several times more space. For Bluetooth headphones, the difference is often hard to hear. If you go through Apple's own Music app, FLAC files usually have to be converted to ALAC first, which loses nothing. A player that opens FLAC directly skips that step.
 # Why the visualizer does not move with your streaming app
 Phones keep the sound of each app separate, and songs from a subscription are protected. So a visualizer has two honest options: play the file itself, or listen to the room through the microphone. The first is more precise. The second works with any music, including a record player.
+# How to choose an offline player
+- **Turn on airplane mode and open a song.** If it does not start, the player is not really offline.
+- **Check the formats.** MP3 works everywhere. FLAC, ALAC and AIFF do not.
+- **Read the price line in the store.** "Free" can mean ads, a monthly subscription, or a free base with a single purchase.
+- **Look for a way out.** Your playlists should export, for example as M3U files, so that you are never stuck.
 # What PrismTune does, and what it does not
 PrismTune plays MP3, AAC, ALAC, FLAC, WAV and AIFF files, offline, with no account and no ads. Six visualizers are free. Premium is a single payment that opens all 55. It does not play songs from a streaming subscription, and it does not download music for you.
 ? Is there a free offline music player with a visualizer?
@@ -44,6 +51,11 @@ Reliez le téléphone en USB, choisissez le transfert de fichiers et copiez les 
 Les fichiers MP3 et AAC sont légers parce qu'une partie du son est retirée. FLAC et ALAC gardent tout et prennent plusieurs fois plus de place. Avec un casque Bluetooth, la différence est souvent difficile à entendre. Si vous passez par l'app Musique d'Apple, il faut en général convertir les FLAC en ALAC, sans aucune perte. Un lecteur qui ouvre le FLAC directement évite cette étape.
 # Pourquoi le visualizer ne suit pas votre app de streaming
 Le téléphone sépare le son de chaque app, et les morceaux d'un abonnement sont protégés. Un visualizer a donc deux solutions honnêtes : lire lui-même le fichier, ou écouter la pièce par le micro. La première est plus précise. La seconde marche avec toutes les musiques, même une platine vinyle.
+# Bien choisir un lecteur hors ligne
+- **Passez en mode avion et ouvrez un morceau.** S'il ne démarre pas, le lecteur n'est pas vraiment hors ligne.
+- **Vérifiez les formats.** Le MP3 marche partout. Le FLAC, l'ALAC et l'AIFF, non.
+- **Lisez la ligne du prix dans le store.** « Gratuit » peut vouloir dire des publicités, un abonnement mensuel, ou une base gratuite avec un achat unique.
+- **Gardez une porte de sortie.** Vos playlists doivent pouvoir s'exporter, par exemple en M3U, pour ne jamais être coincé.
 # Ce que PrismTune fait, et ne fait pas
 PrismTune lit les fichiers MP3, AAC, ALAC, FLAC, WAV et AIFF, hors ligne, sans compte et sans publicité. Six visualizers sont gratuits. Premium se paie une seule fois et ouvre les 55. L'app ne lit pas les morceaux d'un abonnement de streaming et ne télécharge pas de musique à votre place.
 ? Existe-t-il un lecteur hors ligne gratuit avec un visualizer ?
