@@ -541,5 +541,7 @@
 "Fixed: the stop time stays visible when you pause": "Düzeltildi: duraklatınca durma saati görünür kalıyor",
 "Fixed: the app opens on your last choice, and play starts what you see": "Düzeltildi: uygulama son seçiminizle açılıyor, oynat düğmesi gördüğünüzü başlatıyor",
 "New opening: the needle finds the note, then becomes the tuner’s crystal": "Yeni açılış: ibre notayı bulur ve akort aletinin kristaline dönüşür",
-"Fixes: microphone access, text size and screen reader": "Düzeltmeler: mikrofon erişimi, metin boyutu ve ekran okuyucu"
+"Fixes: microphone access, text size and screen reader": "Düzeltmeler: mikrofon erişimi, metin boyutu ve ekran okuyucu",
+"New opening: the logo takes shape in crystal, then settles on your song": "Yeni açılış: logo kristalden şekillenir, sonra şarkınızın üzerine konar",
+"The free version now opens one song of your choice. Already had the app? You keep everything as before": "Ücretsiz sürüm artık seçtiğiniz bir şarkıyı açıyor. Uygulama sizde zaten var mıydı? Sizin için her şey eskisi gibi kalır"
 }

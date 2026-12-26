@@ -541,5 +541,7 @@
 "Fixed: the stop time stays visible when you pause": "수정: 일시정지해도 종료 시각이 계속 표시됩니다",
 "Fixed: the app opens on your last choice, and play starts what you see": "수정: 마지막 선택으로 앱이 열리고, 재생하면 화면에 보이는 것이 재생됩니다",
 "New opening: the needle finds the note, then becomes the tuner’s crystal": "새로운 오프닝: 바늘이 음을 찾아 튜너의 크리스털로 변합니다",
-"Fixes: microphone access, text size and screen reader": "수정: 마이크 접근, 글자 크기, 화면 낭독기"
+"Fixes: microphone access, text size and screen reader": "수정: 마이크 접근, 글자 크기, 화면 낭독기",
+"New opening: the logo takes shape in crystal, then settles on your song": "새로운 오프닝: 로고가 크리스털로 만들어져 곡 위에 내려앉습니다",
+"The free version now opens one song of your choice. Already had the app? You keep everything as before": "이제 무료 버전에서는 원하는 곡 하나를 열 수 있습니다. 이미 앱을 사용 중이셨다면 모든 것이 이전과 같습니다"
 }
