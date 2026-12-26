@@ -1,7 +1,7 @@
 [
- {"app":"flow","version":"2.1","date":"2026-12-25","iphone":"review","ipad":true,"android":"review","points":["ouverture-animee","studio-pass-essai","gratuit-5-minutes"]},
- {"app":"pitch","version":"2.0","date":"2026-12-25","iphone":"review","ipad":true,"android":"live","points":["refonte-2","gratte","instruments-monde","grooves","gammes-manche","nom-accord","exercices-2","accorder-toucher","mesures-2"]},
- {"app":"practice","version":"2.0","date":"2026-12-25","iphone":"review","ipad":true,"android":"test","points":["melangeur","effacement","notes-jouees","clic-cale","boucle-mesures","seance-guidee","listes","confort-2","refonte-2"]},
+ {"app":"flow","version":"2.1","date":"2026-12-26","iphone":"review","ipad":true,"android":"live","points":["ouverture-animee","studio-pass-essai","gratuit-5-minutes"]},
+ {"app":"pitch","version":"2.0","date":"2026-12-25","iphone":"live","ipad":true,"android":"live","points":["refonte-2","gratte","instruments-monde","grooves","gammes-manche","nom-accord","exercices-2","accorder-toucher","mesures-2"]},
+ {"app":"practice","version":"2.0","date":"2026-12-26","iphone":"live","ipad":true,"android":"test","points":["melangeur","effacement","notes-jouees","clic-cale","boucle-mesures","seance-guidee","listes","confort-2","refonte-2"]},
  {"app":"flow","version":"2.0","date":"2026-12-25","iphone":"live","ipad":true,"android":"live","points":["lieux-vivants","voyage-de-nuit","faconner-lieu","fermer-les-yeux","widget-lieu","grand-ecran-premium"]},
  {"app":"tune","version":"1.7","date":"2026-12-24","iphone":"live","ipad":true,"android":"review","points":["prism-groove","prism-gold","prism-avalanche","looks-objets","grands-ecrans"]},
  {"app":"tune","version":"1.6","date":"2026-12-23","iphone":"live","points":["prism-shard","prism-crown-sacre","prism-silk-ruban","liquid-soul-lumiere","fractal-god-cristal"]}
