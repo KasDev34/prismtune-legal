@@ -539,5 +539,7 @@
 "Studio Pass: Premium in our four apps, with a 3-day free trial on the yearly plan for new subscribers": "Studio Pass: 네 가지 앱 모두에서 Premium, 신규 구독자는 연간 플랜 3일 무료 체험",
 "The free version now offers 5 minutes of listening a day. Already had the app? You keep listening without a time limit": "이제 무료 버전은 하루 5분 듣기를 제공합니다. 이미 앱을 사용 중이셨다면 계속 시간 제한 없이 들을 수 있습니다",
 "Fixed: the stop time stays visible when you pause": "수정: 일시정지해도 종료 시각이 계속 표시됩니다",
-"Fixed: the app opens on your last choice, and play starts what you see": "수정: 마지막 선택으로 앱이 열리고, 재생하면 화면에 보이는 것이 재생됩니다"
+"Fixed: the app opens on your last choice, and play starts what you see": "수정: 마지막 선택으로 앱이 열리고, 재생하면 화면에 보이는 것이 재생됩니다",
+"New opening: the needle finds the note, then becomes the tuner’s crystal": "새로운 오프닝: 바늘이 음을 찾아 튜너의 크리스털로 변합니다",
+"Fixes: microphone access, text size and screen reader": "수정: 마이크 접근, 글자 크기, 화면 낭독기"
 }

@@ -539,5 +539,7 @@
 "Studio Pass: Premium in our four apps, with a 3-day free trial on the yearly plan for new subscribers": "Studio Pass: Premium w naszych czterech aplikacjach, z 3-dniowym bezpłatnym okresem próbnym planu rocznego dla nowych subskrybentów",
 "The free version now offers 5 minutes of listening a day. Already had the app? You keep listening without a time limit": "Darmowa wersja oferuje teraz 5 minut słuchania dziennie. Masz już aplikację? Nadal słuchasz bez limitu czasu",
 "Fixed: the stop time stays visible when you pause": "Poprawiono: godzina zatrzymania pozostaje widoczna w pauzie",
-"Fixed: the app opens on your last choice, and play starts what you see": "Poprawiono: aplikacja otwiera ostatni wybór, a odtwarzanie uruchamia to, co widać"
+"Fixed: the app opens on your last choice, and play starts what you see": "Poprawiono: aplikacja otwiera ostatni wybór, a odtwarzanie uruchamia to, co widać",
+"New opening: the needle finds the note, then becomes the tuner’s crystal": "Nowe otwarcie: wskazówka znajduje dźwięk i zmienia się w kryształ stroika",
+"Fixes: microphone access, text size and screen reader": "Poprawki: dostęp do mikrofonu, rozmiar tekstu i czytnik ekranu"
 }
