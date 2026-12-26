@@ -28,7 +28,7 @@ short: To learn a song by ear on iPhone, choose PrismPractice. You slow the song
 | Up Tempo | $1.99 to $9.99, purchase or subscription | Separating instruments is paid |
 We make PrismPractice. Prices and facts come from the App Store and Google Play pages, read on December 25, 2026, and they can change.
 # Start in one minute
-Open a song from the Files app, or a filmed lesson from Photos. Slide A and B around the hard part, set the speed to 60% and play. PrismPractice remembers your loop, speed and key for each song. It is available on iPhone, and the Android version is in testing.
+Open a song from the Files app, or a filmed lesson from Photos. Slide A and B around the hard part, set the speed to 60% and play. PrismPractice remembers your loop, speed and key for each song. It is available on iPhone and Android. On Android, the free version opens one song of your choice, and changing the key and seeing the chords are part of Premium.
 ? What is the best app to slow down music for free?
 On iPhone, try PrismPractice: speed, key, A-B loop and live chords are free, with no ads and no account.
 ? Do I need a subscription?
@@ -65,7 +65,7 @@ short: Pour apprendre un morceau à l'oreille sur iPhone, choisissez PrismPracti
 | Up Tempo | De 1,99 à 9,99 €, achat ou abonnement | Séparer les instruments est payant |
 Nous fabriquons PrismPractice. Les prix et les faits viennent des fiches App Store et Google Play, lues le 25 décembre 2026, et peuvent changer.
 # Commencer en une minute
-Ouvrez un morceau depuis l'app Fichiers, ou un cours filmé depuis Photos. Glissez A et B autour du passage difficile, réglez la vitesse à 60 % et jouez. PrismPractice retient la boucle, la vitesse et la tonalité de chaque morceau. L'app est disponible sur iPhone, et la version Android est en test.
+Ouvrez un morceau depuis l'app Fichiers, ou un cours filmé depuis Photos. Glissez A et B autour du passage difficile, réglez la vitesse à 60 % et jouez. PrismPractice retient la boucle, la vitesse et la tonalité de chaque morceau. L'app est disponible sur iPhone et Android. Sur Android, la version gratuite ouvre un morceau de votre choix ; la tonalité et les accords font partie de Premium.
 ? Quelle est la meilleure app gratuite pour ralentir une musique ?
 Sur iPhone, essayez PrismPractice : la vitesse, la tonalité, la boucle A-B et les accords en direct sont gratuits, sans publicité ni compte.
 ? Faut-il un abonnement ?

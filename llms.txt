@@ -4,7 +4,7 @@
 
 ## Apps
 - [PrismTune](https://prismtunestudio.com/prismtune.html): Play the music on your phone and watch it come alive: 55 visualizers and 3D scenes that react to the sound. Offline, no account, no ads. App Store: https://apps.apple.com/app/id6841170456 Google Play: https://play.google.com/store/apps/details?id=com.prismtune.app
-- [PrismPractice](https://prismtunestudio.com/prismpractice.html): Practice app for musicians: slow down a song without changing the pitch, loop a passage A-B, transpose, add markers. 100% offline, no account, no ads. App Store: https://apps.apple.com/app/id6841957527 Android: in testing
+- [PrismPractice](https://prismtunestudio.com/prismpractice.html): Practice app for musicians: slow down a song without changing the pitch, loop a passage A-B, transpose, add markers. 100% offline, no account, no ads. App Store: https://apps.apple.com/app/id6841957527 Google Play: https://play.google.com/store/apps/details?id=com.prismtune.practice
 - [PrismPitch](https://prismtunestudio.com/prismpitch.html): Chromatic tuner for guitar, bass, ukulele, violin and voice, plus a steady metronome with tap tempo. The microphone sound stays on your phone. No ads. App Store: https://apps.apple.com/app/id6841727010 Google Play: https://play.google.com/store/apps/details?id=com.prismtune.pitch
 - [PrismFlow](https://prismtunestudio.com/prismflow.html): Calm sounds to fall asleep (rain, waves, white noise), a 25/5 focus timer and guided breathing. No microphone, no health data, no ads. App Store: https://apps.apple.com/app/id6842072084 Google Play: https://play.google.com/store/apps/details?id=com.prismtune.flow
 

@@ -18,7 +18,7 @@ At 50%, a 10-second passage lasts 20 seconds. A song at 140 beats per minute pla
 # Which songs can be slowed down
 You need the file itself: a purchased song, a ripped CD, a recording of your band or your teacher. Songs from a streaming subscription are protected, and PrismPractice cannot open them. See [how PrismPractice compares with other apps](guide-best-apps-slow-down-music.html).
 # What PrismPractice does, and what it does not
-PrismPractice changes the speed from 25% to 200%, transposes by up to 12 semitones and loops any passage between A and B. All of that is free, without ads, and works offline. Premium, paid once, adds automatic speed-up at each lap and separates the voice, bass and drums. It is available on iPhone. The Android version is still in testing.
+PrismPractice changes the speed from 25% to 200%, transposes by up to 12 semitones and loops any passage between A and B. All of that is free, without ads, and works offline. Premium, paid once, adds automatic speed-up at each lap and separates the voice, bass and drums. It is available on iPhone and Android. On Android, the free version opens one song of your choice, and changing the key is part of Premium.
 ? What is the best speed to start with?
 The one at which you make no mistake. For many players it is between 50% and 70%.
 ? Can I change the key without changing the speed?
@@ -45,7 +45,7 @@ Ralentissez une cassette et la musique devient plus grave, car le son et la vite
 # Quels morceaux peut-on ralentir ?
 Il faut le fichier lui-même : un morceau acheté, un CD copié, un enregistrement de votre groupe ou de votre professeur. Les morceaux d'un abonnement de streaming sont protégés, et PrismPractice ne peut pas les ouvrir. Voyez [PrismPractice face aux autres apps](guide-best-apps-slow-down-music.html).
 # Ce que PrismPractice fait, et ne fait pas
-PrismPractice règle la vitesse de 25 à 200 %, transpose jusqu'à 12 demi-tons et boucle le passage de votre choix entre A et B. Tout cela est gratuit, sans publicité, et marche hors ligne. Premium, payé une seule fois, ajoute l'accélération automatique à chaque tour et sépare la voix, la basse et la batterie. L'app est disponible sur iPhone. La version Android est encore en test.
+PrismPractice règle la vitesse de 25 à 200 %, transpose jusqu'à 12 demi-tons et boucle le passage de votre choix entre A et B. Tout cela est gratuit, sans publicité, et marche hors ligne. Premium, payé une seule fois, ajoute l'accélération automatique à chaque tour et sépare la voix, la basse et la batterie. L'app est disponible sur iPhone et Android. Sur Android, la version gratuite ouvre un morceau de votre choix, et changer la tonalité fait partie de Premium.
 ? À quelle vitesse faut-il commencer ?
 À celle où vous ne faites aucune faute. Pour beaucoup de musiciens, c'est entre 50 et 70 %.
 ? Peut-on changer la tonalité sans changer la vitesse ?
