@@ -24,7 +24,7 @@ Phones keep the sound of each app separate, and songs from a subscription are pr
 - **Read the price line in the store.** "Free" can mean ads, a monthly subscription, or a free base with a single purchase.
 - **Look for a way out.** Your playlists should export, for example as M3U files, so that you are never stuck.
 # What PrismTune does, and what it does not
-PrismTune plays MP3, AAC, ALAC, FLAC, WAV and AIFF files, offline, with no account and no ads. Six visualizers are free. Premium is a single payment that opens all 55. It does not play songs from a streaming subscription, and it does not download music for you.
+PrismTune plays MP3, AAC, ALAC, FLAC, WAV and AIFF files, offline, with no account and no ads. Six visualizers are free. Premium is a single payment that opens all 56. It does not play songs from a streaming subscription, and it does not download music for you.
 ? Is there a free offline music player with a visualizer?
 Yes. In PrismTune, the player and six visualizers are free, without ads. The other visualizers are part of Premium, paid once.
 ? Why is one of my songs missing?
@@ -57,7 +57,7 @@ Le téléphone sépare le son de chaque app, et les morceaux d'un abonnement son
 - **Lisez la ligne du prix dans le store.** « Gratuit » peut vouloir dire des publicités, un abonnement mensuel, ou une base gratuite avec un achat unique.
 - **Gardez une porte de sortie.** Vos playlists doivent pouvoir s'exporter, par exemple en M3U, pour ne jamais être coincé.
 # Ce que PrismTune fait, et ne fait pas
-PrismTune lit les fichiers MP3, AAC, ALAC, FLAC, WAV et AIFF, hors ligne, sans compte et sans publicité. Six visualizers sont gratuits. Premium se paie une seule fois et ouvre les 55. L'app ne lit pas les morceaux d'un abonnement de streaming et ne télécharge pas de musique à votre place.
+PrismTune lit les fichiers MP3, AAC, ALAC, FLAC, WAV et AIFF, hors ligne, sans compte et sans publicité. Six visualizers sont gratuits. Premium se paie une seule fois et ouvre les 56. L'app ne lit pas les morceaux d'un abonnement de streaming et ne télécharge pas de musique à votre place.
 ? Existe-t-il un lecteur hors ligne gratuit avec un visualizer ?
 Oui. Dans PrismTune, le lecteur et six visualizers sont gratuits, sans publicité. Les autres font partie de Premium, payé une seule fois.
 ? Pourquoi un de mes morceaux n'apparaît-il pas ?
@@ -90,7 +90,7 @@ El móvil mantiene separado el sonido de cada app y las canciones de los servici
 - **Fíjate en el precio que aparece en la tienda.** «Gratis» puede significar que hay anuncios, una suscripción mensual o una versión básica gratuita que puedes ampliar con un pago único.
 - **Mira si puedes llevarte tus listas de reproducción.** Deberías poder exportarlas, por ejemplo en archivos M3U, para cambiar de reproductor cuando quieras.
 # Qué puedes hacer con PrismTune y qué límites tiene
-PrismTune reproduce archivos MP3, AAC, ALAC, FLAC, WAV y AIFF sin conexión, sin cuenta y sin anuncios. Seis visualizadores son gratuitos. Con el pago único de Premium desbloqueas los 55. La app no reproduce canciones de servicios de streaming por suscripción ni descarga música por ti.
+PrismTune reproduce archivos MP3, AAC, ALAC, FLAC, WAV y AIFF sin conexión, sin cuenta y sin anuncios. Seis visualizadores son gratuitos. Con el pago único de Premium desbloqueas los 56. La app no reproduce canciones de servicios de streaming por suscripción ni descarga música por ti.
 ? ¿Hay algún reproductor de música gratis que funcione sin conexión y tenga visualizador?
 Sí. En PrismTune, el reproductor y seis visualizadores son gratis, sin anuncios. Los demás visualizadores forman parte de Premium, que se paga una sola vez.
 ? ¿Por qué no aparece una de mis canciones?
@@ -123,7 +123,7 @@ Dein Handy trennt die Tonausgabe der einzelnen Apps voneinander. Außerdem sind 
 - **Lies die Preisangaben im Store.** „Kostenlos“ kann Werbung, ein Monatsabo oder eine kostenlose Grundversion mit Einmalkauf bedeuten.
 - **Achte auf die Exportfunktion.** Du solltest deine Playlists etwa als M3U-Dateien exportieren können. So kannst du jederzeit den Player wechseln.
 # Was PrismTune kann und wo die Grenzen liegen
-PrismTune spielt MP3-, AAC-, ALAC-, FLAC-, WAV- und AIFF-Dateien offline ab, ohne Konto und ohne Werbung. Sechs Visualizer sind kostenlos. Mit dem einmaligen Kauf von Premium schaltest du alle 55 frei. Die App spielt keine Songs aus einem Streamingabo ab und lädt keine Musik für dich herunter.
+PrismTune spielt MP3-, AAC-, ALAC-, FLAC-, WAV- und AIFF-Dateien offline ab, ohne Konto und ohne Werbung. Sechs Visualizer sind kostenlos. Mit dem einmaligen Kauf von Premium schaltest du alle 56 frei. Die App spielt keine Songs aus einem Streamingabo ab und lädt keine Musik für dich herunter.
 ? Gibt es einen kostenlosen Offline-Musikplayer mit Visualizer?
 Ja. Bei PrismTune sind der Player und sechs Visualizer kostenlos und werbefrei. Die übrigen Visualizer gehören zu Premium, das du einmalig kaufst.
 ? Warum fehlt einer meiner Songs?
@@ -156,7 +156,7 @@ O celular mantém o áudio de cada app separado e as músicas de serviços por a
 - **Confira o preço na loja.** “Grátis” pode significar que o app tem anúncios, cobra uma assinatura mensal ou oferece recursos básicos grátis e uma compra única para liberar o restante.
 - **Veja se dá para levar suas playlists com você.** O player deve permitir exportar as listas, por exemplo em arquivos M3U, para você poder trocar de app quando quiser.
 # O que o PrismTune faz e o que não faz
-O PrismTune toca arquivos MP3, AAC, ALAC, FLAC, WAV e AIFF offline, sem cadastro nem anúncios. Seis visualizadores são grátis. Com o Premium, um único pagamento libera os 55. O app não toca músicas de serviços de streaming por assinatura nem baixa músicas para você.
+O PrismTune toca arquivos MP3, AAC, ALAC, FLAC, WAV e AIFF offline, sem cadastro nem anúncios. Seis visualizadores são grátis. Com o Premium, um único pagamento libera os 56. O app não toca músicas de serviços de streaming por assinatura nem baixa músicas para você.
 ? Existe um player de música offline grátis com visualizador?
 Sim. No PrismTune, o player e seis visualizadores são grátis, sem anúncios. Os outros visualizadores fazem parte do Premium, que você paga uma vez só.
 ? Por que uma das minhas músicas não aparece?
@@ -189,7 +189,7 @@ Il telefono tiene separato l’audio delle varie app e i brani inclusi in un abb
 - **Controlla il prezzo indicato nello store.** «Gratis» può voler dire pubblicità, abbonamento mensile o funzioni di base gratuite e un solo acquisto per sbloccare le altre.
 - **Verifica che le playlist siano esportabili.** Se puoi salvarle per esempio in formato M3U, puoi cambiare lettore quando vuoi.
 # Cosa fa PrismTune e cosa no
-PrismTune riproduce file MP3, AAC, ALAC, FLAC, WAV e AIFF offline, senza account e senza pubblicità. Sei visualizzatori sono gratuiti. Con Premium paghi una sola volta e li sblocchi tutti e 55. Il lettore non riproduce i brani in streaming inclusi in un abbonamento e non scarica musica per te.
+PrismTune riproduce file MP3, AAC, ALAC, FLAC, WAV e AIFF offline, senza account e senza pubblicità. Sei visualizzatori sono gratuiti. Con Premium paghi una sola volta e li sblocchi tutti e 56. Il lettore non riproduce i brani in streaming inclusi in un abbonamento e non scarica musica per te.
 ? Esiste un lettore musicale offline gratuito con visualizzatore?
 Sì. In PrismTune il lettore e sei visualizzatori sono gratuiti, senza pubblicità. Gli altri visualizzatori fanno parte di Premium, che paghi una sola volta.
 ? Perché manca uno dei miei brani?
@@ -222,7 +222,7 @@ MP3やAACは音の一部を削ることでファイルを小さくしていま�
 - **ストアの料金欄を読みます。** 「無料」とあっても、広告が出るもの、月額料金がかかるもの、基本無料で追加機能が買い切りのものがあります。
 - **ほかのプレーヤーに移せるか確認します。** プレイリストをM3Uなどの形式で書き出せれば、乗り換えにも困りません。
 # PrismTuneでできること、できないこと
-PrismTuneはMP3、AAC、ALAC、FLAC、WAV、AIFFをオフラインで再生できます。アカウントは不要で、広告もありません。ビジュアライザーは6種類が無料です。買い切りのPremiumでは全55種類を使えます。定額配信の曲の再生や、音楽のダウンロードはできません。
+PrismTuneはMP3、AAC、ALAC、FLAC、WAV、AIFFをオフラインで再生できます。アカウントは不要で、広告もありません。ビジュアライザーは6種類が無料です。買い切りのPremiumでは全56種類を使えます。定額配信の曲の再生や、音楽のダウンロードはできません。
 ? ビジュアライザー付きで無料のオフライン音楽プレーヤーはありますか？
 はい。PrismTuneではプレーヤーと6種類のビジュアライザーを無料で使え、広告もありません。残りのビジュアライザーは買い切りのPremiumに含まれます。
 ? 一部の曲が表示されないのはなぜですか？
@@ -255,7 +255,7 @@ short: انسخ ملفاتك إلى الهاتف ثم افتحها في مشغّ
 - **اقرأ تفاصيل السعر في المتجر.** قد تعني كلمة «مجاني» وجود إعلانات أو اشتراك شهري أو مزايا أساسية مجانية مع خيار الشراء مرة واحدة.
 - **تأكّد من إمكانية نقل قوائمك.** ابحث عن خيار لتصدير قوائم التشغيل بصيغة مثل M3U حتى تستطيع الانتقال إلى مشغّل آخر متى شئت.
 # ما الذي يقدمه PrismTune وما حدوده؟
-يشغّل PrismTune ملفات MP3 وAAC وALAC وFLAC وWAV وAIFF من دون إنترنت أو حساب أو إعلانات. ستة مؤثرات بصرية مجانية. ادفع مرة واحدة للحصول على Premium وفتح جميع المؤثرات البصرية وعددها 55. لا يشغّل التطبيق أغاني خدمات البث باشتراك ولا ينزّل الموسيقى لك.
+يشغّل PrismTune ملفات MP3 وAAC وALAC وFLAC وWAV وAIFF من دون إنترنت أو حساب أو إعلانات. ستة مؤثرات بصرية مجانية. ادفع مرة واحدة للحصول على Premium وفتح جميع المؤثرات البصرية وعددها 56. لا يشغّل التطبيق أغاني خدمات البث باشتراك ولا ينزّل الموسيقى لك.
 ? هل يوجد مشغّل موسيقى مجاني يعمل من دون إنترنت مع مؤثرات بصرية؟
 نعم. في PrismTune، المشغّل وستة مؤثرات بصرية مجانية بلا إعلانات. بقية المؤثرات ضمن Premium الذي تدفع ثمنه مرة واحدة.
 ? لماذا لا تظهر إحدى أغنياتي؟
@@ -288,7 +288,7 @@ Je telefoon houdt het geluid van apps gescheiden en nummers uit een abonnement z
 - **Bekijk de prijs in de appwinkel.** ‘Gratis’ kan betekenen dat je reclame krijgt, dat er een maandabonnement is of dat je de gratis basisversie met één aankoop kunt uitbreiden.
 - **Kijk of je kunt overstappen.** Je moet je afspeellijsten kunnen exporteren, bijvoorbeeld als M3U-bestanden. Zo zit je nergens aan vast.
 # Wat PrismTune wel en niet doet
-PrismTune speelt MP3-, AAC-, ALAC-, FLAC-, WAV- en AIFF-bestanden offline af, zonder account of reclame. Zes visualizers zijn gratis. Met één betaling voor Premium krijg je toegang tot alle 55 visualizers. De app speelt geen nummers uit een streamingabonnement af en downloadt geen muziek voor je.
+PrismTune speelt MP3-, AAC-, ALAC-, FLAC-, WAV- en AIFF-bestanden offline af, zonder account of reclame. Zes visualizers zijn gratis. Met één betaling voor Premium krijg je toegang tot alle 56 visualizers. De app speelt geen nummers uit een streamingabonnement af en downloadt geen muziek voor je.
 ? Is er een gratis offline muziekspeler met een visualizer?
 Ja. In PrismTune zijn de speler en zes visualizers gratis, zonder reclame. De andere visualizers horen bij Premium, waarvoor je eenmalig betaalt.
 ? Waarom ontbreekt een van mijn nummers?
@@ -321,7 +321,7 @@ Telefon oddziela od siebie dźwięki z poszczególnych aplikacji, a utwory dost�
 - **Sprawdź informacje o cenie w sklepie.** „Za darmo” może oznaczać reklamy, miesięczną subskrypcję albo darmową wersję podstawową z opcją jednorazowego zakupu.
 - **Sprawdź, czy możesz przenieść playlisty.** Możliwość eksportu, na przykład do plików M3U, pozwoli ci w każdej chwili zmienić odtwarzacz.
 # Co oferuje PrismTune, a czego nie
-PrismTune odtwarza pliki MP3, AAC, ALAC, FLAC, WAV i AIFF offline, bez konta i bez reklam. Sześć wizualizacji masz za darmo. Jednorazowy zakup Premium odblokowuje wszystkie 55. Aplikacja nie odtwarza utworów z abonamentowych serwisów streamingowych i nie pobiera za ciebie muzyki.
+PrismTune odtwarza pliki MP3, AAC, ALAC, FLAC, WAV i AIFF offline, bez konta i bez reklam. Sześć wizualizacji masz za darmo. Jednorazowy zakup Premium odblokowuje wszystkie 56. Aplikacja nie odtwarza utworów z abonamentowych serwisów streamingowych i nie pobiera za ciebie muzyki.
 ? Czy jest darmowy odtwarzacz muzyki offline z wizualizacją?
 Tak. W PrismTune odtwarzacz i sześć wizualizacji masz za darmo, bez reklam. Pozostałe wizualizacje są dostępne w wersji Premium, za którą płacisz raz.
 ? Dlaczego brakuje jednego z moich utworów?
@@ -354,7 +354,7 @@ short: Скопируйте файлы на телефон и откройте �
 - **Изучите цены в магазине приложений.** За пометкой «Бесплатно» могут скрываться реклама, ежемесячная подписка или бесплатные базовые функции с разовой покупкой остальных.
 - **Проверьте, можно ли перенести плейлисты.** Чтобы не зависеть от одного плеера, нужна возможность экспортировать их, например в файлы M3U.
 # Возможности и ограничения PrismTune
-PrismTune воспроизводит файлы MP3, AAC, ALAC, FLAC, WAV и AIFF без интернета, регистрации и рекламы. Шесть визуализаторов бесплатны. Разовая покупка Premium открывает все 55. Плеер не воспроизводит песни из стриминговых сервисов по подписке и не скачивает за вас музыку.
+PrismTune воспроизводит файлы MP3, AAC, ALAC, FLAC, WAV и AIFF без интернета, регистрации и рекламы. Шесть визуализаторов бесплатны. Разовая покупка Premium открывает все 56. Плеер не воспроизводит песни из стриминговых сервисов по подписке и не скачивает за вас музыку.
 ? Есть ли бесплатный офлайн-плеер с визуализатором?
 Да. В PrismTune плеер и шесть визуализаторов доступны бесплатно и без рекламы. Остальные визуализаторы входят в Premium, за который вы платите один раз.
 ? Почему в списке нет одной из моих песен?
@@ -387,7 +387,7 @@ Telefonlar her uygulamanın sesini ayrı tutar, abonelikle dinlenen şarkılar d
 - **Mağazadaki fiyat bilgisini okuyun.** “Ücretsiz” sözü reklam, aylık abonelik veya tek seferlik satın almayla genişleyen ücretsiz bir sürüm anlamına gelebilir.
 - **Çıkış yolu olsun.** Çalma listelerinizi örneğin M3U dosyası olarak dışa aktarabilmelisiniz. Böylece hiçbir uygulamaya bağlı kalmazsınız.
 # PrismTune neler yapar, neler yapmaz?
-PrismTune MP3, AAC, ALAC, FLAC, WAV ve AIFF dosyalarını internetsiz, hesapsız ve reklamsız çalar. Altı görselleştirici ücretsizdir. Tek seferlik ödemeyle açılan Premium, 55 görselleştiricinin tamamını sunar. Uygulama abonelikli yayın hizmetlerindeki şarkıları çalmaz ve sizin yerinize müzik indirmez.
+PrismTune MP3, AAC, ALAC, FLAC, WAV ve AIFF dosyalarını internetsiz, hesapsız ve reklamsız çalar. Altı görselleştirici ücretsizdir. Tek seferlik ödemeyle açılan Premium, 56 görselleştiricinin tamamını sunar. Uygulama abonelikli yayın hizmetlerindeki şarkıları çalmaz ve sizin yerinize müzik indirmez.
 ? Görselleştiricisi olan ücretsiz bir çevrimdışı müzik çalar var mı?
 Evet. PrismTune’da müzik çalar ve altı görselleştirici ücretsiz ve reklamsızdır. Diğer görselleştiriciler tek seferlik ödemeyle açılan Premium’a dahildir.
 ? Şarkılarımdan biri neden görünmüyor?
@@ -420,7 +420,7 @@ Ponsel memisahkan audio tiap aplikasi dan lagu dari layanan berlangganan dilindu
 - **Baca keterangan harga di toko aplikasi.** “Gratis” bisa berarti ada iklan, ada langganan bulanan, atau fitur dasar gratis dengan opsi sekali beli.
 - **Periksa fitur ekspor.** Pastikan Anda bisa mengekspor daftar putar, misalnya sebagai file M3U, agar Anda bisa beralih pemutar kapan saja.
 # Fitur dan batasan PrismTune
-PrismTune memutar file MP3, AAC, ALAC, FLAC, WAV, dan AIFF secara offline, tanpa akun dan tanpa iklan. Enam visualizer tersedia gratis. Cukup bayar sekali untuk mendapatkan akses ke seluruh koleksi berisi 55 visualizer dengan Premium. Aplikasi ini tidak bisa memutar lagu dari layanan streaming berlangganan dan tidak mengunduh musik untuk Anda.
+PrismTune memutar file MP3, AAC, ALAC, FLAC, WAV, dan AIFF secara offline, tanpa akun dan tanpa iklan. Enam visualizer tersedia gratis. Cukup bayar sekali untuk mendapatkan akses ke seluruh koleksi berisi 56 visualizer dengan Premium. Aplikasi ini tidak bisa memutar lagu dari layanan streaming berlangganan dan tidak mengunduh musik untuk Anda.
 ? Adakah pemutar musik offline gratis dengan visualizer?
 Ada. Di PrismTune, pemutar musik dan enam visualizer bisa digunakan gratis tanpa iklan. Visualizer lainnya termasuk dalam Premium yang cukup dibayar sekali.
 ? Mengapa salah satu lagu saya tidak muncul?
@@ -453,7 +453,7 @@ MP3와 AAC는 소리의 일부를 덜어 내기 때문에 파일 크기가 작�
 - **스토어에서 가격 항목을 읽어 보세요.** ‘무료’라고 해도 광고가 나오거나 월 구독이 필요할 수 있고, 기본 기능만 무료이고 나머지는 한 번만 결제하는 방식일 수도 있어요.
 - **내보내기 기능을 확인하세요.** 나중에 다른 플레이어로 옮길 수 있도록 재생목록을 M3U 같은 파일로 내보낼 수 있어야 해요.
 # PrismTune의 기능과 한계
-PrismTune은 회원 가입이나 광고 없이 오프라인에서 MP3, AAC, ALAC, FLAC, WAV, AIFF 파일을 재생해요. 비주얼라이저 6개는 무료예요. Premium을 한 번 결제하면 55개를 모두 쓸 수 있어요. 구독형 스트리밍 서비스의 곡은 재생할 수 없고 음악을 대신 다운로드해 주는 기능도 없어요.
+PrismTune은 회원 가입이나 광고 없이 오프라인에서 MP3, AAC, ALAC, FLAC, WAV, AIFF 파일을 재생해요. 비주얼라이저 6개는 무료예요. Premium을 한 번 결제하면 56개를 모두 쓸 수 있어요. 구독형 스트리밍 서비스의 곡은 재생할 수 없고 음악을 대신 다운로드해 주는 기능도 없어요.
 ? 비주얼라이저가 있는 무료 오프라인 음악 플레이어가 있나요?
 네. PrismTune에서는 광고 없이 플레이어와 비주얼라이저 6개를 무료로 쓸 수 있어요. 나머지 비주얼라이저는 Premium을 한 번 결제하면 쓸 수 있어요.
 ? 곡 하나가 목록에 안 보이는 이유가 뭘까요?
@@ -486,7 +486,7 @@ MP3 和 AAC 会舍弃一部分声音信息，所以文件小。FLAC 和 ALAC 保
 - **看清应用商店里的价格说明。** 标着“免费”，可能有广告，可能需要按月订阅，也可能是基础功能免费，其余功能一次付费解锁。
 - **看看歌单能不能带走。** 播放器应该允许你导出歌单，比如存成 M3U 文件，以后想换播放器也方便。
 # PrismTune 能做什么，有哪些限制
-PrismTune 能离线播放 MP3、AAC、ALAC、FLAC、WAV 和 AIFF 文件，无需注册，无广告。6 种可视化效果免费。一次付费开通 Premium，即可解锁全部 55 种效果。PrismTune 不能播放通过流媒体订阅收听的歌曲，也不会帮你下载音乐。
+PrismTune 能离线播放 MP3、AAC、ALAC、FLAC、WAV 和 AIFF 文件，无需注册，无广告。6 种可视化效果免费。一次付费开通 Premium，即可解锁全部 56 种效果。PrismTune 不能播放通过流媒体订阅收听的歌曲，也不会帮你下载音乐。
 ? 有没有免费又带音乐可视化功能的离线播放器？
 有。PrismTune 的播放器和 6 种可视化效果都免费，无广告。其余效果属于 Premium，只需付费一次。
 ? 为什么有首歌找不到了？

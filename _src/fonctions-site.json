@@ -1,4 +1,306 @@
 {
+"tune": [
+{
+"id": "prism-caliber",
+"texte": {
+"en": "New visualizer, Prism Caliber: a watch wound by your song. The spring tightens, time stops, then it all opens on the chorus",
+"fr": "Nouveau visualizer, Prism Caliber : une montre remontée par votre musique. Le ressort se tend, le temps s'arrête, puis tout s'ouvre au refrain",
+"es": "Nuevo visualizador, Prism Caliber: un reloj al que da cuerda tu música. El muelle se tensa, el tiempo se detiene y todo se abre en el estribillo",
+"pt-BR": "Novo visualizador, Prism Caliber: um relógio que ganha corda com a sua música. A mola aperta, o tempo para e tudo se abre no refrão",
+"de": "Neue Visualisierung, Prism Caliber: Eine Uhr, die deine Musik aufzieht. Die Feder spannt sich, die Zeit steht still, dann öffnet sich alles im Refrain",
+"it": "Nuovo visualizer, Prism Caliber: un orologio caricato dalla tua musica. La molla si tende, il tempo si ferma, poi tutto si apre nel ritornello",
+"ar": "مؤثر بصري جديد، Prism Caliber: ساعة تملؤها موسيقاك. يشتد النابض، ويتوقف الزمن، ثم ينفتح كل شيء عند اللازمة",
+"nl": "Nieuwe visualizer, Prism Caliber: een horloge dat door je muziek wordt opgewonden. De veer spant zich, de tijd staat stil, dan gaat alles open in het refrein",
+"pl": "Nowy wizualizer, Prism Caliber: zegarek nakręcany twoją muzyką. Sprężyna się napina, czas staje, a w refrenie wszystko się otwiera",
+"ru": "Новый визуализатор Prism Caliber: часы, которые заводит ваша музыка. Пружина сжимается, время замирает, а в припеве всё раскрывается",
+"tr": "Yeni görselleştirici Prism Caliber: müziğinin kurduğu bir saat. Yay gerilir, zaman durur, sonra nakaratta her şey açılır",
+"id": "Visualizer baru, Prism Caliber: jam yang diputar oleh musikmu. Pegas menegang, waktu berhenti, lalu semuanya terbuka saat refrein",
+"ja": "新ビジュアライザー「Prism Caliber」：あなたの曲が巻き上げる時計。ぜんまいが締まり、時が止まり、サビですべてが開く",
+"ko": "새 비주얼라이저 Prism Caliber: 음악이 태엽을 감는 시계. 태엽이 조여지고 시간이 멈췄다가 후렴에서 모든 것이 열립니다",
+"zh-Hans": "新可视化效果 Prism Caliber：由你的音乐上弦的钟表，发条收紧，时间停住，副歌响起时一切绽开"
+}
+},
+{
+"id": "premiers-pas",
+"texte": {
+"en": "Easier first steps: add your music or allow access to it right from the Listen screen",
+"fr": "Premiers pas plus simples : ajoutez ou autorisez votre musique dès l'écran Écouter",
+"es": "Primeros pasos más fáciles: añade tu música o permite el acceso desde la pantalla Escuchar",
+"de": "Leichter Einstieg: Musik hinzufügen oder freigeben, direkt unter „Hören“",
+"it": "Primi passi più semplici: aggiungi la tua musica o consenti l'accesso dalla schermata Ascolta",
+"pt-BR": "Primeiros passos mais simples: adicione sua música ou permita o acesso já na tela Ouvir",
+"ar": "خطوات أولى أسهل: أضف موسيقاك أو اسمح بالوصول إليها من شاشة الاستماع مباشرة",
+"nl": "Makkelijker beginnen: voeg je muziek toe of geef toegang, meteen in Luisteren",
+"pl": "Łatwiejszy start: dodaj muzykę lub zezwól na dostęp od razu na ekranie Słuchaj",
+"ru": "Проще начать: добавьте музыку или разрешите доступ прямо на экране «Слушать»",
+"tr": "Daha kolay başlangıç: müziğinizi doğrudan Dinle ekranından ekleyin veya erişime izin verin",
+"id": "Langkah awal lebih mudah: tambahkan musik atau izinkan akses langsung dari layar Dengarkan",
+"ja": "はじめやすくなりました：「聴く」画面から音楽の追加やアクセスの許可ができます",
+"ko": "더 쉬워진 첫걸음: 듣기 화면에서 바로 음악을 추가하거나 접근을 허용하세요",
+"zh-Hans": "上手更简单：在“播放”页面即可添加音乐或允许访问"
+}
+},
+{
+"id": "ouverture-animee",
+"texte": {
+"en": "New opening: the logo takes shape in crystal, then lands on the play button",
+"fr": "Nouvelle ouverture : le logo prend forme en cristal, puis se pose sur le bouton de lecture",
+"de": "Neuer Start: Das Logo formt sich aus Kristall und landet auf der Wiedergabetaste",
+"es": "Nueva apertura: el logo toma forma en cristal y se posa en el botón de reproducción",
+"it": "Nuova apertura: il logo prende forma nel cristallo e si posa sul pulsante di riproduzione",
+"pt-BR": "Nova abertura: o logo ganha forma em cristal e pousa no botão de reprodução",
+"nl": "Nieuwe opening: het logo krijgt vorm in kristal en landt op de afspeelknop",
+"pl": "Nowe otwarcie: logo powstaje z kryształu i ląduje na przycisku odtwarzania",
+"tr": "Yeni açılış: logo kristalden şekillenir, sonra oynat düğmesine konar",
+"ru": "Новая заставка: логотип складывается из кристалла и опускается на кнопку воспроизведения",
+"id": "Pembuka baru: logo terbentuk dari kristal, lalu mendarat di tombol putar",
+"ja": "新しいオープニング：ロゴがクリスタルになって現れ、再生ボタンに降り立ちます",
+"ko": "새로운 오프닝: 로고가 크리스털로 만들어져 재생 버튼에 내려앉습니다",
+"zh-Hans": "全新开场：标志化作水晶成形，随后落在播放按钮上",
+"ar": "افتتاحية جديدة: يتشكّل الشعار من الكريستال ثم يستقر على زر التشغيل"
+}
+},
+{
+"id": "studio-pass-page",
+"texte": {
+"en": "Studio Pass: Premium in all four apps",
+"fr": "Studio Pass : Premium dans les quatre apps",
+"de": "Studio Pass: Premium in allen vier Apps",
+"es": "Studio Pass: Premium en las cuatro apps",
+"it": "Studio Pass: Premium in tutte e quattro le app",
+"pt-BR": "Studio Pass: Premium nos quatro apps",
+"nl": "Studio Pass: Premium in alle vier de apps",
+"pl": "Studio Pass: Premium we wszystkich czterech aplikacjach",
+"tr": "Studio Pass: Dört uygulamada da Premium",
+"ru": "Studio Pass: Premium во всех четырёх приложениях",
+"id": "Studio Pass: Premium di keempat aplikasi",
+"ja": "Studio Pass: 4つのアプリすべてでPremium",
+"ko": "Studio Pass: 네 앱 모두에서 Premium",
+"zh-Hans": "Studio Pass：四款应用全部解锁 Premium",
+"ar": "Studio Pass: Premium في التطبيقات الأربعة"
+}
+},
+{
+"id": "quoi-de-neuf-reglages-18",
+"texte": {
+"en": "What’s new can now be read again at any time, in Settings",
+"fr": "« Quoi de neuf » se relit maintenant à tout moment, dans les Réglages",
+"de": "„Neuigkeiten“ lässt sich jetzt jederzeit in den Einstellungen nachlesen",
+"es": "«Novedades» se puede volver a leer cuando quieras, en Ajustes",
+"it": "Le novità si possono ora rileggere in qualsiasi momento, nelle Impostazioni",
+"pt-BR": "As novidades agora podem ser relidas a qualquer momento, nos Ajustes",
+"nl": "Het nieuws is nu altijd terug te lezen, in Instellingen",
+"pl": "Nowości można teraz przeczytać ponownie w dowolnej chwili, w Ustawieniach",
+"ru": "Новости теперь можно перечитать в любой момент в Настройках",
+"tr": "Yenilikler artık istediğiniz an Ayarlar’dan yeniden okunabiliyor",
+"id": "Kabar terbaru kini bisa dibaca lagi kapan saja di Pengaturan",
+"ar": "يمكنك الآن إعادة قراءة صفحة الجديد في أي وقت من الإعدادات",
+"ja": "新着情報は、設定からいつでも読み直せるようになりました",
+"ko": "이제 설정에서 언제든지 새로운 기능을 다시 읽을 수 있습니다",
+"zh-Hans": "现在可随时在设置中重新查看新功能"
+}
+},
+{
+"id": "prism-groove",
+"texte": {
+"en": "New visualizer, Prism Groove: a diamond needle rides the record, and the chorus rises ahead like a wall",
+"fr": "Nouveau visualizer, Prism Groove : un diamant suit le sillon, et le refrain se dresse au loin comme un mur",
+"es": "Nuevo visualizador, Prism Groove: una aguja de diamante recorre el surco y el estribillo se alza a lo lejos como un muro",
+"pt-BR": "Novo visualizador, Prism Groove: uma agulha de diamante percorre o sulco e o refrão se ergue ao longe como um muro",
+"de": "Neue Visualisierung, Prism Groove: Eine Diamantnadel folgt der Rille, und der Refrain ragt vor ihr auf wie eine Wand",
+"it": "Nuovo visualizer, Prism Groove: una puntina di diamante segue il solco e il ritornello si alza in lontananza come un muro",
+"ar": "مؤثر بصري جديد، Prism Groove: إبرة من الألماس تسير في أخدود الأسطوانة، واللازمة ترتفع أمامها كالجدار",
+"nl": "Nieuwe visualizer, Prism Groove: een diamanten naald volgt de groef en het refrein rijst in de verte op als een muur",
+"pl": "Nowy wizualizer, Prism Groove: diamentowa igła sunie rowkiem płyty, a refren wyrasta przed nią jak ściana",
+"ru": "Новый визуализатор Prism Groove: алмазная игла идёт по дорожке, а припев вырастает впереди стеной",
+"tr": "Yeni görselleştirici Prism Groove: elmas iğne plağın izinde ilerler, nakarat ileride bir duvar gibi yükselir",
+"id": "Visualizer baru, Prism Groove: jarum berlian menyusuri alur piringan, dan refrein menjulang di depan bagai dinding",
+"ja": "新ビジュアライザー「Prism Groove」：ダイヤの針がレコードの溝を進み、行く手にサビが壁のようにそびえる",
+"ko": "새 비주얼라이저 Prism Groove: 다이아몬드 바늘이 레코드 홈을 따라가고, 후렴이 저 앞에 벽처럼 솟아오릅니다",
+"zh-Hans": "新可视化效果 Prism Groove：钻石唱针沿着唱片纹路前行，副歌如高墙在前方升起"
+}
+},
+{
+"id": "prism-gold",
+"texte": {
+"en": "New visualizer, Prism Gold: gold dust draws the sound on a drum, then bursts into the air on the chorus",
+"fr": "Nouveau visualizer, Prism Gold : la poudre d'or dessine le son sur un tambour, puis jaillit au refrain",
+"es": "Nuevo visualizador, Prism Gold: el polvo de oro dibuja el sonido sobre un tambor y salta por los aires en el estribillo",
+"pt-BR": "Novo visualizador, Prism Gold: o pó de ouro desenha o som sobre um tambor e salta pelo ar no refrão",
+"de": "Neue Visualisierung, Prism Gold: Goldstaub zeichnet den Klang auf eine Trommel und schießt im Refrain in die Luft",
+"it": "Nuovo visualizer, Prism Gold: la polvere d'oro disegna il suono su un tamburo, poi esplode in aria nel ritornello",
+"ar": "مؤثر بصري جديد، Prism Gold: غبار الذهب يرسم الصوت على طبل، ثم يتطاير في الهواء عند اللازمة",
+"nl": "Nieuwe visualizer, Prism Gold: goudstof tekent het geluid op een trommel en spat in het refrein de lucht in",
+"pl": "Nowy wizualizer, Prism Gold: złoty pył rysuje dźwięk na bębnie, a w refrenie wystrzela w górę",
+"ru": "Новый визуализатор Prism Gold: золотая пыль рисует звук на барабане, а в припеве взлетает в воздух",
+"tr": "Yeni görselleştirici Prism Gold: altın tozu davulun üzerinde sesi çizer, nakaratta havaya fışkırır",
+"id": "Visualizer baru, Prism Gold: serbuk emas melukis suara di atas drum, lalu menyembur ke udara saat refrein",
+"ja": "新ビジュアライザー「Prism Gold」：金の粉が太鼓の上に音の模様を描き、サビで宙に噴き上がる",
+"ko": "새 비주얼라이저 Prism Gold: 금가루가 북 위에 소리를 그리다가 후렴에서 공중으로 솟구칩니다",
+"zh-Hans": "新可视化效果 Prism Gold：金粉在鼓面上描绘声音，副歌时喷涌而起"
+}
+},
+{
+"id": "prism-avalanche",
+"texte": {
+"en": "New visualizer, Prism Avalanche: the snow cracks as the chorus nears, then the whole mountain gives way",
+"fr": "Nouveau visualizer, Prism Avalanche : la neige se fissure à l'approche du refrain, puis toute la montagne se décroche",
+"es": "Nuevo visualizador, Prism Avalanche: la nieve se agrieta al acercarse el estribillo y luego se desploma toda la montaña",
+"pt-BR": "Novo visualizador, Prism Avalanche: a neve racha quando o refrão se aproxima, depois a montanha inteira desaba",
+"de": "Neue Visualisierung, Prism Avalanche: Der Schnee reißt, wenn der Refrain naht, dann gibt der ganze Berg nach",
+"it": "Nuovo visualizer, Prism Avalanche: la neve si incrina all'avvicinarsi del ritornello, poi crolla tutta la montagna",
+"ar": "مؤثر بصري جديد، Prism Avalanche: الثلج يتشقق مع اقتراب اللازمة، ثم ينهار الجبل كله",
+"nl": "Nieuwe visualizer, Prism Avalanche: de sneeuw scheurt als het refrein nadert, dan komt de hele berg los",
+"pl": "Nowy wizualizer, Prism Avalanche: śnieg pęka, gdy zbliża się refren, a potem rusza cała góra",
+"ru": "Новый визуализатор Prism Avalanche: снег трескается с приближением припева, а затем срывается вся гора",
+"tr": "Yeni görselleştirici Prism Avalanche: nakarat yaklaşırken kar çatlar, sonra bütün dağ kopup gelir",
+"id": "Visualizer baru, Prism Avalanche: salju retak saat refrein mendekat, lalu seluruh gunung runtuh",
+"ja": "新ビジュアライザー「Prism Avalanche」：サビが近づくと雪に亀裂が走り、やがて山全体が崩れ落ちる",
+"ko": "새 비주얼라이저 Prism Avalanche: 후렴이 다가오면 눈에 금이 가고, 이내 산 전체가 무너져 내립니다",
+"zh-Hans": "新可视化效果 Prism Avalanche：副歌临近时雪面开裂，随后整座山轰然崩塌"
+}
+},
+{
+"id": "looks-objets",
+"texte": {
+"en": "Three complete looks to try before you buy: Hi-Fi 78 with its needle meters, Cassette 84 and Rack 98",
+"fr": "Trois looks complets à essayer avant d’acheter : Hi-Fi 78 et ses vumètres à aiguille, Cassette 84 et Rack 98",
+"es": "Tres aspectos completos para probar antes de comprar: Hi-Fi 78 con sus vúmetros de aguja, Cassette 84 y Rack 98",
+"de": "Drei komplette Looks zum Ausprobieren vor dem Kauf: Hi-Fi 78 mit Zeigerinstrumenten, Cassette 84 und Rack 98",
+"it": "Tre look completi da provare prima di acquistare: Hi-Fi 78 con i suoi VU meter a lancetta, Cassette 84 e Rack 98",
+"pt-BR": "Três visuais completos para testar antes de comprar: Hi-Fi 78 com seus medidores de ponteiro, Cassette 84 e Rack 98",
+"nl": "Drie complete looks om te proberen voor je koopt: Hi-Fi 78 met wijzermeters, Cassette 84 en Rack 98",
+"pl": "Trzy kompletne wyglądy do wypróbowania przed zakupem: Hi-Fi 78 ze wskaźnikami wychyłowymi, Cassette 84 i Rack 98",
+"tr": "Satın almadan önce deneyebileceğiniz üç eksiksiz görünüm: ibreli göstergeleriyle Hi-Fi 78, Cassette 84 ve Rack 98",
+"ru": "Три полных оформления, которые можно попробовать до покупки: Hi-Fi 78 со стрелочными индикаторами, Cassette 84 и Rack 98",
+"id": "Tiga tampilan lengkap yang bisa dicoba sebelum membeli: Hi-Fi 78 dengan meter jarumnya, Cassette 84, dan Rack 98",
+"ja": "購入前に試せる3つの本格的な外観：針式メーターのHi-Fi 78、Cassette 84、Rack 98",
+"ko": "구매 전에 체험할 수 있는 완성된 스타일 세 가지: 바늘 미터가 있는 Hi-Fi 78, Cassette 84, Rack 98",
+"zh-Hans": "三款可先试后买的完整外观：配有指针式电平表的 Hi-Fi 78、Cassette 84 和 Rack 98",
+"ar": "ثلاثة مظاهر كاملة يمكن تجربتها قبل الشراء: Hi-Fi 78 بمؤشراته ذات الإبرة، وCassette 84، وRack 98"
+}
+},
+{
+"id": "grands-ecrans",
+"texte": {
+"en": "Made for large screens: tablets and foldables get a two-column layout, and controls stay within reach",
+"fr": "Pensé pour les grands écrans : sur tablette et pliable, l'app s'affiche sur deux colonnes et les commandes restent à portée de main",
+"es": "Pensada para pantallas grandes: en tabletas y plegables, la app se muestra en dos columnas y los controles quedan siempre a mano",
+"de": "Für große Bildschirme gemacht: Auf Tablets und Foldables erscheint die App zweispaltig, und alle Bedienelemente bleiben griffbereit",
+"it": "Pensata per gli schermi grandi: su tablet e pieghevoli l'app si mostra su due colonne e i comandi restano a portata di mano",
+"pt-BR": "Feito para telas grandes: em tablets e dobráveis, o app aparece em duas colunas e os controles ficam sempre à mão",
+"ar": "مصمم للشاشات الكبيرة: على الأجهزة اللوحية والقابلة للطي يظهر التطبيق في عمودين وتبقى أزرار التحكم في متناول يدك",
+"nl": "Gemaakt voor grote schermen: op tablets en opvouwbare toestellen staat de app in twee kolommen en blijft de bediening binnen handbereik",
+"pl": "Stworzona z myślą o dużych ekranach: na tabletach i składanych urządzeniach aplikacja ma dwie kolumny, a przyciski są zawsze pod ręką",
+"ru": "Для больших экранов: на планшетах и складных устройствах приложение показывается в две колонки, а управление всегда под рукой",
+"tr": "Büyük ekranlar için: tabletlerde ve katlanabilir cihazlarda uygulama iki sütunda görünür, düğmeler hep elinizin altında kalır",
+"id": "Dibuat untuk layar besar: di tablet dan perangkat lipat, aplikasi tampil dalam dua kolom dan tombol tetap mudah dijangkau",
+"ja": "大画面に対応：タブレットや折りたたみ端末では2列で表示され、操作ボタンにもすぐ手が届きます",
+"ko": "큰 화면에 맞춘 디자인: 태블릿과 폴더블에서는 두 열로 표시되고 버튼은 항상 손 닿는 곳에 있습니다",
+"zh-Hans": "为大屏幕而设计：在平板和折叠屏上以双栏显示，操作按钮始终触手可及"
+}
+},
+{
+"id": "prism-shard",
+"texte": {
+"en": "New visualizer, Prism Shard: a crystal glass cracks as the music builds, shatters on the chorus, then heals with gold",
+"fr": "Nouveau visualizer, Prism Shard : un verre en cristal se fêle quand la musique monte, éclate au refrain, puis se ressoude à l'or",
+"es": "Nuevo visualizador, Prism Shard: una copa de cristal se agrieta cuando la música crece, estalla en el estribillo y se une de nuevo con oro",
+"de": "Neue Visualisierung, Prism Shard: Ein Kristallglas bekommt Risse, wenn sich die Musik steigert, zerspringt im Refrain und fügt sich mit Gold wieder zusammen",
+"it": "Nuovo visualizer, Prism Shard: un calice di cristallo si incrina quando la musica cresce, va in frantumi nel ritornello, poi si ricompone con l'oro",
+"pt-BR": "Novo visualizador, Prism Shard: uma taça de cristal racha quando a música cresce, se estilhaça no refrão e se refaz com ouro",
+"ar": "مؤثر بصري جديد، Prism Shard: كأس من الكريستال تتشقق مع تصاعد الموسيقى، وتتحطم عند اللازمة، ثم يلتحم زجاجها بالذهب",
+"nl": "Nieuwe visualizer, Prism Shard: een kristallen glas barst als de muziek aanzwelt, breekt in het refrein en heelt weer met goud",
+"pl": "Nowy wizualizer, Prism Shard: kryształowy kielich pokrywa się rysami, gdy muzyka narasta, pęka w refrenie, a potem spaja go złoto",
+"ru": "Новый визуализатор Prism Shard: хрустальный бокал трескается, когда музыка нарастает, разбивается в припеве, а затем срастается золотом",
+"tr": "Yeni görselleştirici Prism Shard: kristal kadeh müzik yükseldikçe çatlar, nakaratta paramparça olur, sonra altınla yeniden birleşir",
+"id": "Visualizer baru, Prism Shard: gelas kristal retak saat musik memuncak, pecah saat refrein, lalu menyatu kembali dengan emas",
+"ja": "新ビジュアライザー「Prism Shard」：音楽の高まりとともにクリスタルのグラスにひびが入り、サビで砕け、金で継がれてよみがえります",
+"ko": "새 비주얼라이저 Prism Shard: 음악이 고조되면 크리스털 잔에 금이 가고, 후렴에서 산산이 부서졌다가 금으로 다시 이어집니다",
+"zh-Hans": "新可视化效果 Prism Shard：音乐渐强时水晶杯出现裂纹，副歌时碎裂，再以金重新弥合"
+}
+},
+{
+"id": "prism-crown-sacre",
+"texte": {
+"en": "Prism Crown redesigned: your music lights up a crystal crown whose light draws on the wall; in the chorus, its giant shadow appears",
+"fr": "Prism Crown refait : la musique allume une couronne de cristal dont la lumière dessine sur le mur ; au refrain, son ombre géante apparaît",
+"es": "Prism Crown rediseñado: tu música enciende una corona de cristal cuya luz dibuja en la pared; en el estribillo aparece su sombra gigante",
+"de": "Prism Crown neu gestaltet: Deine Musik lässt eine Kristallkrone leuchten, deren Licht auf die Wand zeichnet; im Refrain erscheint ihr riesiger Schatten",
+"it": "Prism Crown rinnovato: la musica accende una corona di cristallo la cui luce disegna sul muro; nel ritornello appare la sua ombra gigante",
+"pt-BR": "Prism Crown refeito: sua música acende uma coroa de cristal cuja luz desenha na parede; no refrão, surge sua sombra gigante",
+"ar": "تصميم جديد لـ Prism Crown: موسيقاك تضيء تاجًا من الكريستال يرسم ضوؤه على الجدار، وفي اللازمة يظهر ظله العملاق",
+"nl": "Prism Crown vernieuwd: je muziek verlicht een kristallen kroon waarvan het licht op de muur tekent; in het refrein verschijnt zijn reusachtige schaduw",
+"pl": "Prism Crown w nowej odsłonie: muzyka rozświetla kryształową koronę, której światło rysuje na ścianie; w refrenie pojawia się jej ogromny cień",
+"ru": "Обновлённый Prism Crown: музыка зажигает хрустальную корону, её свет рисует на стене, а в припеве появляется её гигантская тень",
+"tr": "Prism Crown yenilendi: müziğin, ışığı duvara desenler çizen kristal bir tacı aydınlatır; nakaratta dev gölgesi belirir",
+"id": "Prism Crown didesain ulang: musik Anda menyalakan mahkota kristal yang cahayanya melukis di dinding; di bagian refrein, bayangan raksasanya muncul",
+"ja": "Prism Crownを一新：音楽がクリスタルの王冠を灯し、その光が壁に模様を描きます。サビでは巨大な影が現れます",
+"ko": "새로워진 Prism Crown: 음악이 크리스털 왕관을 밝히고 그 빛이 벽에 그림을 그립니다. 후렴에서는 거대한 그림자가 나타납니다",
+"zh-Hans": "Prism Crown 全新设计：音乐点亮水晶皇冠，光芒在墙上作画；副歌时，巨大的皇冠之影显现"
+}
+},
+{
+"id": "prism-silk-ruban",
+"texte": {
+"en": "Prism Silk redesigned: a silk ribbon that dances to your music and never repeats itself",
+"fr": "Prism Silk refait : un ruban de soie qui danse sur votre musique, sans jamais se répéter",
+"es": "Prism Silk rediseñado: una cinta de seda que baila con tu música sin repetirse nunca",
+"de": "Prism Silk neu gestaltet: ein Seidenband, das zu deiner Musik tanzt und sich nie wiederholt",
+"it": "Prism Silk rinnovato: un nastro di seta che danza sulla tua musica senza ripetersi mai",
+"pt-BR": "Prism Silk refeito: uma fita de seda que dança com a sua música sem nunca se repetir",
+"ar": "تصميم جديد لـ Prism Silk: شريط من الحرير يرقص على موسيقاك دون أن يتكرر أبدًا",
+"nl": "Prism Silk vernieuwd: een zijden lint dat danst op je muziek en zich nooit herhaalt",
+"pl": "Prism Silk w nowej odsłonie: jedwabna wstęga, która tańczy do Twojej muzyki i nigdy się nie powtarza",
+"ru": "Обновлённый Prism Silk: шёлковая лента танцует под вашу музыку и никогда не повторяется",
+"tr": "Prism Silk yenilendi: müziğinle dans eden ve kendini asla tekrarlamayan bir ipek kurdele",
+"id": "Prism Silk didesain ulang: pita sutra yang menari mengikuti musikmu tanpa pernah berulang",
+"ja": "Prism Silkを一新：音楽に合わせて舞うシルクのリボン。同じ動きは二度とありません",
+"ko": "새로워진 Prism Silk: 음악에 맞춰 춤추며 결코 반복되지 않는 실크 리본",
+"zh-Hans": "Prism Silk 全新设计：一条随音乐起舞的丝绸缎带，舞姿永不重复"
+}
+},
+{
+"id": "liquid-soul-lumiere",
+"texte": {
+"en": "Liquid Soul redesigned: living matter lit from within, taking endless shapes with your music",
+"fr": "Liquid Soul refait : une matière vivante éclairée de l'intérieur, aux formes infinies selon votre musique",
+"es": "Liquid Soul rediseñado: una materia viva iluminada por dentro, con formas infinitas según tu música",
+"de": "Liquid Soul neu gestaltet: lebendige, von innen leuchtende Materie, die mit deiner Musik endlos neue Formen annimmt",
+"it": "Liquid Soul rifatto: una materia viva illuminata dall'interno, con forme infinite che seguono la tua musica",
+"pt-BR": "Liquid Soul refeito: uma matéria viva iluminada por dentro, com formas infinitas ao som da sua música",
+"ar": "تصميم جديد لـ Liquid Soul: مادة حيّة مضاءة من الداخل تتخذ أشكالًا لا نهائية مع موسيقاك",
+"nl": "Liquid Soul vernieuwd: levende materie, van binnenuit verlicht, met eindeloze vormen op jouw muziek",
+"pl": "Liquid Soul w nowej odsłonie: żywa materia rozświetlona od środka, przybierająca nieskończone kształty w rytm muzyki",
+"ru": "Liquid Soul обновлён: живая материя, светящаяся изнутри, принимает бесконечные формы под вашу музыку",
+"tr": "Liquid Soul yenilendi: içeriden aydınlanan, müziğinizle sonsuz şekle giren canlı bir madde",
+"id": "Liquid Soul didesain ulang: materi hidup yang menyala dari dalam, dengan bentuk tak terbatas mengikuti musik Anda",
+"ja": "Liquid Soul を一新：内側から光る生きた物質が、音楽に合わせて無限に形を変えます",
+"ko": "새로워진 Liquid Soul: 안에서 빛나는 살아 있는 물질이 음악에 따라 끝없이 모습을 바꿉니다",
+"zh-Hans": "Liquid Soul 全新改版：由内而外发光的鲜活物质，随音乐变幻出无穷形态"
+}
+},
+{
+"id": "fractal-god-cristal",
+"texte": {
+"en": "Fractal God redesigned: a golden fractal crystal, engraved and glowing, that opens on every beat",
+"fr": "Fractal God refait : un cristal d'or fractal, gravé et incandescent, qui s'ouvre à chaque battement",
+"es": "Fractal God rediseñado: un cristal fractal de oro, grabado e incandescente, que se abre con cada golpe",
+"de": "Fractal God neu gestaltet: ein goldener fraktaler Kristall, graviert und glühend, der sich bei jedem Beat öffnet",
+"it": "Fractal God rifatto: un cristallo frattale d'oro, inciso e incandescente, che si apre a ogni battito",
+"pt-BR": "Fractal God refeito: um cristal fractal de ouro, gravado e incandescente, que se abre a cada batida",
+"ar": "تصميم جديد لـ Fractal God: بلّورة كسيرية ذهبية منقوشة ومتوهّجة تتفتّح مع كل نبضة",
+"nl": "Fractal God vernieuwd: een gouden fractaal kristal, gegraveerd en gloeiend, dat bij elke beat opengaat",
+"pl": "Fractal God w nowej odsłonie: złoty kryształ fraktalny, grawerowany i rozżarzony, który otwiera się z każdym uderzeniem",
+"ru": "Fractal God обновлён: золотой фрактальный кристалл с пылающей гравировкой раскрывается на каждый удар",
+"tr": "Fractal God yenilendi: her vuruşta açılan, işlemeli ve kor gibi parlayan altın bir fraktal kristal",
+"id": "Fractal God didesain ulang: kristal fraktal emas berukir dan membara yang terbuka di setiap ketukan",
+"ja": "Fractal God を一新：彫刻が赤く輝く黄金のフラクタル結晶が、ビートごとに開きます",
+"ko": "새로워진 Fractal God: 새겨진 무늬가 타오르는 황금빛 프랙탈 크리스털이 비트마다 열립니다",
+"zh-Hans": "Fractal God 全新改版：刻纹炽热发光的金色分形水晶，随每个节拍绽放"
+}
+}
+],
 "practice": [
 {
 "id": "ouverture-animee",
@@ -722,208 +1024,6 @@
 "ja": "大画面は2列表示に。Premiumページも一新",
 "ko": "큰 화면은 두 열로. 새로운 Premium 페이지",
 "zh-Hans": "大屏双栏显示。全新 Premium 页面"
-}
-}
-],
-"tune": [
-{
-"id": "prism-groove",
-"texte": {
-"en": "New visualizer, Prism Groove: a diamond needle rides the record, and the chorus rises ahead like a wall",
-"fr": "Nouveau visualizer, Prism Groove : un diamant suit le sillon, et le refrain se dresse au loin comme un mur",
-"es": "Nuevo visualizador, Prism Groove: una aguja de diamante recorre el surco y el estribillo se alza a lo lejos como un muro",
-"pt-BR": "Novo visualizador, Prism Groove: uma agulha de diamante percorre o sulco e o refrão se ergue ao longe como um muro",
-"de": "Neue Visualisierung, Prism Groove: Eine Diamantnadel folgt der Rille, und der Refrain ragt vor ihr auf wie eine Wand",
-"it": "Nuovo visualizer, Prism Groove: una puntina di diamante segue il solco e il ritornello si alza in lontananza come un muro",
-"ar": "مؤثر بصري جديد، Prism Groove: إبرة من الألماس تسير في أخدود الأسطوانة، واللازمة ترتفع أمامها كالجدار",
-"nl": "Nieuwe visualizer, Prism Groove: een diamanten naald volgt de groef en het refrein rijst in de verte op als een muur",
-"pl": "Nowy wizualizer, Prism Groove: diamentowa igła sunie rowkiem płyty, a refren wyrasta przed nią jak ściana",
-"ru": "Новый визуализатор Prism Groove: алмазная игла идёт по дорожке, а припев вырастает впереди стеной",
-"tr": "Yeni görselleştirici Prism Groove: elmas iğne plağın izinde ilerler, nakarat ileride bir duvar gibi yükselir",
-"id": "Visualizer baru, Prism Groove: jarum berlian menyusuri alur piringan, dan refrein menjulang di depan bagai dinding",
-"ja": "新ビジュアライザー「Prism Groove」：ダイヤの針がレコードの溝を進み、行く手にサビが壁のようにそびえる",
-"ko": "새 비주얼라이저 Prism Groove: 다이아몬드 바늘이 레코드 홈을 따라가고, 후렴이 저 앞에 벽처럼 솟아오릅니다",
-"zh-Hans": "新可视化效果 Prism Groove：钻石唱针沿着唱片纹路前行，副歌如高墙在前方升起"
-}
-},
-{
-"id": "prism-gold",
-"texte": {
-"en": "New visualizer, Prism Gold: gold dust draws the sound on a drum, then bursts into the air on the chorus",
-"fr": "Nouveau visualizer, Prism Gold : la poudre d'or dessine le son sur un tambour, puis jaillit au refrain",
-"es": "Nuevo visualizador, Prism Gold: el polvo de oro dibuja el sonido sobre un tambor y salta por los aires en el estribillo",
-"pt-BR": "Novo visualizador, Prism Gold: o pó de ouro desenha o som sobre um tambor e salta pelo ar no refrão",
-"de": "Neue Visualisierung, Prism Gold: Goldstaub zeichnet den Klang auf eine Trommel und schießt im Refrain in die Luft",
-"it": "Nuovo visualizer, Prism Gold: la polvere d'oro disegna il suono su un tamburo, poi esplode in aria nel ritornello",
-"ar": "مؤثر بصري جديد، Prism Gold: غبار الذهب يرسم الصوت على طبل، ثم يتطاير في الهواء عند اللازمة",
-"nl": "Nieuwe visualizer, Prism Gold: goudstof tekent het geluid op een trommel en spat in het refrein de lucht in",
-"pl": "Nowy wizualizer, Prism Gold: złoty pył rysuje dźwięk na bębnie, a w refrenie wystrzela w górę",
-"ru": "Новый визуализатор Prism Gold: золотая пыль рисует звук на барабане, а в припеве взлетает в воздух",
-"tr": "Yeni görselleştirici Prism Gold: altın tozu davulun üzerinde sesi çizer, nakaratta havaya fışkırır",
-"id": "Visualizer baru, Prism Gold: serbuk emas melukis suara di atas drum, lalu menyembur ke udara saat refrein",
-"ja": "新ビジュアライザー「Prism Gold」：金の粉が太鼓の上に音の模様を描き、サビで宙に噴き上がる",
-"ko": "새 비주얼라이저 Prism Gold: 금가루가 북 위에 소리를 그리다가 후렴에서 공중으로 솟구칩니다",
-"zh-Hans": "新可视化效果 Prism Gold：金粉在鼓面上描绘声音，副歌时喷涌而起"
-}
-},
-{
-"id": "prism-avalanche",
-"texte": {
-"en": "New visualizer, Prism Avalanche: the snow cracks as the chorus nears, then the whole mountain gives way",
-"fr": "Nouveau visualizer, Prism Avalanche : la neige se fissure à l'approche du refrain, puis toute la montagne se décroche",
-"es": "Nuevo visualizador, Prism Avalanche: la nieve se agrieta al acercarse el estribillo y luego se desploma toda la montaña",
-"pt-BR": "Novo visualizador, Prism Avalanche: a neve racha quando o refrão se aproxima, depois a montanha inteira desaba",
-"de": "Neue Visualisierung, Prism Avalanche: Der Schnee reißt, wenn der Refrain naht, dann gibt der ganze Berg nach",
-"it": "Nuovo visualizer, Prism Avalanche: la neve si incrina all'avvicinarsi del ritornello, poi crolla tutta la montagna",
-"ar": "مؤثر بصري جديد، Prism Avalanche: الثلج يتشقق مع اقتراب اللازمة، ثم ينهار الجبل كله",
-"nl": "Nieuwe visualizer, Prism Avalanche: de sneeuw scheurt als het refrein nadert, dan komt de hele berg los",
-"pl": "Nowy wizualizer, Prism Avalanche: śnieg pęka, gdy zbliża się refren, a potem rusza cała góra",
-"ru": "Новый визуализатор Prism Avalanche: снег трескается с приближением припева, а затем срывается вся гора",
-"tr": "Yeni görselleştirici Prism Avalanche: nakarat yaklaşırken kar çatlar, sonra bütün dağ kopup gelir",
-"id": "Visualizer baru, Prism Avalanche: salju retak saat refrein mendekat, lalu seluruh gunung runtuh",
-"ja": "新ビジュアライザー「Prism Avalanche」：サビが近づくと雪に亀裂が走り、やがて山全体が崩れ落ちる",
-"ko": "새 비주얼라이저 Prism Avalanche: 후렴이 다가오면 눈에 금이 가고, 이내 산 전체가 무너져 내립니다",
-"zh-Hans": "新可视化效果 Prism Avalanche：副歌临近时雪面开裂，随后整座山轰然崩塌"
-}
-},
-{
-"id": "looks-objets",
-"texte": {
-"en": "Three complete looks to try before you buy: Hi-Fi 78 with its needle meters, Cassette 84 and Rack 98",
-"fr": "Trois looks complets à essayer avant d’acheter : Hi-Fi 78 et ses vumètres à aiguille, Cassette 84 et Rack 98",
-"es": "Tres aspectos completos para probar antes de comprar: Hi-Fi 78 con sus vúmetros de aguja, Cassette 84 y Rack 98",
-"de": "Drei komplette Looks zum Ausprobieren vor dem Kauf: Hi-Fi 78 mit Zeigerinstrumenten, Cassette 84 und Rack 98",
-"it": "Tre look completi da provare prima di acquistare: Hi-Fi 78 con i suoi VU meter a lancetta, Cassette 84 e Rack 98",
-"pt-BR": "Três visuais completos para testar antes de comprar: Hi-Fi 78 com seus medidores de ponteiro, Cassette 84 e Rack 98",
-"nl": "Drie complete looks om te proberen voor je koopt: Hi-Fi 78 met wijzermeters, Cassette 84 en Rack 98",
-"pl": "Trzy kompletne wyglądy do wypróbowania przed zakupem: Hi-Fi 78 ze wskaźnikami wychyłowymi, Cassette 84 i Rack 98",
-"tr": "Satın almadan önce deneyebileceğiniz üç eksiksiz görünüm: ibreli göstergeleriyle Hi-Fi 78, Cassette 84 ve Rack 98",
-"ru": "Три полных оформления, которые можно попробовать до покупки: Hi-Fi 78 со стрелочными индикаторами, Cassette 84 и Rack 98",
-"id": "Tiga tampilan lengkap yang bisa dicoba sebelum membeli: Hi-Fi 78 dengan meter jarumnya, Cassette 84, dan Rack 98",
-"ja": "購入前に試せる3つの本格的な外観：針式メーターのHi-Fi 78、Cassette 84、Rack 98",
-"ko": "구매 전에 체험할 수 있는 완성된 스타일 세 가지: 바늘 미터가 있는 Hi-Fi 78, Cassette 84, Rack 98",
-"zh-Hans": "三款可先试后买的完整外观：配有指针式电平表的 Hi-Fi 78、Cassette 84 和 Rack 98",
-"ar": "ثلاثة مظاهر كاملة يمكن تجربتها قبل الشراء: Hi-Fi 78 بمؤشراته ذات الإبرة، وCassette 84، وRack 98"
-}
-},
-{
-"id": "grands-ecrans",
-"texte": {
-"en": "Made for large screens: tablets and foldables get a two-column layout, and controls stay within reach",
-"fr": "Pensé pour les grands écrans : sur tablette et pliable, l'app s'affiche sur deux colonnes et les commandes restent à portée de main",
-"es": "Pensada para pantallas grandes: en tabletas y plegables, la app se muestra en dos columnas y los controles quedan siempre a mano",
-"de": "Für große Bildschirme gemacht: Auf Tablets und Foldables erscheint die App zweispaltig, und alle Bedienelemente bleiben griffbereit",
-"it": "Pensata per gli schermi grandi: su tablet e pieghevoli l'app si mostra su due colonne e i comandi restano a portata di mano",
-"pt-BR": "Feito para telas grandes: em tablets e dobráveis, o app aparece em duas colunas e os controles ficam sempre à mão",
-"ar": "مصمم للشاشات الكبيرة: على الأجهزة اللوحية والقابلة للطي يظهر التطبيق في عمودين وتبقى أزرار التحكم في متناول يدك",
-"nl": "Gemaakt voor grote schermen: op tablets en opvouwbare toestellen staat de app in twee kolommen en blijft de bediening binnen handbereik",
-"pl": "Stworzona z myślą o dużych ekranach: na tabletach i składanych urządzeniach aplikacja ma dwie kolumny, a przyciski są zawsze pod ręką",
-"ru": "Для больших экранов: на планшетах и складных устройствах приложение показывается в две колонки, а управление всегда под рукой",
-"tr": "Büyük ekranlar için: tabletlerde ve katlanabilir cihazlarda uygulama iki sütunda görünür, düğmeler hep elinizin altında kalır",
-"id": "Dibuat untuk layar besar: di tablet dan perangkat lipat, aplikasi tampil dalam dua kolom dan tombol tetap mudah dijangkau",
-"ja": "大画面に対応：タブレットや折りたたみ端末では2列で表示され、操作ボタンにもすぐ手が届きます",
-"ko": "큰 화면에 맞춘 디자인: 태블릿과 폴더블에서는 두 열로 표시되고 버튼은 항상 손 닿는 곳에 있습니다",
-"zh-Hans": "为大屏幕而设计：在平板和折叠屏上以双栏显示，操作按钮始终触手可及"
-}
-},
-{
-"id": "prism-shard",
-"texte": {
-"en": "New visualizer, Prism Shard: a crystal glass cracks as the music builds, shatters on the chorus, then heals with gold",
-"fr": "Nouveau visualizer, Prism Shard : un verre en cristal se fêle quand la musique monte, éclate au refrain, puis se ressoude à l'or",
-"es": "Nuevo visualizador, Prism Shard: una copa de cristal se agrieta cuando la música crece, estalla en el estribillo y se une de nuevo con oro",
-"de": "Neue Visualisierung, Prism Shard: Ein Kristallglas bekommt Risse, wenn sich die Musik steigert, zerspringt im Refrain und fügt sich mit Gold wieder zusammen",
-"it": "Nuovo visualizer, Prism Shard: un calice di cristallo si incrina quando la musica cresce, va in frantumi nel ritornello, poi si ricompone con l'oro",
-"pt-BR": "Novo visualizador, Prism Shard: uma taça de cristal racha quando a música cresce, se estilhaça no refrão e se refaz com ouro",
-"ar": "مؤثر بصري جديد، Prism Shard: كأس من الكريستال تتشقق مع تصاعد الموسيقى، وتتحطم عند اللازمة، ثم يلتحم زجاجها بالذهب",
-"nl": "Nieuwe visualizer, Prism Shard: een kristallen glas barst als de muziek aanzwelt, breekt in het refrein en heelt weer met goud",
-"pl": "Nowy wizualizer, Prism Shard: kryształowy kielich pokrywa się rysami, gdy muzyka narasta, pęka w refrenie, a potem spaja go złoto",
-"ru": "Новый визуализатор Prism Shard: хрустальный бокал трескается, когда музыка нарастает, разбивается в припеве, а затем срастается золотом",
-"tr": "Yeni görselleştirici Prism Shard: kristal kadeh müzik yükseldikçe çatlar, nakaratta paramparça olur, sonra altınla yeniden birleşir",
-"id": "Visualizer baru, Prism Shard: gelas kristal retak saat musik memuncak, pecah saat refrein, lalu menyatu kembali dengan emas",
-"ja": "新ビジュアライザー「Prism Shard」：音楽の高まりとともにクリスタルのグラスにひびが入り、サビで砕け、金で継がれてよみがえります",
-"ko": "새 비주얼라이저 Prism Shard: 음악이 고조되면 크리스털 잔에 금이 가고, 후렴에서 산산이 부서졌다가 금으로 다시 이어집니다",
-"zh-Hans": "新可视化效果 Prism Shard：音乐渐强时水晶杯出现裂纹，副歌时碎裂，再以金重新弥合"
-}
-},
-{
-"id": "prism-crown-sacre",
-"texte": {
-"en": "Prism Crown redesigned: your music lights up a crystal crown whose light draws on the wall; in the chorus, its giant shadow appears",
-"fr": "Prism Crown refait : la musique allume une couronne de cristal dont la lumière dessine sur le mur ; au refrain, son ombre géante apparaît",
-"es": "Prism Crown rediseñado: tu música enciende una corona de cristal cuya luz dibuja en la pared; en el estribillo aparece su sombra gigante",
-"de": "Prism Crown neu gestaltet: Deine Musik lässt eine Kristallkrone leuchten, deren Licht auf die Wand zeichnet; im Refrain erscheint ihr riesiger Schatten",
-"it": "Prism Crown rinnovato: la musica accende una corona di cristallo la cui luce disegna sul muro; nel ritornello appare la sua ombra gigante",
-"pt-BR": "Prism Crown refeito: sua música acende uma coroa de cristal cuja luz desenha na parede; no refrão, surge sua sombra gigante",
-"ar": "تصميم جديد لـ Prism Crown: موسيقاك تضيء تاجًا من الكريستال يرسم ضوؤه على الجدار، وفي اللازمة يظهر ظله العملاق",
-"nl": "Prism Crown vernieuwd: je muziek verlicht een kristallen kroon waarvan het licht op de muur tekent; in het refrein verschijnt zijn reusachtige schaduw",
-"pl": "Prism Crown w nowej odsłonie: muzyka rozświetla kryształową koronę, której światło rysuje na ścianie; w refrenie pojawia się jej ogromny cień",
-"ru": "Обновлённый Prism Crown: музыка зажигает хрустальную корону, её свет рисует на стене, а в припеве появляется её гигантская тень",
-"tr": "Prism Crown yenilendi: müziğin, ışığı duvara desenler çizen kristal bir tacı aydınlatır; nakaratta dev gölgesi belirir",
-"id": "Prism Crown didesain ulang: musik Anda menyalakan mahkota kristal yang cahayanya melukis di dinding; di bagian refrein, bayangan raksasanya muncul",
-"ja": "Prism Crownを一新：音楽がクリスタルの王冠を灯し、その光が壁に模様を描きます。サビでは巨大な影が現れます",
-"ko": "새로워진 Prism Crown: 음악이 크리스털 왕관을 밝히고 그 빛이 벽에 그림을 그립니다. 후렴에서는 거대한 그림자가 나타납니다",
-"zh-Hans": "Prism Crown 全新设计：音乐点亮水晶皇冠，光芒在墙上作画；副歌时，巨大的皇冠之影显现"
-}
-},
-{
-"id": "prism-silk-ruban",
-"texte": {
-"en": "Prism Silk redesigned: a silk ribbon that dances to your music and never repeats itself",
-"fr": "Prism Silk refait : un ruban de soie qui danse sur votre musique, sans jamais se répéter",
-"es": "Prism Silk rediseñado: una cinta de seda que baila con tu música sin repetirse nunca",
-"de": "Prism Silk neu gestaltet: ein Seidenband, das zu deiner Musik tanzt und sich nie wiederholt",
-"it": "Prism Silk rinnovato: un nastro di seta che danza sulla tua musica senza ripetersi mai",
-"pt-BR": "Prism Silk refeito: uma fita de seda que dança com a sua música sem nunca se repetir",
-"ar": "تصميم جديد لـ Prism Silk: شريط من الحرير يرقص على موسيقاك دون أن يتكرر أبدًا",
-"nl": "Prism Silk vernieuwd: een zijden lint dat danst op je muziek en zich nooit herhaalt",
-"pl": "Prism Silk w nowej odsłonie: jedwabna wstęga, która tańczy do Twojej muzyki i nigdy się nie powtarza",
-"ru": "Обновлённый Prism Silk: шёлковая лента танцует под вашу музыку и никогда не повторяется",
-"tr": "Prism Silk yenilendi: müziğinle dans eden ve kendini asla tekrarlamayan bir ipek kurdele",
-"id": "Prism Silk didesain ulang: pita sutra yang menari mengikuti musikmu tanpa pernah berulang",
-"ja": "Prism Silkを一新：音楽に合わせて舞うシルクのリボン。同じ動きは二度とありません",
-"ko": "새로워진 Prism Silk: 음악에 맞춰 춤추며 결코 반복되지 않는 실크 리본",
-"zh-Hans": "Prism Silk 全新设计：一条随音乐起舞的丝绸缎带，舞姿永不重复"
-}
-},
-{
-"id": "liquid-soul-lumiere",
-"texte": {
-"en": "Liquid Soul redesigned: living matter lit from within, taking endless shapes with your music",
-"fr": "Liquid Soul refait : une matière vivante éclairée de l'intérieur, aux formes infinies selon votre musique",
-"es": "Liquid Soul rediseñado: una materia viva iluminada por dentro, con formas infinitas según tu música",
-"de": "Liquid Soul neu gestaltet: lebendige, von innen leuchtende Materie, die mit deiner Musik endlos neue Formen annimmt",
-"it": "Liquid Soul rifatto: una materia viva illuminata dall'interno, con forme infinite che seguono la tua musica",
-"pt-BR": "Liquid Soul refeito: uma matéria viva iluminada por dentro, com formas infinitas ao som da sua música",
-"ar": "تصميم جديد لـ Liquid Soul: مادة حيّة مضاءة من الداخل تتخذ أشكالًا لا نهائية مع موسيقاك",
-"nl": "Liquid Soul vernieuwd: levende materie, van binnenuit verlicht, met eindeloze vormen op jouw muziek",
-"pl": "Liquid Soul w nowej odsłonie: żywa materia rozświetlona od środka, przybierająca nieskończone kształty w rytm muzyki",
-"ru": "Liquid Soul обновлён: живая материя, светящаяся изнутри, принимает бесконечные формы под вашу музыку",
-"tr": "Liquid Soul yenilendi: içeriden aydınlanan, müziğinizle sonsuz şekle giren canlı bir madde",
-"id": "Liquid Soul didesain ulang: materi hidup yang menyala dari dalam, dengan bentuk tak terbatas mengikuti musik Anda",
-"ja": "Liquid Soul を一新：内側から光る生きた物質が、音楽に合わせて無限に形を変えます",
-"ko": "새로워진 Liquid Soul: 안에서 빛나는 살아 있는 물질이 음악에 따라 끝없이 모습을 바꿉니다",
-"zh-Hans": "Liquid Soul 全新改版：由内而外发光的鲜活物质，随音乐变幻出无穷形态"
-}
-},
-{
-"id": "fractal-god-cristal",
-"texte": {
-"en": "Fractal God redesigned: a golden fractal crystal, engraved and glowing, that opens on every beat",
-"fr": "Fractal God refait : un cristal d'or fractal, gravé et incandescent, qui s'ouvre à chaque battement",
-"es": "Fractal God rediseñado: un cristal fractal de oro, grabado e incandescente, que se abre con cada golpe",
-"de": "Fractal God neu gestaltet: ein goldener fraktaler Kristall, graviert und glühend, der sich bei jedem Beat öffnet",
-"it": "Fractal God rifatto: un cristallo frattale d'oro, inciso e incandescente, che si apre a ogni battito",
-"pt-BR": "Fractal God refeito: um cristal fractal de ouro, gravado e incandescente, que se abre a cada batida",
-"ar": "تصميم جديد لـ Fractal God: بلّورة كسيرية ذهبية منقوشة ومتوهّجة تتفتّح مع كل نبضة",
-"nl": "Fractal God vernieuwd: een gouden fractaal kristal, gegraveerd en gloeiend, dat bij elke beat opengaat",
-"pl": "Fractal God w nowej odsłonie: złoty kryształ fraktalny, grawerowany i rozżarzony, który otwiera się z każdym uderzeniem",
-"ru": "Fractal God обновлён: золотой фрактальный кристалл с пылающей гравировкой раскрывается на каждый удар",
-"tr": "Fractal God yenilendi: her vuruşta açılan, işlemeli ve kor gibi parlayan altın bir fraktal kristal",
-"id": "Fractal God didesain ulang: kristal fraktal emas berukir dan membara yang terbuka di setiap ketukan",
-"ja": "Fractal God を一新：彫刻が赤く輝く黄金のフラクタル結晶が、ビートごとに開きます",
-"ko": "새로워진 Fractal God: 새겨진 무늬가 타오르는 황금빛 프랙탈 크리스털이 비트마다 열립니다",
-"zh-Hans": "Fractal God 全新改版：刻纹炽热发光的金色分形水晶，随每个节拍绽放"
 }
 }
 ]
