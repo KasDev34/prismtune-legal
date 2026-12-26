@@ -226,3 +226,259 @@ PrismFlowの無料版では、雨音、波の音、ホワイトノイズ、ピ�
 音のエネルギーの大半が、小さなスピーカーではほとんど再生できない低音域に集中しているためです。ヘッドホンや外付けスピーカーを試してみてください。
 ? インターネット接続は必要ですか？
 いいえ。PrismFlowの音はすべてスマホの中にあります。
+== ar
+title: أيها تختار، الضوضاء البنية أم الوردية أم البيضاء؟
+seo: ما الفرق بين الضوضاء البيضاء والوردية والبنية؟
+desc: تعرّف على الفرق بين الضوضاء البيضاء والوردية والبنية، وكيف يبدو صوت كل منها، وكيف تضبط مستوى الصوت والمؤقت ليلا أو أثناء العمل.
+short: تشبه الضوضاء البيضاء صوت الهسيس، والوردية صوت مطر متواصل، والبنية دويّا بعيدا. يكمن الفرق في مقدار ما تسمعه من ترددات منخفضة. لا يوجد نوع يناسب الجميع. استمع إلى كل نوع لدقيقة بصوت خافت واختر أول صوت تنسى أنك تسمعه.
+# ما الذي يختلف فعلا؟
+| الضوضاء | توزيع القدرة على الترددات | بماذا يذكّرك صوتها؟ |
+| البيضاء | القدرة نفسها عند كل تردد | هسيس كصوت المذياع بين محطتين |
+| الوردية | تنخفض القدرة بمقدار 3 ديسيبل مع كل ارتفاع بأوكتاف | مطر متواصل أو ريح بين الأشجار |
+| البنية | تنخفض القدرة بمقدار 6 ديسيبل مع كل ارتفاع بأوكتاف | دويّ غليظ أو صوت شلال بعيد |
+أخذت الضوضاء البنية اسمها من الحركة البراونية، أي الحركة العشوائية للجسيمات، ولا علاقة للتسمية باللون البني.
+# أي نوع يناسبك ومتى؟
+- **تسمع حديث الجيران.** الضوضاء البيضاء أو الوردية أفضل في حجب الكلام، لأن فيها نسبة أكبر من الترددات العالية التي تجعل الكلمات واضحة.
+- **الصوت حادّ أكثر مما تحب.** الضوضاء البنية ألطف على الأذن.
+- **تسمع حركة المرور أو طنينا منخفضا.** الضوضاء البنية هي الأقرب إلى هذه الأصوات. مكبرات الهاتف الصغيرة ضعيفة في تشغيل الترددات المنخفضة، فاستخدم سماعات رأس أو مكبرا أكبر.
+- **لا تحب الضوضاء.** جرّب صوت المطر أو الأمواج. كلاهما يؤدي غرضا مشابها ويبدو طبيعيا أكثر.
+# مستوى الصوت والمؤقت
+ارفع الصوت بالقدر الذي يخفف وقع الأصوات من حولك فقط، وضع الهاتف بعيدا عن رأسك. إذا كنت تحتاج إلى الصوت حتى تغفو فحسب، فاضبط مؤقتا يخفضه تدريجيا حتى لا ينقطع فجأة. وإذا كانت الضوضاء في الخارج توقظك، فاتركه يعمل مدة أطول.
+# ما الذي يمكننا أن نعدك به؟
+يمكن لصوت ثابت أن يحجب أصواتا أخرى. هذه ظاهرة فيزيائية. أما تأثيره في نومك أو تركيزك فيختلف من شخص لآخر، ولا ندّعي أن له أي فائدة صحية. إذا كنت تعاني كثيرا من سوء النوم، فاستشر طبيبا.
+# المطر أم الأمواج أم الضوضاء؟
+صوت المطر قريب من الضوضاء الوردية، وتضفي عليه القطرات الصغيرة المتفاوتة شيئا من الحيوية. يعلو صوت الأمواج ويخفت كل بضع ثوان، فيستمتع به البعض ويتشتت انتباه آخرين. إذا لفتت كل موجة انتباهك، فجرّب المطر أو ضوضاء ثابتة. وللاستماع ليلا، اختر تطبيقا يعمل من دون إنترنت ولا يعرض إعلانات. فإشعار أو إعلان في الساعة 2 صباحا كفيل بأن يقطع عليك راحتك.
+# ما الذي يقدمه PrismFlow وما حدوده؟
+تتيح لك النسخة المجانية من PrismFlow الاستماع إلى المطر والأمواج والضوضاء البيضاء والوردية والبنية لمدة 5 دقائق يوميا بلا إعلانات. يولّد الهاتف الضوضاء مباشرة من دون إنترنت، فلا تسمع مقطعا يتكرر. ادفع مرة واحدة للحصول على Premium واستمع طوال الليل مع مؤقت يصل إلى 8 ساعات وتسجيلات إضافية من الطبيعة يمكنك مزجها. تعمّدنا ألا يتتبّع PrismFlow نومك.
+? هل الضوضاء البنية أفضل من البيضاء؟
+ليس بالضرورة. صوتها أعمق وغالبا ما يكون ألطف على الأذن، لكنها أقل قدرة على حجب أصوات الناس. اختر ما ترتاح إليه أذنك.
+? هل يمكن تشغيل الضوضاء طوال الليل؟
+نعم، بصوت خافت. يستمر PrismFlow في التشغيل حتى مع قفل الشاشة. صِل الهاتف بالشاحن ولا تتركه تحت الوسادة.
+? لماذا تبدو الضوضاء البنية خافتة على هاتفي؟
+تتركز معظم طاقتها في الترددات المنخفضة التي يصعب على مكبرات الصوت الصغيرة إنتاجها. جرّب سماعات رأس أو مكبر صوت خارجيا.
+? هل أحتاج إلى الإنترنت؟
+لا. أصوات PrismFlow موجودة على هاتفك.
+== nl
+title: Kies je voor bruine, roze of witte ruis?
+seo: Wat is het verschil tussen witte, roze en bruine ruis?
+desc: Hoe klinken witte, roze en bruine ruis? Lees wat het verschil is en hoe je het volume en de timer instelt voor de nacht of tijdens het werk.
+short: Witte ruis sist, roze ruis klinkt als aanhoudende regen en bruine ruis als gerommel in de verte. Het verschil zit in de hoeveelheid lage tonen. Er is geen soort die voor iedereen het beste werkt. Luister op laag volume een minuut naar elke soort en kies de ruis die je het snelst niet meer opmerkt.
+# Waar zit het verschil in?
+| Ruis | Verdeling van het geluid | Klinkt als |
+| Wit | Evenveel vermogen bij elke frequentie | Gesis, een radio tussen twee zenders in |
+| Roze | 3 dB minder per octaaf omhoog | Aanhoudende regen, wind in de bomen |
+| Bruin | 6 dB minder per octaaf omhoog | Laag gerommel, een waterval in de verte |
+Bruine ruis dankt zijn naam aan de brownbeweging, de willekeurige beweging van deeltjes. De kleur heeft er niets mee te maken.
+# Welke ruis past bij welke situatie?
+- **Stemmen van de buren.** Witte of roze ruis overstemt gesprekken beter. Beide bevatten meer van de hoge tonen die woorden verstaanbaar maken.
+- **Het geluid klinkt te scherp.** Bruine ruis klinkt zachter in de oren.
+- **Verkeer of een lage brom.** Bruine ruis lijkt daar het meest op. Kleine telefoonluidsprekers geven lage tonen slecht weer. Gebruik daarom een koptelefoon of een grotere luidspreker.
+- **Je houdt niet van ruis.** Probeer regen of golven. Die hebben een vergelijkbaar effect en klinken natuurlijker.
+# Volume en timer
+Zet het geluid net hard genoeg om de omgevingsgeluiden wat te verzachten en leg je telefoon een eind van je hoofd af. Heb je het geluid alleen nodig om in slaap te vallen? Laat het dan met een timer langzaam wegsterven, zodat het niet ineens stil wordt. Word je wakker van geluiden van buiten, laat het dan langer aanstaan.
+# Wat we wel en niet kunnen beloven
+Een constant geluid kan andere geluiden maskeren. Dat is natuurkunde. Of je er beter door slaapt of je beter kunt concentreren, verschilt per persoon. We doen geen uitspraken over gezondheidsvoordelen. Slaap je vaak slecht, bespreek dat dan met een arts.
+# Regen, golven of ruis?
+Regen lijkt op roze ruis. De kleine druppels vallen onregelmatig en houden het geluid levendig. Golven zwellen om de paar seconden aan en nemen dan weer af. De een vindt dat prettig, de ander raakt erdoor afgeleid. Merk je elke golf op, kies dan voor regen of een constante ruis. Kies voor de nacht een app die offline werkt en geen reclame laat horen of zien. Een melding of reclamespotje om 2 uur ’s nachts verstoort de rust.
+# Wat PrismFlow wel en niet doet
+Met de gratis versie van PrismFlow luister je 5 minuten per dag naar regen, golven en witte, roze of bruine ruis, zonder reclame. Je telefoon genereert de ruis zelf. Daardoor hoor je geen herhaling en werkt het ook offline. Voor Premium betaal je eenmalig. Je kunt dan de hele nacht luisteren, de timer op maximaal 8 uur instellen en uit meer natuuropnamen kiezen. Je kunt de opnamen ook mixen. PrismFlow houdt je slaap niet bij. Dat is een bewuste keuze.
+? Is bruine ruis beter dan witte ruis?
+Dat kun je niet in het algemeen zeggen. Bruine ruis klinkt dieper en vaak zachter, maar maskeert stemmen minder goed. Ga op je gehoor af.
+? Kan ik de ruis de hele nacht aan laten staan?
+Ja, op laag volume. PrismFlow speelt door als het scherm vergrendeld is. Sluit je telefoon aan op de oplader en leg hem niet onder je kussen.
+? Waarom klinkt bruine ruis zo zwak op mijn telefoon?
+De meeste energie zit in de lage tonen. Kleine luidsprekers kunnen die nauwelijks weergeven. Probeer een koptelefoon of een externe luidspreker.
+? Heb ik internet nodig?
+Nee. Bij PrismFlow staan de geluiden op je telefoon.
+== pl
+title: Szum brązowy, różowy czy biały – który wybrać?
+seo: Szum biały, różowy i brązowy – czym się różnią?
+desc: Czym różnią się szumy biały, różowy i brązowy? Jak brzmi każdy z nich i jak ustawić głośność oraz czas odtwarzania na noc lub do pracy?
+short: Biały szum przypomina syk, różowy brzmi jak jednostajny deszcz, a brązowy jak odległy pomruk. Różnią się ilością niskich tonów. Każdemu odpowiada co innego. Posłuchaj po cichu każdego z nich przez minutę i wybierz ten, o którym najszybciej zapomnisz.
+# Na czym polega różnica
+| Szum | Rozkład mocy | Co przypomina |
+| Biały | Taka sama moc na każdej częstotliwości | Syk, radio między stacjami |
+| Różowy | O 3 dB mniej z każdą oktawą w górę | Jednostajny deszcz, wiatr w koronach drzew |
+| Brązowy | O 6 dB mniej z każdą oktawą w górę | Niski pomruk, odległy wodospad |
+Nazwa szumu brązowego nie pochodzi od koloru. Wywodzi się od ruchów Browna, czyli przypadkowych ruchów cząstek.
+# Który szum kiedy wybrać
+- **Rozmowy za ścianą.** Szum biały lub różowy lepiej zagłusza mowę, bo zawiera więcej wysokich tonów, dzięki którym rozróżniamy słowa.
+- **Zbyt ostre brzmienie.** Szum brązowy jest łagodniejszy dla ucha.
+- **Ruch uliczny lub niski przydźwięk.** Najbardziej przypomina je szum brązowy. Małe głośniki telefonu słabo odtwarzają niskie tony, więc użyj słuchawek lub większego głośnika.
+- **Nie lubisz szumu.** Spróbuj odgłosów deszczu lub fal. Spełniają podobną funkcję i brzmią naturalniej.
+# Głośność i wyłącznik czasowy
+Ustaw głośność tak, żeby tylko trochę przytłumić dźwięki z otoczenia. Połóż telefon z dala od głowy. Jeśli potrzebujesz szumu tylko do zaśnięcia, ustaw wyłącznik czasowy ze stopniowym wyciszaniem, żeby cisza nie zapadła nagle. Jeśli budzą cię hałasy z zewnątrz, zostaw szum włączony na dłużej.
+# Co możemy obiecać, a czego nie
+Jednostajny dźwięk może zagłuszyć inne odgłosy. To kwestia fizyki. To, czy pomoże ci spać lub się skupić, zależy od ciebie. Nie obiecujemy żadnych korzyści zdrowotnych. Jeśli często źle sypiasz, porozmawiaj z lekarzem.
+# Deszcz, fale czy szum?
+Deszcz przypomina szum różowy, a drobne krople spadające w nieregularnych odstępach ożywiają dźwięk. Szum fal co kilka sekund narasta i cichnie. Jednym sprawia to przyjemność, innych rozprasza. Jeśli słyszysz każdą falę z osobna, przełącz się na deszcz lub jednostajny szum. Na noc wybierz aplikację, która działa offline i nie wyświetla reklam. Powiadomienie lub reklama o 2 w nocy może zniweczyć cały efekt.
+# Co oferuje PrismFlow, a czego nie
+W darmowej wersji PrismFlow możesz przez 5 minut dziennie słuchać deszczu, fal oraz szumu białego, różowego i brązowego, bez reklam. Aplikacja generuje szumy na telefonie, więc działają offline i nie słychać powtarzającej się pętli. Po jednorazowym zakupie Premium możesz słuchać przez całą noc, ustawić wyłącznik czasowy nawet na 8 godzin i łączyć ze sobą nagrania z większej kolekcji odgłosów przyrody. Celowo zrezygnowaliśmy w PrismFlow z monitorowania snu.
+? Czy szum brązowy jest lepszy od białego?
+Nie zawsze. Ma głębsze i często łagodniejsze brzmienie, ale gorzej zagłusza głosy. Wybierz na słuch.
+? Czy szum może grać przez całą noc?
+Tak, przy małej głośności. PrismFlow odtwarza dźwięk również po zablokowaniu ekranu. Podłącz telefon do ładowarki i nie zostawiaj go pod poduszką.
+? Dlaczego na telefonie tak słabo słychać szum brązowy?
+Większość jego energii przypada na niskie tony, z którymi małe głośniki ledwo sobie radzą. Spróbuj słuchawek lub zewnętrznego głośnika.
+? Czy potrzebuję internetu?
+Nie. Wszystkie dźwięki w PrismFlow masz na telefonie.
+== ru
+title: Какой шум выбрать — коричневый, розовый или белый?
+seo: Белый, розовый и коричневый шум — в чём разница?
+desc: Чем различаются белый, розовый и коричневый шум, как звучит каждый из них и как настроить громкость и таймер на ночь или на время работы.
+short: Белый шум похож на шипение, розовый — на ровный шум дождя, коричневый — на далёкий гул. Разница в том, сколько в них низких частот. Универсального варианта нет. Послушайте каждый по минуте на небольшой громкости и оставьте тот, который первым перестанете замечать.
+# В чём разница
+| Шум | Распределение мощности | На что похож |
+| Белый | Одинаковая мощность на всех частотах | Шипение радиоприёмника между станциями |
+| Розовый | На каждую октаву вверх мощность падает на 3 дБ | Ровный дождь, ветер в кронах деревьев |
+| Коричневый | На каждую октаву вверх мощность падает на 6 дБ | Низкий гул, далёкий водопад |
+Коричневый шум получил своё название от броуновского движения — хаотического движения частиц. Сам цвет тут ни при чём.
+# Какой шум подойдёт в вашем случае
+- **Слышны голоса за стеной.** Белый и розовый шум лучше заглушают речь. В них больше высоких частот, благодаря которым мы различаем слова.
+- **Звук кажется слишком резким.** Коричневый шум мягче на слух.
+- **Шум машин или низкий гул.** Ближе всего к ним коричневый шум. Маленькие динамики телефона плохо передают низкие частоты, поэтому лучше взять наушники или колонку побольше.
+- **Вам не нравится шум.** Попробуйте послушать дождь или прибой. Эффект похожий, а звучание естественнее.
+# Громкость и таймер
+Установите такую громкость, чтобы лишь слегка приглушить окружающие звуки. Положите телефон подальше от головы. Если шум нужен только для засыпания, включите таймер с плавным затуханием, чтобы звук не обрывался резко. Если вас будят посторонние звуки, оставьте шум включённым подольше.
+# Что мы можем обещать, а чего нет
+Ровный шум может маскировать другие звуки. Так работает физика. Поможет ли он вам уснуть или сосредоточиться, зависит от вас. Мы не утверждаем, что шум полезен для здоровья. Если вы часто плохо спите, обратитесь к врачу.
+# Дождь, прибой или шум?
+Шум дождя близок к розовому шуму, а мелкие капли падают вразнобой и оживляют звук. Шум прибоя каждые несколько секунд то нарастает, то стихает. Одним это приятно, других отвлекает. Если вы замечаете каждую волну, переключитесь на дождь или ровный шум. На ночь выберите приложение, которое работает без интернета и рекламы. Одно уведомление или рекламный ролик в 2 часа ночи испортит весь отдых.
+# Что умеет PrismFlow и чего не делает
+В бесплатной версии PrismFlow у вас есть 5 минут в день без рекламы. На выбор — дождь, прибой, белый, розовый и коричневый шум. Телефон сам генерирует шум, поэтому повторов не слышно и интернет не нужен. Купив Premium один раз, вы сможете слушать звуки всю ночь и ставить таймер на срок до 8 часов. Записей звуков природы становится больше, и их можно смешивать. Мы намеренно не стали добавлять в PrismFlow отслеживание сна.
+? Коричневый шум лучше белого?
+Однозначного ответа нет. Он глубже и часто кажется мягче, но хуже заглушает голоса. Выбирайте на слух.
+? Можно ли оставить шум на всю ночь?
+Да, на небольшой громкости. PrismFlow продолжает работать при заблокированном экране. Подключите телефон к зарядке и не оставляйте его под подушкой.
+? Почему коричневый шум на телефоне еле слышно?
+Большая часть его энергии приходится на низкие частоты, которые маленькие динамики почти не воспроизводят. Попробуйте наушники или внешнюю колонку.
+? Нужен ли интернет?
+Нет. Все звуки PrismFlow хранятся на телефоне.
+== tr
+title: Kahverengi, pembe ve beyaz gürültüden hangisini seçmeli?
+seo: Beyaz, pembe ve kahverengi gürültü arasındaki farklar
+desc: Beyaz, pembe ve kahverengi gürültünün farkını dinleyerek nasıl anlarsınız? Gece veya çalışırken ses düzeyini ve zamanlayıcıyı nasıl ayarlarsınız?
+short: Beyaz gürültü bir tıslamayı, pembe gürültü aralıksız yağan yağmuru, kahverengi gürültü uzaktan gelen bir uğultuyu andırır. Aralarındaki fark, bas seslerin ne kadar baskın olduğudur. Herkes için tek bir doğru seçim yok. Her birini kısık sesle birer dakika dinleyin. Varlığını en çabuk unuttuğunuzu seçin.
+# Aralarındaki asıl fark
+| Gürültü | Frekans dağılımı | Neye benzer? |
+| Beyaz | Her frekansta eşit güç | Tıslama, iki istasyon arasında kalan radyonun sesi |
+| Pembe | Her oktav yükselişte 3 dB azalma | Aralıksız yağan yağmur, ağaçların arasında esen rüzgâr |
+| Kahverengi | Her oktav yükselişte 6 dB azalma | Pes bir uğultu, uzaktaki bir şelale |
+Kahverengi gürültünün adının renkle ilgisi yoktur. Bu ad, parçacıkların rastgele hareketini tanımlayan Brown hareketinden gelir.
+# Hangi durumda hangisini seçmeli?
+- **Yan daireden konuşma sesleri geliyor.** Beyaz ve pembe gürültü konuşmaları daha iyi örter. Çünkü sözcükleri anlaşılır kılan tiz sesler bu ikisinde daha fazladır.
+- **Ses kulağınıza fazla keskin geliyor.** Kahverengi gürültü kulağa daha yumuşak gelir.
+- **Trafik sesi veya pes bir uğultu duyuyorsunuz.** Bunlara en çok kahverengi gürültü benzer. Küçük telefon hoparlörleri bas sesleri iyi veremez. Kulaklık veya daha büyük bir hoparlör kullanın.
+- **Gürültüden hoşlanmıyorsunuz.** Yağmur veya dalga sesini deneyin. Benzer bir iş görürler ve kulağa daha doğal gelirler.
+# Ses düzeyi ve zamanlayıcı
+Sesi yalnızca çevrenizdeki sesleri hafifletecek kadar açın. Telefonu başınızdan uzağa koyun. Sese sadece uykuya dalarken ihtiyacınız varsa sesi yavaş yavaş kısan bir zamanlayıcıyla ani sessizliği önleyebilirsiniz. Dışarıdan gelen sesler sizi uyandırıyorsa süreyi uzatın.
+# Ne vaat edebiliriz?
+Kesintisiz bir ses başka sesleri örtebilir. Bu, fiziksel bir olgu. Uyumanıza veya odaklanmanıza yardımcı olup olmayacağı kişiden kişiye değişir. Sağlıkla ilgili hiçbir vaatte bulunmuyoruz. Sık sık uyku sorunu yaşıyorsanız bir doktora danışın.
+# Yağmur mu, dalga mı, gürültü mü?
+Yağmur sesi pembe gürültüye benzer. Düzensiz aralıklarla düşen küçük damlalar sese canlılık katar. Dalgaların sesi birkaç saniyede bir yükselip alçalır. Bu kimilerinin hoşuna gider, kimilerinin dikkatini dağıtır. Her dalgayı fark ediyorsanız yağmur sesine veya sabit bir gürültüye geçin. Gece için internetsiz çalışan, reklamsız bir uygulama seçin. Gece saat 2’de gelen bir bildirim veya çıkan bir reklam tüm bunları boşa çıkarır.
+# PrismFlow neler yapar, neler yapmaz?
+PrismFlow’un ücretsiz sürümünde yağmur ve dalga sesleriyle beyaz, pembe ve kahverengi gürültüyü günde 5 dakika reklamsız dinleyebilirsiniz. Gürültüler telefonda üretilir. Bu yüzden fark edebileceğiniz bir döngü yoktur ve internet gerekmez. Tek seferlik ödemeyle açılan Premium ile gece boyunca dinleyebilir, zamanlayıcıyı 8 saate kadar ayarlayabilir, daha fazla doğa kaydına erişebilir ve bu kayıtları karıştırabilirsiniz. PrismFlow’da uyku takibine özellikle yer vermedik.
+? Kahverengi gürültü beyaz gürültüden daha mı iyi?
+Genel olarak hayır. Daha pestir ve çoğu zaman kulağa daha yumuşak gelir ama konuşma seslerini o kadar iyi örtemez. Dinleyip karar verin.
+? Gürültüyü bütün gece açık bırakabilir miyim?
+Evet, kısık sesle. PrismFlow ekran kilitliyken de çalmaya devam eder. Telefonu şarja takın ve yastığın altında bırakmayın.
+? Kahverengi gürültü telefonda neden zayıf duyuluyor?
+Enerjisinin çoğu küçük hoparlörlerin neredeyse hiç veremediği bas seslerdedir. Kulaklık veya harici bir hoparlör deneyin.
+? İnternet gerekiyor mu?
+Hayır. PrismFlow’da sesler telefonunuzda bulunur.
+== id
+title: Brown noise, pink noise, atau white noise, mana yang cocok untuk Anda?
+seo: Perbedaan brown noise, white noise, dan pink noise
+desc: Kenali perbedaan bunyi white noise, pink noise, dan brown noise serta cara mengatur volume dan timer untuk malam hari atau saat bekerja.
+short: White noise terdengar seperti desis, pink noise seperti hujan yang turun merata, dan brown noise seperti gemuruh dari kejauhan. Bedanya terletak pada seberapa dominan frekuensi rendahnya. Tidak ada satu jenis yang paling cocok untuk semua orang. Dengarkan masing-masing selama satu menit dengan volume rendah, lalu pilih yang paling cepat luput dari perhatian Anda.
+# Apa bedanya?
+| Jenis noise | Sebaran daya | Mirip bunyi |
+| White noise | Daya sama di setiap frekuensi | Desis radio saat frekuensinya berada di antara dua stasiun |
+| Pink noise | Daya berkurang 3 dB setiap naik satu oktaf | Hujan yang turun merata, angin di sela pepohonan |
+| Brown noise | Daya berkurang 6 dB setiap naik satu oktaf | Gemuruh rendah, air terjun di kejauhan |
+Nama brown noise bukan berasal dari warna cokelat. Istilah ini berasal dari gerak Brown, yaitu gerak acak partikel.
+# Pilihan untuk berbagai situasi
+- **Suara orang di sebelah.** White noise atau pink noise lebih efektif menyamarkan percakapan karena lebih banyak mengandung frekuensi tinggi yang membuat kata-kata terdengar jelas.
+- **Bunyi terasa terlalu tajam.** Brown noise terdengar lebih lembut di telinga.
+- **Suara lalu lintas atau dengung rendah.** Brown noise paling mirip dengan bunyi itu. Speaker kecil pada ponsel kurang mampu menghasilkan frekuensi rendah, jadi gunakan headphone atau speaker yang lebih besar.
+- **Anda kurang suka noise.** Coba suara hujan atau ombak. Fungsinya serupa dan terdengar lebih alami.
+# Volume dan pengatur waktu
+Atur volume secukupnya agar suara di sekitar Anda tersamarkan. Letakkan ponsel jauh dari kepala. Jika Anda hanya perlu suara pengantar tidur, gunakan pengatur waktu yang menurunkan volume perlahan agar suara tidak tiba-tiba hilang. Jika suara dari luar sering membangunkan Anda, biarkan audio diputar lebih lama.
+# Apa yang bisa kami janjikan?
+Bunyi yang stabil bisa menyamarkan suara lain. Itu prinsip fisika. Apakah bunyi tersebut membantu Anda tidur atau berkonsentrasi bergantung pada diri Anda sendiri. Kami tidak mengklaim adanya manfaat kesehatan. Jika Anda sering tidak bisa tidur nyenyak, konsultasikan dengan dokter.
+# Hujan, ombak, atau noise?
+Suara hujan mirip pink noise. Tetes-tetes kecil yang tidak beraturan membuatnya terdengar hidup. Suara ombak menguat dan melemah setiap beberapa detik. Ada yang menikmatinya, ada juga yang merasa terganggu. Jika perhatian Anda tertuju pada setiap debur ombak, beralihlah ke suara hujan atau noise yang stabil. Untuk malam hari, pilih aplikasi yang bisa memutar audio secara offline tanpa iklan. Notifikasi atau iklan pada pukul 2 pagi bisa membuyarkan tidur Anda.
+# Fitur dan batasan PrismFlow
+Dengan PrismFlow versi gratis, Anda bisa mendengarkan suara hujan, ombak, white noise, pink noise, dan brown noise selama 5 menit sehari tanpa iklan. Ponsel menghasilkan noise secara langsung sehingga tidak ada pola loop yang terdengar. Semuanya bisa diputar secara offline. Dengan sekali bayar, Premium memungkinkan Anda mendengarkan audio sepanjang malam dengan pengatur waktu hingga 8 jam. Anda juga mendapat lebih banyak rekaman suara alam dan bisa memadukannya. Kami sengaja merancang PrismFlow tanpa pelacakan tidur.
+? Apakah brown noise lebih baik daripada white noise?
+Belum tentu. Bunyinya lebih dalam dan sering terasa lebih lembut, tetapi kurang efektif menyamarkan suara orang. Pilih yang paling nyaman di telinga Anda.
+? Bisakah saya memutar noise sepanjang malam?
+Bisa, dengan volume rendah. PrismFlow tetap memutar audio saat layar terkunci. Sambungkan ponsel ke pengisi daya dan jangan letakkan di bawah bantal.
+? Mengapa brown noise terdengar pelan di ponsel saya?
+Sebagian besar energinya ada di frekuensi rendah yang sulit dihasilkan speaker kecil. Coba gunakan headphone atau speaker eksternal.
+? Apakah perlu koneksi internet?
+Tidak. Semua suara di PrismFlow tersedia di ponsel Anda.
+== ko
+title: 브라운 노이즈, 핑크 노이즈, 백색소음 중 뭘 고를까요?
+seo: 브라운 노이즈, 백색소음, 핑크 노이즈의 차이와 선택법
+desc: 백색소음, 핑크 노이즈, 브라운 노이즈가 어떻게 다르게 들리는지 알아보고 잠잘 때나 일할 때 쓸 음량과 타이머를 설정해 보세요.
+short: 백색소음은 ‘쉬’ 하는 소리, 핑크 노이즈는 꾸준히 내리는 빗소리, 브라운 노이즈는 멀리서 우르릉거리는 소리와 비슷해요. 저음이 얼마나 섞여 있는지가 달라요. 누구에게나 가장 좋은 소리는 없어요. 작은 음량으로 각각 1분씩 들어 보고 가장 빨리 잊게 되는 소리를 고르세요.
+# 세 가지 소리는 어떻게 다를까요?
+| 종류 | 주파수별 소리의 세기 | 비슷한 소리 |
+| 백색소음 | 모든 주파수에서 같음 | 쉬 하는 소리, 주파수가 안 맞을 때 나는 라디오 잡음 |
+| 핑크 노이즈 | 한 옥타브 올라갈 때마다 3 dB씩 감소 | 꾸준히 내리는 비, 나뭇가지 사이로 부는 바람 |
+| 브라운 노이즈 | 한 옥타브 올라갈 때마다 6 dB씩 감소 | 낮게 울리는 소리, 멀리서 들리는 폭포 소리 |
+브라운 노이즈의 이름은 갈색과는 관계가 없어요. 입자가 불규칙하게 움직이는 현상인 브라운 운동에서 따왔어요.
+# 상황에 따라 고르는 법
+- **옆집 말소리가 들릴 때.** 백색소음이나 핑크 노이즈가 말소리를 더 잘 가려 줘요. 말을 또렷하게 들리게 하는 고음이 더 많이 섞여 있거든요.
+- **소리가 너무 날카롭게 느껴질 때.** 브라운 노이즈가 귀에 더 부드럽게 들려요.
+- **차 소리나 낮게 웅웅거리는 소리가 들릴 때.** 브라운 노이즈가 이런 소리와 가장 비슷해요. 작은 휴대폰 스피커는 저음을 잘 내지 못하니 헤드폰이나 더 큰 스피커를 쓰세요.
+- **잡음 자체가 싫을 때.** 빗소리나 파도 소리를 들어 보세요. 비슷한 역할을 하면서 더 자연스럽게 들려요.
+# 음량과 타이머
+주변 소리가 살짝 누그러질 정도로만 음량을 맞추고 휴대폰은 머리에서 떨어진 곳에 두세요. 잠들 때까지만 소리가 필요하다면 음량이 서서히 줄어드는 타이머를 쓰세요. 소리가 갑자기 뚝 끊기지 않아요. 바깥 소리에 잠이 깬다면 더 오래 틀어 두세요.
+# 어디까지 기대할 수 있을까요?
+일정한 소리가 다른 소음을 가리는 건 물리적인 현상이에요. 수면이나 집중에 도움이 되는지는 사람마다 달라요. 저희는 건강에 효과가 있다고 주장하지 않아요. 잠을 잘 못 자는 날이 잦다면 의사와 상담하세요.
+# 빗소리, 파도 소리, 일정한 소음 중 뭘 고를까요?
+빗소리는 핑크 노이즈에 가까워요. 작은 빗방울이 불규칙하게 떨어져 생동감이 있어요. 파도 소리는 몇 초마다 커졌다 작아져요. 듣기 좋다는 사람도 있고 신경이 쓰인다는 사람도 있어요. 파도가 칠 때마다 의식된다면 빗소리나 일정한 소음으로 바꿔 보세요. 밤새 틀어 둘 때는 오프라인에서 작동하고 광고가 없는 앱을 고르세요. 새벽 2시에 알림이나 광고가 울리면 기껏 잠들었다가도 깰 수 있으니까요.
+# PrismFlow의 기능과 한계
+PrismFlow 무료 버전에서는 광고 없이 하루 5분 동안 빗소리, 파도 소리, 백색소음, 핑크 노이즈, 브라운 노이즈를 들을 수 있어요. 노이즈는 휴대폰에서 직접 만들어 내기 때문에 같은 구간이 반복되는 느낌이 없고 오프라인에서도 들을 수 있어요. Premium을 한 번 결제하면 밤새 들을 수 있고 타이머는 최대 8시간까지 설정할 수 있어요. 자연에서 녹음한 소리도 더 많아지고 여러 소리를 섞을 수도 있어요. PrismFlow는 의도적으로 수면 추적 기능을 넣지 않았어요.
+? 브라운 노이즈가 백색소음보다 더 좋은가요?
+꼭 그렇지는 않아요. 더 낮고 부드럽게 들리는 편이지만 말소리를 가리는 데는 덜 효과적이에요. 직접 들어 보고 고르세요.
+? 밤새 틀어 둬도 되나요?
+네. 음량은 작게 해 두세요. PrismFlow는 화면을 잠가도 계속 재생돼요. 휴대폰은 충전기에 연결하고 베개 밑에는 두지 마세요.
+? 휴대폰에서 브라운 노이즈가 왜 작게 들리나요?
+소리 에너지의 대부분이 저음에 몰려 있는데 작은 스피커로는 저음이 거의 안 나와요. 헤드폰이나 외장 스피커를 써 보세요.
+? 인터넷에 연결해야 하나요?
+아니요. PrismFlow의 소리는 휴대폰에 있어요.
+== zh
+title: 棕噪声、粉红噪声和白噪声，选哪种？
+seo: 白噪声、粉红噪声和棕噪声有什么区别？怎么选？
+desc: 白噪声、粉红噪声和棕噪声有什么不同？听起来分别像什么？晚上睡觉或白天工作时，音量和定时怎么设？
+short: 白噪声像嘶嘶声，粉红噪声像连绵的雨声，棕噪声像远处的隆隆声。区别在于低频成分有多少。没有哪种声音适合所有人。把音量调低，每种听 1 分钟，最先让你忘了它还在响的那种就合适。
+# 差别到底在哪儿
+| 噪声 | 各频率的功率分布 | 听起来像什么 |
+| 白噪声 | 各频率的功率相同 | 嘶嘶声，收音机没调准台时的声音 |
+| 粉红噪声 | 频率每升高 1 个八度，功率降低 3 dB | 连绵的雨声，风吹树梢的声音 |
+| 棕噪声 | 频率每升高 1 个八度，功率降低 6 dB | 低沉的隆隆声，远处的瀑布声 |
+棕噪声的英文名源于布朗运动，也就是微粒的无规则运动，和颜色无关。
+# 不同场合怎么选
+- **隔壁有人说话。** 白噪声或粉红噪声更能盖住说话声。它们的高频成分较多，而人能听清字音，靠的正是这些高频。
+- **觉得声音太刺耳。** 棕噪声听起来更柔和。
+- **车流声或低沉的嗡嗡声。** 棕噪声最接近这类声音。手机的小扬声器放不好低音，建议用耳机或大一点的音箱。
+- **不喜欢听噪声。** 试试雨声或海浪声。作用相近，听起来更自然。
+# 音量和定时
+音量调到刚好能减弱周围的杂音就够了，手机放得离头远一点。如果只在入睡时需要，可以设置定时，让声音慢慢淡出，免得突然安静下来。如果外面的噪声会把你吵醒，就让它多放一会儿。
+# 哪些效果可以确定
+持续平稳的声音能掩盖其他噪声，这是物理现象。至于能不能帮你入睡或集中注意力，因人而异。我们不承诺任何健康效果。如果你经常睡不好，请咨询医生。
+# 雨声、海浪声还是噪声？
+雨声接近粉红噪声，零星落下的雨滴让声音多了些变化。海浪声每隔几秒起伏一次，有人听着舒服，有人容易分心。如果每一波浪声都会引起你的注意，就换成雨声或平稳的噪声。想放一整晚，就选能离线播放、没有广告的应用。凌晨 2 点来一条通知或插播一段广告，就可能让你睡不成了。
+# PrismFlow 能做什么，有哪些限制
+PrismFlow 免费版每天可听 5 分钟，有雨声、海浪声、白噪声、粉红噪声和棕噪声，无广告。噪声由手机实时生成，听不出循环重复，离线也能听。Premium 只需付费一次，就能听一整晚，定时最长可设为 8 小时。还有更多自然环境录音可选，也能混合播放。PrismFlow 不追踪你的睡眠，这是我们有意为之。
+? 棕噪声比白噪声好吗？
+不一定。棕噪声更低沉，听起来往往更柔和，但掩盖说话声的效果差一些。听听看，选你喜欢的。
+? 噪声能放一整晚吗？
+可以，音量要低。锁屏后 PrismFlow 会继续播放。给手机接上电源，别放在枕头下面。
+? 为什么用手机放棕噪声，声音听起来很弱？
+棕噪声的能量大多集中在低频，手机的小扬声器很难放出来。试试耳机或外接音箱。
+? 需要联网吗？
+不需要。PrismFlow 的声音都在手机上。

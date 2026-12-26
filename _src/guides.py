@@ -23,13 +23,27 @@ UI = {"en": {"h": "Guides", "sub": "Clear answers about music, practice, tuning 
       "pt": {"h": "Guias", "sub": "Respostas claras sobre música, estudo, afinação e sons calmos.", "short": "A resposta curta", "faq": "Perguntas", "more": "Outros guias", "get": "Experimente o {}",
              "free": "Grátis, sem conta, sem anúncios.", "by": "Escrito pelo PrismTune Studio, criador do {}. Atualizado em {}.", "seo": "Guias: música, estudo, afinação e sons – PrismTune Studio"},
       "ja": {"h": "ガイド", "sub": "音楽、練習、チューニング、静かな音についての、わかりやすい答え。", "short": "結論", "faq": "よくある質問", "more": "ほかのガイド", "get": "{}を試す",
-             "free": "無料。アカウントも広告もありません。", "by": "執筆：PrismTune Studio（{}の開発元）。更新日：{}", "seo": "ガイド：音楽・練習・チューニング・静かな音 – PrismTune Studio"}}
+             "free": "無料。アカウントも広告もありません。", "by": "執筆：PrismTune Studio（{}の開発元）。更新日：{}", "seo": "ガイド：音楽・練習・チューニング・静かな音 – PrismTune Studio"},
+      "ar": {"h": "الأدلة", "sub": "إجابات واضحة عن الموسيقى والتدريب والدوزان والأصوات الهادئة.", "short": "الإجابة المختصرة", "faq": "أسئلة", "more": "أدلة أخرى", "get": "جرّب {}", "free": "مجاني، بلا حساب وبلا إعلانات.", "by": "بقلم PrismTune Studio، مطوّر {}. آخر تحديث: {}.", "seo": "أدلة: الموسيقى والتدريب والدوزان – PrismTune Studio"},
+      "nl": {"h": "Gidsen", "sub": "Heldere antwoorden over muziek, oefenen, stemmen en rustige geluiden.", "short": "Het korte antwoord", "faq": "Vragen", "more": "Andere gidsen", "get": "Probeer {}", "free": "Gratis, zonder account, zonder reclame.", "by": "Geschreven door PrismTune Studio, de makers van {}. Bijgewerkt op {}.", "seo": "Gidsen: muziek, oefenen, stemmen – PrismTune Studio"},
+      "pl": {"h": "Poradniki", "sub": "Jasne odpowiedzi o muzyce, ćwiczeniu, strojeniu i spokojnych dźwiękach.", "short": "Krótka odpowiedź", "faq": "Pytania", "more": "Inne poradniki", "get": "Wypróbuj {}", "free": "Za darmo, bez konta, bez reklam.", "by": "Autor: PrismTune Studio, twórcy {}. Aktualizacja: {}.", "seo": "Poradniki: muzyka, ćwiczenie, strojenie – PrismTune Studio"},
+      "ru": {"h": "Руководства", "sub": "Понятные ответы о музыке, занятиях, настройке и спокойных звуках.", "short": "Коротко", "faq": "Вопросы", "more": "Другие руководства", "get": "Попробуйте {}", "free": "Бесплатно, без аккаунта и рекламы.", "by": "Автор: PrismTune Studio, разработчик {}. Обновлено {}.", "seo": "Руководства: музыка, занятия, настройка – PrismTune Studio"},
+      "tr": {"h": "Rehberler", "sub": "Müzik, çalışma, akort ve sakin sesler hakkında net yanıtlar.", "short": "Kısa yanıt", "faq": "Sorular", "more": "Diğer rehberler", "get": "{} uygulamasını deneyin", "free": "Ücretsiz, hesapsız, reklamsız.", "by": "Yazan: PrismTune Studio, {} geliştiricisi. Güncelleme: {}.", "seo": "Rehberler: müzik, çalışma, akort – PrismTune Studio"},
+      "id": {"h": "Panduan", "sub": "Jawaban jelas tentang musik, latihan, penyeteman, dan suara tenang.", "short": "Jawaban singkat", "faq": "Pertanyaan", "more": "Panduan lainnya", "get": "Coba {}", "free": "Gratis, tanpa akun, tanpa iklan.", "by": "Ditulis oleh PrismTune Studio, pembuat {}. Diperbarui {}.", "seo": "Panduan: musik, latihan, penyeteman – PrismTune Studio"},
+      "ko": {"h": "가이드", "sub": "음악, 연습, 조율, 편안한 소리에 관한 명확한 답변입니다.", "short": "짧은 답변", "faq": "자주 묻는 질문", "more": "다른 가이드", "get": "{} 사용해 보기", "free": "무료이며 계정도 광고도 없습니다.", "by": "작성: PrismTune Studio({} 개발사). 업데이트: {}", "seo": "가이드: 음악, 연습, 조율 – PrismTune Studio"},
+      "zh": {"h": "指南", "sub": "关于音乐、练习、调音和舒缓声音的清晰解答。", "short": "简短回答", "faq": "常见问题", "more": "其他指南", "get": "试试 {}", "free": "免费，无需账号，没有广告。", "by": "作者：PrismTune Studio（{} 的开发者）。更新于 {}", "seo": "指南：音乐、练习、调音 – PrismTune Studio"}}
 MOIS = {"fr": "janvier février mars avril mai juin juillet août septembre octobre novembre décembre",
         "es": "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre",
         "de": "Januar Februar März April Mai Juni Juli August September Oktober November Dezember",
         "it": "gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre",
-        "pt": "janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro"}
-DATES = {"fr": "{j} {m} {a}", "es": "{j} de {m} de {a}", "de": "{j}. {m} {a}", "it": "{j} {m} {a}", "pt": "{j} de {m} de {a}", "ja": "{a}年{n}月{j}日"}
+        "pt": "janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro",
+        "ar": "يناير فبراير مارس أبريل مايو يونيو يوليو أغسطس سبتمبر أكتوبر نوفمبر ديسمبر",
+        "nl": "januari februari maart april mei juni juli augustus september oktober november december",
+        "pl": "stycznia lutego marca kwietnia maja czerwca lipca sierpnia września października listopada grudnia",
+        "ru": "января февраля марта апреля мая июня июля августа сентября октября ноября декабря",
+        "tr": "Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık",
+        "id": "Januari Februari Maret April Mei Juni Juli Agustus September Oktober November Desember"}
+DATES = {"fr": "{j} {m} {a}", "es": "{j} de {m} de {a}", "de": "{j}. {m} {a}", "it": "{j} {m} {a}", "pt": "{j} de {m} de {a}", "ja": "{a}年{n}月{j}日", "zh": "{a}年{n}月{j}日", "ko": "{a}년 {n}월 {j}일", **dict.fromkeys(("ar", "nl", "pl", "ru", "tr", "id"), "{j} {m} {a}")}
 
 
 def jour(d, lang):

@@ -146,3 +146,4 @@ footer { padding: clamp(50px, 7vw, 90px) var(--m) 40px; border-top: 2px solid va
 @media (max-width: 900px) { .foot { grid-template-columns: repeat(2, minmax(0, 1fr)); } .foot .who { grid-column: 1 / -1; } .foot h2 { overflow-wrap: anywhere; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; } }
 :lang(ja) :is(h1, h2, h3, p, li, td, th) { line-break: strict; } :lang(ja) :is(h1, h2, h3) { word-break: auto-phrase; }
+@media (max-width: 430px) { :is(:lang(nl), :lang(ru), :lang(de)) :is(th, td) { padding-inline-end: 8px; font-size: .9rem; hyphens: auto; } }

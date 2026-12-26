@@ -275,3 +275,315 @@ short: 曲全体をつかんでから、細かいところに進みます。ま�
 まず耳で音を拾ってから、TAB譜と比べてみましょう。ほかの人が書いたTAB譜にも間違いはあります。耳で聴き比べれば気づけます。
 ? 最初はどんな曲を選べばいいですか？
 よく覚えていて、ベースがはっきり聞こえ、楽器の少ない曲がおすすめです。口ずさめる曲なら、もう半分は覚えたようなものです。
+== ar
+title: تعلّم عزف أغنية بالسماع خطوة بخطوة
+seo: كيف تتعلم عزف أغنية بالسماع؟ طريقة عملية
+desc: تعلّم عزف أغنية من دون نوتة أو تاب. ابدأ ببنية الأغنية، ثم الباس والكوردات واللحن، وكرّر مقطعا قصيرا في كل مرة.
+short: ابدأ بالصورة العامة ثم انتقل إلى التفاصيل. استمع إلى الأغنية كاملة ودوّن أجزاءها، ثم استخرج خط الباس فالكوردات فاللحن. خذ مازورتين في كل مرة وكرّرهما ببطء، وغنِّ كل جملة قبل أن تبحث عن نغماتها على آلتك. ما تستطيع غناءه تستطيع أن تجده على آلتك.
+# قبل أن تمسك آلتك
+استمع إلى الأغنية ثلاث مرات. في الأولى، اكتفِ بالاستماع. في الثانية، دوّن أجزاء الأغنية من مقدمة وكوبليه ولازمة وجسر. في الثالثة، احسب عدد الموازير في كل جزء. كثيرا ما تجد أن ما لا يتكرر في أغنية مدتها أربع دقائق لا يتجاوز دقيقة واحدة.
+# ترتيب يوفّر عليك الوقت
+- **الباس.** يدلّك على النغمة الأساسية لكل كورد وعلى مواضع تغيّر الكوردات.
+- **الكوردات.** جرّب الماجور والمينور على كل نغمة من نغمات الباس. اقرأ [كيف تستخرج كوردات أغنية](guide-find-the-chords-of-a-song.html).
+- **اللحن.** غنّه أولا. ابحث عن النغمة الأولى ثم اصعد أو انزل منها.
+- **الزخارف.** اترك الانزلاق بين النغمات وشدّ الأوتار والنغمات السريعة للنهاية. فالأغنية تكتمل حتى من دونها.
+# كرّر مازورتين معا
+حدّد مازورتين للتكرار واجعل النهاية عند أول نغمة من المازورة التالية. ابدأ بسرعة 60 أو 70% من السرعة الأصلية. عندما تعزف المقطع ثلاث مرات متتالية بلا أخطاء، زد السرعة 5%. وإذا صعبت عليك جملة، فاستمع إليها عشر مرات من دون أن تعزف. فغالبا ما تكمن الصعوبة في سماع إحدى النغمات لا في عزفها.
+# أسبوع لأغنية واحدة
+| اليوم | ما تتدرّب عليه |
+| 1 | بنية الأغنية وخط الباس |
+| 2 | كوردات الكوبليه واللازمة |
+| 3 | لحن الكوبليه بسرعة 60% |
+| 4 | لحن اللازمة بسرعة 60% |
+| 5 | المقاطع الصعبة مع تكرار أجزاء قصيرة منها |
+| 6 | الأغنية كاملة بسرعة 80% |
+| 7 | الأغنية كاملة بالسرعة الأصلية ثم من دون التسجيل |
+يكفي أن تتدرّب من خمس عشرة إلى عشرين دقيقة يوميا لتتعلم أغنية بسيطة. أما العزف المنفرد الطويل فيحتاج إلى وقت أطول.
+# إذا واجهتك صعوبة
+- **الآلات كثيرة.** [اعزل صوت الآلة التي تتعلّم عزف دورها](guide-remove-vocals-from-a-song.html) واكتم بقية الآلات.
+- **النغمات غليظة جدا.** ارفع طبقة الأغنية بمقدار 12 نصف نغمة. يرتفع الباس أوكتافا ويصبح أوضح.
+- **نغمة واحدة لا تعرف اسمها.** أوقف التشغيل عندها وغنّها ومدّها أمام موالف.
+- **تنسى أصابعك ما تعلّمته بالأمس.** ابدأ اليوم التالي بالمقطع الصعب قبل أن تعود إلى بداية الأغنية.
+# كيف يساعدك PrismPractice؟
+ضع العلامتين A وB على الموجة الصوتية، أو اختر عدد الموازير التي تريد تكرارها، 1 أو 2 أو 4 أو 8. يحفظ التطبيق موضع التكرار والسرعة لكل أغنية. ويمكنه بعد كل تكرار أن يترك لك فترة صمت بطول المقطع لتعزفه من الذاكرة. تفتح النسخة المجانية أغنية واحدة تختارها. ومع Premium، تدفع مرة واحدة لتفتح كل أغانيك وتحصل على الكوردات والعلامات وجلسة التدريب الموجّهة. يعمل التطبيق من دون إنترنت على iPhone وAndroid.
+? هل يمكنني التعلّم بالسماع من دون معرفة نظرية الموسيقى؟
+نعم. يكفي أن تغني نغمة وتجدها على آلتك لتبدأ. تفيدك النظرية فقط في توقّع الكورد التالي بسرعة أكبر.
+? كم أحتاج من الوقت حتى أتحسن؟
+تستغرق الأغنية الأولى أطول وقت. اختر أغاني قصيرة فيها ثلاثة أو أربعة كوردات، وستشعر بالفرق بعد بضع أغانٍ.
+? هل أستعين بالتاب؟
+جرّب بالسماع أولا ثم قارن. قد تجد أخطاء في التاب الذي يكتبه عازفون آخرون، وستكتشفها بأذنك.
+? بأي أغنية أبدأ؟
+اختر أغنية تحفظها عن ظهر قلب، فيها باس واضح وآلات قليلة. إذا كنت تستطيع دندنتها، فقد تعلّمت نصفها.
+== nl
+title: Stap voor stap een nummer op het gehoor leren spelen
+seo: Hoe leer je een nummer op het gehoor spelen?
+desc: Leer een nummer zonder bladmuziek of tabs. Begin met de opbouw, dan de bas, de akkoorden en de melodie. Oefen steeds een kort stukje in een loop.
+short: Werk van groot naar klein. Luister naar het hele nummer en schrijf de onderdelen op. Zoek eerst de bas uit, dan de akkoorden en daarna de melodie. Herhaal steeds twee maten in een rustig tempo en zing elke frase voor je die op je instrument zoekt. Wat je kunt zingen, kun je ook terugvinden.
+# Voor je je instrument erbij pakt
+Luister drie keer naar het nummer. De eerste keer luister je alleen. De tweede keer schrijf je de onderdelen op, zoals intro, couplet, refrein en bridge. De derde keer tel je de maten van elk onderdeel. Laat je alle herhalingen weg, dan blijft er van een nummer van vier minuten vaak amper een minuut over.
+# Met deze volgorde bespaar je tijd
+- **De bas.** Die vertelt je wat de grondtoon van elk akkoord is en waar de akkoorden wisselen.
+- **De akkoorden.** Probeer bij elke basnoot majeur en mineur. Lees [hoe je de akkoorden van een nummer vindt](guide-find-the-chords-of-a-song.html).
+- **De melodie.** Zing die eerst. Zoek de eerste noot en ga van daaruit omhoog of omlaag.
+- **De versieringen.** Slides, bends en snelle nootjes komen als laatste. Ook zonder die versieringen staat het nummer al.
+# Twee maten in één loop
+Stel de loop in op twee maten en laat hem eindigen op de eerste noot van de volgende maat. Begin op 60 of 70% van de oorspronkelijke snelheid. Speel je de loop drie keer achter elkaar foutloos, verhoog de snelheid dan met 5%. Blijf je op een frase steken, luister er dan tien keer naar zonder mee te spelen. Vaak is het je oor dat een noot mist en kunnen je vingers het prima aan.
+# Eén nummer in een week
+| Dag | Wat je doet |
+| 1 | Opbouw en baslijn uitzoeken |
+| 2 | Akkoorden van couplet en refrein uitzoeken |
+| 3 | Melodie van het couplet op 60% spelen |
+| 4 | Melodie van het refrein op 60% spelen |
+| 5 | Lastige passages in korte loops oefenen |
+| 6 | Het hele nummer op 80% spelen |
+| 7 | Het hele nummer op volle snelheid spelen, daarna zonder de opname |
+Voor een eenvoudig nummer is een kwartier tot twintig minuten per dag genoeg. Een lange solo kost meer tijd.
+# Als je vastloopt
+- **Te veel instrumenten.** [Isoleer het instrument waarvan je de partij leert](guide-remove-vocals-from-a-song.html) en zet de andere uit.
+- **Te lage noten.** Zet het nummer 12 halve tonen hoger. De bas klinkt dan een octaaf hoger en is goed te horen.
+- **Eén noot die je niet thuis kunt brengen.** Pauzeer de opname op die noot. Zing de noot na en houd hem aan terwijl je op je stemapparaat kijkt.
+- **De volgende ochtend weten je vingers het niet meer.** Begin de volgende dag meteen bij de lastige passage. Sla het begin even over.
+# Wat PrismPractice je biedt
+Je markeert A en B op de golfvorm of stelt een loop in van 1, 2, 4 of 8 maten. De app onthoudt per nummer de loop en de snelheid. Na elke herhaling kan de app een stilte laten vallen die even lang duurt als de passage. Zo kun je die uit je hoofd naspelen. Met de gratis versie open je één nummer naar keuze. Voor Premium betaal je eenmalig. Je kunt dan alle nummers openen en krijgt ook de akkoorden, markeringen en een begeleide oefensessie. De app werkt offline op iPhone en Android.
+? Kan ik op het gehoor leren spelen zonder muziektheorie te kennen?
+Ja. Als je een noot kunt zingen en op je instrument kunt terugvinden, kun je beginnen. Theorie helpt je alleen om sneller te raden welk akkoord er volgt.
+? Hoe lang duurt het voor ik er beter in word?
+Het eerste nummer kost de meeste tijd. Kies korte nummers met drie of vier akkoorden. Na een paar nummers merk je het verschil al.
+? Zal ik tabs gebruiken?
+Probeer het eerst op het gehoor en vergelijk daarna. In tabs van andere muzikanten zitten fouten die je zelf zult horen.
+? Met welk nummer kan ik het beste beginnen?
+Kies een nummer dat je al uit je hoofd kent, met een duidelijke baslijn en weinig instrumenten. Kun je het meeneuriën, dan ben je al halverwege.
+== pl
+title: Jak nauczyć się grać piosenkę ze słuchu krok po kroku?
+seo: Jak nauczyć się grać ze słuchu? Sprawdzona metoda
+desc: Naucz się grać piosenkę bez nut i tabulatury. Zacznij od budowy utworu, potem rozpracuj bas, akordy i melodię w krótkich pętlach.
+short: Zacznij od całości i przechodź do szczegółów. Posłuchaj całego utworu i zapisz jego części. Rozpracuj bas, potem akordy, a na końcu melodię. Zapętlaj po dwa takty w wolnym tempie. Zanim poszukasz frazy na instrumencie, zaśpiewaj ją. Jeśli potrafisz ją zaśpiewać, potrafisz też ją znaleźć.
+# Zanim sięgniesz po instrument
+Posłuchaj utworu trzy razy. Za pierwszym razem po prostu słuchaj. Za drugim zapisz kolejne części utworu – wstęp, zwrotkę, refren, łącznik. Za trzecim policz takty w każdej części. Często okazuje się, że po odliczeniu powtórek z czterominutowej piosenki zostaje ledwie minuta muzyki.
+# W jakiej kolejności pracować, żeby oszczędzić czas
+- **Bas.** Wskazuje prymę każdego akordu i momenty, w których akordy się zmieniają.
+- **Akordy.** Na każdym dźwięku basu spróbuj zbudować akord durowy i molowy. Zobacz, [jak dobrać akordy do piosenki](guide-find-the-chords-of-a-song.html).
+- **Melodia.** Najpierw ją zaśpiewaj. Znajdź pierwszy dźwięk, a potem idź od niego w górę lub w dół.
+- **Ozdobniki.** Glissanda, podciągnięcia strun i szybkie nuty zostaw na koniec. Piosenka brzmi dobrze i bez nich.
+# Dwa takty w jednej pętli
+Ustaw pętlę na dwa takty i zakończ ją na pierwszym dźwięku kolejnego taktu. Zacznij od 60 lub 70% prędkości. Gdy zagrasz fragment czysto trzy razy z rzędu, dodaj 5%. Jeśli jakaś fraza sprawia ci trudność, posłuchaj jej dziesięć razy bez grania. Często to uchu umyka jakiś dźwięk, choć palce poradziłyby sobie z nim bez trudu.
+# Tydzień na jedną piosenkę
+| Dzień | Co ćwiczysz |
+| 1 | Budowa utworu i bas |
+| 2 | Akordy zwrotki i refrenu |
+| 3 | Melodia zwrotki przy 60% prędkości |
+| 4 | Melodia refrenu przy 60% prędkości |
+| 5 | Trudne fragmenty w krótkich pętlach |
+| 6 | Cały utwór przy 80% prędkości |
+| 7 | Cały utwór w pełnym tempie, potem bez nagrania |
+Na prostą piosenkę wystarczy od piętnastu do dwudziestu minut dziennie. Długa solówka wymaga więcej czasu.
+# Gdy utkniesz
+- **Za dużo instrumentów.** [Wyodrębnij instrument, którego partii się uczysz](guide-remove-vocals-from-a-song.html), i wycisz pozostałe.
+- **Za niskie dźwięki.** Podnieś tonację utworu o 12 półtonów. Bas zabrzmi o oktawę wyżej i wyraźniej.
+- **Jeden dźwięk, którego nie umiesz nazwać.** Zatrzymaj na nim nagranie i zaśpiewaj ten dźwięk. Przeciągnij go, aż stroik pokaże jego nazwę.
+- **Palce przez noc zapominają, co grać.** Następnego dnia zacznij od trudnego fragmentu zamiast od początku utworu.
+# Jak pomaga PrismPractice
+Zaznaczasz punkty A i B na wykresie fali albo ustawiasz długość pętli na 1, 2, 4 lub 8 taktów. Aplikacja zapamiętuje pętlę i prędkość każdego utworu. Po każdym powtórzeniu może zrobić przerwę tak długą jak sam fragment, żeby dać ci czas na zagranie go z pamięci. W darmowej wersji otworzysz jeden wybrany utwór. Po jednorazowym zakupie Premium otworzysz wszystkie utwory i zyskasz dostęp do akordów, znaczników i sesji ćwiczeń z instrukcjami. Aplikacja działa offline na iPhonie i Androidzie.
+? Czy mogę nauczyć się grać ze słuchu bez znajomości teorii muzyki?
+Tak. Na początek wystarczy zaśpiewać dźwięk i znaleźć go na instrumencie. Teoria pomaga tylko szybciej odgadnąć następny akord.
+? Po jakim czasie zauważę postępy?
+Najwięcej czasu zajmie ci pierwsza piosenka. Wybieraj krótkie utwory z trzema lub czterema akordami. Już po kilku poczujesz różnicę.
+? Czy warto korzystać z tabulatur?
+Najpierw spróbuj ze słuchu, potem porównaj wynik z tabulaturą. W tabulaturach spisanych przez innych muzyków zdarzają się błędy, które wyłapiesz na słuch.
+? Od jakiej piosenki zacząć?
+Od takiej, którą znasz na pamięć, z wyraźnym basem i niewielką liczbą instrumentów. Jeśli potrafisz ją zanucić, połowa nauki już za tobą.
+== ru
+title: Как подобрать песню на слух шаг за шагом
+seo: Как подобрать песню на слух без нот и табулатур
+desc: Разберите песню без нот и табулатур. Сначала определите структуру, затем подберите бас, аккорды и мелодию, повторяя короткие фрагменты по кругу.
+short: Двигайтесь от общего к частному. Прослушайте песню целиком и запишите, из каких частей она состоит. Подберите бас, затем аккорды и мелодию. Берите по два такта, слушайте их по кругу в медленном темпе и пропевайте каждую фразу, прежде чем искать её на инструменте. Если можете напеть, сможете и подобрать.
+# Прежде чем взять в руки инструмент
+Прослушайте песню три раза. В первый раз просто послушайте. Во второй запишите части песни — вступление, куплет, припев, бридж. В третий посчитайте такты в каждой части. Часто оказывается, что без повторов в четырёхминутной песне едва наберётся минута музыки.
+# В каком порядке разбирать песню, чтобы сэкономить время
+- **Бас.** По нему слышно, где меняются аккорды и какой у каждого основной тон.
+- **Аккорды.** От каждой басовой ноты попробуйте построить мажорный и минорный аккорды. Подробнее о том, [как подобрать аккорды к песне](guide-find-the-chords-of-a-song.html).
+- **Мелодия.** Сначала напойте её. Найдите первую ноту, а от неё двигайтесь вверх или вниз.
+- **Украшения.** Слайды, подтяжки и быстрые ноты оставьте напоследок. Песня уже звучит и без них.
+# Два такта в одной петле
+Зациклите два такта. Конец петли поставьте на первую ноту следующего такта. Начните со скорости 60 или 70%. Когда сыграете три раза подряд без ошибок, прибавьте 5%. Если фраза не даётся, прослушайте её десять раз, не подыгрывая. Часто пальцы ни при чём — просто вы не расслышали одну ноту.
+# Неделя на одну песню
+| День | Чем заняться |
+| 1 | Структура и бас |
+| 2 | Аккорды куплета и припева |
+| 3 | Мелодия куплета на скорости 60% |
+| 4 | Мелодия припева на скорости 60% |
+| 5 | Сложные места по кругу, короткими фрагментами |
+| 6 | Вся песня на скорости 80% |
+| 7 | Вся песня в исходном темпе, затем без записи |
+Для простой песни хватит от пятнадцати до двадцати минут в день. На длинное соло уйдёт больше времени.
+# Если дело застопорилось
+- **Слишком много инструментов.** [Выделите инструмент, партию которого разучиваете](guide-remove-vocals-from-a-song.html), а остальные отключите.
+- **Ноты слишком низкие.** Поднимите песню на 12 полутонов. Бас зазвучит на октаву выше, и ноты станет легче различить.
+- **Не удаётся определить одну ноту.** Остановитесь на ней, напойте её и тяните, пока тюнер не покажет её название.
+- **За ночь пальцы всё забывают.** На следующий день начните сразу со сложного места.
+# Чем поможет PrismPractice
+Поставьте метки A и B на звуковой волне или задайте длину петли в тактах — 1, 2, 4 или 8. Приложение запоминает петлю и скорость для каждой песни. После каждого повтора оно может сделать паузу той же длины, что и сам фрагмент, чтобы вы сыграли его по памяти. В бесплатной версии можно открыть одну песню на ваш выбор. Разовая покупка Premium открывает все песни и добавляет аккорды, метки и занятие с подсказками. Приложение работает без интернета на iPhone и Android.
+? Можно ли подбирать на слух, не зная теории музыки?
+Да. Для начала достаточно уметь напеть ноту и найти её на инструменте. Теория лишь помогает быстрее угадать следующий аккорд.
+? Когда станет получаться лучше?
+Больше всего времени уходит на первую песню. Выбирайте короткие песни с тремя-четырьмя аккордами. Уже через несколько песен вы почувствуете разницу.
+? Стоит ли пользоваться табулатурами?
+Сначала попробуйте подобрать на слух, потом сравните. В чужих табулатурах встречаются ошибки, и вы их услышите.
+? С какой песни начать?
+С той, которую вы знаете наизусть, где хорошо слышен бас и мало инструментов. Если вы можете напеть песню, вы её уже наполовину выучили.
+== tr
+title: Kulaktan şarkı nasıl çıkarılır? Adım adım çalışma
+seo: Kulaktan şarkı çıkarmak için nasıl çalışılır?
+desc: Nota veya tab kullanmadan şarkıyı kulaktan çıkarın. Önce şarkının yapısını, sonra bası, akorları ve melodiyi kısa döngüler hâlinde çalışın.
+short: Bütünden ayrıntıya gidin. Şarkının tamamını dinleyip bölümlerini not edin. Önce bası, sonra akorları, en son melodiyi çıkarın. İkişer ölçü çalışın. Bu ölçüleri düşük hızda döngüye alın ve her müzik cümlesini enstrümanınızda aramadan önce söyleyin. Söyleyebildiğiniz bir cümleyi çalgınızda da bulabilirsiniz.
+# Enstrümanınızı elinize almadan önce
+Şarkıyı üç kez dinleyin. İlkinde sadece dinleyin. İkincisinde giriş, kıta, nakarat ve köprü gibi bölümleri yazın. Üçüncüsünde her bölümün kaç ölçü sürdüğünü sayın. Dört dakikalık bir şarkıda tekrarları çıkarınca çoğu zaman geriye ancak bir dakikalık müzik kaldığını göreceksiniz.
+# Zaman kazanmak için hangi sırayla çalışmalı?
+- **Bas.** Her akorun kök sesini ve akorların nerede değiştiğini bası dinleyerek bulursunuz.
+- **Akorlar.** Her bas notası üzerinde majör ve minör akorları deneyin. [Şarkının akorlarını nasıl bulacağınızı öğrenin](guide-find-the-chords-of-a-song.html).
+- **Melodi.** Önce söyleyin. İlk notayı bulun, sonra oradan yukarı çıkın veya aşağı inin.
+- **Süslemeler.** Kaydırmaları, tel bükmeleri ve hızlı notaları sona bırakın. Şarkı onlar olmadan da bütünlüğünü korur.
+# İki ölçü, tek döngü
+Döngüyü iki ölçüye ayarlayın ve bir sonraki ölçünün ilk notasında bitirin. %60 veya %70 hızla başlayın. Üst üste üç turu hatasız çaldığınızda hızı %5 artırın. Bir cümlede takılırsanız çalmadan on kez dinleyin. Çoğu zaman bir notayı kaçıran parmaklarınız değil, kulağınızdır.
+# Bir şarkı için bir haftalık çalışma planı
+| Gün | Ne çalışacaksınız? |
+| 1 | Şarkının yapısı ve bas partisi |
+| 2 | Kıtanın ve nakaratın akorları |
+| 3 | %60 hızda kıtanın melodisi |
+| 4 | %60 hızda nakaratın melodisi |
+| 5 | Kısa döngülerle zor bölümler |
+| 6 | %80 hızda şarkının tamamı |
+| 7 | Önce tam hızda, sonra kayıt olmadan şarkının tamamı |
+Basit bir şarkı için günde on beş ila yirmi dakika yeter. Uzun bir solo daha çok zaman alır.
+# Takıldığınızda ne yapabilirsiniz?
+- **Çok fazla enstrüman var.** [Çalıştığınız enstrümanı ayırın](guide-remove-vocals-from-a-song.html) ve diğerlerini susturun.
+- **Notalar çok pes.** Şarkıyı 12 yarım ses yükseltin. Bas bir oktav yukarı çıkar ve netleşir.
+- **Bir tek notanın adını bulamıyorsunuz.** Kaydı o notada durdurun. Notayı söyleyin ve akort aletinin önünde sesi uzatın.
+- **Ertesi sabah parmaklarınız takılıyor.** Ertesi gün çalışmaya şarkının başından değil, zor bölümden başlayın.
+# PrismPractice nasıl yardımcı olur?
+Ses dalgası üzerinde A ve B noktalarını işaretleyebilir veya 1, 2, 4 ya da 8 ölçülük döngüler kurabilirsiniz. Uygulama her şarkının döngüsünü ve hızını hatırlar. Her turun ardından çalıştığınız bölüm kadar sessizlik bırakabilir. Böylece o bölümü ezberden çalabilirsiniz. Ücretsiz sürümde seçtiğiniz bir şarkıyı açabilirsiniz. Tek seferlik ödemeyle açılan Premium ile tüm şarkılarınızı açabilir, akorları görebilir, işaretler koyabilir ve yönlendirmeli çalışma özelliğini kullanabilirsiniz. Uygulama iPhone ve Android’de internetsiz çalışır.
+? Müzik teorisi bilmeden kulaktan şarkı çıkarabilir miyim?
+Evet. Başlamak için bir notayı söyleyip enstrümanınızda bulabilmeniz yeter. Teori sadece sıradaki akoru daha çabuk tahmin etmenize yardımcı olur.
+? Ne kadar sürede ilerleme kaydederim?
+En çok zamanı ilk şarkı alır. Üç veya dört akorlu kısa şarkılar seçin. Birkaç şarkıdan sonra farkı hissedersiniz.
+? Tab kullanmalı mıyım?
+Önce kulaktan çıkarmayı deneyin, sonra karşılaştırın. Başka müzisyenlerin yazdığı tablarda hatalar olur. Kulağınız bunları yakalar.
+? Hangi şarkıyla başlamalıyım?
+Ezbere bildiğiniz, bası net duyulan ve az sayıda enstrümanın çaldığı bir şarkıyla başlayın. Mırıldanabildiğiniz bir şarkıyı zaten yarı yarıya öğrenmişsiniz demektir.
+== id
+title: Cara mengulik lagu dengan mengandalkan pendengaran
+seo: Cara mengulik lagu tanpa partitur atau tab
+desc: Pelajari lagu tanpa partitur atau tab. Kenali strukturnya dulu, lalu cari bas, akor, dan melodi dengan mengulang bagian pendek satu per satu.
+short: Mulai dari gambaran umum, lalu masuk ke detail. Dengarkan seluruh lagu dan catat bagian-bagiannya. Cari pola bas, lalu akor, kemudian melodi. Ambil dua birama setiap kali, putar perlahan dalam loop, lalu nyanyikan tiap frasa sebelum mencari nadanya di alat musik Anda. Kalau bisa menyanyikannya, Anda bisa menemukan nadanya.
+# Sebelum memegang alat musik
+Dengarkan lagu tiga kali. Pertama, cukup dengarkan. Kedua, catat bagian-bagiannya seperti intro, bait, reff, dan bridge. Ketiga, hitung jumlah birama di tiap bagian. Sering kali, dari lagu berdurasi empat menit, bagian yang benar-benar berbeda tak sampai satu menit.
+# Urutan latihan yang menghemat waktu
+- **Bas.** Dari bas, Anda bisa mengenali nada pokok tiap akor dan kapan akor berganti.
+- **Akor.** Coba akor mayor dan minor pada tiap nada bas. Lihat [cara mencari akor lagu](guide-find-the-chords-of-a-song.html).
+- **Melodi.** Nyanyikan dulu. Cari nada pertama, lalu telusuri apakah nada berikutnya naik atau turun.
+- **Hiasan melodi.** Pelajari slide, bending, dan nada-nada cepat paling akhir. Tanpa hiasan ini pun lagunya sudah terdengar utuh.
+# Dua birama dalam satu loop
+Buat loop sepanjang dua birama dengan titik akhir tepat di awal nada pertama birama berikutnya. Mulai dengan kecepatan 60 atau 70%. Setelah tiga putaran berturut-turut tanpa salah, naikkan kecepatan 5%. Jika ada frasa yang sulit, dengarkan sepuluh kali tanpa ikut bermain. Sering kali ada nada yang luput dari pendengaran Anda, padahal jari Anda sudah mampu memainkannya.
+# Satu minggu untuk satu lagu
+| Hari | Bahan latihan |
+| 1 | Struktur lagu dan pola bas |
+| 2 | Akor bait dan reff |
+| 3 | Melodi bait pada kecepatan 60% |
+| 4 | Melodi reff pada kecepatan 60% |
+| 5 | Bagian sulit dalam loop pendek |
+| 6 | Seluruh lagu pada kecepatan 80% |
+| 7 | Seluruh lagu pada kecepatan penuh, lalu tanpa rekaman |
+Untuk lagu sederhana, lima belas hingga dua puluh menit sehari sudah cukup. Bagian solo yang panjang perlu waktu lebih lama.
+# Jika Anda menemui kesulitan
+- **Terlalu banyak instrumen.** [Pisahkan instrumen yang sedang Anda pelajari](guide-remove-vocals-from-a-song.html) dan bisukan yang lain.
+- **Nada terlalu rendah.** Naikkan lagu 12 semitone. Bas akan terdengar satu oktaf lebih tinggi dan lebih jelas.
+- **Ada satu nada yang tidak Anda kenali.** Hentikan pemutaran tepat pada nada itu, lalu nyanyikan dan tahan nadanya di depan tuner.
+- **Keesokan harinya jari Anda sudah lupa.** Awali latihan hari berikutnya langsung dari bagian yang sulit. Lewati dulu bagian awal lagu.
+# Bantuan dari PrismPractice
+Tandai A dan B pada gelombang audio atau buat loop sepanjang 1, 2, 4, atau 8 birama. Aplikasi menyimpan loop dan kecepatan tiap lagu. Setelah tiap putaran, aplikasi bisa memberi jeda sepanjang bagian tadi agar Anda bisa memainkannya kembali dari ingatan. Versi gratis bisa membuka satu lagu pilihan Anda. Dengan sekali bayar, Premium membuka semua lagu Anda serta menambahkan akor, penanda, dan sesi latihan terpandu. Aplikasi ini bisa digunakan secara offline di iPhone dan Android.
+? Bisakah saya mengulik lagu tanpa menguasai teori musik?
+Bisa. Untuk memulai, cukup nyanyikan satu nada dan cari nada itu di alat musik Anda. Teori hanya membantu Anda menebak akor berikutnya lebih cepat.
+? Berapa lama sampai kemampuan saya meningkat?
+Lagu pertama perlu waktu paling lama. Pilih lagu pendek dengan tiga atau empat akor. Setelah beberapa lagu, Anda akan merasakan bedanya.
+? Perlukah saya memakai tab?
+Coba cari nadanya sendiri dulu dengan mendengarkan lagu, lalu bandingkan dengan tab. Jika ada kesalahan dalam tab buatan pemain lain, Anda akan mendengarnya sendiri.
+? Sebaiknya saya mulai dari lagu apa?
+Pilih lagu yang sudah Anda hafal, dengan suara bas yang jelas dan sedikit instrumen. Kalau Anda bisa menyenandungkannya, Anda sudah menguasai separuhnya.
+== ko
+title: 악보 없이 귀로 곡 따는 법, 단계별로 익히기
+seo: 악보 없이 귀로 듣고 곡 따는 법
+desc: 악보나 타브 악보 없이 곡을 익혀 보세요. 곡의 구조부터 파악한 뒤 짧은 구간을 반복하며 베이스, 코드, 멜로디 순으로 따면 돼요.
+short: 곡의 큰 틀부터 잡고 세부적인 부분으로 들어가세요. 곡을 끝까지 들으며 구성을 적고 베이스, 코드, 멜로디 순으로 따세요. 두 마디씩 느리게 반복해 들으면서 각 프레이즈를 먼저 불러 본 뒤 악기에서 찾으세요. 부를 수 있는 음은 악기에서도 찾을 수 있어요.
+# 악기를 손에 들기 전에
+곡을 세 번 들으세요. 첫 번째는 그냥 들어요. 두 번째는 인트로, 벌스, 후렴, 브리지처럼 곡의 구성을 적으세요. 세 번째는 각 부분이 몇 마디인지 세어 보세요. 4분짜리 곡도 반복되는 부분을 빼면 1분 남짓인 경우가 많아요.
+# 시간을 아끼는 순서
+- **베이스.** 각 코드의 근음과 코드가 바뀌는 지점을 알 수 있어요.
+- **코드.** 베이스 음마다 메이저 코드와 마이너 코드를 쳐 보세요. [노래 코드 따는 법](guide-find-the-chords-of-a-song.html)을 참고하세요.
+- **멜로디.** 먼저 불러 보세요. 첫 음을 찾고 거기서부터 위아래로 움직이며 다음 음을 찾으세요.
+- **꾸밈음.** 슬라이드, 벤딩, 빠르게 지나가는 음은 마지막에 따세요. 그걸 빼도 이미 곡의 골격은 갖춰져 있어요.
+# 두 마디씩 구간 반복하기
+반복 구간을 두 마디로 잡고 끝점은 다음 마디의 첫 음에 맞추세요. 원래 속도의 60%나 70%로 시작하세요. 세 번 연속 깔끔하게 연주하면 5% 올리세요. 잘 안 되는 프레이즈는 연주를 멈추고 열 번 들어 보세요. 손가락이 못 따라가는 줄 알았는데 귀로 한 음을 놓친 경우가 많아요.
+# 일주일에 한 곡 익히기
+| 일차 | 연습 내용 |
+| 1 | 곡의 구조 파악하고 베이스 따기 |
+| 2 | 벌스와 후렴의 코드 따기 |
+| 3 | 60% 속도로 벌스 멜로디 연습하기 |
+| 4 | 60% 속도로 후렴 멜로디 연습하기 |
+| 5 | 어려운 부분을 짧게 끊어 반복하기 |
+| 6 | 80% 속도로 곡 전체 연주하기 |
+| 7 | 원래 속도로 곡 전체를 연주한 뒤 음원 없이 연주하기 |
+간단한 곡은 하루 15~20분이면 충분해요. 긴 솔로는 시간이 더 걸려요.
+# 막히는 부분이 있을 때
+- **악기가 너무 많을 때.** [연습하는 악기만 따로 분리하고](guide-remove-vocals-from-a-song.html) 나머지는 끄세요.
+- **음이 너무 낮을 때.** 곡을 12반음 올리세요. 베이스가 한 옥타브 올라가서 또렷하게 들려요.
+- **딱 한 음이 뭔지 모를 때.** 그 음에서 재생을 멈추고 따라 부른 다음 튜너 앞에서 그 음을 길게 내 보세요.
+- **하룻밤 자고 나면 손이 잊어버릴 때.** 다음 날은 곡의 처음부터 치지 말고 어려운 구간부터 시작하세요.
+# PrismPractice로 연습하기
+파형에 A와 B를 표시하거나 1, 2, 4, 8마디 단위로 구간을 반복할 수 있어요. 앱이 곡마다 반복 구간과 속도를 기억해요. 한 번 재생할 때마다 그 구간 길이만큼 소리를 비워 두도록 설정할 수도 있어요. 그동안 방금 들은 부분을 기억해서 연주해 보세요. 무료 버전에서는 원하는 한 곡을 열 수 있어요. Premium을 한 번 결제하면 모든 곡을 열 수 있고 코드 표시, 마커, 안내에 따라 연습하는 세션도 쓸 수 있어요. iPhone과 Android에서 오프라인으로 작동해요.
+? 음악 이론을 몰라도 귀로 곡을 딸 수 있나요?
+네. 한 음을 부르고 악기에서 그 음을 찾을 수 있으면 시작하기에 충분해요. 이론을 알면 다음 코드를 좀 더 빨리 짐작할 수 있을 뿐이에요.
+? 얼마나 연습하면 실력이 늘까요?
+첫 곡이 가장 오래 걸려요. 코드가 서너 개뿐인 짧은 곡을 고르세요. 몇 곡만 따 봐도 차이를 느낄 거예요.
+? 타브 악보를 써도 될까요?
+먼저 귀로 따고 나서 비교해 보세요. 다른 연주자가 적은 타브 악보에도 틀린 곳이 있는데 직접 들어 보면 알아챌 수 있어요.
+? 어떤 곡부터 시작하면 좋을까요?
+이미 외울 만큼 잘 알고, 베이스가 또렷하고, 악기가 적은 곡이 좋아요. 흥얼거릴 수 있는 곡이라면 이미 절반은 익힌 셈이에요.
+== zh
+title: 怎么靠耳朵学会一首歌？一步步教你扒歌
+seo: 新手怎么扒歌？从听低音到扒和弦、旋律
+desc: 没有乐谱或指法谱也能学歌。先听结构，再听低音、和弦和旋律，每次只循环一小段。
+short: 先听全貌，再抠细节。把整首歌听完，记下各个段落，先找低音，再找和弦，最后找旋律。每次取 2 小节，放慢速度循环听。每个乐句都先唱出来，再到乐器上找。能唱出来，就能找得到。
+# 先别急着拿起乐器
+把歌听 3 遍。第 1 遍只管听。第 2 遍记下各个段落，比如前奏、主歌、副歌、桥段。第 3 遍数一数每段有几个小节。你常会发现，一首 4 分钟的歌，去掉重复的部分，剩下的音乐才勉强够 1 分钟。
+# 按这个顺序扒歌更省时间
+- **低音。** 听低音能找到每个和弦的根音，也能听出哪里换了和弦。
+- **和弦。** 用每个低音做根音，分别试试大三和弦和小三和弦。参见[怎么听出一首歌的和弦](guide-find-the-chords-of-a-song.html)。
+- **旋律。** 先唱出来。找到第 1 个音，再从这个音往上或往下找。
+- **装饰音。** 滑音、推弦和快速带过的音留到最后。少了这些，歌也已经成形了。
+# 每次循环 2 小节
+把循环长度设为 2 小节，终点放在下一小节的第 1 个音上。先用原速的 60% 或 70% 练。连续 3 遍没出错，就把速度提高 5%。碰上总弹不好的乐句，先放下乐器听 10 遍。很多时候手指没问题，只是耳朵漏听了一个音。
+# 用 1 周学会一首歌
+| 第几天 | 练什么 |
+| 1 | 听结构，扒低音 |
+| 2 | 扒主歌和副歌的和弦 |
+| 3 | 用 60% 的速度练主歌旋律 |
+| 4 | 用 60% 的速度练副歌旋律 |
+| 5 | 把难点分成短段，循环练习 |
+| 6 | 用 80% 的速度练整首歌 |
+| 7 | 按原速跟着录音演奏全曲，再关掉录音自己演奏 |
+简单的歌，每天练 15 到 20 分钟就够了。独奏段落长，就要多花点时间。
+# 卡住了怎么办
+- **乐器太多。** [单独听你要学的那件乐器](guide-remove-vocals-from-a-song.html)，把其他声部静音。
+- **音太低。** 把整首歌升高 12 个半音。贝斯高了 1 个八度，就听得清了。
+- **有个音听不出音名。** 播到那个音时暂停，对着调音器把它唱出来，保持住。
+- **隔了一夜，手就忘了怎么弹。** 第二天先练最难的那一段，别从头开始。
+# PrismPractice 能帮你做什么
+你可以在波形上标出 A 和 B，也可以按 1、2、4 或 8 小节循环。应用会记住每首歌的循环区间和速度。每遍结束后，还可以留出一段和刚才的片段一样长的空白，让你凭记忆再演奏一遍。免费版可以打开自选的 1 首歌。一次付费开通 Premium 后，就能打开所有歌曲，还可查看和弦、添加标记和使用引导练习。iPhone 和 Android 手机都能离线使用。
+? 不懂乐理也能扒歌吗？
+能。会唱出一个音，再到乐器上找到它，就可以开始了。懂乐理只是能让你更快猜出下一个和弦。
+? 练多久才会有进步？
+第 1 首歌最费时间。选些只有 3 到 4 个和弦的短歌，扒过几首就能感觉到进步。
+? 要不要看指法谱？
+先自己听，再对照谱子。别人写的指法谱也会有错，你能听出来。
+? 从哪首歌开始好？
+选一首你已经烂熟于心、低音清楚、乐器又少的歌。能哼出来，就已经学会一半了。

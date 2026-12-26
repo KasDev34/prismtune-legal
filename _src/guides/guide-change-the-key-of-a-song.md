@@ -226,3 +226,259 @@ PrismPracticeではできません。スマホに保存したファイルが必�
 はい。「全キー」に設定すると、ループするたびに半音ずつ上がり、12周で元のキーに戻ります。スケールやリックの練習に向いています。
 ? キーを変えた曲を保存できますか？
 はい。Premiumなら、設定したキーと速度で音声ファイルに書き出せます。
+== ar
+title: تغيير طبقة الأغنية من دون تغيير سرعتها
+seo: كيف تغيّر طبقة الأغنية مع الحفاظ على السرعة؟
+desc: ارفع طبقة الأغنية أو اخفضها لتناسب صوتك أو آلتك. تعرّف على عدد أنصاف النغمات المناسب وأثره في الصوت، واستعن بجدول للآلات الناقلة.
+short: استخدم تطبيقا يغيّر طبقة الصوت ويحافظ على السرعة، وغيّر الطبقة بمقدار نصف نغمة في كل مرة. إذا لم تصل إلى النغمات الحادة، فاخفض الطبقة بمقدار 2 أو 3 أنصاف نغمات. وإذا اختفى صوتك عند النغمات الغليظة، فارفعها. يظل صوت معظم الأغاني طبيعيا إذا كان التغيير بين 1 و4 أنصاف نغمات.
+# ابحث عن الطبقة المناسبة لصوتك
+- **انتقل إلى المقطع الذي فيه أعلى النغمات.** ستجده في اللازمة في معظم الأحيان. شغّل التكرار.
+- **اخفض الطبقة نصف نغمة في كل مرة** حتى تستطيع غناء المقطع ثلاث مرات بلا إجهاد.
+- **جرّب بعدها أخفض نغمة في الكوبليه.** إذا لم تعد تسمع صوتك، فارفع الطبقة نصف نغمة.
+- **دوّن الرقم.** يكفي أن تقول للعازف الذي يرافقك «ناقص 3».
+# ما مقدار نصف النغمة؟
+هو المسافة بين خانتين متجاورتين على الغيتار أو مفتاحين متجاورين على البيانو، بما في ذلك المفاتيح السوداء. تتكوّن النغمة الكاملة من نصفين، والأوكتاف من اثني عشر نصف نغمة، أي النغمة نفسها في طبقة أعلى أو أخفض. إذا خفضت أغنية في مقام G بمقدار 3 أنصاف نغمات، صارت في مقام E.
+# كيف تعزف مع التسجيل على آلة ناقلة؟
+لتعزف مع التسجيل بمواضع الأصابع التي اعتدتها، غيّر طبقة الأغنية بالمقدار الوارد في الجدول.
+| آلتك | التغيير بأنصاف النغمات | المقام الذي تسمعه إذا كان التسجيل في C |
+| كلارينيت أو ترومبيت أو ساكسفون تينور في B♭ | اخفضها بمقدار 2 | B♭ |
+| ساكسفون ألتو أو باريتون في E♭ | ارفعها بمقدار 3 | E♭ |
+| غيتار مضبوط على طبقة أخفض بنصف نغمة | اخفضها بمقدار 1 | B |
+| غيتار مع كابو على الخانة 2 | ارفعها بمقدار 2 | D |
+في كل حالة، ضع أصابعك في مواضع نغمة C وستسمع صوتا يطابق التسجيل.
+# كيف يتأثر الصوت؟
+يظهر الفرق أولا في صوت المغني. إذا رفعت الطبقة بمقدار 4 أو 5 أنصاف نغمات، بدأ صوته يبدو رفيعا وحادّا، وإذا خفضتها بالمقدار نفسه، بدا بطيئا وثقيلا. حتى صوت الطبول يتغير، فلطبل السنير طبقة خاصة به. إذا كنت تستخدم الأغنية للمرافقة فقط، فخفّض مستوى صوت المغني الأصلي لتتمكن من تغيير الطبقة بمقدار أكبر.
+# في PrismPractice
+افتح ملف الأغنية وحرّك مؤشر Pitch بين ناقص 12 وزائد 12 نصف نغمة. إذا كان ضبط التسجيل منحرفا قليلا، فاضبطه بدقة بوحدة السنت. تبقى السرعة ثابتة وتتغير الكوردات على الشاشة لتوافق الطبقة الجديدة. يحفظ التطبيق الإعداد لكل أغنية. تغيير الطبقة من مزايا Premium التي تدفع ثمنها مرة واحدة. يعمل التطبيق من دون إنترنت على iPhone وAndroid.
+? هل تغيير الطبقة مثل استخدام الكابو؟
+نعم، من حيث ما تسمعه. عندما تضع الكابو على الخانة 2، ترتفع كل النغمات بمقدار 2 من أنصاف النغمات. يغيّر الكابو طبقة الغيتار، أما النقل فيغيّر طبقة التسجيل.
+? هل يمكنني تغيير طبقة أغنية على Spotify أو YouTube؟
+لا يمكنك ذلك باستخدام PrismPractice. فهو يحتاج إلى ملف محفوظ على هاتفك.
+? هل يمكنني سماع المقطع في كل المقامات؟
+نعم. يرفع خيار All keys طبقة المقطع نصف نغمة مع كل تكرار ويعود إلى البداية بعد 12 تكرارا. هذا تمرين جيد على السلالم والجمل الموسيقية القصيرة.
+? هل يمكنني حفظ الأغنية بالطبقة الجديدة؟
+نعم، مع Premium. عند التصدير تحصل على ملف صوتي بالطبقة والسرعة اللتين اخترتهما.
+== nl
+title: De toonsoort van een nummer veranderen zonder het tempo te wijzigen
+seo: Een nummer transponeren met behoud van tempo
+desc: Zet een nummer hoger of lager voor je stem of instrument. Hoeveel halve tonen kies je? Met een tabel voor transponerende instrumenten en uitleg over de klank.
+short: Gebruik een app die de toonhoogte aanpast en het tempo gelijk houdt. Ga steeds een halve toon omhoog of omlaag. Haal je de hoge noten niet, ga dan 2 of 3 halve tonen omlaag. Vallen de lage noten weg, ga dan omhoog. Bij een verschil van 1 tot 4 halve tonen klinken de meeste nummers nog natuurlijk.
+# De juiste toonsoort voor je stem vinden
+- **Zoek de passage met de hoogste noten.** Die zit bijna altijd in het refrein. Zet die passage in een loop.
+- **Ga steeds een halve toon omlaag** tot je de passage drie keer kunt zingen zonder te forceren.
+- **Controleer dan de laagste noot van het couplet.** Hoor je jezelf niet meer, ga dan weer een halve toon omhoog.
+- **Schrijf op hoeveel halve tonen je bent gezakt.** Aan ‘min 3’ heeft je begeleider genoeg.
+# Hoe groot is een halve toon?
+Dat is de afstand tussen twee opeenvolgende frets op een gitaar of twee toetsen naast elkaar op een piano, de zwarte meegerekend. Twee halve tonen vormen een hele toon. Twaalf halve tonen vormen een octaaf. Je hoort dan dezelfde noot, hoger of lager. Als je 3 halve tonen omlaag gaat, komt een nummer in G in de toonsoort E te staan.
+# Meespelen op een transponerend instrument
+Zo pas je de opname aan om met je vertrouwde grepen mee te kunnen spelen.
+| Je instrument | Zet het nummer | Een opname in C klinkt dan |
+| Klarinet, trompet of tenorsax in Bb | 2 halve tonen lager | In Bb |
+| Alt- of baritonsax in Eb | 3 halve tonen hoger | In Eb |
+| Gitaar die een halve toon lager gestemd is | 1 halve toon lager | In B |
+| Gitaar met een capo op fret 2 | 2 halve tonen hoger | In D |
+In al deze gevallen past de toon die je met de C-greep speelt bij de opname.
+# Wat gebeurt er met de klank?
+Bij stemmen hoor je het verschil het eerst. Zet je een nummer 4 of 5 halve tonen hoger, dan gaat de stem dun en helder klinken. Zet je het evenveel lager, dan klinkt de stem traag en zwaar. Ook de drums veranderen van klank, want een snaredrum heeft een eigen toonhoogte. Gebruik je het nummer alleen als begeleiding, zet dan de oorspronkelijke zang zachter. Zo kun je verder transponeren.
+# In PrismPractice
+Open het audiobestand en stel de toonhoogte in tussen min 12 en plus 12 halve tonen. Wijkt de stemming van de opname iets af, dan kun je die in cents bijstellen. Het tempo blijft gelijk en de akkoorden op het scherm volgen de nieuwe toonsoort. De app onthoudt de instelling per nummer. De toonsoort aanpassen kan met Premium, waarvoor je eenmalig betaalt. De app werkt offline op iPhone en Android.
+? Is transponeren hetzelfde als een capo gebruiken?
+Voor je gehoor wel. Met een capo op fret 2 klinkt alles 2 halve tonen hoger. Met een capo verander je de toonhoogte van je gitaar, met transponeren die van de opname.
+? Kan ik de toonsoort van een nummer op Spotify of YouTube veranderen?
+Met PrismPractice kan dat niet. Je hebt een bestand nodig dat op je telefoon staat.
+? Kan ik een passage in alle toonsoorten beluisteren?
+Ja. Met de instelling Alle toonsoorten gaat de loop bij elke herhaling een halve toon omhoog. Na 12 herhalingen ben je weer bij het begin. Een goede oefening voor toonladders en licks.
+? Kan ik het nummer in de nieuwe toonsoort opslaan?
+Ja, met Premium. Bij het exporteren krijg je een audiobestand in jouw toonsoort en op jouw tempo.
+== pl
+title: Jak zmienić tonację piosenki bez zmiany tempa?
+seo: Jak zmienić tonację piosenki bez zmiany tempa?
+desc: Dopasuj tonację utworu do głosu lub instrumentu. O ile półtonów ją zmienić i jak wpłynie to na brzmienie? Zobacz tabelę dla instrumentów transponujących.
+short: Wybierz aplikację, która zmienia wysokość dźwięku bez zmiany tempa. Przesuwaj tonację po jednym półtonie. Jeśli nie sięgasz wysokich dźwięków, zejdź o 2 lub 3 półtony. Jeśli niskie dźwięki znikają, idź w górę. Przy zmianie o 1 do 4 półtonów większość utworów nadal brzmi naturalnie.
+# Jak dobrać tonację do głosu
+- **Znajdź fragment z najwyższymi dźwiękami.** Prawie zawsze jest w refrenie. Zapętl go.
+- **Obniżaj tonację po jednym półtonie,** aż uda ci się zaśpiewać ten fragment trzy razy bez wysiłku.
+- **Teraz sprawdź najniższy dźwięk zwrotki.** Jeśli już nie słyszysz swojego głosu, wróć o półton w górę.
+- **Zapisz liczbę półtonów.** Osobie, która ci akompaniuje, wystarczy powiedzieć „minus 3”.
+# Ile to jest półton?
+To odległość między dwoma sąsiednimi progami na gitarze lub dwoma sąsiednimi klawiszami fortepianu, licząc też czarne. Dwa półtony to cały ton. Dwanaście półtonów to oktawa, czyli ten sam dźwięk wyżej lub niżej. Po obniżeniu utworu w tonacji G o 3 półtony otrzymasz tonację E.
+# Jak grać z nagraniem na instrumencie transponującym
+Żeby grać z nagraniem i zachować zwykłe palcowanie, zmień tonację nagrania według tabeli.
+| Twój instrument | O ile przesunąć utwór | Nowa tonacja nagrania w C |
+| Klarnet, trąbka lub saksofon tenorowy w stroju B | O 2 półtony w dół | B |
+| Saksofon altowy lub barytonowy w stroju Es | O 3 półtony w górę | Es |
+| Gitara nastrojona o półton niżej | O 1 półton w dół | H |
+| Gitara z kapodastrem na 2. progu | O 2 półtony w górę | D |
+W każdym z tych przypadków układasz palce jak do C i grasz zgodnie z nagraniem.
+# Jak zmienia się brzmienie
+Różnicę najszybciej usłyszysz w wokalu. Po podwyższeniu o 4 lub 5 półtonów głos staje się cienki i jasny, a po takim samym obniżeniu brzmi ociężale i powoli. Zmienia się też brzmienie perkusji, bo nawet werbel ma określoną wysokość dźwięku. Jeśli nagranie służy ci tylko za podkład, ścisz oryginalny wokal. Wtedy możesz przesunąć tonację jeszcze bardziej.
+# Jak to zrobić w PrismPractice
+Otwórz plik z utworem i ustaw wysokość dźwięku w zakresie od minus 12 do plus 12 półtonów. Jeśli nagranie nie całkiem stroi, możesz je dokładnie dostroić w centach. Tempo pozostaje bez zmian, a akordy na ekranie dostosowują się do nowej tonacji. Aplikacja zapamiętuje ustawienie dla każdego utworu. Zmiana tonacji jest dostępna w wersji Premium, za którą płacisz raz. Aplikacja działa offline na iPhonie i Androidzie.
+? Czy transpozycja daje taki sam efekt jak kapodaster?
+Na słuch tak. Kapodaster na 2. progu podwyższa wszystkie dźwięki o 2 półtony. Kapodaster zmienia tonację na gitarze, a transpozycja w aplikacji zmienia tonację nagrania.
+? Czy mogę zmienić tonację utworu ze Spotify lub YouTube?
+W PrismPractice nie. Potrzebujesz pliku zapisanego na telefonie.
+? Czy mogę posłuchać fragmentu we wszystkich tonacjach?
+Tak. Opcja „Wszystkie tonacje” podnosi tonację pętli o półton przy każdym powtórzeniu. Po 12 powtórzeniach wraca do wyjściowej tonacji. To dobre ćwiczenie do nauki gam i zagrywek.
+? Czy mogę zapisać utwór w nowej tonacji?
+Tak, w wersji Premium. Po wyeksportowaniu otrzymasz plik audio w wybranej tonacji i tempie.
+== ru
+title: Как изменить тональность песни, сохранив скорость
+seo: Как изменить тональность песни без изменения темпа
+desc: Как поднять или опустить тональность песни под свой голос или инструмент, на сколько полутонов её сдвинуть и как изменится звук. Таблица транспонирования.
+short: Выберите приложение, которое меняет высоту звука, сохраняя темп. Меняйте тональность по одному полутону. Если не берёте верхние ноты, опустите песню на 2 или 3 полутона. Если пропадают низкие ноты, поднимите. При сдвиге от 1 до 4 полутонов большинство песен по-прежнему звучат естественно.
+# Как подобрать тональность под свой голос
+- **Найдите фрагмент с самыми высокими нотами.** Почти всегда это припев. Зациклите его.
+- **Опускайте тональность по полутону**, пока не сможете спеть фрагмент три раза без напряжения.
+- **Теперь проверьте самую низкую ноту куплета.** Если вы уже не слышите собственный голос, поднимите тональность на полтона.
+- **Запишите, на сколько полутонов вы сдвинули песню.** Аккомпаниатору достаточно сказать «минус 3».
+# Полутон — это сколько?
+Это расстояние между соседними ладами на гитаре или соседними клавишами фортепиано, включая чёрные. Два полутона составляют тон. Двенадцать полутонов — октаву. Нота та же, только выше или ниже. Если опустить песню в G на 3 полутона, получится E.
+# Как играть под запись на транспонирующем инструменте
+Чтобы играть по нотам с привычной аппликатурой, сдвиньте тональность записи, как показано в таблице.
+| Ваш инструмент | На сколько изменить высоту | В какой тональности зазвучит запись в C |
+| Кларнет, труба или тенор-саксофон в строе B♭ | На 2 полутона вниз | В B♭ |
+| Альт-саксофон или баритон-саксофон в строе E♭ | На 3 полутона вверх | В E♭ |
+| Гитара, настроенная на полтона ниже | На 1 полутон вниз | В B |
+| Гитара с каподастром на 2-м ладу | На 2 полутона вверх | В D |
+Во всех этих случаях вы берёте ноту C привычной аппликатурой, и она звучит в унисон с записью.
+# Как меняется звук
+Первым делом это слышно по вокалу. На 4 или 5 полутонов выше голос становится тонким и звонким, а на столько же ниже — тягучим и тяжёлым. Ударные тоже звучат иначе, ведь у малого барабана есть своя высота звука. Если запись нужна только для аккомпанемента, приглушите вокал. Тогда тональность можно сдвинуть ещё сильнее.
+# Как это сделать в PrismPractice
+Откройте файл с песней. Диапазон регулятора «Высота звука» — от минус 12 до плюс 12 полутонов. Если запись немного не строит, есть точная настройка в центах. Скорость остаётся прежней, а аккорды на экране меняются вместе с тональностью. Настройка сохраняется для каждой песни. Смена тональности входит в Premium, за который вы платите один раз. Приложение работает без интернета на iPhone и Android.
+? Транспонирование даёт тот же эффект, что и каподастр?
+На слух — да. Каподастр на 2-м ладу поднимает все ноты на 2 полутона. Каподастр меняет высоту звучания гитары, а транспонирование в приложении — высоту звучания записи.
+? Можно ли изменить тональность песни из Spotify или YouTube?
+В PrismPractice нельзя. Нужен файл, сохранённый на телефоне.
+? Можно ли послушать фрагмент во всех тональностях?
+Да. В режиме «Все тональности» с каждым повтором петля звучит на полтона выше. Через 12 повторов она возвращается в исходную тональность. Это хорошее упражнение для отработки гамм и коротких фраз.
+? Можно ли сохранить песню в новой тональности?
+Да, с Premium. При экспорте вы получите аудиофайл с выбранной тональностью и скоростью.
+== tr
+title: Şarkının hızı değişmeden tonu nasıl değiştirilir?
+seo: Tempoyu değiştirmeden şarkının tonu nasıl değiştirilir?
+desc: Şarkının tonunu sesinize veya enstrümanınıza göre ayarlayın. Kaç yarım ses kaydırmalı? Transpoze çalgılar için tablo ve ton değişikliğinin sese etkisi.
+short: Tempoyu sabit tutup seslerin perdesini değiştiren bir uygulama kullanın. Şarkının tonunu her seferinde yarım ses değiştirin. Tiz notalara çıkamıyorsanız 2 veya 3 yarım ses aşağı inin. Pes notalarda sesiniz kayboluyorsa yukarı çıkın. 1 ile 4 yarım ses arasında çoğu şarkı hâlâ doğal duyulur.
+# Sesinize uygun tonu bulun
+- **En tiz notaların olduğu bölüme gidin.** Bu bölüm neredeyse her zaman nakarattadır. Döngüye alın.
+- **Her seferinde yarım ses aşağı inin.** Zorlanmadan üç kez söyleyene kadar devam edin.
+- **Ardından kıtanın en pes notasını kontrol edin.** Artık kendi sesinizi duyamıyorsanız yarım ses yukarı çıkın.
+- **Sayıyı not edin.** Size eşlik eden müzisyene “eksi 3” demeniz yeter.
+# Yarım ses ne kadar?
+Gitarda yan yana iki perde, piyanoda ise siyah tuşlar da dahil yan yana iki tuş arasındaki aralıktır. İki yarım ses bir tam ses eder. On iki yarım ses bir oktavdır. Yani aynı notanın daha tiz veya daha pes hâlini duyarsınız. G tonundaki bir şarkıyı 3 yarım ses aşağı alırsanız yeni tonu E olur.
+# Transpoze bir çalgıyla kayda eşlik edin
+Kayda alıştığınız parmak pozisyonlarıyla eşlik etmek için şarkının tonunu tabloda gösterildiği kadar değiştirin.
+| Çaldığınız enstrüman | Şarkının tonunu ne kadar değiştirmeli? | C tonundaki kaydın yeni tonu |
+| B♭ klarnet, trompet veya tenor saksafon | 2 yarım ses aşağı | B♭ |
+| E♭ alto veya bariton saksafon | 3 yarım ses yukarı | E♭ |
+| Yarım ses pes akort edilmiş gitar | 1 yarım ses aşağı | B |
+| 2. perdeye kapo takılmış gitar | 2 yarım ses yukarı | D |
+Bu ayarlarla C bastığınızda duyduğunuz ses kayıtla uyuşur.
+# Ses nasıl değişir?
+Değişimi önce insan sesinde fark edersiniz. Şarkıyı 4 veya 5 yarım ses yukarı aldığınızda şarkıcının sesi ince ve parlak, aynı miktarda aşağı aldığınızda ise ağır ve yavaş gelmeye başlar. Davulun sesi de değişir çünkü trampetin kendine özgü bir perdesi vardır. Kaydı yalnızca eşlik için kullanıyorsanız asıl vokali kısıp tonu daha fazla değiştirebilirsiniz.
+# PrismPractice’ta ton değiştirme
+Şarkı dosyasını açın. Perde ayarıyla tonu eksi 12 ile artı 12 yarım ses arasında değiştirebilirsiniz. Kayıtta hafif bir akort kayması varsa sent cinsinden ince ayar yapabilirsiniz. Hız sabit kalır, ekrandaki akorlar yeni tona uyum sağlar. Uygulama her şarkının ayarını hatırlar. Ton değiştirme özelliği tek seferlik ödemeyle açılan Premium’a dahildir. Uygulama iPhone ve Android’de internetsiz çalışır.
+? Transpoze etmekle kapo kullanmak aynı şey mi?
+Duyduğunuz ses açısından evet. 2. perdeye taktığınız kapo bütün notaları 2 yarım ses yükseltir. Kapo gitarın tonunu değiştirir, transpoze işlemi ise kaydın tonunu değiştirir.
+? Spotify veya YouTube’daki bir şarkının tonunu değiştirebilir miyim?
+PrismPractice ile bunu yapamazsınız. Şarkının telefonunuzda kayıtlı bir dosya olması gerekir.
+? Bir bölümü tüm tonlarda dinleyebilir miyim?
+Evet. Tüm tonlar ayarı döngüyü her turda yarım ses yükseltir ve 12 turdan sonra başlangıca döner. Gam ve kısa melodik kalıp çalışmak için iyi bir egzersizdir.
+? Şarkıyı yeni tonunda kaydedebilir miyim?
+Evet, Premium ile. Dışa aktardığınızda seçtiğiniz tonda ve hızda bir ses dosyası oluşur.
+== id
+title: Cara mengubah nada dasar lagu tanpa mengubah kecepatan
+seo: Cara mengubah nada dasar lagu tanpa mengubah tempo
+desc: Berapa semitone agar lagu pas dengan suara atau alat musik Anda? Simak tabel untuk alat musik transposisi dan pengaruh perubahan nada pada bunyi.
+short: Gunakan aplikasi yang bisa mengubah tinggi nada tanpa mengubah tempo. Geser nada dasar satu semitone setiap kali. Jika nada tinggi sulit dijangkau, turunkan 2 atau 3 semitone. Jika nada rendah tak terdengar, naikkan nada dasarnya. Sebagian besar lagu masih terdengar alami jika digeser 1 hingga 4 semitone.
+# Cari nada dasar yang pas untuk suara Anda
+- **Cari bagian dengan nada tertinggi.** Hampir selalu ada di bagian reff. Putar bagian itu dalam loop.
+- **Turunkan satu semitone setiap kali** sampai Anda bisa menyanyikannya tiga kali tanpa memaksakan suara.
+- **Lalu periksa nada terendah di bagian bait.** Jika suara Anda tak lagi terdengar, naikkan kembali satu semitone.
+- **Catat angkanya.** Cukup beri tahu pemusik yang mengiringi Anda, “Turun 3.”
+# Seberapa jauh jarak satu semitone?
+Satu semitone (seminada) adalah jarak antara dua fret yang bersebelahan pada gitar atau dua tuts yang bersebelahan pada piano, termasuk tuts hitam. Dua semitone sama dengan satu nada penuh. Dua belas semitone sama dengan satu oktaf, yaitu nada yang sama di tingkat yang lebih tinggi atau lebih rendah. Lagu bernada dasar G yang diturunkan 3 semitone menjadi E.
+# Bermain mengikuti rekaman dengan alat musik transposisi
+Agar Anda bisa mengikuti rekaman dengan posisi jari yang biasa Anda gunakan, geser nada dasar lagu sesuai tabel berikut.
+| Alat musik Anda | Perubahan nada dasar lagu | Nada dasar rekaman setelah digeser dari C |
+| Klarinet, trompet, atau saksofon tenor B♭ | Turun 2 semitone | B♭ |
+| Saksofon alto atau bariton E♭ | Naik 3 semitone | E♭ |
+| Gitar yang disetel satu semitone lebih rendah | Turun 1 semitone | B |
+| Gitar dengan capo di fret 2 | Naik 2 semitone | D |
+Untuk setiap alat musik di atas, gunakan posisi jari untuk nada C. Bunyinya akan cocok dengan rekaman.
+# Apa pengaruhnya pada bunyi?
+Perubahannya paling cepat terdengar pada vokal. Jika dinaikkan 4 atau 5 semitone, suara penyanyi mulai terdengar tipis dan terang. Jika diturunkan sejauh itu, suaranya terdengar lamban dan berat. Bunyi drum juga berubah karena snare punya tinggi nada sendiri. Jika lagu hanya dipakai sebagai pengiring, kecilkan volume vokal aslinya agar Anda bisa menggeser nada dasar lebih jauh.
+# Cara mengaturnya di PrismPractice
+Buka file lagu, lalu geser pengatur Pitch dari minus 12 hingga plus 12 semitone. Untuk rekaman yang nadanya sedikit meleset, gunakan pengaturan halus dalam satuan cent. Kecepatan tetap sama dan akor di layar mengikuti nada dasar baru. Pengaturan tiap lagu tersimpan. Fitur untuk mengubah nada dasar termasuk dalam Premium yang cukup dibayar sekali. Aplikasi ini bisa digunakan secara offline di iPhone dan Android.
+? Apakah transposisi sama dengan memakai capo?
+Hasilnya terdengar sama. Capo di fret 2 menaikkan semua nada sebanyak 2 semitone. Capo mengubah nada gitar Anda, sedangkan transposisi mengubah nada rekaman.
+? Bisakah saya mengubah nada dasar lagu di Spotify atau YouTube?
+PrismPractice tidak bisa melakukannya. Anda perlu file yang tersimpan di ponsel.
+? Bisakah saya mendengarkan satu bagian lagu dalam semua nada dasar?
+Bisa. Dengan pengaturan All keys, nada dasar loop naik satu semitone tiap putaran dan kembali ke awal setelah 12 putaran. Latihan ini cocok untuk melatih tangga nada dan lick.
+? Bisakah saya menyimpan lagu dengan nada dasar baru?
+Bisa, dengan Premium. Fitur ekspor menghasilkan file audio dengan nada dasar dan kecepatan pilihan Anda.
+== ko
+title: 재생 속도는 그대로 두고 노래 키 바꾸는 법
+seo: 템포를 그대로 유지하면서 노래 키 올리고 내리는 법
+desc: 목소리나 악기에 맞춰 곡을 몇 반음 올리거나 내리면 좋을까요? 이조 악기별 키 조절표를 보고 키를 바꾸면 소리가 어떻게 달라지는지 알아보세요.
+short: 템포는 그대로 두고 음높이만 바꾸는 앱으로 곡의 키를 반음씩 조절해 보세요. 고음이 안 올라가면 2~3반음 내리세요. 저음이 묻히면 키를 올리세요. 1~4반음 정도는 바꿔도 대부분의 곡이 자연스럽게 들려요.
+# 내 목소리에 맞는 키 찾기
+- **가장 높은 음이 나오는 구간을 찾으세요.** 거의 항상 후렴에 있어요. 그 구간을 반복 재생하세요.
+- **반음씩 내려 보세요.** 무리 없이 세 번 부를 수 있을 때까지 내리세요.
+- **그다음 벌스에서 가장 낮은 음을 확인하세요.** 내 목소리가 안 들릴 정도라면 다시 반음 올리세요.
+- **얼마나 바꿨는지 적어 두세요.** 반주자에게는 “마이너스 3”이라고만 알려 주면 돼요.
+# 반음은 어느 정도 차이일까요?
+기타에서 이웃한 두 프렛 사이, 피아노에서는 검은 건반까지 포함해 바로 옆 건반까지의 음정이에요. 반음 두 개가 온음이고 열두 개가 한 옥타브예요. 한 옥타브 위아래로는 높이만 다르고 음이름은 같아요. G 키의 곡을 3반음 내리면 E 키가 돼요.
+# 이조 악기로 녹음에 맞춰 연주하기
+악보를 보면서 평소 운지법대로 연주하려면 녹음된 곡의 키를 아래와 같이 바꾸세요.
+| 연주하는 악기 | 곡의 키 조절 | 원곡이 C 키일 때 들리는 키 |
+| B♭ 클라리넷, 트럼펫, 테너 색소폰 | 2반음 내리기 | B♭ |
+| E♭ 알토 색소폰, 바리톤 색소폰 | 3반음 올리기 | E♭ |
+| 반음 낮게 튜닝한 기타 | 1반음 내리기 | B |
+| 2프렛에 카포를 끼운 기타 | 2반음 올리기 | D |
+이렇게 맞추면 어느 악기든 C 운지로 연주할 때 녹음과 음이 맞아요.
+# 소리는 어떻게 달라질까요?
+가장 먼저 티가 나는 건 목소리예요. 4~5반음 올리면 가수의 목소리가 가늘고 밝게 들리기 시작하고, 그만큼 내리면 느리고 묵직하게 들려요. 스네어에도 고유한 음높이가 있어서 드럼 소리도 달라져요. 반주로만 쓸 곡이라면 원곡의 보컬 음량을 줄여 보세요. 키를 더 많이 바꿔도 괜찮아요.
+# PrismPractice에서 키 바꾸기
+곡 파일을 열고 Pitch에서 −12반음부터 +12반음까지 조절하세요. 녹음의 음정이 조금 어긋나 있다면 센트 단위로 미세 조정할 수 있어요. 속도는 그대로이고 화면의 코드는 새 키에 맞춰 바뀌어요. 설정은 곡별로 저장돼요. 키 변경은 한 번 결제하는 Premium 기능이에요. iPhone과 Android에서 오프라인으로 쓸 수 있어요.
+? 키를 바꾸는 것과 카포를 쓰는 게 같은가요?
+귀에 들리는 효과는 같아요. 카포를 2프렛에 끼우면 모든 음이 2반음 올라가요. 카포는 기타의 음높이를 바꾸고 앱의 키 변경 기능은 녹음의 음높이를 바꿔요.
+? Spotify나 YouTube에 있는 곡의 키도 바꿀 수 있나요?
+PrismPractice에서는 안 돼요. 휴대폰에 저장된 파일이 필요해요.
+? 한 구간을 모든 키로 들어 볼 수 있나요?
+네. All keys를 선택하면 구간을 반복할 때마다 반음씩 올라가고 12번 반복하면 처음 키로 돌아와요. 스케일과 릭을 연습하기에 좋아요.
+? 바꾼 키로 곡을 저장할 수 있나요?
+네. Premium에서 내보내기를 하면 설정한 키와 속도로 오디오 파일이 만들어져요.
+== zh
+title: 歌曲怎么升降调又不改变速度？
+seo: 歌曲怎么变调不变速？升降几个半音合适？
+desc: 怎样给歌曲升降调，让它适合你的嗓音或乐器？看看该移几个半音、移调乐器怎么对照，以及变调后音色有什么变化。
+short: 用能变调不变速的应用，每次调 1 个半音。高音唱不上去，就降 2 或 3 个半音。低音唱不出来，就往上升。升降 1 到 4 个半音，大多数歌曲听起来依然自然。
+# 找到适合你嗓音的调
+- **找到音最高的那一段。** 这段几乎总在副歌里。把它设为循环播放。
+- **每次降 1 个半音。** 一直降到你能轻松唱完 3 遍为止。
+- **再试试主歌里的最低音。** 如果已经听不见自己的声音，就往回升 1 个半音。
+- **记下调了多少。** 只要告诉伴奏的人“降 3 个半音”就够了。
+# 1 个半音差多少？
+吉他上相邻两品之间、钢琴上相邻两个琴键之间，音高都相差 1 个半音，黑键也算在内。2 个半音是 1 个全音，12 个半音是 1 个八度。升高或降低 1 个八度，音名不变。G 调的歌降 3 个半音就成了 E 调。
+# 用移调乐器跟着录音演奏
+想按平时的指法跟着录音演奏，可以照下表给歌曲移调。
+| 你的乐器 | 歌曲怎么调 | C 调录音移调后的实际调 |
+| B♭ 调单簧管、小号或次中音萨克斯 | 降 2 个半音 | B♭ 调 |
+| E♭ 调中音或上低音萨克斯 | 升 3 个半音 | E♭ 调 |
+| 整体降 1 个半音定弦的吉他 | 降 1 个半音 | B 调 |
+| 变调夹夹在第 2 品的吉他 | 升 2 个半音 | D 调 |
+这样调好后，用表中任一种乐器按 C 的指法演奏，音高就能和录音对上。
+# 变调后音色有什么变化
+人声的变化最先听得出来。升高 4 或 5 个半音，歌声开始变得又细又亮。降低同样的幅度，歌声就显得迟缓、厚重。鼓声也会变，因为军鼓本身也有音高。如果只是拿这首歌当伴奏，把原唱音量调低，就能再多移几个半音。
+# 在 PrismPractice 里怎么调
+打开歌曲文件，在“音高”里可以从 −12 调到 +12 个半音。录音的音高略有偏差时，还能按音分微调。播放速度不变，屏幕上的和弦会跟着变调。每首歌的设置都会单独保存。变调是 Premium 功能，只需付费一次。iPhone 和 Android 手机都能离线使用。
+? 给歌曲移调和用变调夹一样吗？
+听起来一样。变调夹夹在第 2 品，所有音都会升高 2 个半音。变调夹改变的是吉他的音高，给歌曲移调改变的是录音的音高。
+? 能给 Spotify 或 YouTube 上的歌变调吗？
+PrismPractice 做不到。它需要用保存在手机上的文件。
+? 能把同一段音乐的每个调都听一遍吗？
+可以。开启“所有调”后，每循环 1 遍就升高 1 个半音，12 遍后回到原调。练音阶和短句时很实用。
+? 变调后能把歌保存下来吗？
+可以，需要 Premium。导出的音频文件会保留你设定的调和速度。

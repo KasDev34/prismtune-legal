@@ -275,3 +275,315 @@ PrismPitchはギター、ベース、ウクレレ、バイオリンの各モー�
 新品の弦は数日間伸びますし、温度や湿度が変わると木材も伸び縮みします。ペグに弦を巻く回数が少なすぎたり、ナットに弦が引っかかったりするのもよくある原因です。
 ? 基準音は440 Hzと432 Hzのどちらに合わせればいいですか？
 ほかの人と演奏するときや、一般的な録音に合わせて弾くときは440 Hzを使います。別の基準音を使う意味があるのは、全員が同じ基準に合わせる場合だけです。
+== ar
+title: ضبط أوتار الغيتار أو الباس أو اليوكليلي بالهاتف
+seo: كيف تضبط أوتار الغيتار بالهاتف؟ النغمات والهرتز والسنت
+desc: تعرّف على الضبط القياسي للغيتار والباس واليوكليلي وتردد كل وتر، وما تعنيه وحدة السنت، ولماذا يختل ضبط الوتر من جديد.
+short: ضع الهاتف قرب الآلة واعزف على وتر واحد في كل مرة. أدر مفتاح الضبط حتى يعرض الموالف النغمة المطلوبة عند 0 سنت. اجعل آخر حركة دائما شدّ الوتر، ولا تُنهِ الضبط بإرخائه. الضبط القياسي للغيتار بدءا من أسمك وتر هو E A D G B E.
+# النغمات وتردداتها
+تعتمد هذه القيم على التردد المرجعي الأكثر شيوعا، وهو A = 440 Hz.
+| الآلة | الأوتار بدءا من أخفض نغمة |
+| الغيتار | E2 82.41 Hz, A2 110.00, D3 146.83, G3 196.00, B3 246.94, E4 329.63 |
+| غيتار الباس ذو 4 أوتار | E1 41.20 Hz, A1 55.00, D2 73.42, G2 98.00 |
+| اليوكليلي مع وتر G الحاد | G 392.00 Hz, C 261.63, E 329.63, A 440.00 (من الأعلى إلى الأسفل) |
+| الكمان | G 196.00 Hz, D 293.66, A 440.00, E 659.26 |
+# خمس خطوات لضبط ثابت
+- **اختر مكانا هادئا** واكتم الأوتار الأخرى بيدك.
+- **انقر الوتر برفق.** إذا نقرته بقوة، يرتفع صوته عن النغمة المطلوبة للحظة.
+- **اقترب من النغمة من أسفل.** إذا تجاوزتها، فأرخِ الوتر حتى تنخفض نغمته دونها بوضوح، ثم شدّه من جديد.
+- **اضبط الأوتار مرتين.** شدّ أحد الأوتار يغيّر ضبط البقية قليلا.
+- **جرّب عزف كورد.** الكلمة الأخيرة لأذنك.
+# ما هو السنت؟
+ينقسم نصف النغمة، أي المسافة بين خانتين متجاورتين على الغيتار، إلى 100 سنت. إذا أظهر الموالف −20، فنغمتك أخفض من المطلوب بمقدار خُمس نصف نغمة. وإذا كان الفرق في حدود 5 سنتات تقريبا، يسمع معظم الناس النغمة مضبوطة.
+# عندما يبدو الضبط صحيحا وتسمع خللا في الكوردات
+تحقّق من التردد المرجعي أولا. إذا ضُبط موالف على 440 Hz وآخر على 442، فالفرق بينهما نحو 8 سنتات. ثم قارن نغمة الوتر المطلق بنغمته عند الضغط عليه في الخانة 12. إذا كانت النغمة عند الضغط أعلى أو أخفض مما ينبغي، فالجسر يحتاج إلى ضبط. وقد تسبّب الأوتار القديمة المشكلة نفسها.
+# حالتان خاصتان لليوكليلي والكمان
+- **اليوكليلي.** في معظم آلات اليوكليلي يعطي الوتر العلوي نغمة G حادة، أعلى من نغمة C المجاورة لها. تتمدّد أوتار النايلون الجديدة كثيرا، فتوقّع أن تعيد ضبطها مرارا في الأسبوع الأول.
+- **الكمان.** اضبط وتر A أولا ثم D وG وE. استخدم مفاتيح الضبط الدقيق للتعديلات الصغيرة. وعندما تدير وتدا، ادفعه برفق إلى الداخل ليثبت في مكانه، ولا تتجاوز النغمة المطلوبة بفارق كبير أبدا.
+# ما الذي يقدمه PrismPitch وما حدوده؟
+PrismPitch موالف كروماتي يضم أوضاعا للغيتار والباس واليوكليلي والكمان، وترددا مرجعيا من 415 إلى 466 Hz ومترونوما. كل ذلك مجاني بلا إعلانات، ويبقى صوت الميكروفون على الهاتف. أنماط الضبط مثل Drop D أو DADGAD من مزايا Premium التي تدفع ثمنها مرة واحدة. على مسرح صاخب، يظل الموالف الذي يُثبَّت بمشبك على الآلة ويلتقط اهتزازها خيارا أفضل.
+? يعرض الموالف +12 سنتا. هل أشدّ الوتر أم أرخيه؟
+أرخِ الوتر. تعني علامة الزائد أن النغمة أعلى من المطلوب، وعلامة الناقص أنها أخفض منه. انزل قليلا دون النغمة ثم شدّ الوتر حتى تصل إلى 0.
+? لماذا يقفز المؤشر؟
+قد تكون النغمة آخذة في الخفوت، أو ربما ترنّ أوتار أخرى معها. اكتمها وانقر الوتر من جديد واقرأ الموالف بعد بداية النغمة مباشرة.
+? هل يمكنني ضبط الأوتار من دون تثبيت تطبيق؟
+نعم. يعمل [الموالف على موقعنا](tuner.html) في المتصفح من دون تثبيت أي شيء.
+? هل موالف الهاتف دقيق بما يكفي؟
+نعم، للعزف في المنزل أو في الدروس أو مع الأصدقاء في غرفة هادئة. في الأماكن الصاخبة يلتقط الميكروفون أيضا كل ما يدور حولك.
+? لماذا يختلّ ضبط الغيتار؟
+تتمدد الأوتار الجديدة بضعة أيام، ويتأثر الخشب بتغيّر الحرارة أو الرطوبة. ومن الأسباب الشائعة أيضا قلّة لفّات الوتر حول مفتاح الضبط أو انحشاره في مجراه عند عتبة رأس الغيتار.
+? هل أضبط على 440 أم 432 Hz؟
+استخدم 440 Hz للعزف مع الآخرين أو مع معظم التسجيلات. لا يفيد اختيار تردد مرجعي آخر إلا إذا استخدمه الجميع.
+== nl
+title: Je gitaar, basgitaar of ukelele stemmen met je telefoon
+seo: Gitaar stemmen met je telefoon in Hz en cents
+desc: De standaardstemming voor gitaar, basgitaar en ukelele met de frequentie per snaar. Wat zijn cents en waarom raakt een snaar weer ontstemd?
+short: Leg je telefoon dicht bij je instrument. Sla één snaar tegelijk aan en draai aan de stemknop tot het stemapparaat de juiste noot aangeeft met een afwijking van 0 cents. Zorg dat je de snaar bij de laatste draai altijd strakker zet en nooit losser. De standaardstemming van een gitaar is vanaf de dikste snaar E A D G B E.
+# De noten en hun frequenties
+Deze waarden gelden voor A = 440 Hz, de meest gebruikte referentietoon.
+| Instrument | Snaren vanaf de laagste noot |
+| Gitaar | E2 82,41 Hz, A2 110,00, D3 146,83, G3 196,00, B3 246,94, E4 329,63 |
+| Basgitaar, 4 snaren | E1 41,20 Hz, A1 55,00, D2 73,42, G2 98,00 |
+| Ukelele, hoge G | G 392,00 Hz, C 261,63, E 329,63, A 440,00 (van boven naar beneden) |
+| Viool | G 196,00 Hz, D 293,66, A 440,00, E 659,26 |
+# In vijf stappen naar een stabiele stemming
+- **Zoek een rustige plek** en demp de andere snaren met je hand.
+- **Sla zachtjes aan.** Als je een snaar hard aanslaat, klinkt die heel even te hoog.
+- **Stem van onderaf.** Kom je te hoog uit, draai de snaar dan losser tot je ruim onder de juiste toon zit en stem weer omhoog.
+- **Ga alle snaren twee keer langs.** Als je één snaar strakker draait, verandert de stemming van de andere snaren een beetje.
+- **Speel een akkoord ter controle.** Je oren hebben het laatste woord.
+# Wat is een cent?
+Een halve toon, één fret op de gitaar, is verdeeld in 100 cents. Geeft je stemapparaat −20 aan, dan zit je een vijfde van een halve toon te laag. Bij een afwijking van hooguit zo’n 5 cents klinkt een noot voor de meeste mensen zuiver.
+# Als alles goed gestemd lijkt maar de akkoorden vals klinken
+Controleer eerst de referentietoon. Tussen 440 Hz op het ene stemapparaat en 442 op het andere zit ongeveer 8 cents verschil. Vergelijk daarna de losse snaar met dezelfde snaar op de 12e fret. Klinkt de noot op die fret te hoog of te laag, dan moet de brug worden afgesteld. Oude snaren kunnen hetzelfde probleem geven.
+# Ukelele en viool vragen extra aandacht
+- **Ukelele.** Bij de meeste ukeleles is de bovenste snaar een hoge G. Die klinkt hoger dan de C ernaast. Nieuwe nylon snaren rekken flink uit, dus de eerste week moet je vaak bijstemmen.
+- **Viool.** Stem eerst de A, daarna de D, G en E. Gebruik de fijnstemmers voor kleine correcties. Draai je aan een stemsleutel, druk die dan voorzichtig naar binnen zodat hij blijft zitten. Ga nooit ver boven de juiste toon uit.
+# Wat PrismPitch wel en niet doet
+PrismPitch is een chromatisch stemapparaat met standen voor gitaar, basgitaar, ukelele en viool, een instelbare referentietoon van 415 tot 466 Hz en een metronoom. Dat is allemaal gratis, zonder reclame. Het geluid van de microfoon blijft op je telefoon. Stemmingen zoals Drop D en DADGAD horen bij Premium, waarvoor je eenmalig betaalt. Op een rumoerig podium werkt een stemapparaat met klem nog altijd beter. Dat voelt de trillingen van je instrument.
+? Mijn stemapparaat geeft +12 cents aan. Moet ik de snaar strakker of losser draaien?
+Losser. Een plus betekent dat de toon te hoog is, een min dat hij te laag is. Ga iets onder de juiste toon zitten en draai de snaar dan strakker tot je op 0 uitkomt.
+? Waarom verspringt de naald?
+De toon sterft weg of er trillen andere snaren mee. Demp die snaren, sla opnieuw aan en lees het stemapparaat vlak na de aanslag af.
+? Kan ik stemmen zonder een app te installeren?
+Ja. Ons [online stemapparaat](tuner.html) werkt in je browser. Je hoeft niets te installeren.
+? Is een stemapparaat op mijn telefoon nauwkeurig genoeg?
+Ja, als je thuis, tijdens de les of met vrienden in een rustige ruimte speelt. Op een lawaaiige plek pikt de microfoon ook alle omgevingsgeluiden op.
+? Waarom raakt mijn gitaar ontstemd?
+Nieuwe snaren rekken een paar dagen uit. Het hout werkt door veranderingen in temperatuur of luchtvochtigheid. Ook te weinig windingen om de as van het stemmechaniek of een snaar die in de topkam blijft haken zijn veelvoorkomende oorzaken.
+? Moet ik stemmen op 440 of 432 Hz?
+Gebruik 440 Hz als je met anderen speelt of met de meeste opnamen wilt meespelen. Een andere referentietoon heeft alleen zin als iedereen diezelfde toon gebruikt.
+== pl
+title: Jak nastroić gitarę, bas lub ukulele telefonem?
+seo: Jak nastroić gitarę telefonem? Dźwięki, Hz i centy
+desc: Standardowy strój gitary, basu i ukulele oraz częstotliwości poszczególnych strun. Co oznaczają centy i dlaczego struna znów się rozstraja?
+short: Połóż telefon blisko instrumentu. Szarpnij jedną strunę i obracaj kluczem, aż stroik pokaże właściwy dźwięk i 0 centów. Powtórz to z każdą struną. Strojenie zawsze kończ naciąganiem struny, nigdy jej luzowaniem. Standardowy strój gitary od najgrubszej struny to E A D G H E.
+# Dźwięki i ich częstotliwości
+Podane wartości dotyczą najczęściej stosowanego stroju odniesienia A = 440 Hz.
+| Instrument | Struny od najniższego dźwięku |
+| Gitara | E2 82,41 Hz, A2 110,00, D3 146,83, G3 196,00, H3 246,94, E4 329,63 |
+| Gitara basowa, 4 struny | E1 41,20 Hz, A1 55,00, D2 73,42, G2 98,00 |
+| Ukulele z wysokim G | G 392,00 Hz, C 261,63, E 329,63, A 440,00 (od góry do dołu) |
+| Skrzypce | G 196,00 Hz, D 293,66, A 440,00, E 659,26 |
+# Pięć kroków do stabilnego stroju
+- **Znajdź ciche miejsce** i wytłum dłonią pozostałe struny.
+- **Szarpnij delikatnie.** Mocno uderzona struna przez chwilę brzmi za wysoko.
+- **Strój od dołu.** Jeśli dźwięk jest za wysoki, poluzuj strunę, aż zabrzmi wyraźnie poniżej docelowego dźwięku. Potem znów ją naciągnij.
+- **Nastrój wszystkie struny dwa razy.** Naciągnięcie jednej struny nieznacznie zmienia strój pozostałych.
+- **Zagraj akord na próbę.** Ostatnie słowo należy do twojego ucha.
+# Co to jest cent?
+Półton, czyli odległość jednego progu na gitarze, dzieli się na 100 centów. Jeśli stroik pokazuje −20, dźwięk jest za niski o jedną piątą półtonu. Przy odchyleniu do około 5 centów większość osób słyszy dźwięk jako czysty.
+# Stroik pokazuje, że wszystko gra, a akordy nie stroją
+Najpierw sprawdź częstotliwość odniesienia. Jeśli jeden stroik jest ustawiony na 440 Hz, a drugi na 442 Hz, różnica wynosi około 8 centów. Potem porównaj dźwięk pustej struny z dźwiękiem tej samej struny dociśniętej na 12. progu. Jeśli drugi dźwięk wypada powyżej lub poniżej czystej oktawy, trzeba wyregulować mostek. Przyczyną mogą być też stare struny.
+# Ukulele i skrzypce – dwa szczególne przypadki
+- **Ukulele.** W większości ukulele górna struna to wysokie G. Brzmi wyżej niż sąsiednia struna C. Nowe struny nylonowe mocno się rozciągają, więc przez pierwszy tydzień trzeba je często dostrajać.
+- **Skrzypce.** Najpierw nastrój strunę A, potem D, G i E. Drobne odchylenia skoryguj mikrostroikami. Gdy obracasz kołkiem, delikatnie wciskaj go do środka, żeby się nie cofał. Nigdy nie przeciągaj struny dużo powyżej docelowego dźwięku.
+# Co oferuje PrismPitch, a czego nie
+PrismPitch to stroik chromatyczny z trybami dla gitary, basu, ukulele i skrzypiec, regulacją częstotliwości odniesienia od 415 do 466 Hz i metronomem. Wszystko to masz za darmo, bez reklam. Dźwięk z mikrofonu zostaje na telefonie. Stroje takie jak Drop D czy DADGAD są dostępne po jednorazowym zakupie Premium. Na głośnej scenie nadal lepiej sprawdzi się stroik na klips, który wychwytuje drgania instrumentu.
+? Stroik pokazuje +12 centów. Naciągnąć strunę czy ją poluzować?
+Poluzuj ją. Plus oznacza, że dźwięk jest za wysoki, a minus, że za niski. Zejdź nieco poniżej właściwego dźwięku, a potem naciągaj strunę, aż stroik pokaże 0.
+? Dlaczego wskazówka skacze?
+Dźwięk już zanika albo razem ze struną odzywają się inne. Wytłum je, ponownie szarpnij strunę i odczytaj wskazanie stroika tuż po ataku dźwięku.
+? Czy mogę nastroić instrument bez instalowania aplikacji?
+Tak. Nasz [stroik online](tuner.html) działa w przeglądarce. Nie trzeba niczego instalować.
+? Czy stroik w telefonie jest wystarczająco dokładny?
+Do grania w domu, na lekcjach lub ze znajomymi – tak, jeśli w pomieszczeniu jest cicho. W hałasie mikrofon zbiera też dźwięki z otoczenia.
+? Dlaczego gitara się rozstraja?
+Nowe struny rozciągają się przez kilka dni, a drewno pracuje pod wpływem zmian temperatury lub wilgotności. Częstą przyczyną jest też za mało zwojów struny na kluczu albo klinowanie się struny w siodełku.
+? Strojenie do 440 czy 432 Hz?
+Wybierz 440 Hz, jeśli grasz z innymi lub z większością nagrań. Inna częstotliwość odniesienia ma sens tylko wtedy, gdy wszyscy używają tej samej.
+== ru
+title: Как настроить гитару, бас-гитару или укулеле с помощью телефона
+seo: Как настроить гитару на телефоне — ноты, герцы и центы
+desc: Стандартный строй гитары, бас-гитары и укулеле, частоты всех струн. Что означают центы на тюнере и почему струны снова расстраиваются.
+short: Положите телефон рядом с инструментом. Извлекайте звук из каждой струны по очереди и поворачивайте колок, пока тюнер не покажет нужную ноту с отклонением 0 центов. Последним движением колка всегда подтягивайте струну и никогда не ослабляйте её. Стандартный строй гитары от самой толстой струны — E A D G B E.
+# Ноты и их частоты
+За основу взята самая распространённая опорная частота A = 440 Гц.
+| Инструмент | Струны от самой низкой ноты |
+| Гитара | E2 82.41 Гц, A2 110.00, D3 146.83, G3 196.00, B3 246.94, E4 329.63 |
+| Бас-гитара, 4 струны | E1 41.20 Гц, A1 55.00, D2 73.42, G2 98.00 |
+| Укулеле с высокой G | G 392.00 Гц, C 261.63, E 329.63, A 440.00 (сверху вниз) |
+| Скрипка | G 196.00 Гц, D 293.66, A 440.00, E 659.26 |
+# Пять шагов, чтобы инструмент держал строй
+- **Найдите тихое место** и приглушите рукой остальные струны.
+- **Слегка щипните струну.** Если ударить по ней сильно, в первый момент она прозвучит чуть выше.
+- **Подходите к ноте снизу.** Если перетянули струну, ослабьте её, чтобы она звучала заметно ниже нужной ноты, затем снова подтяните.
+- **Пройдитесь по всем струнам дважды.** Когда вы натягиваете одну струну, остальные немного меняют строй.
+- **Сыграйте аккорд.** Последнее слово за вашим слухом.
+# Что такое цент?
+Полутон, то есть один лад на гитаре, делится на 100 центов. Если тюнер показывает −20, нота звучит на пятую часть полутона ниже, чем нужно. Большинство людей не замечают отклонений примерно до 5 центов.
+# Почему тюнер показывает, что всё в порядке, а аккорды фальшивят
+Сначала проверьте опорную частоту. Если на одном тюнере выставлено 440 Гц, а на другом 442, разница составит около 8 центов. Затем сравните звук открытой струны с её звучанием на 12-м ладу. Если прижатая струна звучит выше или ниже положенного, нужно отрегулировать бридж. Причина может быть и в старых струнах.
+# Два особых случая — укулеле и скрипка
+- **Укулеле.** На большинстве укулеле верхняя струна — высокая G. Она звучит выше соседней C. Новые нейлоновые струны сильно растягиваются, поэтому первую неделю их придётся часто подстраивать.
+- **Скрипка.** Сначала настройте струну A, затем D, G и E. Для небольших поправок пользуйтесь машинками точной настройки. Поворачивая колок, слегка вдавливайте его внутрь, чтобы он держался. Никогда не натягивайте струну намного выше нужной ноты.
+# Возможности и ограничения PrismPitch
+PrismPitch — хроматический тюнер с режимами для гитары, бас-гитары, укулеле и скрипки, настройкой опорной частоты от 415 до 466 Гц и метрономом. Всё это бесплатно и без рекламы. Звук с микрофона остаётся на телефоне. Такие строи, как Drop D и DADGAD, входят в Premium, за который вы платите один раз. На шумной сцене всё же лучше подойдёт тюнер-прищепка, который улавливает вибрацию инструмента.
+? Тюнер показывает +12 центов. Натянуть струну или ослабить?
+Ослабьте. Плюс означает, что нота звучит слишком высоко, минус — слишком низко. Опуститесь чуть ниже нужной ноты и подтяните струну, пока тюнер не покажет 0.
+? Почему стрелка скачет?
+Звук затихает или вместе с этой струной звучат другие. Приглушите их, снова щипните струну и посмотрите на тюнер сразу после атаки звука.
+? Можно ли настроить инструмент без установки приложения?
+Да. Наш [онлайн-тюнер](tuner.html) работает прямо в браузере. Устанавливать ничего не нужно.
+? Достаточно ли точен тюнер на телефоне?
+Для игры дома, на уроках или с друзьями — да, если в комнате тихо. В шумном месте микрофон улавливает и все окружающие звуки.
+? Почему гитара расстраивается?
+Новые струны растягиваются несколько дней, а дерево реагирует на изменения температуры и влажности. Ещё две частые причины — слишком мало витков на колке или струна застревает в прорези верхнего порожка.
+? На какую частоту настраиваться — 440 или 432 Гц?
+Для игры с другими музыкантами или под большинство записей выбирайте 440 Гц. Другая опорная частота имеет смысл, только если все пользуются ею.
+== tr
+title: Telefonla gitar, bas gitar veya ukulele nasıl akort edilir?
+seo: Telefonla gitar akordu nasıl yapılır? Notalar, Hz ve sent
+desc: Gitar, bas gitar ve ukulele için standart akort, her telin frekansı, sentin anlamı ve bir telin akordunun neden yeniden bozulduğu.
+short: Telefonu enstrümanın yakınına koyun. Her seferinde tek bir tel çalın ve akort aleti doğru notayı 0 sentte gösterene kadar burguyu çevirin. Akordu her zaman teli gererek bitirin, gevşeterek değil. Gitarın standart akordu en kalın telden başlayarak E A D G B E şeklindedir.
+# Notalar ve frekansları
+Bu değerler en yaygın referans olan A = 440 Hz içindir.
+| Enstrüman | En pes notadan başlayarak teller |
+| Gitar | E2 82.41 Hz, A2 110.00, D3 146.83, G3 196.00, B3 246.94, E4 329.63 |
+| Bas gitar, 4 telli | E1 41.20 Hz, A1 55.00, D2 73.42, G2 98.00 |
+| Ukulele, tiz G | G 392.00 Hz, C 261.63, E 329.63, A 440.00 (yukarıdan aşağıya) |
+| Keman | G 196.00 Hz, D 293.66, A 440.00, E 659.26 |
+# Kalıcı bir akort için beş adım
+- **Sessiz bir yer bulun** ve diğer telleri elinizle susturun.
+- **Tele hafifçe vurun.** Sert vurulan bir tel kısa süre olduğundan tiz duyulur.
+- **Alttan yaklaşın.** Fazla tizleştiyse teli notanın epey altına kadar gevşetin, sonra yeniden çıkın.
+- **İki tur yapın.** Bir teli germek diğerlerinin akordunu biraz değiştirir.
+- **Bir akor çalıp kontrol edin.** Son sözü kulağınız söyler.
+# Sent nedir?
+Gitarda bir perdeye karşılık gelen yarım ses 100 sente bölünür. Akort aleti −20 gösteriyorsa ses yarım sesin beşte biri kadar pestir. Sapma yaklaşık 5 sentin içindeyse çoğu insan notayı akortlu duyar.
+# Her şey doğru görünüyor ama akorlar kulağa yanlış geliyorsa
+Önce referansı kontrol edin. Bir akort aletinde 440 Hz, diğerinde 442 Hz seçiliyse aralarında yaklaşık 8 sent fark olur. Sonra boş telin sesini aynı telin 12. perdedeki sesiyle karşılaştırın. Perdeye basınca çıkan nota olması gerekenden tiz veya pesse köprünün ayarlanması gerekir. Eski teller de aynı soruna yol açabilir.
+# Ukulele ve keman için iki özel durum
+- **Ukulele.** Çoğu ukulelede en üstteki tel, yanındaki C’den daha tiz olan bir G’dir. Yeni naylon teller çok esner. İlk hafta sık sık yeniden akort etmeniz gerekir.
+- **Keman.** Önce A telini, sonra D, G ve E tellerini akort edin. Küçük düzeltmeler için fiksleri kullanın. Burguyu çeviriyorsanız yerinde kalması için hafifçe içeri itin ve notanın çok üstüne birden çıkmayın.
+# PrismPitch neler yapar, neler yapmaz?
+PrismPitch gitar, bas gitar, ukulele ve keman modları olan kromatik bir akort aletidir. Referans 415 ile 466 Hz arasında ayarlanır ve uygulamada bir metronom da vardır. Bunların hepsi ücretsiz ve reklamsızdır, mikrofondan gelen ses telefonda kalır. Drop D veya DADGAD gibi akortlar tek seferlik ödemeyle açılan Premium’a dahildir. Gürültülü bir sahnede, titreşimi algılayan mandallı bir akort aleti hâlâ daha iyi bir seçimdir.
+? Akort aletim +12 sent gösteriyor. Teli germeli miyim, gevşetmeli miyim?
+Gevşetin. Artı işareti notanın fazla tiz, eksi işareti fazla pes olduğunu gösterir. Notanın biraz altına inin, sonra 0’a gelene kadar gerin.
+? İbre neden oynuyor?
+Nota sönüyordur veya diğer teller de onunla birlikte tınlıyordur. Onları susturun, tele yeniden vurun ve ses çıktıktan hemen sonraki değere bakın.
+? Uygulama yüklemeden akort yapabilir miyim?
+Evet. [Çevrimiçi akort aletimiz](tuner.html) tarayıcıda çalışır, hiçbir şey yüklemeniz gerekmez.
+? Telefondaki akort aleti yeterince hassas mı?
+Evde, derste veya arkadaşlarınızla çalarken sessiz bir odada evet. Gürültülü yerlerde mikrofon çevrenizdeki her şeyi de duyar.
+? Gitarımın akordu neden bozuluyor?
+Yeni teller birkaç gün boyunca esner, sıcaklık ve nem de ahşabı oynatır. Burguya az sarılmış veya üst eşiğe takılan bir tel de sık görülen nedenlerdendir.
+? 440 Hz’e mi, 432 Hz’e mi akort etmeliyim?
+Başkalarıyla veya çoğu kayıtla birlikte çalmak için 440 Hz kullanın. Başka bir referans yalnızca herkes aynısını kullanıyorsa işe yarar.
+== id
+title: Cara menyetem gitar, bas, atau ukulele dengan HP
+seo: Cara menyetem gitar dengan HP, dari nada dan Hz hingga cent
+desc: Kenali setelan standar gitar, bas, dan ukulele, frekuensi tiap senar, arti satuan cent, dan penyebab senar kembali fals setelah disetem.
+short: Letakkan ponsel di dekat alat musik Anda. Petik senar satu per satu dan putar pasak penyetem sampai tuner menunjukkan nada yang tepat pada 0 cent. Selalu akhiri dengan mengencangkan senar, jangan mengendurkannya. Urutan nada gitar dengan setelan standar dari senar paling tebal adalah E A D G B E.
+# Nada dan frekuensinya
+Angka di bawah ini menggunakan acuan yang paling umum, yaitu A = 440 Hz.
+| Alat musik | Urutan senar dari nada terendah |
+| Gitar | E2 82.41 Hz, A2 110.00, D3 146.83, G3 196.00, B3 246.94, E4 329.63 |
+| Bas, 4 senar | E1 41.20 Hz, A1 55.00, D2 73.42, G2 98.00 |
+| Ukulele, G tinggi | G 392.00 Hz, C 261.63, E 329.63, A 440.00 (dari atas ke bawah) |
+| Biola | G 196.00 Hz, D 293.66, A 440.00, E 659.26 |
+# Lima langkah agar setelan tetap stabil
+- **Cari tempat yang tenang** dan redam senar lainnya dengan tangan.
+- **Petik perlahan.** Jika dipetik terlalu keras, nada senar akan terdengar terlalu tinggi sesaat.
+- **Dekati nada sasaran dari bawah.** Jika nadanya telanjur terlalu tinggi, kendurkan senar sampai nadanya jauh di bawah sasaran, lalu kencangkan lagi.
+- **Setem semua senar dua kali.** Mengencangkan satu senar akan sedikit mengubah nada senar lainnya.
+- **Coba mainkan satu akor.** Percayakan penilaian akhir pada telinga Anda.
+# Apa itu cent?
+Satu semitone, yaitu jarak satu fret pada gitar, dibagi menjadi 100 cent. Jika tuner menunjukkan −20, berarti nada Anda terlalu rendah sebesar seperlima semitone. Jika selisihnya masih dalam kisaran 5 cent, kebanyakan orang mendengar nada itu sebagai nada yang pas.
+# Mengapa akor terdengar fals padahal tuner sudah menunjukkan nada yang tepat?
+Periksa dulu frekuensi acuannya. Jika satu tuner memakai 440 Hz dan yang lain 442 Hz, selisihnya sekitar 8 cent. Lalu bandingkan nada senar terbuka dengan nada senar yang sama saat ditekan di fret ke-12. Jika nada di fret itu lebih tinggi atau lebih rendah dari yang seharusnya, posisi bridge perlu disesuaikan. Senar lama juga bisa menyebabkan masalah yang sama.
+# Hal khusus pada ukulele dan biola
+- **Ukulele.** Pada kebanyakan ukulele, senar paling atas bernada G tinggi, lebih tinggi daripada C di sebelahnya. Senar nilon baru mudah sekali meregang sehingga Anda perlu sering menyetem ulang selama minggu pertama.
+- **Biola.** Setem senar A dulu, lalu D, G, dan E. Gunakan penyetem halus untuk koreksi kecil. Saat memutar pasak, tekan perlahan ke arah dalam agar pasak tidak bergeser. Jangan sampai nadanya jauh melampaui sasaran.
+# Fitur dan batasan PrismPitch
+PrismPitch adalah tuner kromatis dengan mode gitar, bas, ukulele, dan biola, frekuensi acuan yang bisa diatur dari 415 hingga 466 Hz, serta metronom. Semuanya gratis tanpa iklan dan suara dari mikrofon tetap di ponsel Anda. Setelan seperti Drop D atau DADGAD termasuk dalam Premium yang cukup dibayar sekali. Di panggung yang bising, tuner jepit yang mendeteksi getaran tetap menjadi pilihan yang lebih baik.
+? Tuner saya menunjukkan +12 cent. Haruskah saya mengencangkan atau mengendurkan senar?
+Kendurkan. Tanda plus berarti nada terlalu tinggi, sedangkan tanda minus berarti nada terlalu rendah. Turunkan nada sedikit di bawah sasaran, lalu kencangkan senar sampai tuner menunjukkan 0.
+? Mengapa jarum tuner bergerak naik turun?
+Bunyi senar mulai melemah atau senar lain ikut bergetar. Redam senar lainnya, petik lagi, lalu lihat angka pada tuner sesaat setelah senar mulai berbunyi.
+? Bisakah saya menyetem tanpa menginstal aplikasi?
+Bisa. Anda bisa menggunakan [tuner online](tuner.html) kami langsung di browser tanpa menginstal apa pun.
+? Apakah tuner di ponsel cukup akurat?
+Ya, untuk bermain di rumah, saat les, atau bersama teman di ruangan yang tenang. Di tempat yang bising, mikrofon juga menangkap suara di sekitar Anda.
+? Mengapa gitar saya kembali fals?
+Senar baru terus meregang selama beberapa hari. Perubahan suhu atau kelembapan juga bisa membuat kayu memuai atau menyusut. Penyebab umum lainnya adalah lilitan senar pada pasak yang terlalu sedikit atau senar yang tersangkut di alur nut.
+? Sebaiknya saya memakai acuan 440 atau 432 Hz?
+Gunakan 440 Hz untuk bermain bersama orang lain atau mengikuti sebagian besar rekaman. Acuan lain hanya berguna jika semua pemain memakai acuan yang sama.
+== ko
+title: 휴대폰으로 기타, 베이스, 우쿨렐레 튜닝하는 법
+seo: 휴대폰으로 기타 튜닝하는 법, 음이름과 Hz, 센트
+desc: 기타, 베이스, 우쿨렐레의 표준 튜닝과 줄마다 다른 주파수, 센트의 뜻, 맞춘 줄이 다시 풀리는 이유를 알아보세요.
+short: 휴대폰을 악기 가까이에 두고 한 번에 한 줄씩 퉁기세요. 튜너에 맞는 음이 0센트로 표시될 때까지 줄감개를 돌리세요. 마지막에는 항상 줄을 조이면서 맞추고, 풀면서 끝내지 마세요. 기타의 표준 튜닝은 가장 굵은 줄부터 E A D G B E예요.
+# 음이름과 주파수
+가장 널리 쓰는 기준인 A = 440 Hz로 계산한 값이에요.
+| 악기 | 가장 낮은 음부터 본 줄 |
+| 기타 | E2 82.41 Hz, A2 110.00, D3 146.83, G3 196.00, B3 246.94, E4 329.63 |
+| 4현 베이스 | E1 41.20 Hz, A1 55.00, D2 73.42, G2 98.00 |
+| 우쿨렐레, 높은 G | G 392.00 Hz, C 261.63, E 329.63, A 440.00 (위에서 아래로) |
+| 바이올린 | G 196.00 Hz, D 293.66, A 440.00, E 659.26 |
+# 튜닝이 오래가는 다섯 단계
+- **조용한 곳을 찾으세요.** 다른 줄은 손으로 눌러 울리지 않게 하세요.
+- **살살 퉁기세요.** 줄을 세게 치면 잠깐 음이 높게 들려요.
+- **아래에서 올라오세요.** 음이 너무 높아졌다면 목표 음보다 충분히 낮게 풀었다가 다시 올리세요.
+- **두 바퀴 도세요.** 한 줄을 조이면 다른 줄의 음도 조금씩 달라져요.
+- **코드를 쳐서 확인하세요.** 마지막 판단은 귀로 하세요.
+# 센트란 무엇인가요?
+기타의 한 프렛에 해당하는 반음을 100으로 나눈 단위가 센트예요. 튜너에 −20이 표시되면 반음의 5분의 1만큼 낮다는 뜻이에요. 오차가 5센트 정도 안쪽이면 대부분의 사람에게는 음이 맞게 들려요.
+# 튜너로는 맞는데 코드가 이상하게 들릴 때
+먼저 기준음을 확인하세요. 한 튜너가 440 Hz이고 다른 튜너가 442 Hz라면 8센트쯤 차이가 나요. 그다음 개방현과 같은 줄의 12프렛 음을 비교하세요. 12프렛 음이 더 높거나 낮으면 브리지를 조정해야 해요. 낡은 줄도 같은 문제를 일으킬 수 있어요.
+# 우쿨렐레와 바이올린은 조금 달라요
+- **우쿨렐레.** 대부분의 우쿨렐레는 맨 윗줄이 높은 G라서 바로 옆 C보다 음이 높아요. 새 나일론 줄은 많이 늘어나니 첫 주에는 자주 다시 맞춰야 해요.
+- **바이올린.** A를 먼저 맞추고 D, G, E 순으로 맞추세요. 조금만 고칠 때는 미세 조율기를 쓰세요. 줄감개를 돌릴 때는 풀리지 않도록 안쪽으로 살짝 밀면서 돌리고, 목표 음보다 훨씬 높게 단번에 올리지 마세요.
+# PrismPitch의 기능과 한계
+PrismPitch는 기타, 베이스, 우쿨렐레, 바이올린 모드가 있는 크로매틱 튜너예요. 기준음은 415~466 Hz로 조절할 수 있고 메트로놈도 들어 있어요. 모두 광고 없이 무료이고 마이크로 들어온 소리는 휴대폰 밖으로 나가지 않아요. Drop D나 DADGAD 같은 튜닝은 한 번 결제하는 Premium 기능이에요. 시끄러운 무대에서는 진동을 감지하는 클립형 튜너가 여전히 더 나아요.
+? 튜너에 +12센트가 표시돼요. 줄을 조여야 하나요, 풀어야 하나요?
+푸세요. 플러스는 음이 높다는 뜻이고 마이너스는 낮다는 뜻이에요. 목표 음보다 살짝 낮게 푼 다음 0이 될 때까지 조이세요.
+? 바늘이 왜 자꾸 흔들리나요?
+음이 사라지는 중이거나 다른 줄이 함께 울리고 있어서예요. 다른 줄을 손으로 막고 다시 퉁긴 뒤, 소리가 난 직후의 값을 보세요.
+? 앱을 설치하지 않고 튜닝할 수 있나요?
+네. [온라인 튜너](tuner.html)는 설치 없이 브라우저에서 바로 쓸 수 있어요.
+? 휴대폰 튜너로도 충분히 정확한가요?
+조용한 방이라면 집에서 연습하거나 레슨을 받거나 친구들과 연주할 때 충분해요. 시끄러운 곳에서는 마이크에 주변 소리까지 모두 들어가요.
+? 기타 튜닝이 왜 자꾸 풀리나요?
+새 줄은 며칠 동안 늘어나고, 온도와 습도가 변하면 나무도 움직여요. 줄감개에 줄을 너무 적게 감았거나 줄이 너트에 걸리는 것도 흔한 원인이에요.
+? 440 Hz와 432 Hz 중 어디에 맞춰야 하나요?
+다른 사람과 함께 연주하거나 대부분의 음원에 맞춰 연주하려면 440 Hz를 쓰세요. 다른 기준음은 모두가 같은 기준을 쓸 때만 의미가 있어요.
+== zh
+title: 怎么用手机给吉他、贝斯或尤克里里调音？
+seo: 手机怎么给吉他调音？标准音、频率和音分详解
+desc: 吉他、贝斯和尤克里里怎么按标准定弦调音？每根弦的频率是多少？音分是什么意思？为什么刚调准的弦又跑音了？
+short: 把手机放在乐器旁边，每次只拨 1 根弦。转动弦钮，直到调音器显示正确的音名，偏差为 0 音分。最后一下要往拧紧的方向调，别往松的方向调。吉他的标准定弦从最粗的弦开始依次是 E A D G B E。
+# 各弦的音名和频率
+下表采用最常用的标准音 A = 440 Hz。
+| 乐器 | 各弦音高，从最低音起 |
+| 吉他 | E2 82.41 Hz, A2 110.00, D3 146.83, G3 196.00, B3 246.94, E4 329.63 |
+| 4 弦贝斯 | E1 41.20 Hz, A1 55.00, D2 73.42, G2 98.00 |
+| 尤克里里，高音 G 定弦 | G 392.00 Hz, C 261.63, E 329.63, A 440.00（从上到下） |
+| 小提琴 | G 196.00 Hz, D 293.66, A 440.00, E 659.26 |
+# 5 步把音调准、调稳
+- **找个安静的地方。** 用手轻轻按住其他弦，别让它们响。
+- **轻轻拨弦。** 拨得太用力，刚发声时音会偏高。
+- **从低往高调。** 如果调高了，先松弦，让音明显低于目标音，再往上调。
+- **把所有弦调 2 遍。** 拧紧一根弦，其他弦的音高也会跟着略有变化。
+- **弹个和弦听听。** 最后还是要靠耳朵判断。
+# 音分是什么？
+吉他上相邻两品相差 1 个半音，1 个半音等于 100 音分。调音器显示 −20，表示音低了 1/5 个半音。偏差只要不超过约 5 音分，大多数人听起来就觉得是准的。
+# 调音器显示都准了，为什么和弦听着还不对？
+先检查标准音。一台调音器设成 440 Hz，另一台设成 442 Hz，两者就差了约 8 音分。再对比同一根弦的空弦音和第 12 品的音。第 12 品的音应该比空弦音高 1 个八度。如果偏高或偏低，就需要调整琴桥。旧弦也可能造成同样的问题。
+# 尤克里里和小提琴要特别注意什么
+- **尤克里里。** 大多数尤克里里最上面的弦是高音 G，比旁边的 C 还高。新尼龙弦很容易拉伸，第 1 周往往得经常调音。
+- **小提琴。** 先调 A 弦，再依次调 D、G、E 弦。小幅调整用微调器。转动弦轴时，轻轻往里推，让它卡稳。千万别一下调得比目标音高出太多。
+# PrismPitch 能做什么，有哪些限制
+PrismPitch 是一款半音阶调音器，有吉他、贝斯、尤克里里和小提琴模式，标准音可在 415 到 466 Hz 之间调节，还带有节拍器。以上功能全部免费，无广告，麦克风采集的声音留在手机上。Drop D、DADGAD 等定弦方式属于 Premium，只需付费一次。在嘈杂的舞台上，能感应振动的夹式调音器还是更合适。
+? 调音器显示 +12 音分，该拧紧还是放松？
+放松。加号表示音偏高，减号表示音偏低。先调到比目标音稍低，再拧紧弦，直到显示 0。
+? 为什么指针跳来跳去？
+可能是琴弦的声音越来越弱，也可能是其他弦在跟着共振。按住其他弦，重新拨弦，等起音刚过就看调音器的读数。
+? 不装应用也能调音吗？
+可以。我们的[在线调音器](tuner.html)用浏览器就能打开，不用安装任何东西。
+? 手机调音器够准吗？
+在家练习、上课或和朋友一起演奏，只要房间安静就够准。环境嘈杂时，麦克风也会拾取周围的各种声音。
+? 为什么吉他会跑音？
+新弦会持续拉伸几天，温度或湿度变化也会让木材变形。弦在弦钮上绕的圈数太少，或卡在上弦枕的弦槽里，也很常见。
+? 标准音该设成 440 还是 432 Hz？
+和别人合奏或跟着大多数录音演奏时，用 440 Hz。只有大家都用同一个标准音，换成其他频率才有意义。

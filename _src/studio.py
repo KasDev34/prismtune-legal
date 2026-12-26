@@ -303,7 +303,7 @@ def _guide_langs():
 
 
 GUIDE_LANGS = _guide_langs()
-GUIDE_NOM = {"es": "Guías", "de": "Ratgeber", "it": "Guide", "pt": "Guias", "ja": "ガイド"}
+GUIDE_NOM = {"es": "Guías", "de": "Ratgeber", "it": "Guide", "pt": "Guias", "ja": "ガイド", "ar": "الأدلة", "nl": "Gidsen", "pl": "Poradniki", "ru": "Руководства", "tr": "Rehberler", "id": "Panduan", "ko": "가이드", "zh": "指南"}
 
 
 def guide(slug, lang):

@@ -191,3 +191,219 @@ PrismPracticeではできません。ギターやキーボードは、ほかの�
 多くの場合、スタジオで加えたエコーがほかの楽器の音に重なっているためです。上から演奏したり歌ったりすると、聞こえなくなります。
 ? ボーカルを消した状態で保存できますか？
 はい。Premiumなら、各トラックの音量、再生速度、キーを設定したとおりに、聴いている部分だけでも曲全体でも書き出せます。
+== ar
+title: إزالة صوت المغني من الأغنية على الهاتف
+seo: كيف تزيل صوت المغني من أغنية على iPhone أو Android؟
+desc: خفّض صوت المغني لتعزف أو تغني مع الموسيقى من دون إرسال الأغنية إلى أي جهة. تعرّف على طرق الفصل على الهاتف ومتى تبقى آثار للصوت.
+short: افتح ملف الأغنية في تطبيق يفصل أصوات الآلات، وانتظر من دقيقة إلى ثلاث دقائق ثم اخفض صوت المغني إلى الصفر. ستبقى الغيتارات والباس والطبول. في PrismPractice تتم العملية على هاتفك من دون إرسال الأغنية إلى أي جهة، ويمكنك تجربتها مجانا على أغنية واحدة.
+# طريقتان لإزالة صوت المغني
+- **إلغاء الصوت في الوسط.** غالبا ما يوضع صوت المغني في الوسط عند مزج تسجيل ستيريو. وبطرح إشارة إحدى القناتين من الأخرى يختفي ما في الوسط. النتيجة فورية، لكن الباس وطبل السنير عادة ما يكونان في الوسط أيضا، فيختفيان مع الغناء. لا تنفع هذه الطريقة مع تسجيل أحادي القناة.
+- **فصل الآلات.** يستخدم التطبيق نموذجا مدرّبا على الموسيقى لفصل الأغنية إلى مسارات للغناء والطبول والباس وكل ما تبقّى. تستغرق هذه الطريقة وقتا أطول، لكن الصوت أفضل بكثير. اخترها إذا أردت العزف مع التسجيل.
+# كيف تفعل ذلك على هاتفك؟
+- **افتح الأغنية.** تحتاج إلى ملف، سواء كان أغنية اشتريتها أو نسخة من قرص مدمج أو تسجيلا لفرقتك.
+- **انتقل إلى Tracks وابدأ الفصل.** أبقِ التطبيق مفتوحا. تستغرق العملية من دقيقة إلى ثلاث دقائق، مرة واحدة لكل أغنية.
+- **اخفض صوت الجزء الذي ستؤديه بنفسك.** إذا كنت ستغني فاكتم الغناء، وإذا كنت تعزف الباس فاكتم الباس، وإذا كنت تعزف الطبول فاكتم الطبول.
+- **أبقِ شيئا من الصوت الأصلي.** عند مستوى 10 أو 20%، يظل بإمكانك الاسترشاد بالجزء الذي خفضت صوته. اكتمه تماما عندما تتقنه.
+# غنِّ مكان المغني
+كرّر السطر الأول من الكوبليه وغنّه مع ضبط صوت المغني على 20% ثم على الصفر. إذا كانت طبقة الأغنية أعلى مما يناسب صوتك، [فغيّر طبقتها](guide-change-the-key-of-a-song.html). وإذا أردت سماع الباس بدلا من الغناء، فاقرأ [كيف تعزل الباس](guide-isolate-the-bass-in-a-song.html).
+# ما النتيجة المتوقعة؟
+لا توجد طريقة تفصل الأصوات تماما. تبقى آثار من الغناء إذا كان فيه صدى كثير أو إذا غنّت الأصوات المرافقة لحن الغيتار نفسه. وتكثر هذه الآثار في التسجيلات القديمة أو المزدحمة بالأصوات. عند التدرّب، قلّما يزعجك ذلك لأن صوت آلتك يغطّي ما تبقّى. أما للكاراوكي بصوت نقي، فتبقى النسخة الموسيقية الرسمية الخالية من الغناء أفضل.
+# ما المجاني وما المدفوع؟
+يفصل PrismPractice أغنية واحدة إلى مساراتها الأربعة مجانا. ومع Premium، تدفع مرة واحدة لتفصل مسارات كل أغانيك وتستخرج خط الباس بصيغة التاب وتصدّر النتيجة في ملف صوتي. لا اشتراك ولا حساب. لا يفتح التطبيق أغاني Spotify أو Apple Music أو YouTube.
+? هل يمكنني إزالة الغناء من دون رفع الأغنية؟
+نعم. يفصل PrismPractice المسارات على الهاتف نفسه حتى في وضع الطيران. أما كثير من المواقع فتطلب منك إرسال الملف إليها أولا.
+? هل يمكنني عزل الغيتار أو البيانو وحده؟
+لا يتيح PrismPractice ذلك. تبقى الغيتارات وآلات المفاتيح وبقية الآلات معا في مسار واحد.
+? لماذا ما زلت أسمع شيئا من صوت المغني؟
+غالبا ما يكون ما تسمعه هو الصدى المضاف في الاستوديو، إذ يتداخل مع أصوات الآلات الأخرى. عندما تعزف أو تغني مع التسجيل، يختفي أثره تحت صوتك أو صوت آلتك.
+? هل يمكنني حفظ النسخة من دون الغناء؟
+نعم، مع Premium. يحفظ التصدير المقطع أو الأغنية كاملة كما تسمعها، بمستويات صوت المسارات والسرعة والطبقة التي اخترتها.
+== nl
+title: De zang uit een nummer halen op je telefoon
+seo: Zang uit een nummer halen op iPhone of Android
+desc: Zet de zang zachter om mee te spelen of te zingen, zonder het nummer te uploaden. Wat werkt, wat blijf je horen en hoe doe je het op je telefoon?
+short: Open het audiobestand in een app die de instrumenten kan scheiden. Wacht één tot drie minuten en zet dan het volume van de zang op nul. De gitaren, bas en drums blijven over. In PrismPractice gebeurt dat op je telefoon, zonder dat je het nummer ergens naartoe stuurt. Je kunt het met één nummer gratis proberen.
+# Twee manieren om de zang weg te halen
+- **Het midden van de stereomix wegfilteren.** Bij een stereo-opname staat de zang vaak in het midden. Trek je het ene kanaal van het andere af, dan valt alles in het midden weg. Dat werkt meteen, maar de bas en de snaredrum staan meestal ook in het midden en verdwijnen dus met de zang. Bij een mono-opname heeft deze methode geen effect.
+- **De instrumenten scheiden.** Een model dat op muziek is getraind, splitst het nummer op in aparte sporen voor zang, drums, bas en de rest. Dat duurt langer en klinkt veel beter. Wil je meespelen, kies dan deze methode.
+# Zo doe je het op je telefoon
+- **Open het nummer.** Je hebt een bestand nodig, bijvoorbeeld een gekocht nummer, een nummer van een cd die je hebt gekopieerd of een opname van je band.
+- **Ga naar Sporen en laat de app de instrumenten scheiden.** Houd de app open. Dit duurt één tot drie minuten en hoeft maar één keer per nummer.
+- **Zet de partij die je wilt overnemen zachter.** Zing je, zet dan de zang uit. Bassisten zetten de bas uit en drummers de drums.
+- **Laat nog iets van het origineel horen.** Op 10 of 20% geeft de partij die je overneemt je nog wat houvast. Zet hem helemaal uit zodra je hem kent.
+# Zing nu zelf de partij
+Zet de eerste regel van het couplet in een loop. Zing mee, eerst met het volume van de zang op 20% en daarna op nul. Ligt het nummer te hoog voor je stem, [verander dan de toonsoort](guide-change-the-key-of-a-song.html). Wil je juist de bas horen, lees dan [hoe je de bas isoleert](guide-isolate-the-bass-in-a-song.html).
+# Wat kun je verwachten?
+De sporen zijn nooit helemaal te scheiden. Je blijft iets van de zang horen als er veel echo op zit of als de achtergrondzangers de gitaarpartij meezingen. Bij volle of oude opnamen blijft er meer van de zang hoorbaar. Bij het oefenen maakt dat nauwelijks uit, want je eigen instrument overstemt wat er overblijft. Voor een zuivere karaokeversie is een officiële instrumentale opname nog altijd beter.
+# Wat is gratis en waarvoor betaal je?
+PrismPractice splitst één nummer gratis op in vier sporen. Voor Premium betaal je eenmalig. Daarmee kun je al je nummers splitsen, de baslijn als tabulatuur laten uitschrijven en het resultaat als audiobestand exporteren. Er is geen abonnement en je hebt geen account nodig. De app opent geen nummers van Spotify, Apple Music of YouTube.
+? Kan ik de zang weghalen zonder het nummer te uploaden?
+Ja. PrismPractice doet alles op je telefoon, zelfs in de vliegtuigmodus. Bij veel websites moet je het bestand eerst uploaden.
+? Kan ik de gitaar of de piano apart beluisteren?
+In PrismPractice kan dat niet. Gitaren, toetsen en de overige instrumenten blijven samen op één spoor.
+? Waarom hoor ik de zang nog een beetje?
+Meestal hoor je de echo die in de studio aan de zang is toegevoegd. Die klinkt tussen de andere instrumenten door. Zodra je zelf meespeelt of zingt, hoor je die echo niet meer.
+? Kan ik de versie zonder zang bewaren?
+Ja, met Premium. Je exporteert de passage of het hele nummer zoals je het hoort, met het volume van elk spoor, het tempo en de toonsoort die je hebt ingesteld.
+== pl
+title: Jak usunąć wokal z piosenki na telefonie?
+seo: Jak usunąć wokal z piosenki na iPhonie lub Androidzie?
+desc: Ścisz wokal, żeby grać lub śpiewać z nagraniem bez wysyłania go na serwer. Co działa, kiedy słychać resztki wokalu i jak to zrobić na telefonie?
+short: Otwórz plik z utworem w aplikacji, która rozdziela instrumenty. Poczekaj od jednej do trzech minut, a potem ścisz wokal do zera. Gitary, bas i perkusja zostaną. W PrismPractice wszystko odbywa się na telefonie, bez wysyłania utworu gdziekolwiek. Na jednym utworze możesz to wypróbować za darmo.
+# Dwa sposoby na usunięcie wokalu
+- **Wygaszenie środka panoramy stereo.** W nagraniach stereo wokal często umieszcza się pośrodku. Odjęcie jednego kanału od drugiego usuwa to, co słychać w środku. Efekt jest natychmiastowy, ale bas i werbel zwykle też są pośrodku, więc znikają razem z wokalem. W nagraniach mono ta metoda nie działa.
+- **Rozdzielenie instrumentów.** Model wytrenowany na nagraniach muzycznych dzieli utwór na ścieżki wokalu, perkusji, basu i pozostałych instrumentów. Trwa to dłużej, ale brzmi znacznie lepiej. Wybierz tę metodę, jeśli chcesz grać z nagraniem.
+# Jak to zrobić na telefonie
+- **Otwórz utwór.** Potrzebujesz pliku. Może to być kupiony utwór, nagranie zgrane z płyty CD lub nagranie twojego zespołu.
+- **Przejdź do zakładki „Ścieżki” i rozpocznij rozdzielanie.** Zostaw aplikację otwartą. Zajmie to od jednej do trzech minut, tylko raz na utwór.
+- **Ścisz partię, którą chcesz zastąpić.** Jeśli śpiewasz, wycisz wokal. Jeśli grasz na basie, wycisz bas, a jeśli na perkusji – perkusję.
+- **Zostaw odrobinę oryginału.** Przy głośności 10 lub 20% nadal słyszysz ściszoną partię i możesz się nią kierować. Wycisz ją całkowicie, gdy już ją opanujesz.
+# Zaśpiewaj w miejsce oryginalnego wokalu
+Zapętl pierwszą linijkę zwrotki i zaśpiewaj ją najpierw z wokalem ustawionym na 20%, a potem z wyciszonym. Jeśli piosenka jest dla ciebie za wysoka, [zmień jej tonację](guide-change-the-key-of-a-song.html). Jeśli wolisz posłuchać basu, zobacz, [jak wyodrębnić bas](guide-isolate-the-bass-in-a-song.html).
+# Jakiego efektu się spodziewać
+Żadna metoda nie rozdziela ścieżek idealnie. Ślady wokalu zostają, gdy na głos nałożono dużo echa lub gdy chórki dublują partię gitary. W starszych nagraniach i gęstych aranżacjach słychać ich więcej. Przy ćwiczeniu nie ma to większego znaczenia, bo twój instrument zagłuszy resztki wokalu. Jeśli zależy ci na czystym podkładzie do karaoke, lepsza będzie oficjalna wersja instrumentalna.
+# Co jest darmowe, a co płatne
+PrismPractice za darmo rozdziela jeden utwór na cztery ścieżki. Po jednorazowym zakupie Premium możesz rozdzielić wszystkie swoje utwory, odczytać linię basu w formie tabulatury i wyeksportować wynik jako plik audio. Bez subskrypcji i bez konta. Aplikacja nie otwiera utworów ze Spotify, Apple Music ani YouTube.
+? Czy mogę usunąć wokal bez przesyłania utworu na serwer?
+Tak. PrismPractice robi to na telefonie, nawet w trybie samolotowym. Wiele serwisów internetowych wymaga wcześniejszego przesłania pliku.
+? Czy mogę wyodrębnić samą gitarę albo samo pianino?
+W PrismPractice nie. Gitary, instrumenty klawiszowe i pozostałe instrumenty zostają razem na jednej ścieżce.
+? Dlaczego wciąż trochę słychać wokal?
+Zwykle słychać echo dodane w studiu, które nakłada się na pozostałe instrumenty. Gdy zaczniesz grać lub śpiewać, zagłuszysz je.
+? Czy mogę zapisać wersję bez wokalu?
+Tak, w wersji Premium. Możesz wyeksportować fragment lub cały utwór dokładnie tak, jak go słyszysz, z wybraną głośnością każdej ścieżki, prędkością i tonacją.
+== ru
+title: Как убрать вокал из песни на телефоне
+seo: Как убрать голос из песни на iPhone или Android
+desc: Как приглушить вокал, чтобы петь или играть под запись, никуда её не отправляя. Какие способы работают на телефоне и почему голос иногда всё ещё слышен.
+short: Откройте файл с песней в приложении, которое разделяет инструменты, подождите от одной до трёх минут и убавьте громкость вокала до нуля. Гитары, бас и ударные останутся. PrismPractice делает всё на телефоне, никуда не отправляя песню. На одной песне можно попробовать бесплатно.
+# Два способа убрать голос
+- **Подавление звука в центре стереопанорамы.** При сведении стереозаписи вокал часто располагают по центру. Если вычесть один канал из другого, всё, что звучит по центру, исчезнет. Это происходит мгновенно, но бас и малый барабан обычно тоже находятся в центре и пропадают вместе с голосом. На монозаписи способ не работает.
+- **Разделение инструментов.** Приложение использует модель, обученную на музыкальных записях. Она делит песню на дорожки — вокал, ударные, бас и всё остальное. Это занимает больше времени, зато звук гораздо лучше. Если хотите играть под запись, выбирайте этот способ.
+# Как сделать это на телефоне
+- **Откройте песню.** Нужен файл с купленной песней, копией трека с компакт-диска или записью вашей группы.
+- **Откройте раздел «Дорожки» и запустите разделение.** Не закрывайте приложение. Обработка занимает от одной до трёх минут и нужна только один раз для каждой песни.
+- **Приглушите партию, которую хотите исполнить.** Вокалисты отключают голос, басисты — бас, барабанщики — ударные.
+- **Оставьте исходную партию едва слышной.** При громкости 10 или 20% она ещё послужит вам ориентиром. Когда выучите партию, отключите её совсем.
+# Попробуйте спеть вместо вокалиста
+Зациклите первую строчку куплета и спойте её сначала при громкости вокала 20%, затем совсем без вокала. Если песня для вас слишком высока, [измените тональность](guide-change-the-key-of-a-song.html). Если хотите послушать бас отдельно, прочитайте, [как выделить бас](guide-isolate-the-bass-in-a-song.html).
+# Чего ожидать
+Идеально разделить партии не получится. Голос может остаться слышен, если на вокале много эха или бэк-вокал дублирует партию гитары. На старых записях и в плотных миксах следы вокала заметнее. На занятиях это почти не мешает — ваш инструмент их заглушит. Для чистой минусовки под караоке лучше взять официальную инструментальную версию.
+# Что доступно бесплатно, а за что нужно заплатить
+PrismPractice бесплатно разделяет одну песню на четыре дорожки. Разовая покупка Premium позволяет разделять все ваши песни, получать табулатуру басовой партии по записи и экспортировать результат в аудиофайл. Подписка и регистрация не нужны. Приложение не открывает песни из Spotify, Apple Music и YouTube.
+? Можно ли убрать вокал, не загружая песню на сервер?
+Да. PrismPractice обрабатывает песню на самом телефоне даже в авиарежиме. Многие сайты сначала просят отправить им файл.
+? Можно ли отдельно выделить гитару или фортепиано?
+В PrismPractice нельзя. Гитары, клавишные и остальные инструменты остаются вместе на одной дорожке.
+? Почему голос всё ещё немного слышно?
+Обычно слышно эхо, добавленное в студии. Оно накладывается на другие инструменты. Когда вы играете или поёте под запись, эхо перестаёт быть слышно.
+? Можно ли сохранить версию без вокала?
+Да, с Premium. При экспорте вы сохраните фрагмент или всю песню именно так, как слышите, с выбранной громкостью каждой дорожки, скоростью и тональностью.
+== tr
+title: Telefonda bir şarkının vokali nasıl kaldırılır?
+seo: iPhone veya Android’de şarkıdan vokal nasıl silinir?
+desc: Şarkıyı hiçbir yere göndermeden vokali kısın, üzerine çalın veya söyleyin. Hangi yöntem işe yarar, ne zaman iz kalır ve telefonda nasıl yapılır?
+short: Şarkı dosyasını enstrümanları ayıran bir uygulamada açın, bir ila üç dakika bekleyin ve vokalin sesini sıfıra indirin. Gitarlar, bas ve davul kalır. PrismPractice’ta bu işlem telefonda yapılır ve şarkı hiçbir yere gönderilmez. Bir şarkıda ücretsiz deneyebilirsiniz.
+# Vokali çıkarmanın iki yolu
+- **Ortadaki sesi yok etme.** Vokal, stereo kayıtlarda çoğu zaman ortaya yerleştirilir. Bir kanalı diğerinden çıkarınca ortadaki sesler silinir. Sonuç anında gelir ama bas ve trampet de genellikle ortadadır, yani vokalle birlikte onlar da gider. Mono kayıtta hiçbir işe yaramaz.
+- **Enstrümanları ayırma.** Müzikle eğitilmiş bir model şarkıyı vokal, davul, bas ve geri kalan her şey olarak kanallara ayırır. Daha uzun sürer ama çok daha iyi duyulur. Şarkıya eşlik etmek için bunu seçin.
+# Telefonunuzda adım adım
+- **Şarkıyı açın.** Elinizde bir dosya olmalı. Satın aldığınız bir parça, bilgisayara aktardığınız bir CD veya grubunuzun kaydı olabilir.
+- **Kanallar bölümüne gidin ve ayırma işlemini başlatın.** Uygulamayı açık tutun. İşlem bir ila üç dakika sürer ve her şarkı için bir kez yapılır.
+- **Yerine geçeceğiniz kanalı kısın.** Şarkıcılar vokali, basçılar bası, davulcular davulu susturur.
+- **Orijinalden biraz bırakın.** Kıstığınız kanal %10 veya %20 düzeyinde size yol göstermeye devam eder. Partiyi öğrendiğinizde tamamen kapatın.
+# Açtığınız yerde siz söyleyin
+Kıtanın ilk dizesini döngüye alın. Önce vokal %20’deyken, sonra sıfırdayken söyleyin. Şarkı size fazla tiz geliyorsa [tonunu değiştirin](guide-change-the-key-of-a-song.html). Bunun yerine bası duymak istiyorsanız [basın nasıl ayrıldığına](guide-isolate-the-bass-in-a-song.html) bakın.
+# Nasıl bir sonuç beklemelisiniz?
+Hiçbir ayırma işlemi kusursuz değildir. Vokalde çok yankı varsa veya geri vokaller bir gitarla aynı notaları söylüyorsa vokalden izler kalır. Yoğun veya eski kayıtlarda daha fazla iz duyulur. Çalışırken bunun pek önemi yoktur çünkü kendi enstrümanınız kalanları örter. Temiz bir karaoke altyapısı için resmî enstrümantal sürüm hâlâ daha iyidir.
+# Ne ücretsiz, ne değil?
+PrismPractice bir şarkıyı dört kanalıyla ücretsiz ayırır. Tek seferlik ödemeyle açılan Premium bunu tüm şarkılarınız için yapar, bas partisini tab olarak yazar ve sonucu ses dosyası olarak dışa aktarır. Abonelik de hesap da yok. Uygulama Spotify, Apple Music veya YouTube’daki şarkıları açmaz.
+? Şarkıyı yüklemeden vokali kaldırabilir miyim?
+Evet. PrismPractice işlemi uçak modunda bile telefonun kendisinde yapar. Birçok web sitesi ise önce dosyayı göndermenizi ister.
+? Yalnızca gitarı veya piyanoyu ayırabilir miyim?
+PrismPractice’ta ayıramazsınız. Gitarlar, klavyeler ve diğer enstrümanlar tek bir kanalda birlikte kalır.
+? Şarkıcıyı neden hâlâ biraz duyuyorum?
+Bu genellikle stüdyoda eklenen ve diğer enstrümanlara yayılan yankıdır. Üzerine çaldığınızda veya söylediğinizde duyulmaz olur.
+? Vokalsiz sürümü saklayabilir miyim?
+Evet, Premium ile. Bölümü veya şarkının tamamını duyduğunuz hâliyle, ayarladığınız kanal düzeyleri, hız ve tonla dışa aktarabilirsiniz.
+== id
+title: Cara menghilangkan vokal lagu di HP
+seo: Cara menghilangkan vokal lagu di iPhone atau Android
+desc: Kecilkan vokal untuk ikut bermain atau bernyanyi tanpa mengirim lagu ke mana pun. Pelajari caranya di ponsel dan kapan sisa vokal masih terdengar.
+short: Buka file lagu di aplikasi yang bisa memisahkan instrumen. Tunggu satu hingga tiga menit, lalu turunkan volume vokal sampai nol. Gitar, bas, dan drum tetap terdengar. Di PrismPractice, semua proses berlangsung di ponsel tanpa mengirim lagu ke mana pun. Anda bisa mencobanya secara gratis untuk satu lagu.
+# Dua cara menghilangkan vokal
+- **Menghapus suara di tengah.** Dalam rekaman stereo, suara penyanyi sering ditempatkan di tengah. Mengurangi sinyal satu kanal dengan sinyal kanal lainnya akan menghilangkan suara di tengah. Hasilnya seketika, tetapi bas dan snare biasanya juga berada di tengah sehingga ikut hilang bersama vokal. Cara ini tidak berpengaruh pada rekaman mono.
+- **Memisahkan instrumen.** Model yang dilatih dengan musik memisahkan lagu menjadi beberapa trek, yaitu vokal, drum, bas, dan instrumen lainnya. Prosesnya lebih lama, tetapi hasilnya jauh lebih baik. Pilih cara ini jika Anda ingin ikut bermain.
+# Langkah-langkah di ponsel
+- **Buka lagu.** Lagunya harus berupa file, misalnya lagu yang Anda beli, salinan dari CD, atau rekaman band Anda.
+- **Buka Tracks dan mulai pisahkan trek.** Biarkan aplikasi tetap terbuka. Prosesnya memakan waktu satu hingga tiga menit dan cukup dilakukan sekali untuk tiap lagu.
+- **Kecilkan volume bagian yang akan Anda mainkan sendiri.** Penyanyi bisa membisukan vokal, pemain bas membisukan bas, dan pemain drum membisukan drum.
+- **Sisakan sedikit suara asli.** Pada volume 10 atau 20%, bagian yang Anda kecilkan masih bisa menjadi panduan. Setelah Anda menguasainya, bisukan sepenuhnya.
+# Bernyanyi menggantikan vokal asli
+Putar baris pertama bait dalam loop. Nyanyikan dengan volume vokal asli 20%, lalu ulangi dengan vokal asli dimatikan. Jika lagunya terlalu tinggi untuk Anda, [ubah nada dasarnya](guide-change-the-key-of-a-song.html). Jika Anda ingin mendengarkan bas saja, lihat [cara memisahkan suara bas](guide-isolate-the-bass-in-a-song.html).
+# Seperti apa hasilnya?
+Pemisahan trek tidak pernah sempurna. Sisa vokal masih terdengar jika suara penyanyi banyak mengandung gema atau jika penyanyi latar menyanyikan melodi yang sama dengan gitar. Rekaman yang padat atau rekaman lama menyisakan lebih banyak suara. Untuk latihan, hal ini hampir tidak mengganggu karena bunyi alat musik Anda akan menutupi sisanya. Untuk karaoke dengan suara yang bersih, versi instrumental resmi tetap lebih baik.
+# Fitur gratis dan berbayar
+PrismPractice memisahkan satu lagu menjadi empat trek secara gratis. Dengan sekali bayar, Premium bisa memisahkan semua lagu Anda, menuliskan pola bas dalam bentuk tabulasi, dan mengekspor hasilnya sebagai file audio. Tanpa langganan dan tanpa akun. Aplikasi ini tidak bisa membuka lagu dari Spotify, Apple Music, atau YouTube.
+? Bisakah saya menghilangkan vokal tanpa mengunggah lagu?
+Bisa. PrismPractice memproses lagu langsung di ponsel, bahkan dalam mode pesawat. Banyak situs mengharuskan Anda mengunggah file terlebih dahulu.
+? Bisakah saya memisahkan gitar saja atau piano saja?
+Tidak bisa di PrismPractice. Gitar, keyboard, dan instrumen lainnya tetap tergabung dalam satu trek.
+? Mengapa suara penyanyi masih sedikit terdengar?
+Biasanya yang terdengar adalah gema yang ditambahkan di studio dan menyebar ke instrumen lain. Saat Anda ikut bermain atau bernyanyi, gema itu akan tertutup.
+? Bisakah saya menyimpan versi tanpa vokal?
+Bisa, dengan Premium. Anda bisa mengekspor sebagian atau seluruh lagu persis seperti yang Anda dengar, dengan volume tiap trek, kecepatan, dan nada dasar yang Anda pilih.
+== ko
+title: 휴대폰으로 노래에서 보컬 제거하는 법
+seo: iPhone과 Android에서 노래 보컬 제거하는 법
+desc: 곡을 업로드하지 않고 휴대폰에서 보컬을 줄여 노래하거나 연주해 보세요. 어떤 방법이 효과적이고 언제 목소리가 남는지 알아보세요.
+short: 악기를 분리할 수 있는 앱에서 곡 파일을 열고 1~3분 기다린 뒤 보컬 음량을 0으로 내리세요. 기타, 베이스, 드럼 소리는 그대로 남아요. PrismPractice는 곡을 어디에도 보내지 않고 휴대폰에서 처리해요. 한 곡은 무료로 해 볼 수 있어요.
+# 보컬을 제거하는 두 가지 방법
+- **가운데 소리 지우기.** 스테레오 녹음에서는 보컬을 중앙에 배치하는 경우가 많아요. 한쪽 채널의 신호에서 다른 쪽 신호를 빼면 가운데 소리가 사라져요. 바로 처리되지만 베이스와 스네어도 대개 중앙에 있어서 보컬과 함께 사라져요. 모노 녹음에는 효과가 없어요.
+- **악기별로 분리하기.** 음악을 학습한 모델이 곡을 보컬, 드럼, 베이스, 나머지 악기 트랙으로 나눠요. 시간은 더 걸리지만 소리가 훨씬 좋아요. 곡에 맞춰 연주하려면 이 방법을 쓰세요.
+# 휴대폰에서 보컬 제거하기
+- **곡을 여세요.** 구매한 음원이나 CD에서 추출한 곡, 밴드 연주를 녹음한 파일처럼 직접 가지고 있는 파일이 필요해요.
+- **Tracks에서 분리를 시작하세요.** 앱은 계속 열어 두세요. 한 곡에 1~3분 걸리고 곡마다 한 번만 하면 돼요.
+- **직접 맡을 파트의 음량을 내리세요.** 노래할 때는 보컬을, 베이스를 칠 때는 베이스를, 드럼을 칠 때는 드럼을 끄세요.
+- **원래 소리를 조금 남겨 두세요.** 음량을 10%나 20%로 낮추면 그 파트를 들으며 따라갈 수 있어요. 다 익히면 완전히 끄세요.
+# 보컬을 뺀 자리에 직접 노래하기
+벌스 첫 소절을 반복 재생하면서 보컬 음량을 20%로 놓고 불러 보세요. 그다음에는 0으로 내리고 불러 보세요. 음이 너무 높으면 [곡의 키를 바꿔 보세요](guide-change-the-key-of-a-song.html). 베이스만 듣고 싶다면 [베이스 분리하는 법](guide-isolate-the-bass-in-a-song.html)을 참고하세요.
+# 보컬은 얼마나 깨끗하게 빠질까요?
+어떤 방법으로도 완벽하게 분리할 수는 없어요. 보컬에 에코가 많이 걸려 있거나 코러스가 기타와 같은 멜로디를 부르면 목소리가 조금 남아요. 소리가 빽빽하게 겹치거나 오래된 녹음일수록 더 많이 남아요. 연습할 때는 직접 연주하는 악기 소리에 가려져서 거의 신경 쓰이지 않아요. 깨끗한 노래방 반주가 필요하다면 공식 반주 음원이 여전히 더 좋아요.
+# 무료 기능과 유료 기능
+PrismPractice는 한 곡을 네 트랙으로 무료로 분리해 줘요. Premium을 한 번 결제하면 모든 곡을 분리하고 베이스 라인을 타브 악보로 보고 결과를 오디오 파일로 내보낼 수 있어요. 구독도 계정도 없어요. Spotify, Apple Music, YouTube의 곡은 열 수 없어요.
+? 곡을 업로드하지 않고도 보컬을 제거할 수 있나요?
+네. PrismPractice는 비행기 모드에서도 휴대폰 자체에서 처리해요. 웹사이트에서는 파일을 먼저 전송해야 하는 경우가 많아요.
+? 기타나 피아노만 따로 분리할 수 있나요?
+PrismPractice에서는 안 돼요. 기타와 건반, 그 밖의 악기는 한 트랙에 함께 남아요.
+? 왜 가수 목소리가 아직 조금 들리나요?
+대개 녹음실에서 넣은 에코가 다른 악기 소리 위로 퍼져서 그래요. 그 위에 연주하거나 노래하면 가려져요.
+? 보컬을 뺀 버전을 저장할 수 있나요?
+네. Premium에서 내보내기를 하면 원하는 구간이나 곡 전체를 지금 들리는 그대로 저장할 수 있어요. 설정한 트랙별 음량과 속도, 키도 그대로 반영돼요.
+== zh
+title: 怎么用手机去掉歌曲里的人声？
+seo: iPhone 和 Android 手机怎么去人声、提取伴奏？
+desc: 不用上传歌曲，就能调低原唱音量，跟着弹或唱。看看哪些方法有效，什么时候会残留人声，以及在手机上怎么操作。
+short: 用能分离乐器的应用打开歌曲文件，等 1 到 3 分钟，再把人声音量调到 0。吉他、贝斯和鼓声都会保留。PrismPractice 在手机上完成这些处理，不会把歌曲传到别处，可以免费试 1 首歌。
+# 去掉人声的两种方法
+- **抵消中间的声音。** 立体声录音里，原唱通常混在声场正中间。用一个声道减去另一个声道，就能抵消居中的声音。这种方法立刻就能听到效果，但贝斯和军鼓通常也在中间，会和人声一起消失。这个方法对单声道录音无效。
+- **分离各个声部。** 用音乐数据训练出来的模型会把歌曲分成 4 轨，分别是人声、鼓、贝斯和其余乐器。这样耗时更长，但听起来好得多。想跟着伴奏练，就选这个方法。
+# 在手机上怎么操作
+- **打开歌曲。** 你得有歌曲文件，比如买下来的单曲、从 CD 抓取的音轨，或自己乐队的录音。
+- **进入“音轨”，开始分离。** 保持应用开启。需要 1 到 3 分钟，每首歌只需处理一次。
+- **调低你要替代的那一轨。** 想唱歌就把人声静音，弹贝斯就把贝斯静音，打鼓就把鼓静音。
+- **留一点原声。** 音量留在 10% 或 20%，还能跟着原来的声部练。练熟后再完全静音。
+# 把原唱换成你自己
+循环播放主歌第 1 句，先把原唱音量调到 20% 跟着唱，再调到 0 自己唱。如果调太高，可以[给歌曲变调](guide-change-the-key-of-a-song.html)。想单独听贝斯，参见[怎么分离贝斯](guide-isolate-the-bass-in-a-song.html)。
+# 人声能去得多干净？
+没有哪种方法能分离得一干二净。人声回声很重，或伴唱和吉他旋律重叠时，都会残留一些人声。声部密集的录音和老录音残留更多。练习时影响很小，你自己的乐器声就能盖过去。想要干净的卡拉 OK 伴奏，还是官方伴奏版更好。
+# 哪些功能免费，哪些要付费
+PrismPractice 可以免费把 1 首歌分成 4 轨。一次付费开通 Premium 后，所有歌曲都能分轨，还能识别贝斯声部并生成贝斯指法谱，把处理结果导出为音频文件。无需订阅，也无需注册。应用无法打开 Spotify、Apple Music 或 YouTube 上的歌曲。
+? 不上传歌曲也能去掉人声吗？
+能。PrismPractice 直接在手机上处理，开着飞行模式也能用。很多网站则需要你先上传文件。
+? 能把吉他或钢琴单独分离出来吗？
+PrismPractice 做不到。吉他、键盘和其他乐器会合在同一条音轨里。
+? 为什么还能听到一点原唱？
+通常是录音棚里加的回声，混进了其他乐器的声音里。你跟着弹或唱，就能盖住它。
+? 能把去掉人声的版本保存下来吗？
+可以，需要 Premium。你既能导出片段，也能导出整首歌。每条音轨的音量、歌曲的速度和调，都会和你听到的一样。
