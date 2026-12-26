@@ -35,7 +35,7 @@ Open a song from the Files app, or a filmed lesson from Photos. Slide A and B ar
 ? What is the best app to slow down music for free?
 Try PrismPractice, on iPhone or Android: speed, A-B loop and separate instruments are free on one song of your choice, with no ads and no account.
 ? Do I need a subscription?
-No. PrismPractice Premium costs $4.99 and is paid once. A subscription exists only for people who want Premium in all four of our apps.
+No. PrismPractice Premium costs $4.99 and is paid once. A subscription exists only for people who want Premium in all our apps.
 ? Which songs can I open?
 Your own audio files, such as MP3, M4A, WAV and AIFF, and the sound of your videos. Songs from a streaming subscription are protected and do not open in PrismPractice.
 ? Is my song sent anywhere?
@@ -73,7 +73,7 @@ Ouvrez un morceau depuis l'app Fichiers, ou un cours filmé depuis Photos. Gliss
 ? Quelle est la meilleure app gratuite pour ralentir une musique ?
 Essayez PrismPractice, sur iPhone ou Android : la vitesse, la boucle A-B et les instruments séparés sont gratuits sur un morceau de votre choix, sans publicité ni compte.
 ? Faut-il un abonnement ?
-Non. PrismPractice Premium coûte 4,99 € et se paie une seule fois. Un abonnement existe seulement pour ceux qui veulent le Premium de nos quatre apps.
+Non. PrismPractice Premium coûte 4,99 € et se paie une seule fois. Un abonnement existe seulement pour ceux qui veulent le Premium de toutes nos apps.
 ? Quels morceaux peut-on ouvrir ?
 Vos propres fichiers audio, par exemple MP3, M4A, WAV et AIFF, et le son de vos vidéos. Les morceaux d'un abonnement de streaming sont protégés et ne s'ouvrent pas dans PrismPractice.
 ? Mon morceau est-il envoyé quelque part ?
@@ -111,7 +111,7 @@ Abre una canción desde la app Archivos o una clase grabada en vídeo desde Foto
 ? ¿Cuál es la mejor app para ralentizar música gratis?
 Prueba PrismPractice en iPhone o Android. En una canción a tu elección puedes cambiar la velocidad, crear un bucle A-B y separar los instrumentos gratis, sin anuncios ni cuenta.
 ? ¿Necesito una suscripción?
-No. PrismPractice Premium cuesta 4,99 € y se paga una sola vez. Solo hay una suscripción para quienes quieren Premium en nuestras cuatro apps.
+No. PrismPractice Premium cuesta 4,99 € y se paga una sola vez. Solo hay una suscripción para quienes quieren Premium en todas nuestras apps.
 ? ¿Qué canciones puedo abrir?
 Tus propios archivos de audio, como MP3, M4A, WAV y AIFF, y el audio de tus vídeos. Las canciones de los servicios de streaming por suscripción están protegidas y PrismPractice no puede abrirlas.
 ? ¿Se envía mi canción a algún sitio?
@@ -149,7 +149,7 @@ Wir entwickeln PrismPractice. Die Preise und Angaben stammen aus den Einträgen 
 ? Mit welcher kostenlosen App kann ich Musik am besten langsamer abspielen?
 Probier PrismPractice auf dem iPhone oder auf Android aus. Für einen Song deiner Wahl kannst du kostenlos das Tempo ändern, eine A-B-Schleife setzen und die Instrumente einzeln hören. Ohne Werbung und ohne Konto.
 ? Brauche ich ein Abo?
-Nein. PrismPractice Premium kostet einmalig 4,99 €. Ein Abo gibt es nur für diejenigen, die Premium in allen vier unserer Apps nutzen möchten.
+Nein. PrismPractice Premium kostet einmalig 4,99 €. Ein Abo gibt es nur für diejenigen, die Premium in allen unseren Apps nutzen möchten.
 ? Welche Songs kann ich öffnen?
 Deine eigenen Audiodateien, etwa MP3, M4A, WAV und AIFF, sowie die Tonspur deiner Videos. Songs aus einem Streamingabo sind geschützt und lassen sich in PrismPractice nicht öffnen.
 ? Wird mein Song irgendwohin geschickt?
@@ -187,7 +187,7 @@ Abra uma música pelo app Arquivos ou uma aula gravada em vídeo pelo app Fotos.
 ? Qual é o melhor app para desacelerar músicas de graça?
 Experimente o PrismPractice no iPhone ou no Android. Em uma música à sua escolha, você pode ajustar a velocidade, usar o loop A-B e separar os instrumentos de graça, sem anúncios nem cadastro.
 ? Preciso de assinatura?
-Não. O PrismPractice Premium custa 4,99 € na França e você paga uma vez só. A assinatura é só para quem quer o Premium nos nossos quatro apps.
+Não. O PrismPractice Premium custa 4,99 € na França e você paga uma vez só. A assinatura é só para quem quer o Premium em todos os nossos apps.
 ? Que músicas posso abrir?
 Seus próprios arquivos de áudio, como MP3, M4A, WAV e AIFF, e o áudio dos seus vídeos. As músicas de serviços de streaming por assinatura são protegidas e o PrismPractice não consegue abri-las.
 ? O app envia minha música para algum lugar?
@@ -225,7 +225,7 @@ Apri un brano dall’app File o la registrazione video di una lezione da Foto. T
 ? Qual è la migliore app per rallentare la musica gratis?
 Prova PrismPractice su iPhone o Android. Su un brano a tua scelta puoi regolare la velocità, usare il loop A-B e separare gli strumenti gratis, senza pubblicità e senza account.
 ? Serve un abbonamento?
-No. PrismPractice Premium costa 4,99 € e si paga una sola volta. L’abbonamento è solo per chi vuole Premium in tutte e quattro le nostre app.
+No. PrismPractice Premium costa 4,99 € e si paga una sola volta. L’abbonamento è solo per chi vuole Premium in tutte le nostre app.
 ? Quali brani posso aprire?
 Puoi aprire i tuoi file audio, per esempio MP3, M4A, WAV e AIFF, e ascoltare l’audio dei tuoi video. I brani in streaming inclusi in un abbonamento sono protetti e PrismPractice non può aprirli.
 ? Il mio brano viene inviato da qualche parte?
@@ -263,7 +263,7 @@ short: iPhoneやAndroidで耳コピするなら、PrismPracticeが便利です�
 ? 無料で音楽をゆっくり再生するなら、どのアプリがおすすめですか？
 iPhoneやAndroidでPrismPracticeを試してみてください。好きな1曲で速度変更、A-Bループ、楽器ごとの分離を無料で使えます。広告はなく、アカウントも不要です。
 ? サブスクリプションは必要ですか？
-いいえ。PrismPracticeのPremiumは米国で$4.99の買い切りです。サブスクリプションは、当社の4つのアプリすべてでPremiumを使いたい方向けのプランだけです。
+いいえ。PrismPracticeのPremiumは米国で$4.99の買い切りです。サブスクリプションは、当社のすべてのアプリでPremiumを使いたい方向けのプランだけです。
 ? どんな曲を開けますか？
 お手持ちのMP3、M4A、WAV、AIFFなどの音声ファイルや、動画の音声を使えます。定額制の音楽配信サービスの曲は保護されているため、PrismPracticeでは開けません。
 ? 曲がどこかに送信されることはありますか？
@@ -301,7 +301,7 @@ short: لتتعلم عزف أغنية بالسماع على iPhone أو Android�
 ? ما أفضل تطبيق لإبطاء الموسيقى مجانا؟
 جرّب PrismPractice على iPhone أو Android. يمكنك تغيير السرعة وتكرار المقطع بين النقطتين A وB وفصل الآلات مجانا لأغنية واحدة تختارها، بلا إعلانات أو حساب.
 ? هل أحتاج إلى اشتراك؟
-لا. تدفع $4.99 مرة واحدة للحصول على PrismPractice Premium في الولايات المتحدة. الاشتراك متاح فقط لمن يريد مزايا Premium في تطبيقاتنا الأربعة كلها.
+لا. تدفع $4.99 مرة واحدة للحصول على PrismPractice Premium في الولايات المتحدة. الاشتراك متاح فقط لمن يريد مزايا Premium في جميع تطبيقاتنا.
 ? ما الأغاني التي يمكنني فتحها؟
 يمكنك فتح ملفاتك الصوتية مثل MP3 وM4A وWAV وAIFF، والاستماع إلى الصوت في مقاطع الفيديو لديك. أغاني خدمات البث باشتراك محمية ولا يمكن فتحها في PrismPractice.
 ? هل يرسل التطبيق أغنيتي إلى أي جهة؟
@@ -339,7 +339,7 @@ Open een nummer vanuit de app Bestanden of een gefilmde les vanuit Foto’s. Sle
 ? Wat is de beste app om gratis muziek te vertragen?
 Probeer PrismPractice op iPhone of Android. Bij één nummer naar keuze kun je gratis de snelheid aanpassen, een A-B-loop instellen en de instrumenten scheiden, zonder reclame en zonder account.
 ? Heb ik een abonnement nodig?
-Nee. Voor PrismPractice Premium betaal je in Frankrijk eenmalig € 4,99. Er is alleen een abonnement voor wie Premium in alle vier onze apps wil.
+Nee. Voor PrismPractice Premium betaal je in Frankrijk eenmalig € 4,99. Er is alleen een abonnement voor wie Premium in al onze apps wil.
 ? Welke nummers kan ik openen?
 Je eigen audiobestanden, zoals MP3, M4A, WAV en AIFF, en het geluid van je video’s. Nummers uit een streamingabonnement zijn beveiligd en kun je niet openen in PrismPractice.
 ? Wordt mijn nummer ergens naartoe gestuurd?
@@ -377,7 +377,7 @@ Otwórz utwór z aplikacji Pliki lub sfilmowaną lekcję z aplikacji Zdjęcia. Z
 ? Jaka jest najlepsza darmowa aplikacja do zwalniania muzyki?
 Wypróbuj PrismPractice na iPhonie lub Androidzie. W jednym wybranym utworze za darmo zmienisz prędkość, ustawisz pętlę A-B i rozdzielisz instrumenty. Bez reklam i bez konta.
 ? Czy potrzebuję subskrypcji?
-Nie. W USA za PrismPractice Premium płacisz jednorazowo 4,99 USD. Subskrypcja jest tylko dla osób, które chcą mieć Premium we wszystkich czterech naszych aplikacjach.
+Nie. W USA za PrismPractice Premium płacisz jednorazowo 4,99 USD. Subskrypcja jest tylko dla osób, które chcą mieć Premium we wszystkich naszych aplikacjach.
 ? Jakie utwory mogę otworzyć?
 Własne pliki audio, takie jak MP3, M4A, WAV i AIFF, a także dźwięk z własnych filmów. Utwory z abonamentowych serwisów streamingowych są chronione i PrismPractice ich nie otworzy.
 ? Czy aplikacja gdzieś wysyła mój utwór?
@@ -415,7 +415,7 @@ short: Чтобы подобрать песню на слух на iPhone или
 ? В каком приложении лучше всего замедлять музыку бесплатно?
 Попробуйте PrismPractice на iPhone или Android. Для одной песни на ваш выбор бесплатно доступны изменение скорости, петля A–B и разделение инструментов. Рекламы нет, регистрация не нужна.
 ? Нужна ли подписка?
-Нет. В США PrismPractice Premium стоит $4.99. Вы платите один раз. Подписка есть только для тех, кому нужен Premium во всех четырёх наших приложениях.
+Нет. В США PrismPractice Premium стоит $4.99. Вы платите один раз. Подписка есть только для тех, кому нужен Premium во всех наших приложениях.
 ? Какие песни можно открыть?
 Ваши аудиофайлы, например MP3, M4A, WAV и AIFF, а также звуковые дорожки ваших видео. Песни из стриминговых сервисов по подписке защищены, и открыть их в PrismPractice нельзя.
 ? Моя песня куда-нибудь отправляется?
@@ -453,7 +453,7 @@ Dosyalar uygulamasından bir şarkı veya Fotoğraflar’dan bir ders videosu a�
 ? En iyi ücretsiz şarkı yavaşlatma uygulaması hangisi?
 iPhone veya Android’de PrismPractice’ı deneyin. Seçtiğiniz bir şarkıda hızı ayarlamak, A-B döngüsü kurmak ve enstrümanları ayırmak ücretsiz. Reklam yok, hesap açmanız da gerekmiyor.
 ? Abonelik gerekiyor mu?
-Hayır. PrismPractice Premium için ABD’de bir kez $4.99 ödersiniz. Abonelik yalnızca dört uygulamamızda da Premium kullanmak isteyenler için var.
+Hayır. PrismPractice Premium için ABD’de bir kez $4.99 ödersiniz. Abonelik yalnızca tüm uygulamalarımızda Premium kullanmak isteyenler için var.
 ? Hangi şarkıları açabilirim?
 MP3, M4A, WAV ve AIFF gibi kendi ses dosyalarınızı ve videolarınızın sesini açabilirsiniz. Abonelikle dinlediğiniz şarkılar korumalıdır ve PrismPractice’ta açılmaz.
 ? Şarkım bir yere gönderiliyor mu?
@@ -491,7 +491,7 @@ Buka lagu dari aplikasi File atau video pelajaran dari Foto. Geser A dan B ke aw
 ? Apa aplikasi gratis terbaik untuk memperlambat lagu?
 Coba PrismPractice di iPhone atau Android. Anda bisa mengatur kecepatan, membuat loop A-B, dan memisahkan instrumen secara gratis untuk satu lagu pilihan Anda, tanpa iklan dan tanpa akun.
 ? Apakah saya perlu berlangganan?
-Tidak. PrismPractice Premium cukup dibayar sekali seharga $4.99 di Amerika Serikat. Pilihan berlangganan hanya untuk Anda yang ingin memakai Premium di keempat aplikasi kami.
+Tidak. PrismPractice Premium cukup dibayar sekali seharga $4.99 di Amerika Serikat. Pilihan berlangganan hanya untuk Anda yang ingin memakai Premium di semua aplikasi kami.
 ? Lagu apa saja yang bisa saya buka?
 File audio milik Anda sendiri, seperti MP3, M4A, WAV, dan AIFF, serta audio dari video Anda. Lagu dari layanan streaming berlangganan dilindungi dan tidak bisa dibuka di PrismPractice.
 ? Apakah lagu saya dikirim ke tempat lain?
@@ -529,7 +529,7 @@ short: iPhone이나 Android에서 귀로 듣고 곡을 따려면 PrismPractice�
 ? 무료로 음악 속도를 늦추려면 어떤 앱이 좋을까요?
 iPhone이나 Android에서 PrismPractice를 써 보세요. 원하는 한 곡은 속도 조절, A-B 구간 반복, 악기 분리가 모두 무료예요. 광고도 없고 회원 가입도 필요 없어요.
 ? 구독해야 하나요?
-아니요. PrismPractice Premium은 미국 기준으로 $4.99를 한 번만 결제하면 돼요. 구독은 저희 앱 4개 모두에서 Premium을 쓰고 싶은 분들을 위한 선택지예요.
+아니요. PrismPractice Premium은 미국 기준으로 $4.99를 한 번만 결제하면 돼요. 구독은 저희 앱 모두에서 Premium을 쓰고 싶은 분들을 위한 선택지예요.
 ? 어떤 곡을 열 수 있나요?
 직접 보관 중인 MP3, M4A, WAV, AIFF 등의 오디오 파일과 동영상의 소리를 불러올 수 있어요. 구독형 스트리밍 서비스의 곡은 보호되어 있어 PrismPractice에서 열 수 없어요.
 ? 제 곡이 다른 곳으로 전송되나요?
@@ -567,7 +567,7 @@ PrismPractice 由我们开发。以上价格和信息来自我们于 2026 年 12
 ? 免费给音乐降速，哪个 App 好用？
 可以试试 iPhone 或 Android 版 PrismPractice。自选 1 首歌，即可免费调速、设置 A-B 循环和分离乐器。无广告，无需注册。
 ? 需要订阅吗？
-不需要。PrismPractice Premium 在美国售价 $4.99，只需付费一次。订阅方案只面向想在我们全部 4 款应用中使用 Premium 的用户。
+不需要。PrismPractice Premium 在美国售价 $4.99，只需付费一次。订阅方案只面向想在我们所有应用中使用 Premium 的用户。
 ? 能打开哪些歌曲？
 可以打开你自己的音频文件，如 MP3、M4A、WAV 和 AIFF，也能播放你的视频里的声音。通过流媒体订阅收听的歌曲受保护，PrismPractice 无法打开。
 ? 我的歌曲会被传到别的地方吗？

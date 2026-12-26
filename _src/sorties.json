@@ -1,4 +1,5 @@
 [
+ {"app":"encore","version":"1.0","date":"2026-12-27","iphone":"review","android":"test","points":["quatre-pistes","sans-casque","boucles","cristal","export"]},
  {"app":"tune","version":"1.8","date":"2026-12-26","iphone":"live","ipad":true,"points":["prism-caliber","premiers-pas","ouverture-animee","studio-pass-page","quoi-de-neuf-reglages-18"]},
  {"app":"practice","version":"2.1","date":"2026-12-26","iphone":"review","ipad":true,"android":"live","points":["ouverture-animee","studio-pass-essai","gratuit-un-morceau","premier-morceau-21","separation-claire-21","quoi-de-neuf-reglages-21","correctif-titre-21"]},
  {"app":"pitch","version":"2.1","date":"2026-12-26","iphone":"live","ipad":true,"android":"review","points":["ouverture-animee","studio-pass-essai"]},

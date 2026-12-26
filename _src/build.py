@@ -145,7 +145,7 @@ def head_block(page, lang):
         '<meta name="twitter:card" content="summary_large_image">',
         f'<script type="application/ld+json">{json.dumps(schema(page, lang), ensure_ascii=False)}</script>',
     ]
-    if page in APPS:  # bandeau App Store natif de Safari sur iPhone
+    if page in APPS and APPS[page]["sorti"]:  # bandeau App Store natif de Safari sur iPhone
         lines.append(f'<meta name="apple-itunes-app" content="app-id={APPS[page]["store"].rsplit("/id", 1)[1]}">')
     return "\n".join(lines) + "\n"
 
@@ -170,14 +170,17 @@ def schema(page, lang):
         return dict({"@context": "https://schema.org"}, **node)
     a = APPS[page]
     android = next(x[4] for x in studio.APPS_LIST if x[0] == page)  # vide tant que l'app n'est pas publique sur Google Play
-    stores = [a["store"]] + ([f"https://play.google.com/store/apps/details?id={android}"] if android else [])
-    return {"@context": "https://schema.org", "@type": "MobileApplication", "name": a["name"],
+    stores = ([a["store"]] if a["sorti"] else []) + ([f"https://play.google.com/store/apps/details?id={android}"] if android else [])
+    out = {"@context": "https://schema.org", "@type": "MobileApplication", "name": a["name"],
             "description": META[page][lang][1], "url": url(lang, page), "inLanguage": lang,
             "operatingSystem": "iOS, Android" if android else "iOS", "sameAs": stores, "isAccessibleForFree": True, "applicationCategory": a["category"],
-            "image": BASE + a["icon"], "screenshot": BASE + a["social"], "installUrl": a["store"],
-            "offers": [{"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
-                       {"@type": "Offer", "name": a["name"] + " Premium", "price": "4.99", "priceCurrency": "EUR", "description": "One-time purchase"}],
+            "image": BASE + a["icon"], "screenshot": BASE + a["social"],
+            "offers": [{"@type": "Offer", "price": "0", "priceCurrency": "EUR"}]
+                      + ([{"@type": "Offer", "name": a["name"] + " Premium", "price": "4.99", "priceCurrency": "EUR", "description": "One-time purchase"}] if a["premium"] else []),
             "author": org, "publisher": org}
+    if stores:
+        out["installUrl"] = stores[0]
+    return out
 
 
 def lang_switch(page, lang):
@@ -254,7 +257,7 @@ def sitemap():
             out += [f'    <xhtml:link rel="alternate" hreflang="{l}" href="{url(l, page)}"/>' for l in langs_of(page)]
             out.append(f'    <xhtml:link rel="alternate" hreflang="x-default" href="{url("en", page)}"/>')
             out.append("  </url>")
-    for p in ["privacy-policy", "prismpractice-privacy-policy", "prismpitch-privacy-policy", "prismflow-privacy-policy"]:
+    for p in [a["politique"] for a in studio.APPS]:
         out.append(f"  <url><loc>{BASE}{p}.html</loc></url>")
     out.append("</urlset>")
     open(os.path.join(OUTPUT, "sitemap.xml"), "w", encoding="utf-8").write("\n".join(out) + "\n")

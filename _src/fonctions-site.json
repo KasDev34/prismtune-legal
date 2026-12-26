@@ -1,4 +1,106 @@
 {
+"encore": [
+{
+"id": "quatre-pistes",
+"texte": {
+"en": "Up to four tracks, one over another",
+"fr": "Jusqu’à quatre pistes, l’une sur l’autre",
+"es": "Hasta cuatro pistas, una sobre otra",
+"de": "Bis zu vier Spuren übereinander",
+"it": "Fino a quattro tracce, una sull’altra",
+"pt-BR": "Até quatro faixas, uma sobre a outra",
+"ar": "حتى أربعة مسارات، واحد فوق الآخر",
+"nl": "Tot vier sporen over elkaar",
+"pl": "Do czterech ścieżek, jedna na drugiej",
+"ru": "До четырёх дорожек, одна поверх другой",
+"tr": "Üst üste dört kanala kadar",
+"id": "Hingga empat trek, saling bertumpuk",
+"ja": "最大4トラックを重ねて録音",
+"ko": "최대 네 개의 트랙을 겹쳐 녹음",
+"zh-Hans": "最多四条音轨，层层叠加"
+}
+},
+{
+"id": "sans-casque",
+"texte": {
+"en": "No cable, no headphones: the speaker sound is removed from your recording",
+"fr": "Sans câble ni casque : le son du haut-parleur est retiré de votre prise",
+"es": "Sin cables ni auriculares: el sonido del altavoz se elimina de la grabación",
+"de": "Ohne Kabel, ohne Kopfhörer: Der Lautsprecherton wird aus der Aufnahme entfernt",
+"it": "Senza cavi né cuffie: il suono dell’altoparlante viene tolto dalla registrazione",
+"pt-BR": "Sem cabo nem fone: o som do alto-falante é removido da gravação",
+"ar": "بلا أسلاك ولا سماعات: يُزال صوت مكبّر الصوت من تسجيلك",
+"nl": "Zonder kabel of koptelefoon: het luidsprekergeluid wordt uit je opname gehaald",
+"pl": "Bez kabla i słuchawek: dźwięk głośnika jest usuwany z nagrania",
+"ru": "Без проводов и наушников: звук динамика убирается из записи",
+"tr": "Kablosuz, kulaklıksız: hoparlör sesi kaydınızdan çıkarılır",
+"id": "Tanpa kabel dan headphone: suara speaker dihapus dari rekaman",
+"ja": "ケーブルもヘッドホンも不要：スピーカーの音は録音から取り除かれます",
+"ko": "케이블도 헤드폰도 없이: 스피커 소리는 녹음에서 제거됩니다",
+"zh-Hans": "不用线也不用耳机：录音中会去掉扬声器的声音"
+}
+},
+{
+"id": "boucles",
+"texte": {
+"en": "Loops of 1, 2 or 4 bars, at the tempo you choose",
+"fr": "Des boucles de 1, 2 ou 4 mesures, au tempo de votre choix",
+"es": "Bucles de 1, 2 o 4 compases, al tempo que elijas",
+"de": "Loops mit 1, 2 oder 4 Takten in deinem Tempo",
+"it": "Loop di 1, 2 o 4 battute, al tempo che scegli",
+"pt-BR": "Loops de 1, 2 ou 4 compassos, no andamento que você escolher",
+"ar": "حلقات من مازورة أو مازورتين أو أربع، بالسرعة التي تختارها",
+"nl": "Loops van 1, 2 of 4 maten, in het tempo dat jij kiest",
+"pl": "Pętle 1-, 2- lub 4-taktowe w wybranym tempie",
+"ru": "Лупы на 1, 2 или 4 такта в выбранном темпе",
+"tr": "Seçtiğiniz tempoda 1, 2 veya 4 ölçülük döngüler",
+"id": "Loop 1, 2, atau 4 birama dengan tempo pilihan Anda",
+"ja": "1、2、4小節のループを好きなテンポで",
+"ko": "원하는 템포로 1, 2, 4마디 루프",
+"zh-Hans": "1、2 或 4 小节循环，速度由你决定"
+}
+},
+{
+"id": "cristal",
+"texte": {
+"en": "Your song grows into a crystal that lights up with the music",
+"fr": "Votre morceau devient un cristal qui s’allume avec la musique",
+"es": "Tu canción se convierte en un cristal que se ilumina con la música",
+"de": "Dein Song wächst zu einem Kristall, der mit der Musik leuchtet",
+"it": "Il tuo brano diventa un cristallo che si illumina con la musica",
+"pt-BR": "Sua música vira um cristal que se ilumina com o som",
+"ar": "تنمو أغنيتك لتصبح بلورة تضيء مع الموسيقى",
+"nl": "Je nummer groeit uit tot een kristal dat oplicht met de muziek",
+"pl": "Twój utwór wyrasta w kryształ, który świeci w rytm muzyki",
+"ru": "Песня превращается в кристалл, который светится вместе с музыкой",
+"tr": "Şarkınız, müzikle ışıldayan bir kristale dönüşür",
+"id": "Lagu Anda tumbuh menjadi kristal yang menyala mengikuti musik",
+"ja": "曲は音楽とともに光る結晶に育ちます",
+"ko": "곡이 음악에 맞춰 빛나는 크리스털로 자랍니다",
+"zh-Hans": "你的歌会长成一块随音乐发光的水晶"
+}
+},
+{
+"id": "export",
+"texte": {
+"en": "Export the crystal video, the whole song or separate WAV tracks",
+"fr": "Exportez la vidéo du cristal, le morceau entier ou les pistes séparées en WAV",
+"es": "Exporta el vídeo del cristal, la canción entera o las pistas separadas en WAV",
+"de": "Exportiere das Kristallvideo, den ganzen Song oder einzelne WAV-Spuren",
+"it": "Esporta il video del cristallo, il brano intero o le tracce separate in WAV",
+"pt-BR": "Exporte o vídeo do cristal, a música inteira ou as faixas separadas em WAV",
+"ar": "صدّر فيديو البلورة أو الأغنية كاملة أو المسارات منفصلة بصيغة WAV",
+"nl": "Exporteer de kristalvideo, het hele nummer of losse WAV-sporen",
+"pl": "Eksportuj film z kryształem, cały utwór lub osobne ścieżki WAV",
+"ru": "Экспорт видео с кристаллом, всей песни или отдельных дорожек WAV",
+"tr": "Kristal videosunu, şarkının tamamını veya ayrı WAV kanallarını dışa aktarın",
+"id": "Ekspor video kristal, lagu utuh, atau trek WAV terpisah",
+"ja": "結晶の動画、曲全体、トラック別WAVを書き出し",
+"ko": "크리스털 영상, 곡 전체, 트랙별 WAV로 내보내기",
+"zh-Hans": "导出水晶视频、整首歌或单独的 WAV 音轨"
+}
+}
+],
 "tune": [
 {
 "id": "prism-caliber",

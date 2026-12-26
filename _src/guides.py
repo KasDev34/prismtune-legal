@@ -191,9 +191,9 @@ def main():
     s = re.sub(r"  <url><loc>[^<]*/guides?[-\w]*\.html</loc>.*?</url>\n", "", s, flags=re.S)
     plus = "".join(f"  <url><loc>{B.url(l, p)}</loc>\n" + "".join(f'    <xhtml:link rel="alternate" hreflang="{x}" href="{B.url(x, p)}"/>\n' for x in LANGS) + f'    <xhtml:link rel="alternate" hreflang="x-default" href="{B.url("en", p)}"/>\n' + "  </url>\n" for p in pages for l in LANGS)
     open(plan, "w", encoding="utf-8").write(s.replace("</urlset>", plus + "</urlset>"))
-    txt = ["# PrismTune Studio", "", "> Four music and sound apps for iPhone and Android. They work offline, with no account, no ads and no tracking. Each one is free, with an optional Premium paid once.", "", "## Apps"]
+    txt = ["# PrismTune Studio", "", "> Music and sound apps for iPhone and Android. They work offline, with no account, no ads and no tracking. They are free, some with an optional Premium paid once.", "", "## Apps"]
     for p, n, _, ios, android in studio.APPS_LIST:
-        txt.append(f"- [{n}]({B.url('en', p)}): {B.META[p]['en'][1]} App Store: https://apps.apple.com/app/{ios}" + (f" Google Play: https://play.google.com/store/apps/details?id={android}" if android else " Android: in testing"))
+        txt.append(f"- [{n}]({B.url('en', p)}): {B.META[p]['en'][1]}" + (" iPhone: coming soon" if studio.fiche(p).get("bientot") else f" App Store: https://apps.apple.com/app/{ios}") + (f" Google Play: https://play.google.com/store/apps/details?id={android}" if android else " Android: in testing"))
     txt += ["", "## Guides"] + [f"- [{g['en']['title']}]({B.url('en', g['slug'])}): {g['en']['desc']}" for g in tous]
     txt += ["", "## Free tools", *[f"- [{studio.t('nav.' + p, 'en')}]({B.url('en', p)})" for p in studio.TOOLS], "", "## Contact", "- contact@prismtunestudio.com"]
     open(os.path.join(B.OUTPUT, "llms.txt"), "w", encoding="utf-8").write("\n".join(txt) + "\n")

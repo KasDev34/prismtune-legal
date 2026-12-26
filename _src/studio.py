@@ -1,7 +1,9 @@
 """Ce que toutes les pages partagent : apps, réseaux sociaux, vidéos, versions, menu et pied de page.
 
 Pour faire évoluer le site, il suffit d'ajouter une ligne ici puis de relancer build.py :
-- nouvelle app      → une ligne dans apps.json (accueil, menus, pied de page, plan du site), sa page source et ses textes
+- nouvelle app      → une ligne dans apps.json (accueil, menus, pied de page, politiques, plan du site), sa page source et ses textes
+                      "bientot": true tant qu'elle n'est pas sur l'App Store (à retirer à la sortie), "android": "" tant qu'elle n'est pas publique,
+                      "premium": false si tout est gratuit, "scene": une scène existante, ou un nouveau nom avec "film" (vidéo en boucle)
 - nouveau lieu      → une ligne dans moments.json (page PrismFlow)
 - page en quelques langues seulement (ex. un guide) → PAGE_LANGS
 - nouveau réseau    → SOCIAL (une adresse vide = réseau prêt mais pas affiché)
@@ -101,7 +103,7 @@ def footer(page, lang):
     apps = "".join(f'<li><a href="{p}.html">{n}</a></li>' for p, n, *_ in APPS_LIST)
     links = lambda items: "".join(f'<li><a href="{h}">{e(k, lang)}</a></li>' for h, k in items)
     guides = f'<li><a href="guides.html">{GUIDE_NOM.get(lang, "Guides")}</a></li>' if lang in GUIDE_LANGS else ""  # langues où tous les guides sont traduits (guides.py)
-    policies = "".join(f'<li><a href="{"" if p == "prismtune" else p + "-"}privacy-policy.html">{n}</a></li>' for p, n, *_ in APPS_LIST)
+    policies = "".join(f'<li><a href="{fiche(p)["politique"]}.html">{n}</a></li>' for p, n, *_ in APPS_LIST)
     return f'''<footer>
     <div class="foot">
       <div class="who">
@@ -148,20 +150,24 @@ def tools(lang):
     return f'''<div class="toolpair"><a class="tuner" href="tuner.html"><span class="fan" dir="ltr" aria-hidden="true">{"<i></i>" * 9}</span><b>{e("nav.tuner", lang)}</b></a><a class="metro" href="metronome.html"><span class="bars" dir="ltr" aria-hidden="true"><i></i><i></i><i></i><i></i></span><b>{e("nav.metronome", lang)}</b></a><a class="slow" href="slowdown.html"><span class="etire" dir="ltr" aria-hidden="true">{"<i></i>" * 8}</span><b>{e("nav.slowdown", lang)}</b></a></div>'''
 
 
-def entest(lang):
-    x = e("news.test", lang)
+def minuscule(x, lang):
     return x if lang == "de" else x[0].lower() + x[1:]
+
+
+def entest(lang):
+    return minuscule(e("news.test", lang), lang)
 
 
 def stores(app, lang, scan=False):
     _, n, i, ios, android = next(x for x in APPS_LIST if x[0] == app)
     apple = lang if os.path.exists(os.path.join(os.path.dirname(SRC), "img", "badges", f"white-{lang}.svg")) else "en"
-    out = f'<a class="badge-store" href="https://apps.apple.com/app/{ios}" target="_blank" rel="noopener"><img src="img/badges/white-{apple}.svg" alt="App Store" height="48"></a>'
+    sorti = not fiche(app).get("bientot")
+    out = f'<a class="badge-store" href="https://apps.apple.com/app/{ios}" target="_blank" rel="noopener"><img src="img/badges/white-{apple}.svg" alt="App Store" height="48"></a>' if sorti else f'<span class="bientot">iPhone{": " if lang != "fr" else " : "}{minuscule(e("news.review", lang), lang)}</span>'
     if not android:
         out += f'<span class="bientot">Android{": " if lang != "fr" else " : "}{entest(lang)}</span>'
     if android:
         out += f'<a class="badge-store" href="https://play.google.com/store/apps/details?id={android}" target="_blank" rel="noopener"><img src="img/badges/gplay-{lang}.png" alt="Google Play" height="48"></a>'
-    if scan:  # ordinateur seulement (site.css) ; l'adresse #get ouvre la bonne boutique sur le téléphone (studio.js)
+    if scan and (sorti or android):  # ordinateur seulement (site.css) ; l'adresse #get ouvre la bonne boutique sur le téléphone (studio.js)
         out += f'<span class="scan"><img src="img/qr-{app}.svg" alt="" width="88" height="88" loading="lazy"><small>{e("get.scan", lang)}</small></span>'
     return f'<div class="stores">{out}</div>'
 
@@ -179,7 +185,7 @@ def files(lang):
     return f'<div class="files">{out}</div>'
 
 
-# ---------- Nouveau site (décembre 2026) : une scène, un son, quatre apps ----------
+# ---------- Nouveau site (décembre 2026) : une scène, un son, une app par mot ----------
 def fiche(app):
     return next(a for a in APPS if a["id"] == app)
 
@@ -216,6 +222,9 @@ def scene(scenes, mots, lang, cls=""):
     """La scène : dessins, lueur, grands mots et réglages. Tout le texte est dans la page, même sans JavaScript."""
     plans = {"cristal": '<div class="vue" data-s="cristal"><canvas></canvas></div>', "pistes": '<div class="vue" data-s="pistes"><canvas></canvas></div>', "corde": '<div class="vue" data-s="corde"><canvas></canvas></div>',
              "lieu": '<div class="vue" data-s="lieu"><video data-src="lieux/chalet.mp4" poster="lieux/chalet.jpg" muted loop playsinline preload="none"></video></div>'}
+    for a in APPS:  # une app peut apporter son propre film
+        if a.get("film"):
+            plans[a["scene"]] = f'<div class="vue film" data-s="{a["scene"]}"{" data-empile" if a.get("empile") else ""}><video data-src="{a["film"]}.mp4" poster="{a["film"]}.jpg" muted loop playsinline preload="none"></video></div>'
     txt = data(lang, on="play.on", off="play.off", bas="string.low", haut="string.high", juste="string.ok", unite="string.unit", note="string.name", stop="anim.off", go="anim.on")
     return f'''<section class="scene {cls}" data-scene="{scenes[0]}" {txt}>
       <div class="vues" aria-hidden="true">{"".join(plans[x] for x in scenes)}<i class="lueur"></i></div>
@@ -277,22 +286,23 @@ def installer(page, lang):
         return ""
     a = fiche(page)
     play = f"https://play.google.com/store/apps/details?id={a['android']}" if a["android"] else ""
-    return f'''<div class="prendre" hidden data-ios="https://apps.apple.com/app/{a["ios"]}" data-android="{play}" style="--ac:{a["accent"]}"><img src="{petite(a["icone"])}" alt="" width="44" height="44" loading="lazy"><p><b>{a["nom"]}</b><small>{e("get.free", lang)}</small></p><a href="#premium">{e("get.install", lang)}</a></div>'''
+    return f'''<div class="prendre" hidden data-ios="{"" if a.get("bientot") else "https://apps.apple.com/app/" + a["ios"]}" data-android="{play}" style="--ac:{a["accent"]}"><img src="{petite(a["icone"])}" alt="" width="44" height="44" loading="lazy"><p><b>{a["nom"]}</b><small>{e("get.free", lang)}</small></p><a href="#premium">{e("get.install", lang)}</a></div>'''
 
 
 def preuves(page, lang):
+    """« image#bas » dans apps.json : montre le bas de l'écran (une fenêtre ouverte en bas, par exemple)."""
     a, out = fiche(page), ""
     for i, vues in enumerate(a["preuves"], 1):
         k = f"proof.{a['cle']}.{i}"
         img = "".join(f'<video data-src="{v}" poster="{v[:-4]}.jpg" aria-label="{esc(t(k, lang))}" width="552" height="1200" muted loop playsinline preload="none"></video>' if v.endswith(".mp4")
-                      else f'<img src="{local(v, lang)}" alt="{esc(t(k, lang))}" width="552" height="1200" loading="lazy">' for v in vues)
+                      else f'<img{" class=" + chr(34) + "bas" + chr(34) if v.endswith("#bas") else ""} src="{local(v.split("#")[0], lang)}" alt="{esc(t(k, lang))}" width="552" height="1200" loading="lazy">' for v in vues)
         out += f'<div class="preuve n{len(vues)}"><div class="t"><h2>{e(k, lang)}</h2><p>{e(k + ".t", lang)}</p></div><div class="v">{img}</div></div>'
     return f'<section class="preuves" style="--ac:{a["accent"]}">{out}</section>'
 
 
 def rangs(lang):
     out = "".join(f'<a class="rang" href="{a["id"]}.html" style="--c:{a["accent"]};--e:{a["encre"]}"><h3>{a["nom"]}</h3><p>{e("kind." + a["id"], lang)}</p><img src="{local(a["ecran"], lang)}" alt="" width="552" height="1200" loading="lazy"></a>' for a in APPS)
-    return f'<section class="rangs" id="apps"><h2 class="cache">{e("home.apps", lang)}</h2>{out}</section>'
+    return f'<section class="rangs" id="apps" style="--n:{len(APPS)}"><h2 class="cache">{e("home.apps", lang)}</h2>{out}</section>'
 
 
 def _guide_langs():
@@ -319,15 +329,19 @@ def questions(page, lang):
     """Questions fréquentes d'une app (questions.json, 15 langues), avec leurs données structurées."""
     q = json.load(open(os.path.join(SRC, "questions.json"), encoding="utf-8"))
     app = page.split("/")[-1].removesuffix(".html")
-    paires = [(q[k + ".q"][lang], q[k + ".a"][lang]) for k in (f"{app}.1", f"{app}.2", "tous")]
+    paires = [(q[k + ".q"][lang], q[k + ".a"][lang]) for k in (f"{app}.1", f"{app}.2", "tous" if fiche(app).get("premium", True) else "gratuite")]
     data = {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": lang, "mainEntity": [{"@type": "Question", "name": a, "acceptedAnswer": {"@type": "Answer", "text": b}} for a, b in paires]}
     return (f'<section class="twoq questions"><div><h2>{esc(q["titre"][lang], quote=False)}</h2></div><div>' + "".join(f"<h3>{esc(a, quote=False)}</h3><p>{esc(b, quote=False)}</p>" for a, b in paires)
             + f'</div></section><script type="application/ld+json">{json.dumps(data, ensure_ascii=False)}</script>')
 
 
+def politiques():
+    return " · ".join(f'<a href="{a["politique"]}.html">{a["nom"]}</a>' for a in APPS)
+
+
 def fill(s, page, lang):
     """Remplace <!--bloc--> et [[clé]] dans une page source."""
-    blocks = {"accueil": lambda: accueil(lang), "rangs": lambda: rangs(lang), "heros": lambda: heros(page, lang), "preuves": lambda: preuves(page, lang), "mur": lambda: mur(page, lang), "entete": lambda: header(page, lang), "pied": lambda: footer(page, lang) + installer(page, lang), "videos": lambda: videos(lang), "videos4": lambda: videos(lang, 4),
+    blocks = {"politiques": politiques, "accueil": lambda: accueil(lang), "rangs": lambda: rangs(lang), "heros": lambda: heros(page, lang), "preuves": lambda: preuves(page, lang), "mur": lambda: mur(page, lang), "entete": lambda: header(page, lang), "pied": lambda: footer(page, lang) + installer(page, lang), "videos": lambda: videos(lang), "videos4": lambda: videos(lang, 4),
               "versions": lambda: news(lang), "versions2": lambda: news(lang, 3, True), "outils": lambda: tools(lang), "questions": lambda: questions(page, lang), "reseaux": lambda: social_links(lang),
               "stores-pitch": lambda: stores("prismpitch", lang), "fichiers": lambda: files(lang), "ecrans-pitch": lambda: screens("pitch", lang), "ecrans-practice": lambda: screens("practice", lang)}
     for k, f in blocks.items():

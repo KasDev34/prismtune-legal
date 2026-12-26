@@ -3,7 +3,7 @@ import * as son from './son.js';
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const S = $('.scene'), T = S.dataset, base = new URL('..', import.meta.url).href;
 const calme = matchMedia('(prefers-reduced-motion: reduce)').matches, eco = navigator.connection?.saveData;
-const plans = Object.fromEntries($$('.vue', S).map(p => [p.dataset.s, p])), liens = $$('.verbes a', S), lueur = $('.lueur', S), parts = $$('.part', S), film = $('video', S);
+const plans = Object.fromEntries($$('.vue', S).map(p => [p.dataset.s, p])), liens = $$('.verbes a', S), lueur = $('.lueur', S), parts = $$('.part', S), film = plans.lieu && $('video', plans.lieu);
 const etroit = () => innerWidth < 860;
 let vue = '', cents = -34, voix = [1, 1, 1], marche = !calme, visible = true, vibre = 0, c3 = null, avant = 0, dprMax = 2, lent = 0, L = { x: 0, y: 0, k: 1 };
 
@@ -65,19 +65,22 @@ function anime() { const on = marche && visible && !document.hidden; son.roule(o
 const vent = ['cimes', 'braises'].map(n => { const a = new Audio(); a.loop = true; a.preload = 'none'; a.src = base + `lieux/${n}.m4a`; a.volume = 0; return a; });
 let fondu; function souffle() { const nuit = vue === 'lieu' && son.etat.son; clearInterval(fondu); let pas = 0; if (nuit) vent.forEach(a => a.play().catch(() => {})); fondu = setInterval(() => { let fini = true; const bout = ++pas > 40; // Safari iPhone ignore volume : on coupe quand même au bout de 2 s
      vent.forEach((a, i) => { const but = nuit ? [.8, .5][i] : 0, d = but - a.volume; if (Math.abs(d) > .03 && !bout) { a.volume = Math.max(0, Math.min(1, a.volume + Math.sign(d) * .03)); fini = false; } else if (!but) a.pause(); }); if (fini) clearInterval(fondu); }, 50); }
+// Une voix, puis une autre par-dessus : les trois voix du morceau entrent l’une après l’autre.
+let tours; function empile() { clearInterval(tours); if (!plans[vue] || !('empile' in plans[vue].dataset)) return; let n = 1; const pose = () => { son.etat.voix = [1, n > 1 ? 1 : 0, n > 2 ? 1 : 0]; }; pose(); tours = setInterval(() => { if (!son.etat.son) return; n = n % 4 + 1; pose(); }, 5000); }
 function choisit(s, a) {
   vue = s; S.dataset.scene = s; for (const k in plans) plans[k].classList.toggle('on', k === s); $$('.regl', S).forEach(r => r.classList.toggle('on', r.dataset.s === s));
   if (a) { liens.forEach(l => l.setAttribute('aria-pressed', l === a)); $$('.fiche', S).forEach(f => f.classList.toggle('on', f.id === 'f-' + a.dataset.app)); }
   son.etat.re = s === 'corde' ? cents : 0; son.etat.voix = s === 'pistes' ? voix : [1, 1, 1]; if (s !== 'pistes') vitesse(1);
   const nuit = s === 'lieu'; if (nuit) son.allure(.6); son.musique(nuit ? 0 : 1, nuit ? 400 : 9000, nuit ? 1.6 : .15); if (s === 'corde') son.pince(62, cents);
-  if (film) { if (nuit && marche && !eco) { if (!film.src) film.src = film.dataset.src; film.play().catch(() => {}); } else film.pause(); }
+  for (const k in plans) { const v = $('video', plans[k]); if (v) { if (k === s && marche && !eco) { if (!v.src) v.src = v.dataset.src; v.play().catch(() => {}); } else v.pause(); } }
+  empile();
   souffle(); redessine();
 }
 liens.forEach(l => { l.setAttribute('role', 'button'); l.addEventListener('click', e => { if (e.metaKey || e.ctrlKey) return; e.preventDefault(); choisit(l.dataset.scene, l); }); l.addEventListener('keydown', e => { if (e.key === ' ') { e.preventDefault(); l.click(); } }); });
 
 // ---- réglages
 const bt = $('.ecoute', S); bt.onclick = async () => { const on = !son.etat.son; await son.allume(on); bt.classList.toggle('on', on); $('span', bt).textContent = on ? T.off : T.on; anime(); souffle(); if (on && vue === 'corde') son.pince(62, cents); };
-const ps = $('.pause', S), etatPause = () => { ps.classList.toggle('on', !marche); ps.setAttribute('aria-label', marche ? T.stop : T.go); }; ps.onclick = () => { marche = !marche; etatPause(); if (film && vue === 'lieu') marche ? choisit(vue) : film.pause(); anime(); }; etatPause();
+const ps = $('.pause', S), etatPause = () => { ps.classList.toggle('on', !marche); ps.setAttribute('aria-label', marche ? T.stop : T.go); }; ps.onclick = () => { marche = !marche; etatPause(); const v = plans[vue] && $('video', plans[vue]); if (v) marche ? choisit(vue) : v.pause(); anime(); }; etatPause();
 function vitesse(v) { son.allure(v); $$('.vit button', S).forEach(b => b.setAttribute('aria-pressed', +b.dataset.r === v)); }
 $$('.vit button', S).forEach(b => b.onclick = () => vitesse(+b.dataset.r));
 function pose(v) { voix = v; son.etat.voix = v; parts.forEach((b, i) => b.setAttribute('aria-pressed', !!v[i])); $('.seule', S)?.setAttribute('aria-pressed', v.join() === '1,0,0'); redessine(); }

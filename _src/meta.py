@@ -37,6 +37,23 @@ META = {
  "pt": ("PrismPitch – Afinador de violão e metrônomo", "Afinador cromático para violão, guitarra, baixo, ukulele, violino e voz, e metrônomo estável com tap tempo. O som do microfone fica no celular. Sem anúncios."),
  "ar": ("PrismPitch – مدوزن غيتار ومترونوم لآيفون وأندرويد", "مدوزن كروماتي للغيتار والباص والأوكوليلي والكمان والصوت، ومترونوم ثابت مع تحديد الإيقاع بالنقر. يبقى صوت الميكروفون على هاتفك. بلا إعلانات."),
 },
+"prismencore": {
+ "en": ("PrismEncore – Loop recorder and multitrack for iPhone", "With PrismEncore, tap a beat, sing over it, add a harmony. No cable, no headphones. Free, no account, no ads."),
+ "fr": ("PrismEncore – Enregistreur multipiste et boucles sur iPhone", "Avec PrismEncore, tapez un rythme, chantez par-dessus, ajoutez une harmonie. Sans câble ni casque. Gratuit, sans compte ni publicité."),
+ "es": ("PrismEncore – Grabadora multipista y loops para iPhone", "Con PrismEncore, marca un ritmo, canta encima y añade una armonía. Sin cables ni auriculares. Gratis, sin cuenta ni anuncios."),
+ "de": ("PrismEncore – Loop-Recorder und Mehrspur fürs iPhone", "Mit PrismEncore klopfst du einen Rhythmus, singst darüber und fügst eine Harmonie hinzu. Ohne Kabel, ohne Kopfhörer. Kostenlos, ohne Konto, ohne Werbung."),
+ "it": ("PrismEncore – Registratore multitraccia e loop per iPhone", "Con PrismEncore batti un ritmo, ci canti sopra, aggiungi un’armonia. Senza cavi né cuffie. Gratis, senza account né pubblicità."),
+ "pt": ("PrismEncore – Gravador multipista e loops para iPhone", "Com o PrismEncore, bata um ritmo, cante por cima e adicione uma harmonia. Sem cabo nem fone. Grátis, sem conta nem anúncios."),
+ "ar": ("PrismEncore – مسجّل حلقات متعدد المسارات لآيفون", "مع PrismEncore، انقر إيقاعًا، وغنِّ فوقه، وأضف تناغمًا. بلا أسلاك ولا سماعات. مجاني، بلا حساب ولا إعلانات."),
+ "nl": ("PrismEncore – Looprecorder met meerdere sporen voor iPhone", "Met PrismEncore tik je een ritme, zing je eroverheen en voeg je een tweede stem toe. Zonder kabel, zonder koptelefoon. Gratis, zonder account of reclame."),
+ "pl": ("PrismEncore – Wielościeżkowy looper na iPhone’a", "Z PrismEncore wystukaj rytm, zaśpiewaj na nim, dodaj harmonię. Bez kabla i bez słuchawek. Za darmo, bez konta i reklam."),
+ "ru": ("PrismEncore – Многодорожечный лупер для iPhone", "С PrismEncore настучите ритм, спойте поверх, добавьте второй голос. Без проводов и наушников. Бесплатно, без аккаунта и рекламы."),
+ "tr": ("PrismEncore – iPhone için çok kanallı döngü kaydı", "PrismEncore ile bir ritim vurun, üstüne söyleyin, bir armoni ekleyin. Kablosuz, kulaklıksız. Ücretsiz, hesapsız, reklamsız."),
+ "id": ("PrismEncore – Perekam loop multitrek untuk iPhone", "Dengan PrismEncore, ketuk irama, bernyanyi di atasnya, tambahkan harmoni. Tanpa kabel, tanpa headphone. Gratis, tanpa akun dan iklan."),
+ "ja": ("PrismEncore – iPhone用マルチトラックループ録音", "PrismEncoreなら、リズムを叩き、その上で歌い、ハーモニーを重ねられます。ケーブルもヘッドホンも不要です。無料、アカウントも広告もなし。"),
+ "ko": ("PrismEncore – iPhone용 멀티트랙 루프 녹음", "PrismEncore로 리듬을 두드리고, 그 위에 노래하고, 화음을 더하세요. 케이블도 헤드폰도 필요 없습니다. 무료, 계정과 광고 없음."),
+ "zh": ("PrismEncore – iPhone 多轨循环录音", "用 PrismEncore 敲出节奏，在上面唱歌，再加上和声。不用线，也不用耳机。免费，无需账号，没有广告。"),
+},
 "prismflow": {
  "en": ("PrismFlow – Sleep sounds, focus timer and breathing", "Calm sounds to fall asleep (rain, waves, white noise), a 25/5 focus timer and guided breathing. No microphone, no health data, no ads."),
  "fr": ("PrismFlow – Sons pour dormir, concentration et respiration", "Sons calmes pour s'endormir (pluie, vagues, bruit blanc), minuteur de concentration 25/5 et respiration guidée. Sans micro, sans données de santé, sans pub."),
@@ -50,5 +67,6 @@ META = {
 
 # Données des apps pour Google (schema.org) : tirées de apps.json, la seule liste à modifier.
 import json as _json, os as _os  # noqa: E402
-APPS = {a["id"]: {"name": a["nom"], "category": a["categorie"], "store": "https://apps.apple.com/app/" + a["ios"], "icon": a["icone"].split("?")[0], "social": f"img/social-{a['id']}.jpg"}
+APPS = {a["id"]: {"name": a["nom"], "category": a["categorie"], "store": "https://apps.apple.com/app/" + a["ios"], "icon": a["icone"].split("?")[0], "social": f"img/social-{a['id']}.jpg",
+                  "sorti": not a.get("bientot"), "premium": a.get("premium", True)}
         for a in _json.load(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "apps.json"), encoding="utf-8"))}
