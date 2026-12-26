@@ -1,4 +1,5 @@
-"""Guides du site : un fichier guides/<adresse>.md par guide, en anglais et en français.
+"""Guides du site : un fichier guides/<adresse>.md par guide, une partie « == langue » par langue.
+Une langue apparaît sur le site quand elle est présente dans TOUS les guides (studio.GUIDE_LANGS) et que ses mots sont dans UI et DATES.
 Usage (après build.py) : python3 -I _src/guides.py   → pages guide-*.html, guides.html, fr/…, sitemap.xml et llms.txt.
 Format : « app: », « related: », puis « == langue » avec title, seo, desc, short, « # section », « - **mot** texte », « | tableau | », « ? question ».
 """
@@ -8,17 +9,34 @@ import build as B  # noqa: E402
 import studio  # noqa: E402
 
 DATE = "2026-12-25"
-LANGS = ["en", "fr"]
-MOIS = "janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split()
+LANGS = studio.GUIDE_LANGS
 UI = {"en": {"h": "Guides", "sub": "Clear answers about music, practice, tuning and calm sounds.", "short": "The short answer", "faq": "Questions", "more": "Other guides", "get": "Try {}",
-             "free": "Free, no account, no ads.", "by": "Written by PrismTune Studio, the makers of {}. Updated {}.", "date": "December 25, 2026", "seo": "Guides: music, practice, tuning, calm sounds – PrismTune Studio"},
+             "free": "Free, no account, no ads.", "by": "Written by PrismTune Studio, the makers of {}. Updated {}.", "seo": "Guides: music, practice, tuning, calm sounds – PrismTune Studio"},
       "fr": {"h": "Guides", "sub": "Des réponses claires sur la musique, le travail d'un morceau, l'accordage et les sons calmes.", "short": "La réponse courte", "faq": "Questions", "more": "Les autres guides", "get": "Essayer {}",
-             "free": "Gratuit, sans compte, sans publicité.", "by": "Écrit par PrismTune Studio, qui fabrique {}. Mis à jour le {}.", "date": "25 décembre 2026", "seo": "Guides : musique, travail, accordage, sons calmes – PrismTune Studio"}}
+             "free": "Gratuit, sans compte, sans publicité.", "by": "Écrit par PrismTune Studio, qui fabrique {}. Mis à jour le {}.", "seo": "Guides : musique, travail, accordage, sons calmes – PrismTune Studio"},
+      "es": {"h": "Guías", "sub": "Respuestas claras sobre música, práctica, afinación y sonidos tranquilos.", "short": "La respuesta corta", "faq": "Preguntas", "more": "Otras guías", "get": "Prueba {}",
+             "free": "Gratis, sin cuenta y sin anuncios.", "by": "Escrito por PrismTune Studio, creador de {}. Actualizado el {}.", "seo": "Guías: música, práctica, afinación y sonidos – PrismTune Studio"},
+      "de": {"h": "Ratgeber", "sub": "Klare Antworten rund um Musik, Üben, Stimmen und ruhige Klänge.", "short": "Kurz gesagt", "faq": "Fragen", "more": "Weitere Ratgeber", "get": "{} ausprobieren",
+             "free": "Kostenlos, ohne Konto, ohne Werbung.", "by": "Von PrismTune Studio, den Machern von {}. Aktualisiert am {}.", "seo": "Ratgeber: Musik, Üben, Stimmen, Klänge – PrismTune Studio"},
+      "it": {"h": "Guide", "sub": "Risposte chiare su musica, studio, accordatura e suoni rilassanti.", "short": "La risposta breve", "faq": "Domande", "more": "Altre guide", "get": "Prova {}",
+             "free": "Gratis, senza account, senza pubblicità.", "by": "Scritto da PrismTune Studio, che realizza {}. Aggiornato il {}.", "seo": "Guide: musica, studio, accordatura, suoni – PrismTune Studio"},
+      "pt": {"h": "Guias", "sub": "Respostas claras sobre música, estudo, afinação e sons calmos.", "short": "A resposta curta", "faq": "Perguntas", "more": "Outros guias", "get": "Experimente o {}",
+             "free": "Grátis, sem conta, sem anúncios.", "by": "Escrito pelo PrismTune Studio, criador do {}. Atualizado em {}.", "seo": "Guias: música, estudo, afinação e sons – PrismTune Studio"},
+      "ja": {"h": "ガイド", "sub": "音楽、練習、チューニング、静かな音についての、わかりやすい答え。", "short": "結論", "faq": "よくある質問", "more": "ほかのガイド", "get": "{}を試す",
+             "free": "無料。アカウントも広告もありません。", "by": "執筆：PrismTune Studio（{}の開発元）。更新日：{}", "seo": "ガイド：音楽・練習・チューニング・静かな音 – PrismTune Studio"}}
+MOIS = {"fr": "janvier février mars avril mai juin juillet août septembre octobre novembre décembre",
+        "es": "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre",
+        "de": "Januar Februar März April Mai Juni Juli August September Oktober November Dezember",
+        "it": "gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre",
+        "pt": "janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro"}
+DATES = {"fr": "{j} {m} {a}", "es": "{j} de {m} de {a}", "de": "{j}. {m} {a}", "it": "{j} {m} {a}", "pt": "{j} de {m} de {a}", "ja": "{a}年{n}月{j}日"}
 
 
 def jour(d, lang):
     a, m, j = d.split("-")
-    return f"{int(j)} {MOIS[int(m) - 1]} {a}" if lang == "fr" else f"{datetime.date(2000, int(m), 1):%B} {int(j)}, {a}"
+    if lang == "en":
+        return f"{datetime.date(2000, int(m), 1):%B} {int(j)}, {a}"
+    return DATES[lang].format(a=a, j=int(j), n=int(m), m=MOIS[lang].split()[int(m) - 1] if lang in MOIS else "")
 
 
 def lire(path):
@@ -144,8 +162,8 @@ def main():
         for page, corpsl in pages.items():
             B.META[page] = {l: (UI[l]["seo"], UI[l]["sub"]) if page == "guides" else (data[page][l]["seo"], data[page][l]["desc"]) for l in LANGS}
             tmp = os.path.join(B.SRC, page + ".html")
-            open(tmp, "w", encoding="utf-8").write(avant + "<main>" + "".join(f'<div lang="{l}">{corpsl[l]}</div>' for l in LANGS) + "</main>" + apres)
             for l in LANGS:
+                open(tmp, "w", encoding="utf-8").write(avant + f'<main><div lang="{l}">{corpsl[l]}</div></main>' + apres)
                 B.build(page, l)
                 # lang.js enverrait un visiteur allemand vers de/guide-….html, qui n'existe pas : pas de redirection ici
                 f = os.path.join(B.OUTPUT, "" if l == "en" else l, page + ".html")
@@ -157,7 +175,7 @@ def main():
     plan = os.path.join(B.OUTPUT, "sitemap.xml")
     s = open(plan, encoding="utf-8").read()
     s = re.sub(r"  <url><loc>[^<]*/guides?[-\w]*\.html</loc>.*?</url>\n", "", s, flags=re.S)
-    plus = "".join(f"  <url><loc>{B.url(l, p)}</loc>\n" + "".join(f'    <xhtml:link rel="alternate" hreflang="{x}" href="{B.url(x, p)}"/>\n' for x in LANGS) + "  </url>\n" for p in pages for l in LANGS)
+    plus = "".join(f"  <url><loc>{B.url(l, p)}</loc>\n" + "".join(f'    <xhtml:link rel="alternate" hreflang="{x}" href="{B.url(x, p)}"/>\n' for x in LANGS) + f'    <xhtml:link rel="alternate" hreflang="x-default" href="{B.url("en", p)}"/>\n' + "  </url>\n" for p in pages for l in LANGS)
     open(plan, "w", encoding="utf-8").write(s.replace("</urlset>", plus + "</urlset>"))
     txt = ["# PrismTune Studio", "", "> Four music and sound apps for iPhone and Android. They work offline, with no account, no ads and no tracking. Each one is free, with an optional Premium paid once.", "", "## Apps"]
     for p, n, _, ios, android in studio.APPS_LIST:

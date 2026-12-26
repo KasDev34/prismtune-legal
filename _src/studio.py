@@ -100,7 +100,7 @@ def header(page, lang):
 def footer(page, lang):
     apps = "".join(f'<li><a href="{p}.html">{n}</a></li>' for p, n, *_ in APPS_LIST)
     links = lambda items: "".join(f'<li><a href="{h}">{e(k, lang)}</a></li>' for h, k in items)
-    guides = '<li><a href="guides.html">Guides</a></li>' if lang in ("en", "fr") else ""  # pages en anglais et en français seulement (guides.py)
+    guides = f'<li><a href="guides.html">{GUIDE_NOM.get(lang, "Guides")}</a></li>' if lang in GUIDE_LANGS else ""  # langues où tous les guides sont traduits (guides.py)
     policies = "".join(f'<li><a href="{"" if p == "prismtune" else p + "-"}privacy-policy.html">{n}</a></li>' for p, n, *_ in APPS_LIST)
     return f'''<footer>
     <div class="foot">
@@ -295,9 +295,20 @@ def rangs(lang):
     return f'<section class="rangs" id="apps"><h2 class="cache">{e("home.apps", lang)}</h2>{out}</section>'
 
 
+def _guide_langs():
+    """Langues des guides : seulement celles où TOUS les guides sont traduits, dans l'ordre du menu."""
+    d = os.path.join(SRC, "guides")
+    vues = [set(re.findall(r"^== (\w+)$", open(os.path.join(d, f), encoding="utf-8").read(), re.M)) for f in os.listdir(d) if f.endswith(".md")]
+    return [x for x in "en fr es de it pt ar nl pl ru tr id ja ko zh".split() if all(x in v for v in vues)]
+
+
+GUIDE_LANGS = _guide_langs()
+GUIDE_NOM = {"es": "Guías", "de": "Ratgeber", "it": "Guide", "pt": "Guias", "ja": "ガイド"}
+
+
 def guide(slug, lang):
-    """Renvoi vers un guide (guides/<slug>.md) : anglais et français seulement, vide ailleurs."""
-    if lang not in ("en", "fr"):
+    """Renvoi vers un guide (guides/<slug>.md) : vide dans les langues où les guides ne sont pas traduits."""
+    if lang not in GUIDE_LANGS:
         return ""
     texte = open(os.path.join(SRC, "guides", f"guide-{slug}.md"), encoding="utf-8").read().split(f"== {lang}\n")[1]
     d = dict(re.findall(r"^(title|desc): (.*)$", texte.split("\n# ")[0], re.M))
