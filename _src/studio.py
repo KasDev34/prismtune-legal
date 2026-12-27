@@ -88,7 +88,7 @@ def header(page, lang):
     others = [("videos", "nav.videos"), ("news", "nav.news"), ("press", "nav.press")]
     burger = apps + '<hr>' + guides % ("<span><b>", "</b></span>") + tools + "".join(f'<a href="{p}.html"{here(p)}><span><b>{e(k, lang)}</b></span></a>' for p, k in others) + f'<a href="./#contact"><span><b>{e("nav.contact", lang)}</b></span></a>'
     return f'''<header class="top">
-    <a class="brand" href="./"><img src="{petite("img/studio-icon.png")}" alt="" width="32" height="32">PrismTune Studio</a>
+    <a class="brand" href="./"><img class="logo" src="img/logo-studio.webp" alt="PrismTune Studio" width="840" height="160"></a>
     <nav class="nav">
       {menu("nav.menu", burger, False).replace('class="menu"', 'class="menu burger"')}
       {menu("nav.apps", apps, page in NAME)}
@@ -110,7 +110,7 @@ def footer(page, lang):
     return f'''<footer>
     <div class="foot">
       <div class="who">
-        <p class="brand"><img src="{petite("img/studio-icon.png")}" alt="" width="32" height="32">PrismTune Studio</p>
+        <p class="brand"><img class="logo" src="img/logo-studio.webp" alt="PrismTune Studio" width="840" height="160"></p>
         <p>{e("foot.tag", lang)}</p>
         <h2>{e("foot.follow", lang)}</h2>
         {social_links(lang)}
@@ -182,7 +182,7 @@ def screens(app, lang):
 def files(lang):
     """Dossier de presse : fabriqué par vf-tc/site-presse.py dans presse/."""
     size = lambda f: f"{os.path.getsize(os.path.join(os.path.dirname(SRC), 'presse', f)) / 1e6:.1f}".replace(".", "," if lang == "fr" else ".") + (" Mo" if lang == "fr" else " MB")
-    out = f'<a href="presse/PrismTuneStudio-logos.zip"><img src="img/studio-icon.png?v=2" alt="" width="180" height="180" loading="lazy">{e("press.logos", lang)}<small>ZIP, {size("PrismTuneStudio-logos.zip")}</small></a>'
+    out = f'<a href="presse/PrismTuneStudio-logos.zip"><img src="img/studio-icon.png?v=3" alt="" width="180" height="180" loading="lazy">{e("press.logos", lang)}<small>ZIP, {size("PrismTuneStudio-logos.zip")}</small></a>'
     for p, n, i, *_ in APPS_LIST:
         out += f'<a href="presse/{n}-screenshots.zip"><img src="{fiche(p)["icone"]}" alt="" width="180" height="180" loading="lazy">{n}<small>{e("press.shots", lang)}. ZIP, {size(n + "-screenshots.zip")}</small></a>'
     return f'<div class="files">{out}</div>'
