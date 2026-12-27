@@ -224,7 +224,7 @@ def reglages(scenes, lang):
 def scene(scenes, mots, lang, cls=""):
     """La scène : dessins, lueur, grands mots et réglages. Tout le texte est dans la page, même sans JavaScript."""
     plans = {"cristal": '<div class="vue" data-s="cristal"><canvas></canvas></div>', "pistes": '<div class="vue" data-s="pistes"><canvas></canvas></div>', "corde": '<div class="vue" data-s="corde"><canvas></canvas></div>',
-             "lieu": '<div class="vue" data-s="lieu"><video data-src="lieux/chalet-grand.mp4" data-petit="lieux/chalet.mp4" poster="lieux/chalet.jpg" muted loop playsinline preload="none"></video></div>'}
+             "lieu": '<div class="vue" data-s="lieu"><video data-src="lieux/feu-4k.mp4" data-petit="lieux/feu-4k-petit.mp4" poster="lieux/feu-4k.jpg" style="object-position:50% 12%" muted loop playsinline preload="none"></video></div>'}
     for a in APPS:  # une app peut apporter son propre film
         if a.get("film"):
             petit = ' data-petit="' + a["film"] + '-petit.mp4"' if a.get("petit") else ""  # film plus léger pour les téléphones
