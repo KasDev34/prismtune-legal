@@ -572,5 +572,6 @@
 "Volume, mute and solo for each track; redo one without touching the others": "トラックごとに音量・ミュート・ソロ。ほかに触れず1つだけ録り直せます",
 "Your song grows into a crystal that lights up with the music": "曲は音楽とともに光る結晶に育ちます",
 "Export the crystal video, the whole song or separate WAV tracks": "結晶の動画、曲全体、トラック別WAVを書き出し",
-"Read the PrismEncore privacy policy": "PrismEncoreプライバシーポリシーを読む"
+"Read the PrismEncore privacy policy": "PrismEncoreプライバシーポリシーを読む",
+"Fixed: Particle Storm now fills the whole screen, its particles no longer gather at the edges": "修正：Particle Storm が画面全体に広がるようになり、粒子が端に偏らなくなりました"
 }

@@ -572,5 +572,6 @@
 "Volume, mute and solo for each track; redo one without touching the others": "Volume, bisu, dan solo untuk tiap trek; rekam ulang satu tanpa mengubah yang lain",
 "Your song grows into a crystal that lights up with the music": "Lagu Anda tumbuh menjadi kristal yang menyala mengikuti musik",
 "Export the crystal video, the whole song or separate WAV tracks": "Ekspor video kristal, lagu utuh, atau trek WAV terpisah",
-"Read the PrismEncore privacy policy": "Baca kebijakan privasi PrismEncore"
+"Read the PrismEncore privacy policy": "Baca kebijakan privasi PrismEncore",
+"Fixed: Particle Storm now fills the whole screen, its particles no longer gather at the edges": "Diperbaiki: Particle Storm kini memenuhi seluruh layar, partikelnya tidak lagi berkumpul di tepi"
 }

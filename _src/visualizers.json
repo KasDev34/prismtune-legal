@@ -1,0 +1,651 @@
+{
+"familles": {
+"scenes": {
+"en": "3D scenes",
+"fr": "Scènes 3D",
+"es": "Escenas 3D",
+"de": "3D-Szenen",
+"it": "Scene 3D",
+"pt": "Cenas 3D",
+"ar": "مشاهد ثلاثية الأبعاد",
+"nl": "3D-scènes",
+"pl": "Sceny 3D",
+"ru": "3D-сцены",
+"tr": "3D sahneler",
+"id": "Adegan 3D",
+"ja": "3D シーン",
+"ko": "3D 씬",
+"zh": "3D 场景"
+},
+"spectres": {
+"en": "Spectrums",
+"fr": "Spectres",
+"es": "Espectros",
+"de": "Spektren",
+"it": "Spettri",
+"pt": "Espectros",
+"ar": "أطياف",
+"nl": "Spectra",
+"pl": "Widma",
+"ru": "Спектры",
+"tr": "Spektrumlar",
+"id": "Spektrum",
+"ja": "スペクトラム",
+"ko": "스펙트럼",
+"zh": "频谱"
+},
+"abstraits": {
+"en": "Abstract",
+"fr": "Abstraits",
+"es": "Abstractos",
+"de": "Abstrakt",
+"it": "Astratti",
+"pt": "Abstratos",
+"ar": "تجريدية",
+"nl": "Abstract",
+"pl": "Abstrakcyjne",
+"ru": "Абстракция",
+"tr": "Soyut",
+"id": "Abstrak",
+"ja": "アブストラクト",
+"ko": "추상",
+"zh": "抽象"
+}
+},
+"gratuits": [
+"spectrum_pro",
+"aurora_flow",
+"circular_spectrum",
+"particle_storm",
+"pro_halo",
+"gpu_liquid_warp"
+],
+"visualizers": [
+{
+"id": "unity_tunnel",
+"nom": "HyperTunnel Live",
+"famille": "scenes",
+"desc": {
+"en": "Immersive 3D tunnel, shaped live by your music",
+"fr": "Tunnel 3D immersif, sculpté en direct par votre musique",
+"es": "Túnel 3D inmersivo, moldeado en directo por tu música",
+"de": "Immersiver 3D-Tunnel, live von deiner Musik geformt",
+"it": "Tunnel 3D immersivo, modellato dal vivo dalla tua musica",
+"pt": "Túnel 3D imersivo, moldado ao vivo pela sua música",
+"ar": "نفق ثلاثي الأبعاد غامر، تشكّله موسيقاك مباشرة",
+"nl": "Immersieve 3D-tunnel, live gevormd door je muziek",
+"pl": "Immersywny tunel 3D kształtowany na żywo przez muzykę",
+"ru": "Иммерсивный 3D-туннель, формируемый вашей музыкой в реальном времени",
+"tr": "Müziğiniz tarafından canlı şekillendirilen sürükleyici 3D tünel",
+"id": "Terowongan 3D imersif, dibentuk langsung oleh musikmu",
+"ja": "音楽に合わせてリアルタイムで変化する、没入型の3Dトンネル",
+"ko": "음악에 따라 실시간으로 변하는 몰입감 있는 3D 터널",
+"zh": "沉浸式 3D 隧道，随音乐实时变化"
+}
+},
+{
+"id": "pro_prism_spectrum",
+"nom": "Prism Spectrum",
+"famille": "scenes",
+"desc": {
+"en": "A beam of light falls into a crystal that spreads your music's rainbow across a circle of steel",
+"fr": "Un rayon de lumière traverse un cristal qui répand l'arc-en-ciel de votre musique sur un cercle d'acier",
+"es": "Un rayo de luz cae en un cristal que reparte el arcoíris de tu música sobre un círculo de acero",
+"de": "Ein Lichtstrahl fällt in einen Kristall, der den Regenbogen deiner Musik über einen Stahlkreis verteilt",
+"it": "Un raggio di luce cade in un cristallo che diffonde l'arcobaleno della tua musica su un cerchio d'acciaio",
+"pt": "Um feixe de luz cai em um cristal que espalha o arco-íris da sua música por um círculo de aço",
+"ar": "شعاع من الضوء يسقط في بلورة تنثر قوس قزح موسيقاك على دائرة من الفولاذ",
+"nl": "Een lichtstraal valt in een kristal dat de regenboog van je muziek over een stalen cirkel verspreidt",
+"pl": "Promień światła wpada do kryształu, który rozkłada tęczę twojej muzyki na stalowym kręgu",
+"ru": "Луч света падает в кристалл и рассыпает радугу вашей музыки по стальному кругу",
+"tr": "Bir ışık huzmesi, müziğinin gökkuşağını çelik bir çembere yayan bir kristale düşer",
+"id": "Seberkas cahaya jatuh ke kristal yang menebarkan pelangi musikmu di atas lingkaran baja",
+"ja": "光の柱がクリスタルに落ち、音楽の虹を鋼のサークルいっぱいに広げます",
+"ko": "빛줄기가 크리스털에 떨어져 음악의 무지개를 강철 원 위에 펼칩니다",
+"zh": "一束光落入水晶，将你音乐的彩虹洒满钢铁圆盘"
+}
+},
+{
+"id": "pro_nacre",
+"nom": "Nacre Noire",
+"famille": "scenes"
+},
+{
+"id": "unity_cathedral",
+"nom": "Cathedral",
+"famille": "scenes",
+"desc": {
+"en": "A great stained-glass rose window, lit piece by piece by your music",
+"fr": "Une grande rosace de vitrail, allumée pièce par pièce par votre musique",
+"es": "Un gran rosetón de vidrieras que tu música ilumina pieza a pieza",
+"de": "Eine große Fensterrose, Stück für Stück von deiner Musik erleuchtet",
+"it": "Un grande rosone di vetrate, illuminato pezzo per pezzo dalla tua musica",
+"pt": "Uma grande rosácea de vitrais, acesa peça por peça pela sua música",
+"ar": "نافذة وردية كبيرة من الزجاج الملوّن، تضيئها موسيقاك قطعة قطعة",
+"nl": "Een groot glas-in-loodroosvenster, steen voor steen verlicht door je muziek",
+"pl": "Wielki witrażowy róża, zapalany kawałek po kawałku przez Twoją muzykę",
+"ru": "Величественное витражное розеточное окно, освещающееся по частям под вашу музыку",
+"tr": "Müziğiniz tarafından parça parça aydınlatılan büyük bir vitray gül pencere",
+"id": "Jendela roset kaca patri megah, menyala satu per satu oleh musik Anda",
+"ja": "大きなステンドグラスのバラ窓。音楽が一枚ずつ灯していく",
+"ko": "음악이 한 조각씩 밝혀주는 장미창 스테인드글라스",
+"zh": "宏伟的彩绘玫瑰窗，随音乐逐片点亮。"
+}
+},
+{
+"id": "unity_steel",
+"nom": "Steel Sea",
+"famille": "scenes",
+"desc": {
+"en": "Thousands of steel columns, raised into waves by your music",
+"fr": "Des milliers de colonnes d'acier, soulevées en vagues par votre musique",
+"es": "Miles de columnas de acero que tu música levanta en olas",
+"de": "Tausende Stahlsäulen, von deiner Musik zu Wellen aufgetürmt",
+"it": "Migliaia di colonne d'acciaio sollevate in onde dalla tua musica",
+"pt": "Milhares de colunas de aço erguidas em ondas pela sua música",
+"ar": "آلاف الأعمدة الفولاذية ترفعها موسيقاك أمواجًا",
+"nl": "Duizenden stalen kolommen, verheven tot golven door je muziek",
+"pl": "Tysiące stalowych kolumn, uniesionych w fale przez Twoją muzykę",
+"ru": "Тысячи стальных колонн, поднимающихся волнами под вашу музыку",
+"tr": "Müziğinizle dalgalar halinde yükselen binlerce çelik sütun",
+"id": "Ribuan kolom baja, terangkat menjadi gelombang oleh musik Anda",
+"ja": "あなたの音楽が波のように揺らす、数千本の鋼の柱",
+"ko": "수천 개의 강철 기둥, 음악에 맞춰 파도처럼 솟아오릅니다",
+"zh": "数千根钢柱，随您的音乐掀起波浪"
+}
+},
+{
+"id": "unity_astrolabe",
+"nom": "Astrolabe",
+"famille": "scenes",
+"desc": {
+"en": "A celestial instrument of machined steel rings, set in motion by your music",
+"fr": "Un instrument céleste d'anneaux d'acier usinés, mis en mouvement par votre musique",
+"es": "Un instrumento celeste de anillos de acero mecanizado, puesto en movimiento por tu música",
+"de": "Ein himmlisches Instrument aus gefrästen Stahlringen, von deiner Musik in Bewegung gesetzt",
+"it": "Uno strumento celeste di anelli d'acciaio lavorato, messo in moto dalla tua musica",
+"pt": "Um instrumento celeste de anéis de aço usinado, posto em movimento pela sua música",
+"ar": "آلة سماوية من حلقات فولاذية مشغولة، تحرّكها موسيقاك",
+"nl": "Een hemels instrument van gefreesde stalen ringen, in beweging gebracht door je muziek",
+"pl": "Niebiański instrument ze smyczkami z toczonej stali, w ruch wprawiany przez Twoją muzykę",
+"ru": "Небесный инструмент из стальных колец, приводимый в движение вашей музыкой",
+"tr": "Çelik halkalardan oluşan göksel bir enstrüman, müziğinizle hareketlenir",
+"id": "Instrumen langit dari cincin baja yang dipresisi, bergerak mengikuti musik Anda",
+"ja": "削り出した鋼のリングでできた天体の楽器。あなたの音楽が回し出す",
+"ko": "정밀 가공한 강철 링으로 만든 천상의 악기가 음악에 함께 움직입니다",
+"zh": "精密钢环构筑的天体乐器，随音乐律动。"
+}
+},
+{
+"id": "unity_nebula",
+"nom": "Nebula Swarm",
+"famille": "scenes",
+"desc": {
+"en": "A swarm of metal shards forming living shapes that breathe with your music",
+"fr": "Une nuée d'éclats de métal en formes vivantes, qui respirent avec votre musique",
+"es": "Un enjambre de esquirlas de metal que forma figuras vivas que respiran con tu música",
+"de": "Ein Schwarm Metallsplitter, der lebendige Formen bildet, die mit deiner Musik atmen",
+"it": "Uno sciame di schegge di metallo che forma figure vive che respirano con la tua musica",
+"pt": "Um enxame de estilhaços de metal formando figuras vivas que respiram com a sua música",
+"ar": "سرب من شظايا المعدن يشكّل أشكالًا حية تتنفس مع موسيقاك",
+"nl": "Een zwerm metalen scherven die levende vormen vormt en ademt met je muziek",
+"pl": "Rój metalowych odłamków tworzących żywe kształty, które oddychają wraz z Twoją muzyką",
+"ru": "Рой металлических осколков, образующих живые формы, дышащие под вашу музыку",
+"tr": "Müziğinizle nefes alan canlı şekiller oluşturan metal parçalar sürüsü",
+"id": "Rangkaian pecahan logam yang membentuk bentuk hidup, bernapas sesuai musik Anda",
+"ja": "金属の破片の群れが、音楽に合わせて呼吸する形をつくる",
+"ko": "음악에 숨 쉬듯 형태를 바꾸는 금속 파편들의 무리",
+"zh": "金属碎屑聚合成随音乐起伏呼吸的立体造型。"
+}
+},
+{
+"id": "unity_abyss",
+"nom": "Abyss",
+"famille": "scenes",
+"desc": {
+"en": "A giant glass jellyfish in the deep, pulsing and lighting up with your music",
+"fr": "Une immense méduse de verre dans les profondeurs, qui bat et s'illumine avec votre musique",
+"es": "Una medusa gigante de cristal en las profundidades, que late y se ilumina con tu música",
+"de": "Eine riesige Glasqualle in der Tiefe, die mit deiner Musik pulsiert und leuchtet",
+"it": "Una medusa gigante di vetro negli abissi, che pulsa e si illumina con la tua musica",
+"pt": "Uma água-viva gigante de vidro nas profundezas, que pulsa e se acende com a sua música",
+"ar": "قنديل بحر زجاجي عملاق في الأعماق، ينبض ويضيء مع موسيقاك",
+"nl": "Er is een reuzenglazen kwal in de diepte, pulserend en oplichtend op je muziek",
+"pl": "Ogromna szklana meduza w głębinach, pulsująca i świecąca wraz z Twoją muzyką",
+"ru": "Гигантская стеклянная медуза в глубине, пульсирующая и светящаяся под вашу музыку",
+"tr": "Derinlerde, müziğinizle nabız atan ve ışıldayan devasa cam bir denizanası",
+"id": "Ubur-ubur kaca raksasa di kedalaman, berdenyut dan menyala sesuai musik Anda",
+"ja": "深海に漂う巨大なガラスのクラゲ。音楽に合わせて脈打ち、光る",
+"ko": "심해의 거대한 유리 해파리가 음악에 맞춰 맥박치며 빛납니다",
+"zh": "深海巨型琉璃水母，随音乐明暗闪烁。"
+}
+},
+{
+"id": "unity_singularity",
+"nom": "Singularity",
+"famille": "scenes",
+"desc": {
+"en": "A living black hole that bends space and swallows light to your music",
+"fr": "Un trou noir vivant qui courbe l'espace et avale la lumière avec votre musique",
+"es": "Un agujero negro vivo que curva el espacio y se traga la luz al ritmo de tu música",
+"de": "Ein lebendiges Schwarzes Loch, das den Raum krümmt und im Takt deiner Musik das Licht verschluckt",
+"it": "Un buco nero vivo che curva lo spazio e inghiotte la luce al ritmo della tua musica",
+"pt": "Um buraco negro vivo que curva o espaço e engole a luz ao som da sua música",
+"ar": "ثقب أسود حي يحني الفضاء ويبتلع الضوء على إيقاع موسيقاك",
+"nl": "Een levend zwartgat dat de ruimte buigt en het licht verslindt op je muziek",
+"pl": "Żyjąca czarna dziura, która wygina przestrzeń i pochłania światło wraz z Twoją muzyką",
+"ru": "Живая черная дыра, искривляющая пространство и поглощающая свет под вашу музыку",
+"tr": "Müziğinizle uzayı büküp ışığı yutan yaşayan bir kara delik",
+"id": "Lubang hitam hidup yang membengkokkan ruang dan menelan cahaya sesuai musik Anda",
+"ja": "空間を歪め、光を飲み込む生きた黒い穴。あなたの音楽に合わせて動く",
+"ko": "음악에 맞춰 공간을 휘게 하고 빛을 삼키는 살아 있는 블랙홀",
+"zh": "随音乐扭曲时空、吞噬光线的活体黑洞。"
+}
+},
+{
+"id": "unity_chromatic",
+"nom": "Chromatic",
+"famille": "scenes",
+"desc": {
+"en": "A ball of magnetic liquid metal: each spike follows one note of your music",
+"fr": "Une boule de métal liquide aimanté : chaque pointe suit une note de votre musique",
+"es": "Una bola de metal líquido magnético: cada púa sigue una nota de tu música",
+"de": "Eine Kugel aus magnetischem Flüssigmetall: Jede Spitze folgt einem Ton deiner Musik",
+"it": "Una sfera di metallo liquido magnetico: ogni punta segue una nota della tua musica",
+"pt": "Uma bola de metal líquido magnético: cada ponta segue uma nota da sua música",
+"ar": "كرة من المعدن السائل الممغنط: كل شوكة تتبع نغمة من موسيقاك",
+"nl": "Een bol van magnetisch vloeibaar metaal: elke punt volgt een toon van je muziek",
+"pl": "Kula z magnetycznego ciekłego metalu: każdy kolec podąża za jednym dźwiękiem Twojej muzyki",
+"ru": "Шар из магнитного жидкого металла: каждый шип следует за одной нотой вашей музыки",
+"tr": "Manyetik sıvı metalden bir küre: her diken müziğinizin bir notasını izler",
+"id": "Bola logam cair magnetis: setiap duri mengikuti satu nada musik Anda",
+"ja": "磁力を帯びた液体金属の球。とげの一本一本が音楽の音に反応します",
+"ko": "자성을 띤 액체 금속 공. 가시 하나하나가 음악의 음을 따라 움직입니다",
+"zh": "磁性液态金属球：每一根尖刺都跟随音乐中的一个音"
+}
+},
+{
+"id": "unity_hyperspace",
+"nom": "Hyperspace",
+"famille": "scenes",
+"desc": {
+"en": "An endless tunnel that breathes and speeds up with your music",
+"fr": "Un tunnel sans fin qui respire et accélère avec votre musique",
+"es": "Un túnel infinito que respira y acelera con tu música",
+"de": "Ein endloser Tunnel, der mit deiner Musik atmet und beschleunigt",
+"it": "Un tunnel infinito che respira e accelera con la tua musica",
+"pt": "Um túnel sem fim que respira e acelera com a sua música",
+"ar": "نفق لا نهائي يتنفس ويتسارع مع موسيقاك",
+"nl": "Een eindeloze tunnel die meebeweegt en versnelt met je muziek",
+"pl": "Nieskończony tunel, który oddycha i przyspiesza wraz z Twoją muzyką",
+"ru": "Бесконечный тоннель, который дышит и ускоряется вместе с вашей музыкой",
+"tr": "Müziğinizle nefes alan ve hızlanan sonsuz bir tünel",
+"id": "Terowongan tanpa akhir yang bernapas dan bertambah cepat mengikuti musik Anda",
+"ja": "音楽に合わせて脈打ち、加速する無限のトンネル",
+"ko": "음악에 따라 숨 쉬고 빨라지는 끝없는 터널",
+"zh": "随音乐呼吸并加速的无尽隧道"
+}
+},
+{
+"id": "unity_fractal_god",
+"nom": "Fractal God",
+"famille": "scenes",
+"desc": {
+"en": "An impossible fractal that expands, morphs and bursts with your music",
+"fr": "Un fractal impossible qui se dilate, se transforme et explose avec votre musique",
+"es": "Un fractal imposible que se expande, se transforma y estalla con tu música",
+"de": "Ein unmögliches Fraktal, das sich mit deiner Musik ausdehnt, verwandelt und zerspringt",
+"it": "Un frattale impossibile che si espande, si trasforma ed esplode con la tua musica",
+"pt": "Um fractal impossível que se expande, se transforma e explode com a sua música",
+"ar": "كسيريّ مستحيل يتمدد ويتحوّل وينفجر مع موسيقاك",
+"nl": "Een onmogelijke fractal die uitdijt, vervormt en explodeert met je muziek",
+"pl": "Nierealny fraktal, który rozszerza się, przekształca i wybucha wraz z Twoją muzyką",
+"ru": "Невозможный фрактал, который расширяется, меняет облик и вспыхивает вместе с вашей музыкой",
+"tr": "Müziğinizle genişleyen, şekil değiştiren ve patlayan imkansız bir fraktal",
+"id": "Fraktal yang tampak mustahil, membesar, berubah bentuk, dan meledak mengikuti musik Anda",
+"ja": "音楽に合わせて広がり、形を変え、弾ける非現実的なフラクタル",
+"ko": "음악과 함께 확장되고 변형되며 터지는 환상적인 프랙탈",
+"zh": "随音乐扩张、变形并绽放的无限分形"
+}
+},
+{
+"id": "unity_neural_dream",
+"nom": "Neural Dream",
+"famille": "scenes",
+"desc": {
+"en": "A brain of light whose networks fire with your music",
+"fr": "Un cerveau de lumière dont les réseaux s'allument avec votre musique",
+"es": "Un cerebro de luz cuyas redes se encienden con tu música",
+"de": "Ein Gehirn aus Licht, dessen Netze mit deiner Musik feuern",
+"it": "Un cervello di luce le cui reti si accendono con la tua musica",
+"pt": "Um cérebro de luz cujas redes se acendem com a sua música",
+"ar": "دماغ من نور تشتعل شبكاته مع موسيقاك",
+"nl": "Een lichtbrein waarvan de netwerken reageren op jouw muziek",
+"pl": "Mózg ze światła, którego sieci reagują na Twoją muzykę",
+"ru": "Разум из света, чьи сети загораются под вашу музыку",
+"tr": "Müziğinizle ateşlenen ışık ağlarından oluşan bir beyin",
+"id": "Otak cahaya yang jaringannya menyala sesuai musik Anda",
+"ja": "光の脳。あなたの音楽に合わせて回路が閃く",
+"ko": "음악에 따라 회로가 점등되는 빛의 뇌",
+"zh": "由光构成的大脑，神经网络随音乐闪烁"
+}
+},
+{
+"id": "unity_prism_crown",
+"nom": "Prism Crown",
+"famille": "scenes",
+"desc": {
+"en": "Your music lights up a crystal crown; its light draws on the wall",
+"fr": "Votre musique allume une couronne de cristal ; sa lumière dessine sur le mur",
+"es": "Tu música enciende una corona de cristal; su luz dibuja en la pared",
+"de": "Deine Musik lässt eine Kristallkrone leuchten; ihr Licht zeichnet auf die Wand",
+"it": "La tua musica accende una corona di cristallo; la sua luce disegna sul muro",
+"pt": "Sua música acende uma coroa de cristal; sua luz desenha na parede",
+"ar": "موسيقاك تضيء تاجًا من الكريستال يرسم ضوؤه على الجدار",
+"nl": "Je muziek verlicht een kristallen kroon; het licht tekent op de muur",
+"pl": "Twoja muzyka rozświetla kryształową koronę; jej światło rysuje na ścianie",
+"ru": "Ваша музыка зажигает хрустальную корону; её свет рисует на стене",
+"tr": "Müziğiniz kristal bir tacı aydınlatır; ışığı duvara desenler çizer",
+"id": "Musik Anda menyalakan mahkota kristal; cahayanya melukis di dinding",
+"ja": "音楽がクリスタルの王冠を灯し、その光が壁に模様を描く",
+"ko": "음악이 크리스털 왕관을 밝히고, 그 빛이 벽에 그림을 그립니다",
+"zh": "音乐点亮水晶皇冠，光芒在墙上作画"
+}
+},
+{
+"id": "unity_prism_shard",
+"nom": "Prism Shard",
+"famille": "scenes",
+"desc": {
+"en": "A crystal glass shatters on the chorus, then heals with gold",
+"fr": "Un verre en cristal se brise au refrain, puis se ressoude à l'or",
+"es": "Una copa de cristal estalla en el estribillo y se une de nuevo con oro",
+"de": "Ein Kristallglas zerspringt im Refrain und fügt sich mit Gold wieder zusammen",
+"it": "Un calice di cristallo va in frantumi nel ritornello, poi si ricompone con l'oro",
+"pt": "Uma taça de cristal se estilhaça no refrão e se refaz com ouro",
+"ar": "كأس من الكريستال تتحطم عند اللازمة، ثم يلتحم زجاجها بالذهب",
+"nl": "Een kristallen glas breekt in het refrein en heelt weer met goud",
+"pl": "Kryształowy kielich pęka w refrenie, a potem spaja go złoto",
+"ru": "Хрустальный бокал разбивается в припеве, а затем срастается золотом",
+"tr": "Kristal kadeh nakaratta paramparça olur, sonra altınla yeniden birleşir",
+"id": "Gelas kristal pecah saat refrein, lalu menyatu kembali dengan emas",
+"ja": "クリスタルのグラスがサビで砕け、金で継がれてよみがえる",
+"ko": "크리스털 잔이 후렴에서 산산이 부서졌다가 금으로 다시 이어집니다",
+"zh": "水晶杯在副歌时碎裂，再以金重新弥合"
+}
+},
+{
+"id": "unity_prism_groove",
+"nom": "Prism Groove",
+"famille": "scenes",
+"desc": {
+"en": "A diamond needle rides the record, and the chorus rises ahead like a wall",
+"fr": "Un diamant suit le sillon, et le refrain se dresse au loin comme un mur",
+"es": "Una aguja de diamante recorre el surco y el estribillo se alza a lo lejos como un muro",
+"de": "Eine Diamantnadel folgt der Rille, und der Refrain ragt vor ihr auf wie eine Wand",
+"it": "Una puntina di diamante segue il solco e il ritornello si alza in lontananza come un muro",
+"pt": "Uma agulha de diamante percorre o sulco e o refrão se ergue ao longe como um muro",
+"ar": "إبرة من الألماس تسير في أخدود الأسطوانة، واللازمة ترتفع أمامها كالجدار",
+"nl": "Een diamanten naald volgt de groef en het refrein rijst in de verte op als een muur",
+"pl": "Diamentowa igła sunie rowkiem płyty, a refren wyrasta przed nią jak ściana",
+"ru": "Алмазная игла идёт по дорожке, а припев вырастает впереди стеной",
+"tr": "Elmas iğne plağın izinde ilerler, nakarat ileride bir duvar gibi yükselir",
+"id": "Jarum berlian menyusuri alur piringan, dan refrein menjulang di depan bagai dinding",
+"ja": "ダイヤの針がレコードの溝を進み、行く手にサビが壁のようにそびえる",
+"ko": "다이아몬드 바늘이 레코드 홈을 따라가고, 후렴이 저 앞에 벽처럼 솟아오릅니다",
+"zh": "钻石唱针沿着唱片纹路前行，副歌如高墙在前方升起"
+}
+},
+{
+"id": "unity_prism_gold",
+"nom": "Prism Gold",
+"famille": "scenes",
+"desc": {
+"en": "Gold dust draws the sound on a drum, then bursts into the air on the chorus",
+"fr": "La poudre d'or dessine le son sur un tambour, puis jaillit au refrain",
+"es": "El polvo de oro dibuja el sonido sobre un tambor y salta por los aires en el estribillo",
+"de": "Goldstaub zeichnet den Klang auf eine Trommel und schießt im Refrain in die Luft",
+"it": "La polvere d'oro disegna il suono su un tamburo, poi esplode in aria nel ritornello",
+"pt": "O pó de ouro desenha o som sobre um tambor e salta pelo ar no refrão",
+"ar": "غبار الذهب يرسم الصوت على طبل، ثم يتطاير في الهواء عند اللازمة",
+"nl": "Goudstof tekent het geluid op een trommel en spat in het refrein de lucht in",
+"pl": "Złoty pył rysuje dźwięk na bębnie, a w refrenie wystrzela w górę",
+"ru": "Золотая пыль рисует звук на барабане, а в припеве взлетает в воздух",
+"tr": "Altın tozu davulun üzerinde sesi çizer, nakaratta havaya fışkırır",
+"id": "Serbuk emas melukis suara di atas drum, lalu menyembur ke udara saat refrein",
+"ja": "金の粉が太鼓の上に音の模様を描き、サビで宙に噴き上がる",
+"ko": "금가루가 북 위에 소리를 그리다가 후렴에서 공중으로 솟구칩니다",
+"zh": "金粉在鼓面上描绘声音，副歌时喷涌而起"
+}
+},
+{
+"id": "unity_prism_avalanche",
+"nom": "Prism Avalanche",
+"famille": "scenes",
+"desc": {
+"en": "The snow cracks as the chorus nears, then the whole mountain gives way",
+"fr": "La neige se fissure à l'approche du refrain, puis toute la montagne se décroche",
+"es": "La nieve se agrieta al acercarse el estribillo y luego se desploma toda la montaña",
+"de": "Der Schnee reißt, wenn der Refrain naht, dann gibt der ganze Berg nach",
+"it": "La neve si incrina all'avvicinarsi del ritornello, poi crolla tutta la montagna",
+"pt": "A neve racha quando o refrão se aproxima, depois a montanha inteira desaba",
+"ar": "الثلج يتشقق مع اقتراب اللازمة، ثم ينهار الجبل كله",
+"nl": "De sneeuw scheurt als het refrein nadert, dan komt de hele berg los",
+"pl": "Śnieg pęka, gdy zbliża się refren, a potem rusza cała góra",
+"ru": "Снег трескается с приближением припева, а затем срывается вся гора",
+"tr": "Nakarat yaklaşırken kar çatlar, sonra bütün dağ kopup gelir",
+"id": "Salju retak saat refrein mendekat, lalu seluruh gunung runtuh",
+"ja": "サビが近づくと雪に亀裂が走り、やがて山全体が崩れ落ちる",
+"ko": "후렴이 다가오면 눈에 금이 가고, 이내 산 전체가 무너져 내립니다",
+"zh": "副歌临近时雪面开裂，随后整座山轰然崩塌"
+}
+},
+{
+"id": "unity_prism_caliber",
+"nom": "Prism Caliber",
+"famille": "scenes",
+"desc": {
+"en": "A watch wound by your song: the spring tightens, time stops, then it all opens on the chorus",
+"fr": "Une montre remontée par votre musique : le ressort se tend, le temps s'arrête, puis tout s'ouvre au refrain",
+"es": "Un reloj al que da cuerda tu música: el muelle se tensa, el tiempo se detiene y todo se abre en el estribillo",
+"de": "Eine Uhr, die deine Musik aufzieht: Die Feder spannt sich, die Zeit steht still, dann öffnet sich alles im Refrain",
+"it": "Un orologio caricato dalla tua musica: la molla si tende, il tempo si ferma, poi tutto si apre nel ritornello",
+"pt": "Um relógio que ganha corda com a sua música: a mola aperta, o tempo para e tudo se abre no refrão",
+"ar": "ساعة تملؤها موسيقاك: يشتد النابض، ويتوقف الزمن، ثم ينفتح كل شيء عند اللازمة",
+"nl": "Een horloge dat door je muziek wordt opgewonden: de veer spant zich, de tijd staat stil, dan gaat alles open in het refrein",
+"pl": "Zegarek nakręcany twoją muzyką: sprężyna się napina, czas staje, a w refrenie wszystko się otwiera",
+"ru": "Часы, которые заводит ваша музыка: пружина сжимается, время замирает, а в припеве всё раскрывается",
+"tr": "Müziğinin kurduğu bir saat: yay gerilir, zaman durur, sonra nakaratta her şey açılır",
+"id": "Jam yang diputar oleh musikmu: pegas menegang, waktu berhenti, lalu semuanya terbuka saat refrein",
+"ja": "あなたの曲が巻き上げる時計。ぜんまいが締まり、時が止まり、サビですべてが開く",
+"ko": "음악이 태엽을 감는 시계: 태엽이 조여지고 시간이 멈췄다가 후렴에서 모든 것이 열립니다",
+"zh": "由你的音乐上弦的钟表：发条收紧，时间停住，副歌响起时一切绽开"
+}
+},
+{
+"id": "pro_hypertunnel",
+"nom": "HyperTunnel",
+"famille": "scenes"
+},
+{
+"id": "pro_prism_tunnel",
+"nom": "Prism Tunnel",
+"famille": "scenes"
+},
+{
+"id": "pro_dream_lake",
+"nom": "Dream Lake",
+"famille": "scenes"
+},
+{
+"id": "pro_liquid_soul",
+"nom": "Liquid Soul",
+"famille": "scenes"
+},
+{
+"id": "pro_particle_universe",
+"nom": "Particle Universe",
+"famille": "scenes"
+},
+{
+"id": "retro_synthwave",
+"nom": "Retro Synthwave",
+"famille": "scenes"
+},
+{
+"id": "pro_halo",
+"nom": "Prism Halo",
+"famille": "spectres"
+},
+{
+"id": "pro_ridge",
+"nom": "Prism Ridge",
+"famille": "spectres"
+},
+{
+"id": "spectrum_pro",
+"nom": "Spectrum Pro",
+"famille": "spectres"
+},
+{
+"id": "neon_wave",
+"nom": "Neon Wave",
+"famille": "spectres"
+},
+{
+"id": "circular_spectrum",
+"nom": "Circular Spectrum",
+"famille": "spectres"
+},
+{
+"id": "dual_wave",
+"nom": "Dual Wave",
+"famille": "spectres"
+},
+{
+"id": "mirror_spectrum",
+"nom": "Mirror Spectrum",
+"famille": "spectres"
+},
+{
+"id": "equalizer_blocks",
+"nom": "Equalizer Blocks",
+"famille": "spectres"
+},
+{
+"id": "minimal_line",
+"nom": "Minimal Line",
+"famille": "spectres"
+},
+{
+"id": "aurora_flow",
+"nom": "Aurora Waves",
+"famille": "spectres"
+},
+{
+"id": "pro_liquid_wave",
+"nom": "Liquid Wave",
+"famille": "spectres"
+},
+{
+"id": "dna_helix",
+"nom": "DNA Helix",
+"famille": "spectres"
+},
+{
+"id": "gpu_neon_ring",
+"nom": "Neon Ring",
+"famille": "spectres"
+},
+{
+"id": "liquid_rings",
+"nom": "Liquid Rings",
+"famille": "spectres"
+},
+{
+"id": "radial_pulse",
+"nom": "Radial Pulse",
+"famille": "spectres"
+},
+{
+"id": "vibe_signature",
+"nom": "Vibe Signature",
+"famille": "spectres"
+},
+{
+"id": "pro_aurora_flow",
+"nom": "Aurora Flow",
+"famille": "abstraits"
+},
+{
+"id": "pro_kaleido_mandala",
+"nom": "Kaleido Mandala",
+"famille": "abstraits"
+},
+{
+"id": "pro_eclipse",
+"nom": "Prism Eclipse",
+"famille": "abstraits"
+},
+{
+"id": "pro_silk",
+"nom": "Prism Silk",
+"famille": "abstraits"
+},
+{
+"id": "pro_chroma_fluid",
+"nom": "Chroma Fluid",
+"famille": "abstraits"
+},
+{
+"id": "pro_living_cover",
+"nom": "Living Cover",
+"famille": "abstraits"
+},
+{
+"id": "gpu_liquid_warp",
+"nom": "Liquid Warp",
+"famille": "abstraits"
+},
+{
+"id": "gpu_kaleido_bloom",
+"nom": "Kaleido Bloom",
+"famille": "abstraits"
+},
+{
+"id": "gpu_wave_vortex",
+"nom": "Wave Vortex",
+"famille": "spectres"
+},
+{
+"id": "particle_storm",
+"nom": "Particle Storm",
+"famille": "abstraits"
+},
+{
+"id": "galaxy_pulse",
+"nom": "Galaxy Pulse",
+"famille": "abstraits"
+},
+{
+"id": "fractal_bloom",
+"nom": "Fractal Bloom",
+"famille": "abstraits"
+},
+{
+"id": "kaleidoscope",
+"nom": "Kaleidoscope",
+"famille": "abstraits"
+},
+{
+"id": "firefly_field",
+"nom": "Firefly Field",
+"famille": "abstraits"
+},
+{
+"id": "geometric_pulse",
+"nom": "Geometric Pulse",
+"famille": "abstraits"
+}
+]
+}

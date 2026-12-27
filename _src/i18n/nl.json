@@ -572,5 +572,6 @@
 "Volume, mute and solo for each track; redo one without touching the others": "Volume, dempen en solo per spoor; neem er één opnieuw op zonder de rest te veranderen",
 "Your song grows into a crystal that lights up with the music": "Je nummer groeit uit tot een kristal dat oplicht met de muziek",
 "Export the crystal video, the whole song or separate WAV tracks": "Exporteer de kristalvideo, het hele nummer of losse WAV-sporen",
-"Read the PrismEncore privacy policy": "Lees het privacybeleid van PrismEncore"
+"Read the PrismEncore privacy policy": "Lees het privacybeleid van PrismEncore",
+"Fixed: Particle Storm now fills the whole screen, its particles no longer gather at the edges": "Opgelost: Particle Storm vult nu het hele scherm, de deeltjes blijven niet meer aan de randen hangen"
 }

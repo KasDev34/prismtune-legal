@@ -572,5 +572,6 @@
 "Volume, mute and solo for each track; redo one without touching the others": "每条音轨可调音量、静音、独奏；可单独重录一条而不影响其他",
 "Your song grows into a crystal that lights up with the music": "你的歌会长成一块随音乐发光的水晶",
 "Export the crystal video, the whole song or separate WAV tracks": "导出水晶视频、整首歌或单独的 WAV 音轨",
-"Read the PrismEncore privacy policy": "阅读 PrismEncore 隐私政策"
+"Read the PrismEncore privacy policy": "阅读 PrismEncore 隐私政策",
+"Fixed: Particle Storm now fills the whole screen, its particles no longer gather at the edges": "已修复：Particle Storm 现在会铺满整个屏幕，粒子不再聚集在边缘"
 }

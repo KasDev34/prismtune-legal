@@ -572,5 +572,6 @@
 "Volume, mute and solo for each track; redo one without touching the others": "Her kanal için ses, susturma ve solo; diğerlerine dokunmadan birini yenileyin",
 "Your song grows into a crystal that lights up with the music": "Şarkınız, müzikle ışıldayan bir kristale dönüşür",
 "Export the crystal video, the whole song or separate WAV tracks": "Kristal videosunu, şarkının tamamını veya ayrı WAV kanallarını dışa aktarın",
-"Read the PrismEncore privacy policy": "PrismEncore gizlilik politikasını okuyun"
+"Read the PrismEncore privacy policy": "PrismEncore gizlilik politikasını okuyun",
+"Fixed: Particle Storm now fills the whole screen, its particles no longer gather at the edges": "Düzeltildi: Particle Storm artık tüm ekranı dolduruyor, parçacıklar kenarlarda toplanmıyor"
 }

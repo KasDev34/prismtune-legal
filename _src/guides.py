@@ -1,5 +1,6 @@
 """Guides du site : un fichier guides/<adresse>.md par guide, une partie « == langue » par langue.
-Une langue apparaît sur le site quand elle est présente dans TOUS les guides (studio.GUIDE_LANGS) et que ses mots sont dans UI et DATES.
+Un guide n'est publié que dans les langues qu'il contient : on peut l'écrire en anglais et français, puis ajouter les autres.
+guides.html = centre d'aide rangé par app, avec recherche ; visualizers.html (visualizers.json, 15 langues) et glossary.html (glossaire.md) sont faits ici aussi.
 Usage (après build.py) : python3 -I _src/guides.py   → pages guide-*.html, guides.html, fr/…, sitemap.xml et llms.txt.
 Format : « app: », « related: », puis « == langue » avec title, seo, desc, short, « # section », « - **mot** texte », « | tableau | », « ? question ».
 """
@@ -51,6 +52,78 @@ def jour(d, lang):
     if lang == "en":
         return f"{datetime.date(2000, int(m), 1):%B} {int(j)}, {a}"
     return DATES[lang].format(a=a, j=int(j), n=int(m), m=MOIS[lang].split()[int(m) - 1] if lang in MOIS else "")
+
+
+# Recherche du centre d'aide : libellé, puis texte quand rien ne correspond.
+CHERCHE = {"en": ("Search the guides", "Nothing found. Try another word, or write to us."), "fr": ("Chercher dans les guides", "Aucun résultat. Essayez un autre mot, ou écrivez-nous."),
+           "es": ("Buscar en las guías", "Sin resultados. Prueba otra palabra o escríbenos."), "de": ("Ratgeber durchsuchen", "Nichts gefunden. Versuche ein anderes Wort oder schreib uns."),
+           "it": ("Cerca nelle guide", "Nessun risultato. Prova un’altra parola o scrivici."), "pt": ("Buscar nos guias", "Nada encontrado. Tente outra palavra ou escreva para nós."),
+           "ar": ("ابحث في الأدلة", "لا توجد نتائج. جرّب كلمة أخرى أو راسلنا."), "nl": ("Zoeken in de gidsen", "Niets gevonden. Probeer een ander woord of schrijf ons."),
+           "pl": ("Szukaj w poradnikach", "Brak wyników. Spróbuj innego słowa lub napisz do nas."), "ru": ("Поиск по руководствам", "Ничего не найдено. Попробуйте другое слово или напишите нам."),
+           "tr": ("Rehberlerde ara", "Sonuç yok. Başka bir kelime deneyin veya bize yazın."), "id": ("Cari di panduan", "Tidak ada hasil. Coba kata lain atau hubungi kami."),
+           "ja": ("ガイドを検索", "見つかりませんでした。別の言葉で試すか、お問い合わせください。"), "ko": ("가이드 검색", "결과가 없습니다. 다른 단어로 검색하거나 문의해 주세요."), "zh": ("搜索指南", "没有找到结果。请换个词，或联系我们。")}
+GLOS = {"en": ("Music and sound glossary", "The words you meet in our apps and guides, explained in two sentences."), "fr": ("Glossaire de la musique et du son", "Les mots que l'on croise dans nos apps et nos guides, expliqués en deux phrases.")}
+OUTILS = {"prismpitch": ("tuner", "metronome"), "prismpractice": ("slowdown",)}
+
+
+def glossaire():
+    mots, texte = [], open(os.path.join(B.SRC, "glossaire.md"), encoding="utf-8").read()
+    for l in texte.splitlines()[1:]:
+        if re.match(r"(en|fr): ", l): mots[-1][l[:2]] = [x.strip() for x in l[4:].split(" | ", 1)]
+        elif l.strip(): mots.append(dict(zip(("id", "app", "lien"), (x.strip() for x in l.split("|")))))
+    return mots
+
+
+def nom_page(p, lang, tous):
+    g = next((g for g in tous if g["slug"] == p), None)
+    if g: return g[lang]["title"]
+    return visus(lang)[0] if p == "visualizers" else studio.NAME.get(p) or studio.t("nav." + p, lang)
+
+
+def page_glossaire(lang, tous):
+    t, sous = GLOS[lang]
+    mots = sorted(glossaire(), key=lambda m: m[lang][0].lower().replace("é", "e"))
+    return (f'<div class="title"><h1>{t}</h1><p class="lead">{ligne(sous)}</p></div><dl class="mots-cles">' + "".join(
+        f'<div id="{m["id"]}"><dt>{ligne(m[lang][0])}</dt><dd><p>{ligne(m[lang][1])}</p><a href="{m["lien"]}.html">{ligne(nom_page(m["lien"], lang, tous))}</a></dd></div>' for m in mots) + "</dl>")
+
+
+VIZ = json.load(open(os.path.join(B.SRC, "visualizers.json"), encoding="utf-8"))
+
+
+def visus(lang):
+    """Titre et phrase de la galerie : les mêmes que sur la page PrismTune (table commune)."""
+    return re.split(r"(?<=[.。])", studio.t("wall.title", lang), maxsplit=1)[0].strip().rstrip(".。"), studio.t("wall.text", lang)
+
+
+def page_visus(lang):
+    s = f'<div class="title"><h1>{ligne(studio.t("wall.title", lang))}</h1><p class="lead">{ligne(visus(lang)[1])}</p></div>'
+    for f, noms in VIZ["familles"].items():
+        s += f'<section class="galerie"><h2>{noms[lang]}</h2><div>'
+        for v in (v for v in VIZ["visualizers"] if v["famille"] == f):
+            libre = f' <small>{ligne(studio.t("wall.free", lang))}</small>' if v["id"] in VIZ["gratuits"] else ""
+            texte = f'<p>{ligne(v["desc"][lang])}</p>' if "desc" in v else ""
+            s += f'<figure id="{v["id"]}"><img src="img/viz/{v["id"]}.webp" alt="{html.escape(v["nom"])}" width="360" height="480" loading="lazy"><figcaption><b translate="no">{html.escape(v["nom"])}</b>{libre}{texte}</figcaption></figure>'
+        s += "</div></section>"
+    icon = next(i for p, _, i, *_ in studio.APPS_LIST if p == "prismtune")
+    return s + f'<section class="onphone"><img src="{icon}" alt="" width="96" height="96"><div><h2>{UI[lang]["get"].format("PrismTune")}</h2><p>{UI[lang]["free"]} <a href="prismtune.html">PrismTune</a></p>{stores({"app": "prismtune", "slug": "visualizers"}, lang)}</div></section>'
+
+
+def centre(lang, tous):
+    """guides.html : tout ce qui aide, rangé par app."""
+    u, (ch, rien) = UI[lang], CHERCHE[lang]
+    s = f'<div class="title"><h1>{u["h"]}</h1><p class="lead">{u["sub"]}</p><input type="search" class="cherche" placeholder="{html.escape(ch)}" aria-label="{html.escape(ch)}" autocomplete="off"></div>'
+    s += f'<nav class="rayons">' + "".join(f'<a href="#{p}">{ligne(studio.t("verb." + p, lang))}</a>' for p, *_ in studio.APPS_LIST) + (f'<a href="glossary.html">{ligne(GLOS[lang][0])}</a>' if lang in GLOS else "") + "</nav>"
+    for p, n, icon, *_ in studio.APPS_LIST:
+        fiches = ""
+        for g in (g for g in tous if g["app"] == p and lang in g):
+            mots = " ".join([g[lang]["title"], g[lang]["desc"], g["slug"], *(q for q, _ in g[lang]["faq"]), *(t for t, _ in g[lang]["sections"])])
+            fiches += f'<a href="{g["slug"]}.html" data-mots="{html.escape(mots)}"><h3>{ligne(g[lang]["title"])}</h3><p>{ligne(g[lang]["desc"])}</p></a>'
+        plus = [(o, studio.t("nav." + o, lang)) for o in OUTILS.get(p, ())] + ([("visualizers", visus(lang)[0])] if p == "prismtune" else []) + [(p, n)]
+        s += (f'<section class="rayon" id="{p}"><div class="tete"><h2>{ligne(studio.t("verb." + p, lang))}</h2><p>{ligne(studio.t("kind." + p, lang))}</p>'
+              + "".join(f'<a href="{a}.html" data-mots="{html.escape(b)}">{ligne(b)}</a>' for a, b in plus) + f'</div><div class="liste">{fiches}</div></section>')
+    if lang in GLOS:
+        s += f'<section class="rayon termes"><div class="tete"><h2>{ligne(GLOS[lang][0])}</h2></div><div class="puces">' + "".join(f'<a href="glossary.html#{m["id"]}" data-mots="{html.escape(" ".join(m[lang]))}">{ligne(m[lang][0])}</a>' for m in glossaire()) + "</div></section>"
+    return s + f'<p class="rien" role="status" hidden>{rien}</p>'
 
 
 def lire(path):
@@ -145,8 +218,9 @@ def corps(g, lang, tous):
         vue = f'<figure><img src="{ecran(g["app"], lang, g.get("vue", "1"))}" alt="{name} : {html.escape(d["title"])}" loading="lazy" width="552" height="1200"></figure>' if k == len(d["sections"]) - 1 else ""
         s += f"<section><h2>{ligne(t)}</h2><div>{vue}{bloc(lines)}</div></section>"
     s += f'<section><h2>{u["faq"]}</h2><div>' + "".join(f"<h3>{ligne(q)}</h3><p>{ligne(a)}</p>" for q, a in d["faq"]) + "</div></section></div>"
-    s += f'<section class="onphone"><img src="{icon}" alt="" width="96" height="96"><div><h2>{u["get"].format(name)}</h2><p>{u["free"]} <a href="{g["app"]}.html">{name}</a></p>{stores(g, lang)}</div></section>'
-    s += f'<section class="others"><h2>{u["more"]}</h2><ul>' + "".join(f'<li><a href="{o["slug"]}.html">{ligne(o[lang]["title"])}</a></li>' for o in tous if o is not g) + "</ul></section>"
+    titre = studio.t("more", lang) + " " + name if studio.fiche(g["app"]).get("bientot") else u["get"].format(name)  # pas encore sortie : « Découvrir »
+    s += f'<section class="onphone"><img src="{icon}" alt="" width="96" height="96"><div><h2>{titre}</h2><p>{u["free"]} <a href="{g["app"]}.html">{name}</a></p>{stores(g, lang)}</div></section>'
+    s += f'<section class="others"><h2>{u["more"]}</h2><ul>' + "".join(f'<li><a href="{o["slug"]}.html">{ligne(o[lang]["title"])}</a></li>' for o in sorted(tous, key=lambda o: o["app"] != g["app"]) if o is not g and lang in o) + "</ul></section>"
     return s
 
 
@@ -155,16 +229,22 @@ def main():
     modele = open(os.path.join(B.SRC, "press.html"), encoding="utf-8").read()
     avant, apres = modele.split("<main>")[0], modele.split("</main>")[1]
     avant = avant.replace("p-press", "p-guide")
-    pages = {g["slug"]: {l: corps(g, l, tous) for l in LANGS} for g in tous}
-    pages["guides"] = {l: f'<div class="title"><h1>{UI[l]["h"]}</h1><p class="lead">{UI[l]["sub"]}</p></div><div class="guidelist">' + "".join(
-        f'<a href="{g["slug"]}.html"><h2>{ligne(g[l]["title"])}</h2><p>{ligne(g[l]["desc"])}</p></a>' for g in tous) + "</div>" for l in LANGS}
+    pages = {g["slug"]: {l: corps(g, l, tous) for l in LANGS if l in g} for g in tous}
+    pages["guides"] = {l: centre(l, tous) for l in LANGS}
+    pages["visualizers"] = {l: page_visus(l) for l in LANGS}
+    pages["glossary"] = {l: page_glossaire(l, tous) for l in GLOS}
+    studio.PAGE_LANGS.update({p: list(c) for p, c in pages.items()})
+    metas = {"guides": lambda l: (UI[l]["seo"], UI[l]["sub"]), "visualizers": lambda l: (f"{visus(l)[0]} – PrismTune", visus(l)[1]), "glossary": lambda l: (GLOS[l][0] + studio.SUFFIX, GLOS[l][1])}
     ancien, toutes = B.schema, B.LANGS
     data = {g["slug"]: g for g in tous}
 
     def schema(page, lang):
         org = {"@type": "Organization", "name": "PrismTune Studio", "url": B.BASE, "logo": B.BASE + "img/studio-icon.png"}
-        if page == "guides":
-            return {"@context": "https://schema.org", "@type": "CollectionPage", "name": UI[lang]["h"], "url": B.url(lang, page), "inLanguage": lang, "publisher": org}
+        if page == "glossary":
+            return {"@context": "https://schema.org", "@type": "DefinedTermSet", "name": GLOS[lang][0], "url": B.url(lang, page), "inLanguage": lang, "publisher": org,
+                    "hasDefinedTerm": [{"@type": "DefinedTerm", "name": m[lang][0], "description": re.sub(r"\*\*|\[(.+?)\]\(.+?\)", r"\1", m[lang][1]), "url": B.url(lang, page) + "#" + m["id"]} for m in glossaire()]}
+        if page in metas:
+            return {"@context": "https://schema.org", "@type": "CollectionPage", "name": metas[page](lang)[0], "url": B.url(lang, page), "inLanguage": lang, "publisher": org}
         d = data[page][lang]
         clair = lambda x: re.sub(r"\[(.+?)\]\(.+?\)", r"\1", x)
         return {"@context": "https://schema.org", "@graph": [
@@ -174,9 +254,9 @@ def main():
     B.schema, B.LANGS = schema, LANGS
     try:
         for page, corpsl in pages.items():
-            B.META[page] = {l: (UI[l]["seo"], UI[l]["sub"]) if page == "guides" else (data[page][l]["seo"], data[page][l]["desc"]) for l in LANGS}
+            B.META[page] = {l: metas[page](l) if page in metas else (data[page][l]["seo"], data[page][l]["desc"]) for l in corpsl}
             tmp = os.path.join(B.SRC, page + ".html")
-            for l in LANGS:
+            for l in corpsl:
                 open(tmp, "w", encoding="utf-8").write(avant + f'<main><div lang="{l}">{corpsl[l]}</div></main>' + apres)
                 B.build(page, l)
                 # lang.js enverrait un visiteur allemand vers de/guide-….html, qui n'existe pas : pas de redirection ici
@@ -188,18 +268,18 @@ def main():
         B.schema, B.LANGS = ancien, toutes
     plan = os.path.join(B.OUTPUT, "sitemap.xml")
     s = open(plan, encoding="utf-8").read()
-    s = re.sub(r"  <url><loc>[^<]*/guides?[-\w]*\.html</loc>.*?</url>\n", "", s, flags=re.S)
-    plus = "".join(f"  <url><loc>{B.url(l, p)}</loc>\n" + "".join(f'    <xhtml:link rel="alternate" hreflang="{x}" href="{B.url(x, p)}"/>\n' for x in LANGS) + f'    <xhtml:link rel="alternate" hreflang="x-default" href="{B.url("en", p)}"/>\n' + "  </url>\n" for p in pages for l in LANGS)
+    s = re.sub(r"  <url><loc>[^<]*/(?:guides?[-\w]*|visualizers|glossary)\.html</loc>.*?</url>\n", "", s, flags=re.S)
+    plus = "".join(f"  <url><loc>{B.url(l, p)}</loc>\n" + "".join(f'    <xhtml:link rel="alternate" hreflang="{x}" href="{B.url(x, p)}"/>\n' for x in pages[p]) + f'    <xhtml:link rel="alternate" hreflang="x-default" href="{B.url("en", p)}"/>\n' + "  </url>\n" for p in pages for l in pages[p])
     open(plan, "w", encoding="utf-8").write(s.replace("</urlset>", plus + "</urlset>"))
     txt = ["# PrismTune Studio", "", "> Music and sound apps for iPhone and Android. They work offline, with no account, no ads and no tracking. They are free, some with an optional Premium paid once.", "", "## Apps"]
     for p, n, _, ios, android in studio.APPS_LIST:
         txt.append(f"- [{n}]({B.url('en', p)}): {B.META[p]['en'][1]}" + (" iPhone: coming soon" if studio.fiche(p).get("bientot") else f" App Store: https://apps.apple.com/app/{ios}") + (f" Google Play: https://play.google.com/store/apps/details?id={android}" if android else " Android: in testing"))
-    txt += ["", "## Guides"] + [f"- [{g['en']['title']}]({B.url('en', g['slug'])}): {g['en']['desc']}" for g in tous]
+    txt += ["", "## Guides"] + [f"- [{g['en']['title']}]({B.url('en', g['slug'])}): {g['en']['desc']}" for g in tous] + [f"- [{metas[p]('en')[0]}]({B.url('en', p)}): {metas[p]('en')[1]}" for p in ("visualizers", "glossary")]
     txt += ["", "## Free tools", *[f"- [{studio.t('nav.' + p, 'en')}]({B.url('en', p)})" for p in studio.TOOLS], "", "## Contact", "- contact@prismtunestudio.com"]
     open(os.path.join(B.OUTPUT, "llms.txt"), "w", encoding="utf-8").write("\n".join(txt) + "\n")
     introuvable()
     dates()
-    print("ok :", len(pages) * len(LANGS), "pages de guides, 404, sitemap.xml, llms.txt")
+    print("ok :", sum(map(len, pages.values())), "pages de guides, 404, sitemap.xml, llms.txt")
 
 
 main()

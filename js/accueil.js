@@ -89,7 +89,7 @@ const cur = $('.regl input', S), valeur = () => cur.setAttribute('aria-valuetext
 
 // ---- départ
 son.quand(n => { c3 && c3.frappe(n.n, n.v); if (vue === 'corde' ? n.n % 12 === 2 : n.v === 0) vibre = 1; });
-if (plans.cristal) { const { cristal } = await import('./cristal.js'); try { c3 = cristal($('canvas', plans.cristal)); } catch (e) { c3 = null; } if (!c3) plans.cristal.classList.add('photo'); else if (calme) for (const n of [48, 60, 64, 72]) c3.frappe(n, 0); }
+if (plans.cristal && $('canvas', plans.cristal)) { const { cristal } = await import('./cristal.js'); try { c3 = cristal($('canvas', plans.cristal)); } catch (e) { c3 = null; } if (!c3) plans.cristal.classList.add('photo'); else if (calme) for (const n of [48, 60, 64, 72]) c3.frappe(n, 0); }
 new IntersectionObserver(e => { visible = e[0].isIntersecting; if (!visible) avant = 0; anime(); }).observe(S);
 document.addEventListener('visibilitychange', () => { avant = 0; if (document.hidden) vent.forEach(a => a.pause()); else souffle(); anime(); }); addEventListener('resize', () => requestAnimationFrame(redessine));
 const veut = liens.find(l => l.dataset.app === location.hash.slice(1)) || liens[0]; choisit(veut ? veut.dataset.scene : S.dataset.scene, veut); anime(); document.fonts?.ready.then(redessine);

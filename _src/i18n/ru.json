@@ -572,5 +572,6 @@
 "Volume, mute and solo for each track; redo one without touching the others": "Громкость, отключение и соло для каждой дорожки; можно переписать одну, не трогая остальные",
 "Your song grows into a crystal that lights up with the music": "Песня превращается в кристалл, который светится вместе с музыкой",
 "Export the crystal video, the whole song or separate WAV tracks": "Экспорт видео с кристаллом, всей песни или отдельных дорожек WAV",
-"Read the PrismEncore privacy policy": "Ознакомиться с политикой конфиденциальности PrismEncore"
+"Read the PrismEncore privacy policy": "Ознакомиться с политикой конфиденциальности PrismEncore",
+"Fixed: Particle Storm now fills the whole screen, its particles no longer gather at the edges": "Исправлено: Particle Storm теперь заполняет весь экран, частицы больше не скапливаются по краям"
 }

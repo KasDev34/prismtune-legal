@@ -83,14 +83,17 @@ def header(page, lang):
                    for p, n, i, *_ in APPS_LIST)
     tools = "".join(f'<a href="{p}.html"{here(p)}><span><b>{e("nav." + p, lang)}</b></span></a>' for p in TOOLS)
     menu = lambda key, inner, on: f'<details class="menu"{" data-on" if on else ""}><summary>{e(key, lang)}</summary><div class="sheet">{inner}</div></details>'
+    ici = ' aria-current="page"' if page.startswith(("guide", "visualizers", "glossary")) else ""
+    guides = f'<a href="guides.html"{ici}>%s{GUIDE_NOM.get(lang, "Guides")}%s</a>'
     others = [("videos", "nav.videos"), ("news", "nav.news"), ("press", "nav.press")]
-    burger = apps + '<hr>' + tools + "".join(f'<a href="{p}.html"{here(p)}><span><b>{e(k, lang)}</b></span></a>' for p, k in others) + f'<a href="./#contact"><span><b>{e("nav.contact", lang)}</b></span></a>'
+    burger = apps + '<hr>' + guides % ("<span><b>", "</b></span>") + tools + "".join(f'<a href="{p}.html"{here(p)}><span><b>{e(k, lang)}</b></span></a>' for p, k in others) + f'<a href="./#contact"><span><b>{e("nav.contact", lang)}</b></span></a>'
     return f'''<header class="top">
     <a class="brand" href="./"><img src="{petite("img/studio-icon.png")}" alt="" width="32" height="32">PrismTune Studio</a>
     <nav class="nav">
       {menu("nav.menu", burger, False).replace('class="menu"', 'class="menu burger"')}
       {menu("nav.apps", apps, page in NAME)}
       {menu("nav.tools", tools, page in TOOLS)}
+      {guides % ("", "")}
       <a href="videos.html"{here("videos")}>{e("nav.videos", lang)}</a>
       <a href="news.html"{here("news")}>{e("nav.news", lang)}</a>
       <a href="./#contact">{e("nav.contact", lang)}</a>
@@ -102,7 +105,7 @@ def header(page, lang):
 def footer(page, lang):
     apps = "".join(f'<li><a href="{p}.html">{n}</a></li>' for p, n, *_ in APPS_LIST)
     links = lambda items: "".join(f'<li><a href="{h}">{e(k, lang)}</a></li>' for h, k in items)
-    guides = f'<li><a href="guides.html">{GUIDE_NOM.get(lang, "Guides")}</a></li>' if lang in GUIDE_LANGS else ""  # langues où tous les guides sont traduits (guides.py)
+    guides = f'<li><a href="guides.html">{GUIDE_NOM.get(lang, "Guides")}</a></li>' if lang in GUIDE_LANGS else ""
     policies = "".join(f'<li><a href="{fiche(p)["politique"]}.html">{n}</a></li>' for p, n, *_ in APPS_LIST)
     return f'''<footer>
     <div class="foot">
@@ -306,10 +309,10 @@ def rangs(lang):
 
 
 def _guide_langs():
-    """Langues des guides : seulement celles où TOUS les guides sont traduits, dans l'ordre du menu."""
+    """Langues où au moins un guide existe, dans l'ordre du menu. Chaque guide n'est publié que dans ses propres langues (guides.py)."""
     d = os.path.join(SRC, "guides")
     vues = [set(re.findall(r"^== (\w+)$", open(os.path.join(d, f), encoding="utf-8").read(), re.M)) for f in os.listdir(d) if f.endswith(".md")]
-    return [x for x in "en fr es de it pt ar nl pl ru tr id ja ko zh".split() if all(x in v for v in vues)]
+    return [x for x in "en fr es de it pt ar nl pl ru tr id ja ko zh".split() if any(x in v for v in vues)]
 
 
 GUIDE_LANGS = _guide_langs()
@@ -317,10 +320,11 @@ GUIDE_NOM = {"es": "Guías", "de": "Ratgeber", "it": "Guide", "pt": "Guias", "ja
 
 
 def guide(slug, lang):
-    """Renvoi vers un guide (guides/<slug>.md) : vide dans les langues où les guides ne sont pas traduits."""
-    if lang not in GUIDE_LANGS:
+    """Renvoi vers un guide (guides/<slug>.md) : vide dans les langues où ce guide n'est pas traduit."""
+    texte = open(os.path.join(SRC, "guides", f"guide-{slug}.md"), encoding="utf-8").read()
+    if f"== {lang}\n" not in texte:
         return ""
-    texte = open(os.path.join(SRC, "guides", f"guide-{slug}.md"), encoding="utf-8").read().split(f"== {lang}\n")[1]
+    texte = texte.split(f"== {lang}\n")[1]
     d = dict(re.findall(r"^(title|desc): (.*)$", texte.split("\n# ")[0], re.M))
     return f'<section class="twoq"><div><h2><a href="guide-{slug}.html">{esc(d["title"], quote=False)}</a></h2></div><div><p>{esc(d["desc"], quote=False)}</p></div></section>'
 

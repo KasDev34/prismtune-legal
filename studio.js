@@ -48,4 +48,16 @@
     const o = new IntersectionObserver(function (l) { l.forEach(function (e) { const v = e.target; if (e.isIntersecting) { if (!v.src) v.src = v.dataset.src; v.play().then(function () { v.classList.add('vu'); }, function () {}); } else v.pause(); }); }, { threshold: .25 });
     document.querySelectorAll('.preuve video, .films video').forEach(function (v) { o.observe(v); });
   }
+  // Centre d'aide : recherche dans les titres, questions et mots, sans tenir compte des accents.
+  const cherche = document.querySelector('.cherche');
+  if (cherche) {
+    const net = function (x) { return x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); };
+    const rayons = [].map.call(document.querySelectorAll('.rayon'), function (r) { return [r, [].map.call(r.querySelectorAll('[data-mots]'), function (a) { return [a, net(a.dataset.mots)]; })]; });
+    const filtre = function () {
+      const q = net(cherche.value).split(/\s+/).filter(Boolean); let total = 0;
+      rayons.forEach(function (r) { let n = 0; r[1].forEach(function (a) { const ok = q.every(function (m) { return a[1].includes(m); }); a[0].hidden = !ok; if (ok) n++; }); r[0].hidden = !n; total += n; });
+      document.querySelector('.rayons').hidden = q.length > 0; document.querySelector('.rien').hidden = total > 0;
+    };
+    cherche.addEventListener('input', filtre); if (cherche.value) filtre();
+  }
 })();
