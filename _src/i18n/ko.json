@@ -588,5 +588,9 @@
 "Fixed: “Rate PrismFlow” now opens the App Store": "수정: ‘PrismFlow 평가하기’를 누르면 이제 App Store가 열립니다",
 "The microphone button now says Stop while the microphone is on": "마이크가 켜져 있는 동안 마이크 버튼에 이제 ‘정지’가 표시됩니다",
 "“Rate PrismTune” is now in Settings": "‘PrismTune 평가하기’가 이제 설정에 있습니다",
-"Fixed: the brightness of some visualizers now follows the energy of the song": "수정: 일부 비주얼라이저의 밝기가 이제 곡의 에너지를 따라갑니다"
+"Fixed: the brightness of some visualizers now follows the energy of the song": "수정: 일부 비주얼라이저의 밝기가 이제 곡의 에너지를 따라갑니다",
+"Focus warns you if today’s remaining free listening time won’t cover the whole session": "‘집중’에서 오늘 남은 무료 듣기 시간이 세션보다 짧으면 알려 줍니다",
+"Fixed: the Studio Pass page now tells you right away if Google Play isn’t responding": "수정: Google Play가 응답하지 않으면 Studio Pass 페이지에서 바로 알려 줍니다",
+"Fixed: the Premium page no longer opens on top of another screen": "수정: Premium 페이지가 더 이상 다른 화면 위에 열리지 않습니다",
+"Fixed: hours-long audio files no longer use up all available memory": "수정: 몇 시간짜리 오디오 파일도 더 이상 메모리를 전부 차지하지 않습니다"
 }

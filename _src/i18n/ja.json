@@ -588,5 +588,9 @@
 "Fixed: “Rate PrismFlow” now opens the App Store": "修正：「PrismFlowを評価」からApp Storeが開くようになりました",
 "The microphone button now says Stop while the microphone is on": "マイクがオンの間、マイクのボタンに「停止」と表示されるようになりました",
 "“Rate PrismTune” is now in Settings": "「PrismTuneを評価」を設定に追加しました",
-"Fixed: the brightness of some visualizers now follows the energy of the song": "修正：一部のビジュアライザーの明るさが、曲の盛り上がりに合わせて変わるようになりました"
+"Fixed: the brightness of some visualizers now follows the energy of the song": "修正：一部のビジュアライザーの明るさが、曲の盛り上がりに合わせて変わるようになりました",
+"Focus warns you if today’s remaining free listening time won’t cover the whole session": "「集中」では、今日の無料再生の残り時間がセッションの長さに満たない場合にお知らせします",
+"Fixed: the Studio Pass page now tells you right away if Google Play isn’t responding": "修正：Google Play が応答しない場合、Studio Pass のページですぐにお知らせします",
+"Fixed: the Premium page no longer opens on top of another screen": "修正：Premium ページがほかの画面に重なって開かなくなりました",
+"Fixed: hours-long audio files no longer use up all available memory": "修正：数時間に及ぶ音声ファイルでもメモリを使い切らなくなりました"
 }

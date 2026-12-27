@@ -588,5 +588,9 @@
 "Fixed: “Rate PrismFlow” now opens the App Store": "Исправлено: «Оценить PrismFlow» теперь открывает App Store",
 "The microphone button now says Stop while the microphone is on": "Пока микрофон включён, на его кнопке теперь написано «Стоп»",
 "“Rate PrismTune” is now in Settings": "«Оценить PrismTune» теперь находится в Настройках",
-"Fixed: the brightness of some visualizers now follows the energy of the song": "Исправлено: яркость некоторых визуализаторов теперь следует за энергией песни"
+"Fixed: the brightness of some visualizers now follows the energy of the song": "Исправлено: яркость некоторых визуализаторов теперь следует за энергией песни",
+"Focus warns you if today’s remaining free listening time won’t cover the whole session": "«Фокус» предупредит, если оставшегося на сегодня времени бесплатного прослушивания не хватит на весь сеанс",
+"Fixed: the Studio Pass page now tells you right away if Google Play isn’t responding": "Исправлено: если Google Play не отвечает, на странице Studio Pass сразу появляется сообщение",
+"Fixed: the Premium page no longer opens on top of another screen": "Исправлено: страница Premium больше не открывается поверх другого экрана",
+"Fixed: hours-long audio files no longer use up all available memory": "Исправлено: аудиофайлы длиной в несколько часов больше не занимают всю оперативную память"
 }

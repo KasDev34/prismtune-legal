@@ -588,5 +588,9 @@
 "Fixed: “Rate PrismFlow” now opens the App Store": "Diperbaiki: “Beri nilai PrismFlow” kini membuka App Store",
 "The microphone button now says Stop while the microphone is on": "Tombol mikrofon kini menampilkan “Berhenti” selama mikrofon menyala",
 "“Rate PrismTune” is now in Settings": "“Beri nilai PrismTune” kini ada di Pengaturan",
-"Fixed: the brightness of some visualizers now follows the energy of the song": "Diperbaiki: kecerahan beberapa visualizer kini mengikuti energi lagu"
+"Fixed: the brightness of some visualizers now follows the energy of the song": "Diperbaiki: kecerahan beberapa visualizer kini mengikuti energi lagu",
+"Focus warns you if today’s remaining free listening time won’t cover the whole session": "Fokus memberi tahu jika sisa waktu dengar gratis hari ini tidak cukup untuk menyelesaikan sesi",
+"Fixed: the Studio Pass page now tells you right away if Google Play isn’t responding": "Diperbaiki: halaman Studio Pass langsung memberi tahu jika Google Play tidak merespons",
+"Fixed: the Premium page no longer opens on top of another screen": "Diperbaiki: halaman Premium tidak lagi terbuka menutupi layar lain",
+"Fixed: hours-long audio files no longer use up all available memory": "Diperbaiki: file audio berdurasi beberapa jam tidak lagi menghabiskan seluruh memori"
 }

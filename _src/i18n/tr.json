@@ -588,5 +588,9 @@
 "Fixed: “Rate PrismFlow” now opens the App Store": "Düzeltildi: “PrismFlow'u Değerlendir” artık App Store'u açıyor",
 "The microphone button now says Stop while the microphone is on": "Mikrofon açıkken mikrofon düğmesinde artık “Durdur” yazıyor",
 "“Rate PrismTune” is now in Settings": "“PrismTune'u Değerlendir” artık Ayarlar’da",
-"Fixed: the brightness of some visualizers now follows the energy of the song": "Düzeltildi: bazı görselleştiricilerin parlaklığı artık şarkının enerjisini izliyor"
+"Fixed: the brightness of some visualizers now follows the energy of the song": "Düzeltildi: bazı görselleştiricilerin parlaklığı artık şarkının enerjisini izliyor",
+"Focus warns you if today’s remaining free listening time won’t cover the whole session": "Bugün kalan ücretsiz dinleme süren tüm oturuma yetmezse Odak seni uyarır",
+"Fixed: the Studio Pass page now tells you right away if Google Play isn’t responding": "Düzeltildi: Google Play yanıt vermezse Studio Pass sayfasında hemen bir uyarı görünür",
+"Fixed: the Premium page no longer opens on top of another screen": "Düzeltildi: Premium sayfası artık başka bir ekranın üzerinde açılmıyor",
+"Fixed: hours-long audio files no longer use up all available memory": "Düzeltildi: birkaç saatlik ses dosyaları artık belleğin tamamını kullanmıyor"
 }

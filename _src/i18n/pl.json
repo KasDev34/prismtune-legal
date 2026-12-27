@@ -588,5 +588,9 @@
 "Fixed: “Rate PrismFlow” now opens the App Store": "Poprawiono: „Oceń PrismFlow” otwiera teraz App Store",
 "The microphone button now says Stop while the microphone is on": "Przycisk mikrofonu pokazuje teraz „Stop”, gdy mikrofon jest włączony",
 "“Rate PrismTune” is now in Settings": "„Oceń PrismTune” jest teraz w Ustawieniach",
-"Fixed: the brightness of some visualizers now follows the energy of the song": "Naprawiono: jasność niektórych wizualizacji podąża teraz za energią utworu"
+"Fixed: the brightness of some visualizers now follows the energy of the song": "Naprawiono: jasność niektórych wizualizacji podąża teraz za energią utworu",
+"Focus warns you if today’s remaining free listening time won’t cover the whole session": "Tryb „Skupienie” ostrzega, jeśli pozostały na dziś czas darmowego słuchania nie wystarczy na całą sesję",
+"Fixed: the Studio Pass page now tells you right away if Google Play isn’t responding": "Naprawiono: gdy Google Play nie odpowiada, na stronie Studio Pass od razu pojawia się komunikat",
+"Fixed: the Premium page no longer opens on top of another screen": "Naprawiono: strona Premium nie zasłania już innego ekranu przy otwieraniu",
+"Fixed: hours-long audio files no longer use up all available memory": "Naprawiono: kilkugodzinne pliki audio nie zajmują już całej pamięci"
 }

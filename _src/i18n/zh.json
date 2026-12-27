@@ -588,5 +588,9 @@
 "Fixed: “Rate PrismFlow” now opens the App Store": "修复：“为 PrismFlow 评分”现在可以打开 App Store",
 "The microphone button now says Stop while the microphone is on": "麦克风开启时，麦克风按钮现在会显示“停止”",
 "“Rate PrismTune” is now in Settings": "“为 PrismTune 评分”现已加入设置",
-"Fixed: the brightness of some visualizers now follows the energy of the song": "已修复：部分可视化效果的亮度现在会随歌曲的能量变化"
+"Fixed: the brightness of some visualizers now follows the energy of the song": "已修复：部分可视化效果的亮度现在会随歌曲的能量变化",
+"Focus warns you if today’s remaining free listening time won’t cover the whole session": "如果今天剩余的免费收听时间不够完成本次练习，“专注”会提醒你",
+"Fixed: the Studio Pass page now tells you right away if Google Play isn’t responding": "已修复：如果 Google Play 没有响应，Studio Pass 页面会立即显示提示",
+"Fixed: the Premium page no longer opens on top of another screen": "已修复：Premium 页面不会再弹出并遮住其他界面",
+"Fixed: hours-long audio files no longer use up all available memory": "已修复：时长达数小时的音频文件不再耗尽内存"
 }

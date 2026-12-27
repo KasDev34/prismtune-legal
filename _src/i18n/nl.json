@@ -588,5 +588,9 @@
 "Fixed: “Rate PrismFlow” now opens the App Store": "Opgelost: ‘Beoordeel PrismFlow’ opent nu de App Store",
 "The microphone button now says Stop while the microphone is on": "De microfoonknop toont nu ‘Stop’ zolang de microfoon aan staat",
 "“Rate PrismTune” is now in Settings": "‘Beoordeel PrismTune’ staat nu in Instellingen",
-"Fixed: the brightness of some visualizers now follows the energy of the song": "Opgelost: de helderheid van sommige visualizers volgt nu de energie van het nummer"
+"Fixed: the brightness of some visualizers now follows the energy of the song": "Opgelost: de helderheid van sommige visualizers volgt nu de energie van het nummer",
+"Focus warns you if today’s remaining free listening time won’t cover the whole session": "Focus waarschuwt je als je vandaag te weinig gratis luistertijd over hebt voor de hele sessie",
+"Fixed: the Studio Pass page now tells you right away if Google Play isn’t responding": "Opgelost: als Google Play niet reageert, krijg je meteen een melding op de pagina ‘Studio Pass’",
+"Fixed: the Premium page no longer opens on top of another screen": "Opgelost: de Premium-pagina verschijnt niet meer over een ander scherm heen",
+"Fixed: hours-long audio files no longer use up all available memory": "Opgelost: audiobestanden van meerdere uren nemen niet meer al het werkgeheugen in beslag"
 }
