@@ -224,10 +224,11 @@ def reglages(scenes, lang):
 def scene(scenes, mots, lang, cls=""):
     """La scène : dessins, lueur, grands mots et réglages. Tout le texte est dans la page, même sans JavaScript."""
     plans = {"cristal": '<div class="vue" data-s="cristal"><canvas></canvas></div>', "pistes": '<div class="vue" data-s="pistes"><canvas></canvas></div>', "corde": '<div class="vue" data-s="corde"><canvas></canvas></div>',
-             "lieu": '<div class="vue" data-s="lieu"><video data-src="lieux/chalet.mp4" poster="lieux/chalet.jpg" muted loop playsinline preload="none"></video></div>'}
+             "lieu": '<div class="vue" data-s="lieu"><video data-src="lieux/chalet-grand.mp4" data-petit="lieux/chalet.mp4" poster="lieux/chalet.jpg" muted loop playsinline preload="none"></video></div>'}
     for a in APPS:  # une app peut apporter son propre film
         if a.get("film"):
-            plans[a["scene"]] = f'<div class="vue film" data-s="{a["scene"]}"{" data-empile" if a.get("empile") else ""}><video data-src="{a["film"]}.mp4" poster="{a["film"]}.jpg" muted loop playsinline preload="none"></video></div>'
+            petit = ' data-petit="' + a["film"] + '-petit.mp4"' if a.get("petit") else ""  # film plus léger pour les téléphones
+            plans[a["scene"]] = f'<div class="vue film" data-s="{a["scene"]}"{" data-empile" if a.get("empile") else ""}><video data-src="{a["film"]}.mp4"{petit} poster="{a["film"]}.jpg" muted loop playsinline preload="none"></video></div>'
     txt = data(lang, on="play.on", off="play.off", bas="string.low", haut="string.high", juste="string.ok", unite="string.unit", note="string.name", stop="anim.off", go="anim.on")
     return f'''<section class="scene {cls}" data-scene="{scenes[0]}" {txt}>
       <div class="vues" aria-hidden="true">{"".join(plans[x] for x in scenes)}<i class="lueur"></i></div>

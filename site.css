@@ -158,3 +158,6 @@ footer { padding: clamp(50px, 7vw, 90px) var(--m) 40px; border-top: 2px solid va
 @media (max-width: 859px) { .rayon, .mots-cles > div { grid-template-columns: 1fr; } .liste { grid-template-columns: 1fr; gap: 28px; } .galerie > div { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 12px; } }
 /* Vrai film de Prism Spectrum (accueil et page PrismTune) */
 .vue.film[data-s=cristal] video { object-position: 50% 46%; } @media (max-width: 859px) { .vue.film[data-s=cristal] video { object-position: 50% 62%; } }
+/* Accueil : le rayon s’éteint sous le menu ; sur téléphone les bords du film sont fondus au lieu d’être coupés net. */
+.scene .vue[data-s=cristal]::after { content: ""; position: absolute; inset: 0 0 auto; height: 132px; background: linear-gradient(var(--fond) 34%, transparent); }
+@media (max-width: 859px) { .scene .vue[data-s=cristal]::after { height: 64px; } .scene .vue.film[data-s=cristal] video { -webkit-mask: linear-gradient(90deg, #0000, #000 18%, #000 82%, #0000), linear-gradient(0deg, #0000, #000 34%) !important; -webkit-mask-composite: source-in !important; mask: linear-gradient(90deg, #0000, #000 18%, #000 82%, #0000), linear-gradient(0deg, #0000, #000 34%) !important; mask-composite: intersect !important; } }

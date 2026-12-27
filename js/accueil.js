@@ -72,7 +72,7 @@ function choisit(s, a) {
   if (a) { liens.forEach(l => l.setAttribute('aria-pressed', l === a)); $$('.fiche', S).forEach(f => f.classList.toggle('on', f.id === 'f-' + a.dataset.app)); }
   son.etat.re = s === 'corde' ? cents : 0; son.etat.voix = s === 'pistes' ? voix : [1, 1, 1]; if (s !== 'pistes') vitesse(1);
   const nuit = s === 'lieu'; if (nuit) son.allure(.6); son.musique(nuit ? 0 : 1, nuit ? 400 : 9000, nuit ? 1.6 : .15); if (s === 'corde') son.pince(62, cents);
-  for (const k in plans) { const v = $('video', plans[k]); if (v) { if (k === s && marche && !eco) { if (!v.src) v.src = v.dataset.src; v.play().catch(() => {}); } else v.pause(); } }
+  for (const k in plans) { const v = $('video', plans[k]); if (v) { if (k === s && marche && !eco) { if (!v.src) v.src = (v.dataset.petit && innerWidth < 860) ? v.dataset.petit : v.dataset.src; v.play().catch(() => {}); } else v.pause(); } }
   empile();
   souffle(); redessine();
 }

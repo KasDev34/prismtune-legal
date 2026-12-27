@@ -231,7 +231,7 @@ def build(page, lang):
     s = re.sub(r'alt="(Prism\w+) screen"', lambda m: f'alt="{SCREEN[lang].format(m.group(1))}"', s)
     # chemins : les pages de langue sont un dossier plus bas
     if lang != "en":
-        s = re.sub(r'(src|href|poster|data-src|data-base|data-demo)="(img/|audio/|video/|presse/|js/|lieux/|polices/|site\.css|app\.js|studio\.js|outils-|lang\.js|privacy-policy|prism\w+-privacy-policy)',
+        s = re.sub(r'(src|href|poster|data-src|data-petit|data-base|data-demo)="(img/|audio/|video/|presse/|js/|lieux/|polices/|site\.css|app\.js|studio\.js|outils-|lang\.js|privacy-policy|prism\w+-privacy-policy)',
                    r'\1="../\2', s)
     # pages françaises : ouvrir directement la partie française des politiques de confidentialité
     if lang == "fr":
