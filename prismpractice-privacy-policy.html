@@ -48,7 +48,7 @@
   <header>
     <a class="studio" href="./">PrismTune Studio</a>
     <h1><span>PrismPractice</span> — Privacy Policy / Politique de confidentialité</h1>
-    <p class="muted">Effective date / Date d'entrée en vigueur : 2 December 2026 / 2 décembre 2026 (previous version: 25 November 2026) · App: PrismPractice (Android and iPhone, <code>com.prismtune.practice</code>)</p>
+    <p class="muted">Effective date / Date d'entrée en vigueur : 27 December 2026 / 27 décembre 2026 (previous version: 2 December 2026) · App: PrismPractice (Android and iPhone, <code>com.prismtune.practice</code>)</p>
     <nav class="langs" aria-label="Language / Langue">
       <a href="#en" lang="en">English</a>
       <a href="#fr" lang="fr">Français</a>
@@ -62,6 +62,7 @@
       <strong>In short</strong>
       <ul>
         <li>PrismPractice works entirely on your device. Your songs, markers, loops and settings never leave your phone.</li>
+        <li>The microphone is used only if you record yourself or turn on “Listen to me”. Nothing it hears is ever sent.</li>
         <li>We (the developer) have no server and receive no data about you. There are no accounts, no ads, no analytics and no trackers.</li>
         <li>The optional Premium purchase is handled entirely by Google Play (Android) or the App Store (iPhone). It is the only reason the app can use the internet.</li>
       </ul>
@@ -85,13 +86,14 @@
     <h3>3. Permissions</h3>
     <ul>
       <li><strong>Music / audio files</strong> (READ_MEDIA_AUDIO, or storage on Android 12 and earlier): to list and play the songs stored on your device. A file you open with “Open a file” or “Open with” is only read, never changed.</li>
+      <li><strong>Microphone</strong> (RECORD_AUDIO, optional): asked only when you use “Record” or “Listen to me”. “Record” records you over the song so you can play it back: the takes (the last 3 of the open song) are kept in the app's temporary storage on your phone and are deleted when you open another song. “Listen to me” compares the chord you play with the song's, without recording. The microphone is used until you stop or open another song. Nothing is sent.</li>
       <li><strong>Notifications</strong>: to show playback controls in the notification and on the lock screen.</li>
       <li><strong>Background playback</strong> (foreground service for media playback, wake lock): to keep playing when the screen is off.</li>
       <li><strong>Internet and network state</strong>: added by the Google Play Billing library and used only for the optional Premium purchase (section 4). PrismPractice itself contacts no server.</li>
     </ul>
 
     <h3>4. Optional Premium purchase (Google Play)</h3>
-    <p>PrismPractice Premium is an optional one-time in-app purchase. Payment is processed entirely by <strong>Google Play</strong>: we never see or receive your payment details. To unlock Premium and restore it on your other devices, the app asks Google Play whether your Google account owns the purchase. This information is kept on your device and is not sent to us. Google's processing of your data is governed by the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a> and the <a href="https://play.google.com/about/play-terms/" rel="noopener">Google Play Terms of Service</a>.</p>
+    <p>PrismPractice Premium is an optional one-time in-app purchase. Payment is processed entirely by <strong>Google Play</strong>: we never see or receive your payment details. To unlock Premium and restore it on your other devices, the app asks Google Play whether your Google account owns the purchase. This information is kept on your device and is not sent to us. Google's processing of your data is governed by the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a> and the <a href="https://play.google.com/about/play-terms/" rel="noopener">Google Play Terms of Service</a>. The app also offers <strong>Studio Pass</strong>, an optional subscription that unlocks Premium in PrismTune, PrismPractice, PrismPitch and PrismFlow, paid through Google Play. So that it works everywhere, our apps installed on your phone tell each other only whether the Pass is active and since when; nothing is sent to us.</p>
 
     <h3>5. Links to other apps and pages</h3>
     <p>The settings contain links (our other apps, rating the app, this policy). They only open Google Play, the other app or your browser when you tap them; PrismPractice sends no data with them.</p>
@@ -101,8 +103,8 @@
     <ul>
       <li><strong>Your songs</strong>: iOS does not let apps read your music library. You add songs from the Files app (or with “Open with PrismPractice”); the app keeps its own copy in its private storage on your iPhone, so your markers and loops keep working even if the original file is moved. The original file is never changed. Removing a song in the app (“Your songs”, swipe left) deletes this copy and its practice data. These copies are excluded from iCloud backup.</li>
       <li><strong>Practice data and settings</strong> are saved in the app's private storage on your iPhone. They may be included in your own iCloud or computer backup of the iPhone, like the data of any app; we have no access to it.</li>
-      <li><strong>No permission</strong> is requested: no microphone, no photos, no contacts, no location. Playback continues in the background and on the lock screen like any audio app.</li>
-      <li><strong>Premium</strong>: the optional one-time purchase is processed entirely by Apple's <strong>App Store</strong>; we never see your payment details. To unlock and restore Premium, the app asks the App Store whether your Apple Account owns the purchase. Apple's processing of your data is governed by the <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple Privacy Policy</a>.</li>
+      <li><strong>Microphone</strong>: the only permission asked, and only when you use “Record” or “Listen to me”, which work as described in section 3. No photos, no contacts, no location. Playback continues in the background and on the lock screen like any audio app.</li>
+      <li><strong>Premium</strong>: the optional one-time purchase is processed entirely by Apple's <strong>App Store</strong>; we never see your payment details. To unlock and restore Premium, the app asks the App Store whether your Apple Account owns the purchase. Apple's processing of your data is governed by the <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple Privacy Policy</a>. <strong>Studio Pass</strong>, an optional subscription that unlocks Premium in our four apps (PrismTune, PrismPractice, PrismPitch, PrismFlow), is also paid through the App Store. The app where you subscribed stores the end date of the Pass in a space of the iOS keychain that only our apps can read (and that follows your iCloud Keychain if you use it); nothing is sent to us.</li>
       <li><strong>Links</strong> in the settings open the App Store, the iPhone Settings app or your browser only when you tap them.</li>
     </ul>
 
@@ -135,6 +137,7 @@
       <strong>En bref</strong>
       <ul>
         <li>PrismPractice fonctionne entièrement sur votre appareil. Vos morceaux, repères, boucles et réglages ne quittent jamais votre téléphone.</li>
+        <li>Le micro sert seulement si vous vous enregistrez ou activez « Écoute-moi ». Rien de ce qu'il entend n'est envoyé.</li>
         <li>Nous (l'éditeur) n'avons aucun serveur et ne recevons aucune donnée vous concernant. Pas de compte, pas de publicité, pas de mesure d'audience, pas de traceur.</li>
         <li>L'achat facultatif de Premium est entièrement traité par Google Play (Android) ou l'App Store (iPhone). C'est la seule raison pour laquelle l'application peut utiliser Internet.</li>
       </ul>
@@ -158,13 +161,14 @@
     <h3>3. Autorisations</h3>
     <ul>
       <li><strong>Musique / fichiers audio</strong> (READ_MEDIA_AUDIO, ou stockage jusqu'à Android 12) : pour lister et lire les morceaux enregistrés sur votre appareil. Un fichier ouvert avec « Ouvrir un fichier » ou « Ouvrir avec » est seulement lu, jamais modifié.</li>
+      <li><strong>Micro</strong> (RECORD_AUDIO, facultatif) : demandé seulement quand vous utilisez « Enregistrer » ou « Écoute-moi ». « Enregistrer » vous enregistre par-dessus le morceau pour vous réécouter : les prises (les 3 dernières du morceau ouvert) sont gardées dans l'espace temporaire de l'application sur votre téléphone et effacées quand vous ouvrez un autre morceau. « Écoute-moi » compare l'accord que vous jouez à celui du morceau, sans enregistrer. Le micro sert jusqu'à ce que vous l'arrêtiez ou changiez de morceau. Rien n'est envoyé.</li>
       <li><strong>Notifications</strong> : pour afficher les commandes de lecture dans la notification et sur l'écran de verrouillage.</li>
       <li><strong>Lecture en arrière-plan</strong> (service au premier plan de lecture multimédia, maintien en éveil) : pour continuer la lecture écran éteint.</li>
       <li><strong>Internet et état du réseau</strong> : ajoutés par la bibliothèque Google Play Billing et utilisés seulement pour l'achat facultatif de Premium (section 4). PrismPractice elle-même ne contacte aucun serveur.</li>
     </ul>
 
     <h3>4. Achat facultatif de Premium (Google Play)</h3>
-    <p>PrismPractice Premium est un achat intégré unique et facultatif. Le paiement est entièrement traité par <strong>Google Play</strong> : nous ne voyons ni ne recevons jamais vos moyens de paiement. Pour activer Premium et le restaurer sur vos autres appareils, l'application demande à Google Play si votre compte Google possède l'achat. Cette information reste sur votre appareil et ne nous est pas envoyée. Le traitement de vos données par Google relève des <a href="https://policies.google.com/privacy?hl=fr" rel="noopener">Règles de confidentialité de Google</a> et des <a href="https://play.google.com/about/play-terms/" rel="noopener">Conditions d'utilisation de Google Play</a>.</p>
+    <p>PrismPractice Premium est un achat intégré unique et facultatif. Le paiement est entièrement traité par <strong>Google Play</strong> : nous ne voyons ni ne recevons jamais vos moyens de paiement. Pour activer Premium et le restaurer sur vos autres appareils, l'application demande à Google Play si votre compte Google possède l'achat. Cette information reste sur votre appareil et ne nous est pas envoyée. Le traitement de vos données par Google relève des <a href="https://policies.google.com/privacy?hl=fr" rel="noopener">Règles de confidentialité de Google</a> et des <a href="https://play.google.com/about/play-terms/" rel="noopener">Conditions d'utilisation de Google Play</a>. L'application propose aussi le <strong>Studio Pass</strong>, un abonnement facultatif qui débloque Premium dans PrismTune, PrismPractice, PrismPitch et PrismFlow, payé par Google Play. Pour qu'il fonctionne partout, nos applications installées sur votre téléphone se disent seulement entre elles si le Pass est actif et depuis quand ; rien ne nous est envoyé.</p>
 
     <h3>5. Liens vers d'autres applications et pages</h3>
     <p>Les réglages contiennent des liens (nos autres applications, noter l'application, cette politique). Ils ouvrent seulement Google Play, l'autre application ou votre navigateur quand vous les touchez ; PrismPractice n'envoie aucune donnée avec eux.</p>
@@ -174,8 +178,8 @@
     <ul>
       <li><strong>Vos morceaux</strong> : iOS ne permet pas aux apps de lire votre bibliothèque musicale. Vous ajoutez des morceaux depuis l'app Fichiers (ou avec « Ouvrir avec PrismPractice ») ; l'app en garde sa propre copie dans son espace privé sur votre iPhone, pour que vos repères et boucles restent valables même si le fichier d'origine est déplacé. Le fichier d'origine n'est jamais modifié. Retirer un morceau dans l'app (« Vos morceaux », balayer vers la gauche) efface cette copie et ses données de travail. Ces copies sont exclues de la sauvegarde iCloud.</li>
       <li><strong>Vos données de travail et réglages</strong> sont enregistrés dans l'espace privé de l'app sur votre iPhone. Ils peuvent faire partie de votre propre sauvegarde iCloud ou sur ordinateur de l'iPhone, comme les données de toute app ; nous n'y avons pas accès.</li>
-      <li><strong>Aucune autorisation</strong> n'est demandée : ni micro, ni photos, ni contacts, ni localisation. La lecture continue en arrière-plan et sur l'écran verrouillé, comme toute app audio.</li>
-      <li><strong>Premium</strong> : l'achat unique facultatif est entièrement géré par l'<strong>App Store</strong> d'Apple ; nous ne voyons jamais vos informations de paiement. Pour débloquer et restaurer Premium, l'app demande à l'App Store si votre compte Apple possède l'achat. Le traitement de vos données par Apple relève de la <a href="https://www.apple.com/legal/privacy/" rel="noopener">politique de confidentialité d'Apple</a>.</li>
+      <li><strong>Micro</strong> : la seule autorisation demandée, et seulement quand vous utilisez « Enregistrer » ou « Écoute-moi », qui fonctionnent comme décrit en section 3. Ni photos, ni contacts, ni localisation. La lecture continue en arrière-plan et sur l'écran verrouillé, comme toute app audio.</li>
+      <li><strong>Premium</strong> : l'achat unique facultatif est entièrement géré par l'<strong>App Store</strong> d'Apple ; nous ne voyons jamais vos informations de paiement. Pour débloquer et restaurer Premium, l'app demande à l'App Store si votre compte Apple possède l'achat. Le traitement de vos données par Apple relève de la <a href="https://www.apple.com/legal/privacy/" rel="noopener">politique de confidentialité d'Apple</a>. Le <strong>Studio Pass</strong>, un abonnement facultatif qui débloque Premium dans nos quatre applications (PrismTune, PrismPractice, PrismPitch, PrismFlow), se paie aussi par l'App Store. L'application où vous vous êtes abonné inscrit la date de fin du Pass dans un espace du trousseau iOS que seules nos applications peuvent lire (et qui suit votre trousseau iCloud si vous l'utilisez) ; rien ne nous est envoyé.</li>
       <li><strong>Les liens</strong> des réglages n'ouvrent l'App Store, l'app Réglages de l'iPhone ou votre navigateur que lorsque vous les touchez.</li>
     </ul>
 

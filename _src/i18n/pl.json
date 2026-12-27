@@ -582,5 +582,11 @@
 "PrismEncore, our new app for building a song on your own, is now listed with our other apps": "PrismEncore, nasza nowa aplikacja do samodzielnego tworzenia utworu, jest teraz wśród naszych innych aplikacji",
 "Studio Pass: the 3-day free trial now has its own button, for new subscribers": "Studio Pass: 3-dniowy bezpłatny okres próbny ma teraz własny przycisk, dla nowych subskrybentów",
 "Fixed: “Rate PrismPitch” now opens the App Store": "Poprawiono: „Oceń PrismPitch” otwiera teraz App Store",
-"Fixed: the bass now has its correct name in Chinese": "Poprawiono: bas ma teraz właściwą nazwę po chińsku"
+"Fixed: the bass now has its correct name in Chinese": "Poprawiono: bas ma teraz właściwą nazwę po chińsku",
+"Fixed: “Rate PrismPractice” now opens the App Store": "Poprawiono: „Oceń PrismPractice” otwiera teraz App Store",
+"Fixed: your free separation is no longer used up on a song that has just been locked": "Naprawiono: bezpłatne rozdzielenie nie jest już zużywane na utwór, który właśnie został zablokowany",
+"Fixed: “Rate PrismFlow” now opens the App Store": "Poprawiono: „Oceń PrismFlow” otwiera teraz App Store",
+"The microphone button now says Stop while the microphone is on": "Przycisk mikrofonu pokazuje teraz „Stop”, gdy mikrofon jest włączony",
+"“Rate PrismTune” is now in Settings": "„Oceń PrismTune” jest teraz w Ustawieniach",
+"Fixed: the brightness of some visualizers now follows the energy of the song": "Naprawiono: jasność niektórych wizualizacji podąża teraz za energią utworu"
 }

@@ -582,5 +582,11 @@
 "PrismEncore, our new app for building a song on your own, is now listed with our other apps": "Tek başınıza şarkı oluşturmanız için yeni uygulamamız PrismEncore artık diğer uygulamalarımız arasında",
 "Studio Pass: the 3-day free trial now has its own button, for new subscribers": "Studio Pass: 3 günlük ücretsiz denemenin artık kendi düğmesi var, yeni aboneler için",
 "Fixed: “Rate PrismPitch” now opens the App Store": "Düzeltildi: “PrismPitch'i Değerlendir” artık App Store'u açıyor",
-"Fixed: the bass now has its correct name in Chinese": "Düzeltildi: bas gitarın Çince adı artık doğru"
+"Fixed: the bass now has its correct name in Chinese": "Düzeltildi: bas gitarın Çince adı artık doğru",
+"Fixed: “Rate PrismPractice” now opens the App Store": "Düzeltildi: “PrismPractice'ı Değerlendir” artık App Store'u açıyor",
+"Fixed: your free separation is no longer used up on a song that has just been locked": "Düzeltildi: ücretsiz ayırma hakkı, az önce kilitlenen bir şarkıda artık harcanmıyor",
+"Fixed: “Rate PrismFlow” now opens the App Store": "Düzeltildi: “PrismFlow'u Değerlendir” artık App Store'u açıyor",
+"The microphone button now says Stop while the microphone is on": "Mikrofon açıkken mikrofon düğmesinde artık “Durdur” yazıyor",
+"“Rate PrismTune” is now in Settings": "“PrismTune'u Değerlendir” artık Ayarlar’da",
+"Fixed: the brightness of some visualizers now follows the energy of the song": "Düzeltildi: bazı görselleştiricilerin parlaklığı artık şarkının enerjisini izliyor"
 }

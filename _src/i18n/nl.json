@@ -582,5 +582,11 @@
 "PrismEncore, our new app for building a song on your own, is now listed with our other apps": "PrismEncore, onze nieuwe app om in je eentje een nummer op te bouwen, staat nu bij onze andere apps",
 "Studio Pass: the 3-day free trial now has its own button, for new subscribers": "Studio Pass: de 3 gratis proefdagen hebben nu een eigen knop, voor nieuwe abonnees",
 "Fixed: “Rate PrismPitch” now opens the App Store": "Opgelost: ‘Beoordeel PrismPitch’ opent nu de App Store",
-"Fixed: the bass now has its correct name in Chinese": "Opgelost: de bas heeft nu de juiste naam in het Chinees"
+"Fixed: the bass now has its correct name in Chinese": "Opgelost: de bas heeft nu de juiste naam in het Chinees",
+"Fixed: “Rate PrismPractice” now opens the App Store": "Opgelost: ‘Beoordeel PrismPractice’ opent nu de App Store",
+"Fixed: your free separation is no longer used up on a song that has just been locked": "Opgelost: je gratis scheiding wordt niet meer verbruikt voor een nummer dat net is vergrendeld",
+"Fixed: “Rate PrismFlow” now opens the App Store": "Opgelost: ‘Beoordeel PrismFlow’ opent nu de App Store",
+"The microphone button now says Stop while the microphone is on": "De microfoonknop toont nu ‘Stop’ zolang de microfoon aan staat",
+"“Rate PrismTune” is now in Settings": "‘Beoordeel PrismTune’ staat nu in Instellingen",
+"Fixed: the brightness of some visualizers now follows the energy of the song": "Opgelost: de helderheid van sommige visualizers volgt nu de energie van het nummer"
 }

@@ -582,5 +582,11 @@
 "PrismEncore, our new app for building a song on your own, is now listed with our other apps": "全新应用 PrismEncore 可让你独自创作一首歌，现已加入“其他应用”",
 "Studio Pass: the 3-day free trial now has its own button, for new subscribers": "Studio Pass：3 天免费试用现在有专属按钮，面向新订阅者",
 "Fixed: “Rate PrismPitch” now opens the App Store": "修复：“为 PrismPitch 评分”现在可以打开 App Store",
-"Fixed: the bass now has its correct name in Chinese": "修复：贝斯的中文名称现已正确显示"
+"Fixed: the bass now has its correct name in Chinese": "修复：贝斯的中文名称现已正确显示",
+"Fixed: “Rate PrismPractice” now opens the App Store": "修复：“为 PrismPractice 评分”现在可以打开 App Store",
+"Fixed: your free separation is no longer used up on a song that has just been locked": "已修复：免费分离不再消耗在刚被锁定的歌曲上",
+"Fixed: “Rate PrismFlow” now opens the App Store": "修复：“为 PrismFlow 评分”现在可以打开 App Store",
+"The microphone button now says Stop while the microphone is on": "麦克风开启时，麦克风按钮现在会显示“停止”",
+"“Rate PrismTune” is now in Settings": "“为 PrismTune 评分”现已加入设置",
+"Fixed: the brightness of some visualizers now follows the energy of the song": "已修复：部分可视化效果的亮度现在会随歌曲的能量变化"
 }

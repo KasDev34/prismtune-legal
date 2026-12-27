@@ -582,5 +582,11 @@
 "PrismEncore, our new app for building a song on your own, is now listed with our other apps": "PrismEncore, aplikasi baru kami untuk membuat lagu sendiri, kini ada di daftar aplikasi lainnya",
 "Studio Pass: the 3-day free trial now has its own button, for new subscribers": "Studio Pass: uji coba gratis 3 hari kini punya tombol sendiri, untuk pelanggan baru",
 "Fixed: “Rate PrismPitch” now opens the App Store": "Diperbaiki: “Beri nilai PrismPitch” kini membuka App Store",
-"Fixed: the bass now has its correct name in Chinese": "Diperbaiki: nama bas dalam bahasa Mandarin kini benar"
+"Fixed: the bass now has its correct name in Chinese": "Diperbaiki: nama bas dalam bahasa Mandarin kini benar",
+"Fixed: “Rate PrismPractice” now opens the App Store": "Diperbaiki: “Beri nilai PrismPractice” kini membuka App Store",
+"Fixed: your free separation is no longer used up on a song that has just been locked": "Diperbaiki: pemisahan gratis tidak lagi terpakai untuk lagu yang baru saja terkunci",
+"Fixed: “Rate PrismFlow” now opens the App Store": "Diperbaiki: “Beri nilai PrismFlow” kini membuka App Store",
+"The microphone button now says Stop while the microphone is on": "Tombol mikrofon kini menampilkan “Berhenti” selama mikrofon menyala",
+"“Rate PrismTune” is now in Settings": "“Beri nilai PrismTune” kini ada di Pengaturan",
+"Fixed: the brightness of some visualizers now follows the energy of the song": "Diperbaiki: kecerahan beberapa visualizer kini mengikuti energi lagu"
 }

@@ -582,5 +582,11 @@
 "PrismEncore, our new app for building a song on your own, is now listed with our other apps": "혼자서 곡을 만드는 새 앱 PrismEncore가 ‘다른 앱’에 추가되었습니다",
 "Studio Pass: the 3-day free trial now has its own button, for new subscribers": "Studio Pass: 3일 무료 체험 버튼이 따로 생겼습니다(신규 구독자)",
 "Fixed: “Rate PrismPitch” now opens the App Store": "수정: ‘PrismPitch 평가하기’를 누르면 이제 App Store가 열립니다",
-"Fixed: the bass now has its correct name in Chinese": "수정: 중국어에서 베이스 이름이 올바르게 표시됩니다"
+"Fixed: the bass now has its correct name in Chinese": "수정: 중국어에서 베이스 이름이 올바르게 표시됩니다",
+"Fixed: “Rate PrismPractice” now opens the App Store": "수정: ‘PrismPractice 평가하기’를 누르면 이제 App Store가 열립니다",
+"Fixed: your free separation is no longer used up on a song that has just been locked": "수정: 방금 잠긴 곡에 무료 분리 기회가 더 이상 사용되지 않습니다",
+"Fixed: “Rate PrismFlow” now opens the App Store": "수정: ‘PrismFlow 평가하기’를 누르면 이제 App Store가 열립니다",
+"The microphone button now says Stop while the microphone is on": "마이크가 켜져 있는 동안 마이크 버튼에 이제 ‘정지’가 표시됩니다",
+"“Rate PrismTune” is now in Settings": "‘PrismTune 평가하기’가 이제 설정에 있습니다",
+"Fixed: the brightness of some visualizers now follows the energy of the song": "수정: 일부 비주얼라이저의 밝기가 이제 곡의 에너지를 따라갑니다"
 }
