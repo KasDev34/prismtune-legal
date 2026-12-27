@@ -3,7 +3,7 @@ import * as son from './son.js';
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const S = $('.scene'), T = S.dataset, base = new URL('..', import.meta.url).href;
 const calme = matchMedia('(prefers-reduced-motion: reduce)').matches, eco = navigator.connection?.saveData;
-const plans = Object.fromEntries($$('.vue', S).map(p => [p.dataset.s, p])), liens = $$('.verbes a', S), lueur = $('.lueur', S), parts = $$('.part', S), film = plans.lieu && $('video', plans.lieu);
+const plans = Object.fromEntries($$('.vue', S).map(p => [p.dataset.s, p])), liens = $$('.verbes a', S), lueur = $('.lueur', S), parts = $$('.part', S);
 const etroit = () => innerWidth < 860;
 let vue = '', cents = -34, voix = [1, 1, 1], marche = !calme, visible = true, vibre = 0, c3 = null, avant = 0, dprMax = 2, lent = 0, L = { x: 0, y: 0, k: 1 };
 
@@ -41,14 +41,10 @@ function corde(t) {
   if (!pt) { const X1 = rtl ? 0 : w * .5, X2 = rtl ? w * .5 : w, y = h * .8 - 10, am = vibre * 15 * (marche ? 1 : 0); x.strokeStyle = j ? '#7BE3AE' : '#ff5f80'; x.lineWidth = 3; x.beginPath(); for (let i = 0; i <= 80; i++) { const q = i / 80; x[i ? 'lineTo' : 'moveTo'](X1 + (X2 - X1) * q, y + Math.sin(q * Math.PI) * Math.sin(t * .09) * am); } x.stroke(); }
   const z = -1.5708 + (j ? 0 : cents / 45 * Math.PI * .98); return { x: cx + Math.cos(z) * R * 1.1, y: cy + Math.sin(z) * R, k: 1 };
 }
-function lieu() { // la fenêtre du chalet, retrouvée dans l’image recadrée
-  const v = film, w = v.clientWidth, h = v.clientHeight, e = Math.max(w / 720, h / 1280), o = getComputedStyle(v).objectPosition.split(' ').map(parseFloat);
-  return { x: v.offsetLeft + (w - 720 * e) * o[0] / 100 + 720 * e * .474, y: v.offsetTop + (h - 1280 * e) * o[1] / 100 + 1280 * e * .668, k: etroit() ? .7 : 1.1 };
-}
 function cadre() { const pt = etroit(), seul = !liens.length; c3.cx = pt ? 0 : rtl ? -.46 : .46; c3.cy = pt ? 0 : .02; c3.z = pt ? 11.6 : seul ? 11.6 : 12.4; }
 function dessine(t, dt) {
   let b = null;
-  if (vue === 'cristal' && c3) { cadre(); c3.dessine(dt); b = { ...c3.pointe(), k: .9 }; } else if (vue === 'pistes') b = pistes(); else if (vue === 'corde') b = corde(t); else if (vue === 'lieu') b = lieu();
+  if (vue === 'cristal' && c3) { cadre(); c3.dessine(dt); b = { ...c3.pointe(), k: .9 }; } else if (vue === 'pistes') b = pistes(); else if (vue === 'corde') b = corde(t); // « Dormir » : pas de lueur (demandé le 27/12)
   if (!b) { lueur.style.opacity = 0; return; }
   const q = marche && avant ? 1 - Math.exp(-dt * 8) : 1; L.x += (b.x - L.x) * q; L.y += (b.y - L.y) * q; L.k += (b.k - L.k) * q;
   lueur.style.opacity = 1; lueur.style.transform = `translate(${L.x}px, ${L.y}px) scale(${(L.k * (1 + vibre * .25)).toFixed(3)})`;
