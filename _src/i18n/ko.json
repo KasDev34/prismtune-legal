@@ -573,5 +573,10 @@
 "Your song grows into a crystal that lights up with the music": "곡이 음악에 맞춰 빛나는 크리스털로 자랍니다",
 "Export the crystal video, the whole song or separate WAV tracks": "크리스털 영상, 곡 전체, 트랙별 WAV로 내보내기",
 "Read the PrismEncore privacy policy": "PrismEncore 개인정보처리방침 읽기",
-"Fixed: Particle Storm now fills the whole screen, its particles no longer gather at the edges": "수정: Particle Storm이 이제 화면 전체를 채우며, 입자가 가장자리에 몰리지 않습니다"
+"Fixed: Particle Storm now fills the whole screen, its particles no longer gather at the edges": "수정: Particle Storm이 이제 화면 전체를 채우며, 입자가 가장자리에 몰리지 않습니다",
+"Strings are now numbered the way musicians do: string 6 is the low E on a guitar": "이제 현 번호가 연주자들이 쓰는 방식입니다. 기타 6번 줄은 낮은 미입니다",
+"No music on your phone yet? Try the visualizers with the microphone": "아직 휴대폰에 음악이 없나요? 마이크로 비주얼라이저를 체험해 보세요",
+"The app now says when a song becomes your free song": "이제 곡이 언제 무료 곡이 되는지 앱이 알려 줍니다",
+"Fixed: when another song is being separated, the app says which one": "수정: 다른 곡을 분리하는 중이면 어떤 곡인지 알려 줍니다",
+"The timer now shows the free listening time you really have left today": "타이머에 오늘 실제로 남은 무료 듣기 시간이 표시됩니다"
 }
