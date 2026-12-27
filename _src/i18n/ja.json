@@ -578,5 +578,9 @@
 "No music on your phone yet? Try the visualizers with the microphone": "まだ曲がなくても、マイクでビジュアライザーを試せます",
 "The app now says when a song becomes your free song": "どの時点で無料の1曲になるかを、アプリが先にお知らせします",
 "Fixed: when another song is being separated, the app says which one": "修正：別の曲を分離しているとき、その曲名を表示します",
-"The timer now shows the free listening time you really have left today": "タイマーに、今日の無料再生の本当の残り時間を表示します"
+"The timer now shows the free listening time you really have left today": "タイマーに、今日の無料再生の本当の残り時間を表示します",
+"PrismEncore, our new app for building a song on your own, is now listed with our other apps": "ひとりで曲を作れる新しいアプリ「PrismEncore」を「他のアプリ」に追加しました",
+"Studio Pass: the 3-day free trial now has its own button, for new subscribers": "Studio Pass：3日間の無料トライアルに専用ボタンができました（新規登録の方）",
+"Fixed: “Rate PrismPitch” now opens the App Store": "修正：「PrismPitchを評価」からApp Storeが開くようになりました",
+"Fixed: the bass now has its correct name in Chinese": "修正：中国語でのベースの名称を正しくしました"
 }
