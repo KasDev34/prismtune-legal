@@ -401,6 +401,206 @@
 "ko": "새로워진 Fractal God: 새겨진 무늬가 타오르는 황금빛 프랙탈 크리스털이 비트마다 열립니다",
 "zh-Hans": "Fractal God 全新改版：刻纹炽热发光的金色分形水晶，随每个节拍绽放"
 }
+},
+{
+"id": "essai-micro",
+"texte": {
+"en": "No music on your phone yet? Try the visualizers with the microphone",
+"fr": "Pas encore de musique sur le téléphone ? Essayez les visualizers avec le micro",
+"es": "¿Aún no tienes música en el teléfono? Prueba los visualizadores con el micrófono",
+"de": "Noch keine Musik auf dem Handy? Probiere die Visualizer mit dem Mikrofon aus",
+"it": "Ancora niente musica sul telefono? Prova i visualizer con il microfono",
+"pt-BR": "Ainda sem músicas no celular? Teste os visualizadores com o microfone",
+"ar": "لا توجد موسيقى على هاتفك بعد؟ جرّب المؤثرات المرئية بالميكروفون",
+"nl": "Nog geen muziek op je telefoon? Probeer de visualizers met de microfoon",
+"pl": "Nie masz jeszcze muzyki w telefonie? Wypróbuj wizualizery z mikrofonem",
+"ru": "На телефоне пока нет музыки? Попробуйте визуализаторы с микрофоном",
+"tr": "Telefonunuzda henüz müzik yok mu? Görselleştiricileri mikrofonla deneyin",
+"id": "Belum ada musik di ponsel? Coba visualizer dengan mikrofon",
+"ja": "まだ曲がなくても、マイクでビジュアライザーを試せます",
+"ko": "아직 휴대폰에 음악이 없나요? 마이크를 켜고 비주얼라이저를 체험해 보세요",
+"zh-Hans": "手机里还没有音乐？用麦克风试试可视化效果"
+}
+},
+{
+"id": "micro-arret",
+"texte": {
+"en": "The microphone button now says Stop while the microphone is on",
+"fr": "Le bouton du micro affiche maintenant « Arrêter » tant que le micro est allumé",
+"es": "El botón del micrófono muestra ahora «Detener» mientras el micrófono está activo",
+"de": "Die Mikrofontaste zeigt jetzt „Stoppen“, solange das Mikrofon an ist",
+"it": "Il pulsante del microfono ora mostra “Ferma” finché il microfono è attivo",
+"nl": "De microfoonknop toont nu ‘Stop’ zolang de microfoon aan staat",
+"pl": "Przycisk mikrofonu pokazuje teraz „Stop”, gdy mikrofon jest włączony",
+"ru": "Пока микрофон включён, на его кнопке теперь написано «Стоп»",
+"tr": "Mikrofon açıkken mikrofon düğmesinde artık “Durdur” yazıyor",
+"id": "Tombol mikrofon kini menampilkan “Berhenti” selama mikrofon menyala",
+"ja": "マイクがオンの間、マイクのボタンに「停止」と表示されるようになりました",
+"ko": "마이크가 켜져 있는 동안 마이크 버튼에 이제 ‘정지’가 표시됩니다",
+"ar": "يعرض زر الميكروفون الآن «إيقاف» ما دام الميكروفون يعمل",
+"pt-BR": "O botão do microfone agora mostra “Parar” enquanto o microfone está ligado",
+"zh-Hans": "麦克风开启时，麦克风按钮现在会显示“停止”"
+}
+},
+{
+"id": "prismencore",
+"texte": {
+"en": "PrismEncore, our new app for building a song on your own, is now listed with our other apps",
+"fr": "PrismEncore, notre nouvelle app pour monter un morceau en solo, rejoint « Nos autres apps »",
+"es": "PrismEncore, nuestra nueva app para crear una canción por tu cuenta, ya aparece con nuestras otras apps",
+"pt-BR": "PrismEncore, nosso novo app para criar uma música sozinho, agora aparece com nossos outros apps",
+"de": "PrismEncore, unsere neue App, um allein einen Song aufzubauen, steht jetzt bei unseren anderen Apps",
+"it": "PrismEncore, la nostra nuova app per creare un brano da soli, è ora tra le nostre altre app",
+"ar": "‏PrismEncore، تطبيقنا الجديد لبناء أغنية بمفردك، أصبح ضمن تطبيقاتنا الأخرى",
+"nl": "PrismEncore, onze nieuwe app om in je eentje een nummer op te bouwen, staat nu bij onze andere apps",
+"pl": "PrismEncore, nasza nowa aplikacja do samodzielnego tworzenia utworu, jest teraz wśród naszych innych aplikacji",
+"ru": "PrismEncore, наше новое приложение для создания песни в одиночку, теперь в списке других наших приложений",
+"tr": "Tek başınıza şarkı oluşturmanız için yeni uygulamamız PrismEncore artık diğer uygulamalarımız arasında",
+"id": "PrismEncore, aplikasi baru kami untuk membuat lagu sendiri, kini ada di daftar aplikasi lainnya",
+"ja": "ひとりで曲を作れる新しいアプリ「PrismEncore」を「他のアプリ」に追加しました",
+"ko": "혼자서 곡을 만드는 새 앱 PrismEncore가 ‘다른 앱’에 추가되었습니다",
+"zh-Hans": "全新应用 PrismEncore 可让你独自创作一首歌，现已加入“其他应用”"
+}
+},
+{
+"id": "essai-bouton",
+"texte": {
+"en": "Studio Pass: the 3-day free trial now has its own button, for new subscribers",
+"fr": "Studio Pass : les 3 jours d’essai gratuit ont maintenant leur bouton, pour les nouveaux abonnés",
+"es": "Studio Pass: los 3 días de prueba gratis ya tienen su propio botón, para nuevos suscriptores",
+"pt-BR": "Studio Pass: os 3 dias de teste grátis agora têm um botão próprio, para novos assinantes",
+"de": "Studio Pass: Die 3 Gratistage haben jetzt einen eigenen Button, für neue Abonnenten",
+"it": "Studio Pass: i 3 giorni di prova gratuita hanno ora un pulsante dedicato, per i nuovi abbonati",
+"ar": "‏Studio Pass: أصبح للتجربة المجانية لمدة 3 أيام زر خاص بها، للمشتركين الجدد",
+"nl": "Studio Pass: de 3 gratis proefdagen hebben nu een eigen knop, voor nieuwe abonnees",
+"pl": "Studio Pass: 3-dniowy bezpłatny okres próbny ma teraz własny przycisk, dla nowych subskrybentów",
+"ru": "Studio Pass: для 3-дневного бесплатного пробного периода теперь есть отдельная кнопка (для новых подписчиков)",
+"tr": "Studio Pass: yeni aboneler için 3 günlük ücretsiz denemenin artık ayrı bir düğmesi var",
+"id": "Studio Pass: uji coba gratis 3 hari kini punya tombol sendiri, untuk pelanggan baru",
+"ja": "Studio Pass：3日間の無料トライアルに専用ボタンができました（新規登録の方）",
+"ko": "Studio Pass: 3일 무료 체험 버튼이 따로 생겼습니다(신규 구독자)",
+"zh-Hans": "Studio Pass：3 天免费试用现在有专属按钮，面向新订阅者"
+}
+},
+{
+"id": "quoi-de-neuf-reglages-19",
+"texte": {
+"en": "What’s new can now be read again at any time, in Settings",
+"fr": "« Quoi de neuf » se relit maintenant à tout moment, dans les Réglages",
+"de": "„Neuigkeiten“ lässt sich jetzt jederzeit in den Einstellungen nachlesen",
+"es": "«Novedades» se puede volver a leer cuando quieras, en Ajustes",
+"it": "Le novità si possono ora rileggere in qualsiasi momento, nelle Impostazioni",
+"pt-BR": "As novidades agora podem ser relidas a qualquer momento, nas Configurações",
+"nl": "Het nieuws is nu altijd terug te lezen, in Instellingen",
+"pl": "Nowości można teraz przeczytać ponownie w dowolnej chwili, w Ustawieniach",
+"ru": "Новости теперь можно перечитать в любой момент в Настройках",
+"tr": "Yenilikler artık istediğiniz an Ayarlar’dan yeniden okunabiliyor",
+"id": "Kabar terbaru kini bisa dibaca lagi kapan saja di Pengaturan",
+"ar": "يمكنك الآن إعادة قراءة صفحة الجديد في أي وقت من الإعدادات",
+"ja": "新着情報は、設定からいつでも読み直せるようになりました",
+"ko": "이제 설정에서 언제든지 새로운 기능을 다시 읽을 수 있습니다",
+"zh-Hans": "现在可随时在设置中重新查看新功能"
+}
+},
+{
+"id": "noter-reglages",
+"texte": {
+"en": "“Rate PrismTune” is now in Settings",
+"fr": "« Noter PrismTune » se trouve maintenant dans les Réglages",
+"es": "«Valorar PrismTune» está ahora en Ajustes",
+"de": "„PrismTune bewerten“ steht jetzt in den Einstellungen",
+"it": "“Valuta PrismTune” è ora nelle Impostazioni",
+"nl": "‘Beoordeel PrismTune’ staat nu in Instellingen",
+"pl": "„Oceń PrismTune” jest teraz w Ustawieniach",
+"ru": "«Оценить PrismTune» теперь находится в Настройках",
+"tr": "“PrismTune'u Değerlendir” artık Ayarlar’da",
+"id": "“Beri nilai PrismTune” kini ada di Pengaturan",
+"ja": "「PrismTuneを評価」を設定に追加しました",
+"ko": "‘PrismTune 평가하기’가 이제 설정에 있습니다",
+"ar": "أصبح خيار «قيّم PrismTune» موجودًا الآن في الإعدادات",
+"pt-BR": "“Avaliar o PrismTune” agora está nas Configurações",
+"zh-Hans": "“为 PrismTune 评分”现已加入设置"
+}
+},
+{
+"id": "particle-storm-centre",
+"texte": {
+"en": "Fixed: Particle Storm now fills the whole screen, its particles no longer gather at the edges",
+"fr": "Corrigé : Particle Storm remplit tout l’écran, ses particules ne restent plus sur les bords",
+"de": "Behoben: Particle Storm füllt jetzt den ganzen Bildschirm, die Partikel sammeln sich nicht mehr an den Rändern",
+"es": "Corregido: Particle Storm llena ahora toda la pantalla y sus partículas ya no se quedan en los bordes",
+"it": "Corretto: Particle Storm ora riempie tutto lo schermo, le particelle non restano più ai bordi",
+"pt-BR": "Corrigido: Particle Storm agora preenche a tela inteira, e as partículas não ficam mais nas bordas",
+"nl": "Opgelost: Particle Storm vult nu het hele scherm, de deeltjes blijven niet meer aan de randen hangen",
+"pl": "Naprawiono: Particle Storm wypełnia teraz cały ekran, a cząsteczki nie zbierają się już przy krawędziach",
+"tr": "Düzeltildi: Particle Storm artık tüm ekranı dolduruyor, parçacıklar kenarlarda toplanmıyor",
+"ru": "Исправлено: Particle Storm теперь заполняет весь экран, частицы больше не скапливаются по краям",
+"id": "Diperbaiki: Particle Storm kini memenuhi seluruh layar, partikelnya tidak lagi berkumpul di tepi",
+"ja": "修正：Particle Storm が画面全体に広がるようになり、粒子が端に偏らなくなりました",
+"ko": "수정: Particle Storm이 이제 화면 전체를 채우며, 입자가 가장자리에 몰리지 않습니다",
+"zh-Hans": "已修复：Particle Storm 现在会铺满整个屏幕，粒子不再聚集在边缘",
+"ar": "تم الإصلاح: يملأ Particle Storm الآن الشاشة كلها، ولم تعد الجسيمات تتجمّع عند الحواف"
+}
+},
+{
+"id": "luminosite-energie",
+"texte": {
+"en": "Fixed: the brightness of some visualizers now follows the energy of the song",
+"fr": "Corrigé : la luminosité de certains visualizers suit maintenant l’énergie du morceau",
+"es": "Corregido: el brillo de algunos visualizadores sigue ahora la energía de la canción",
+"de": "Behoben: Die Helligkeit einiger Visualizer folgt jetzt der Energie des Songs",
+"it": "Corretto: la luminosità di alcuni visualizer ora segue l’energia del brano",
+"nl": "Opgelost: de helderheid van sommige visualizers volgt nu de energie van het nummer",
+"pl": "Naprawiono: jasność niektórych wizualizacji podąża teraz za energią utworu",
+"ru": "Исправлено: яркость некоторых визуализаторов теперь следует за энергией песни",
+"tr": "Düzeltildi: bazı görselleştiricilerin parlaklığı artık şarkının enerjisini izliyor",
+"id": "Diperbaiki: kecerahan beberapa visualizer kini mengikuti energi lagu",
+"ja": "修正：一部のビジュアライザーの明るさが、曲の盛り上がりに合わせて変わるようになりました",
+"ko": "수정: 일부 비주얼라이저의 밝기가 이제 곡의 에너지를 따라갑니다",
+"ar": "تم الإصلاح: أصبح سطوع بعض المؤثرات المرئية يتبع طاقة الأغنية",
+"pt-BR": "Corrigido: o brilho de alguns visualizadores agora acompanha a energia da música",
+"zh-Hans": "已修复：部分可视化效果的亮度现在会随歌曲的能量变化"
+}
+},
+{
+"id": "premium-accueil",
+"texte": {
+"en": "Fixed: the Premium page no longer opens on top of another screen",
+"fr": "Corrigé : la page Premium ne s'ouvre plus par-dessus un autre écran",
+"es": "Corregido: la página Premium ya no se abre encima de otra pantalla",
+"pt-BR": "Corrigido: a página Premium não abre mais por cima de outra tela",
+"de": "Behoben: Die Premium-Seite öffnet sich nicht mehr über anderen Ansichten",
+"it": "Corretto: la pagina Premium non si apre più sopra un’altra schermata",
+"ar": "تم الإصلاح: لم تعد صفحة Premium تفتح فوق شاشة أخرى",
+"nl": "Opgelost: de Premium-pagina verschijnt niet meer over een ander scherm heen",
+"pl": "Naprawiono: strona Premium nie zasłania już innego ekranu przy otwieraniu",
+"ru": "Исправлено: страница Premium больше не открывается поверх другого экрана",
+"tr": "Düzeltildi: Premium sayfası artık başka bir ekranın üzerinde açılmıyor",
+"id": "Diperbaiki: halaman Premium tidak lagi terbuka menutupi layar lain",
+"ja": "修正：Premium ページがほかの画面に重なって開くことがなくなりました",
+"ko": "수정: Premium 페이지가 더 이상 다른 화면 위에 열리지 않습니다",
+"zh-Hans": "已修复：Premium 页面不会再弹出并遮住其他界面"
+}
+},
+{
+"id": "fichiers-longs",
+"texte": {
+"en": "Fixed: hours-long audio files no longer use up all available memory",
+"fr": "Corrigé : les fichiers de plusieurs heures ne remplissent plus la mémoire",
+"es": "Corregido: los archivos de audio de varias horas ya no agotan la memoria",
+"pt-BR": "Corrigido: arquivos de áudio de várias horas não ocupam mais toda a memória",
+"de": "Behoben: Auch mehrere Stunden lange Audiodateien belegen nicht mehr den gesamten Arbeitsspeicher",
+"it": "Corretto: i file audio di diverse ore non occupano più tutta la memoria",
+"ar": "تم الإصلاح: لم تعد الملفات الصوتية التي تستمر لساعات تستهلك الذاكرة بالكامل",
+"nl": "Opgelost: audiobestanden van meerdere uren nemen niet meer al het werkgeheugen in beslag",
+"pl": "Naprawiono: kilkugodzinne pliki audio nie zajmują już całej pamięci",
+"ru": "Исправлено: аудиофайлы длиной в несколько часов больше не занимают всю оперативную память",
+"tr": "Düzeltildi: birkaç saatlik ses dosyaları artık belleğin tamamını kullanmıyor",
+"id": "Diperbaiki: file audio berdurasi beberapa jam tidak lagi menghabiskan seluruh memori",
+"ja": "修正：数時間に及ぶ音声ファイルでもメモリを使い切らなくなりました",
+"ko": "수정: 몇 시간짜리 오디오 파일도 더 이상 메모리를 전부 차지하지 않습니다",
+"zh-Hans": "已修复：时长达数小时的音频文件不再耗尽内存"
+}
 }
 ],
 "practice": [
@@ -723,6 +923,106 @@
 "ko": "새 디자인, 큰 화면도 지원",
 "zh-Hans": "全新设计，也适配大屏幕"
 }
+},
+{
+"id": "morceau-gratuit-clair",
+"texte": {
+"en": "The app now says when a song becomes your free song",
+"fr": "L'app dit maintenant quand un morceau devient votre morceau gratuit",
+"es": "La app ahora indica cuándo una canción pasa a ser tu canción gratis",
+"de": "Die App sagt jetzt, wann ein Song dein kostenloser Song wird",
+"it": "L'app ora dice quando un brano diventa il tuo brano gratuito",
+"pt-BR": "O app agora avisa quando uma música se torna sua música grátis",
+"ar": "يوضح التطبيق الآن متى تصبح الأغنية أغنيتك المجانية",
+"nl": "De app zegt nu wanneer een nummer je gratis nummer wordt",
+"pl": "Aplikacja mówi teraz, kiedy utwór staje się Twoim darmowym utworem",
+"ru": "Приложение теперь сообщает, когда песня становится вашей бесплатной",
+"tr": "Uygulama artık bir şarkının ne zaman ücretsiz şarkın olduğunu söylüyor",
+"id": "Aplikasi kini memberi tahu kapan sebuah lagu menjadi lagu gratismu",
+"ja": "どの時点で無料の1曲になるかを、アプリが先にお知らせします",
+"ko": "이제 곡이 언제 무료 곡이 되는지 앱이 알려 줍니다",
+"zh-Hans": "应用现在会说明歌曲何时成为你的免费歌曲"
+}
+},
+{
+"id": "prismencore",
+"texte": {
+"en": "PrismEncore, our new app for building a song on your own, is now listed with our other apps",
+"fr": "PrismEncore, notre nouvelle app pour créer un morceau tout seul, rejoint « Nos autres apps »",
+"es": "PrismEncore, nuestra nueva app para crear una canción por tu cuenta, ya aparece con nuestras otras apps",
+"pt-BR": "PrismEncore, nosso novo app para criar uma música sozinho, agora aparece com nossos outros apps",
+"de": "PrismEncore, unsere neue App, um allein einen Song aufzubauen, steht jetzt bei unseren anderen Apps",
+"it": "PrismEncore, la nostra nuova app per creare un brano da soli, è ora tra le nostre altre app",
+"ar": "‏PrismEncore، تطبيقنا الجديد لبناء أغنية بمفردك، أصبح ضمن تطبيقاتنا الأخرى",
+"nl": "PrismEncore, onze nieuwe app om in je eentje een nummer op te bouwen, staat nu bij onze andere apps",
+"pl": "PrismEncore, nasza nowa aplikacja do samodzielnego tworzenia utworu, jest teraz wśród naszych innych aplikacji",
+"ru": "PrismEncore, наше новое приложение для создания песни в одиночку, теперь в списке других наших приложений",
+"tr": "Tek başınıza şarkı oluşturmanız için yeni uygulamamız PrismEncore artık diğer uygulamalarımız arasında",
+"id": "PrismEncore, aplikasi baru kami untuk membuat lagu sendiri, kini ada di daftar aplikasi lainnya",
+"ja": "ひとりで曲を作れる新しいアプリ「PrismEncore」を「他のアプリ」に追加しました",
+"ko": "혼자서 곡을 만드는 새 앱 PrismEncore가 ‘다른 앱’에 추가되었습니다",
+"zh-Hans": "全新应用 PrismEncore 可让你独自创作一首歌，现已加入“其他应用”"
+}
+},
+{
+"id": "essai-bouton",
+"texte": {
+"en": "Studio Pass: the 3-day free trial now has its own button, for new subscribers",
+"fr": "Studio Pass : les 3 jours d’essai gratuit ont maintenant leur bouton, pour les nouveaux abonnés",
+"es": "Studio Pass: los 3 días de prueba gratis ya tienen su propio botón, para nuevos suscriptores",
+"pt-BR": "Studio Pass: os 3 dias de teste grátis agora têm um botão próprio, para novos assinantes",
+"de": "Studio Pass: Die 3 Gratistage haben jetzt einen eigenen Button, für neue Abonnenten",
+"it": "Studio Pass: i 3 giorni di prova gratuita hanno ora un pulsante dedicato, per i nuovi abbonati",
+"ar": "‏Studio Pass: أصبح للتجربة المجانية لمدة 3 أيام زر خاص بها، للمشتركين الجدد",
+"nl": "Studio Pass: de 3 gratis proefdagen hebben nu een eigen knop, voor nieuwe abonnees",
+"pl": "Studio Pass: 3-dniowy bezpłatny okres próbny ma teraz własny przycisk, dla nowych subskrybentów",
+"ru": "Studio Pass: у 3 бесплатных дней теперь есть своя кнопка, для новых подписчиков",
+"tr": "Studio Pass: 3 günlük ücretsiz denemenin artık kendi düğmesi var, yeni aboneler için",
+"id": "Studio Pass: uji coba gratis 3 hari kini punya tombol sendiri, untuk pelanggan baru",
+"ja": "Studio Pass：3日間の無料トライアルに専用ボタンができました（新規登録の方）",
+"ko": "Studio Pass: 3일 무료 체험 버튼이 따로 생겼습니다(신규 구독자)",
+"zh-Hans": "Studio Pass：3 天免费试用现在有专属按钮，面向新订阅者"
+}
+},
+{
+"id": "separation-en-cours",
+"texte": {
+"en": "Fixed: when another song is being separated, the app says which one",
+"fr": "Corrigé : si un autre morceau est en cours de séparation, l'app dit lequel",
+"es": "Corregido: si se está separando otra canción, la app dice cuál",
+"de": "Behoben: Wird gerade ein anderer Song getrennt, zeigt die App welcher",
+"it": "Corretto: se è in corso la separazione di un altro brano, l'app dice quale",
+"pt-BR": "Corrigido: se outra música está sendo separada, o app diz qual",
+"ar": "تم الإصلاح: عند فصل أغنية أخرى يوضح التطبيق أيها",
+"nl": "Opgelost: wordt een ander nummer gescheiden, dan zegt de app welk",
+"pl": "Naprawiono: gdy trwa rozdzielanie innego utworu, aplikacja mówi którego",
+"ru": "Исправлено: если разделяется другая песня, приложение показывает какая",
+"tr": "Düzeltildi: başka bir şarkı ayrılırken uygulama hangisi olduğunu söylüyor",
+"id": "Diperbaiki: saat lagu lain sedang dipisahkan, aplikasi menyebutkan yang mana",
+"ja": "修正：別の曲を分離しているとき、その曲名を表示します",
+"ko": "수정: 다른 곡을 분리하는 중이면 어떤 곡인지 알려 줍니다",
+"zh-Hans": "已修复：正在分离其他歌曲时，应用会显示是哪一首"
+}
+},
+{
+"id": "separation-gratuite-gardee",
+"texte": {
+"en": "Fixed: your free separation is no longer used up on a song that has just been locked",
+"fr": "Corrigé : la séparation gratuite n’est plus comptée sur un morceau qui vient d’être verrouillé",
+"es": "Corregido: la separación gratuita ya no se gasta en una canción que acaba de bloquearse",
+"pt-BR": "Corrigido: a separação grátis não é mais gasta em uma música que acabou de ser bloqueada",
+"de": "Behoben: Die kostenlose Trennung wird nicht mehr für einen gerade gesperrten Song verbraucht",
+"it": "Corretto: la separazione gratuita non viene più usata per un brano appena bloccato",
+"ar": "تم الإصلاح: لم يعد الفصل المجاني يُستهلك على أغنية أُقفلت للتو",
+"nl": "Opgelost: je gratis scheiding wordt niet meer verbruikt voor een nummer dat net is vergrendeld",
+"pl": "Naprawiono: bezpłatne rozdzielenie nie jest już zużywane na utwór, który właśnie został zablokowany",
+"ru": "Исправлено: бесплатное разделение больше не тратится на только что заблокированную песню",
+"tr": "Düzeltildi: ücretsiz ayırma hakkı, az önce kilitlenen bir şarkıda artık harcanmıyor",
+"id": "Diperbaiki: pemisahan gratis tidak lagi terpakai untuk lagu yang baru saja terkunci",
+"ja": "修正：ロックされたばかりの曲で無料の分離が消費されなくなりました",
+"ko": "수정: 방금 잠긴 곡에 무료 분리 기회가 더 이상 사용되지 않습니다",
+"zh-Hans": "已修复：免费分离不再消耗在刚被锁定的歌曲上"
+}
 }
 ],
 "pitch": [
@@ -945,6 +1245,106 @@
 "ko": "새 박자: 3/8, 5/8, 9/8, 11/8",
 "zh-Hans": "新拍号：3/8、5/8、9/8 和 11/8"
 }
+},
+{
+"id": "cordes-numeros",
+"texte": {
+"en": "Strings are now numbered the way musicians do: string 6 is the low E on a guitar",
+"fr": "Les cordes sont numérotées comme chez les musiciens : la corde 6 est le mi grave de la guitare",
+"es": "Las cuerdas se numeran como lo hacen los músicos: la 6.ª es el mi grave de la guitarra",
+"de": "Saiten werden jetzt wie unter Musikern gezählt: Saite 6 ist das tiefe E der Gitarre",
+"it": "Le corde sono numerate come fanno i musicisti: la sesta è il mi basso della chitarra",
+"pt-BR": "As cordas agora são numeradas como os músicos fazem: a 6ª é o mi grave do violão",
+"ar": "أصبحت الأوتار مرقمة كما يفعل الموسيقيون: الوتر 6 هو مي المنخفض في الغيتار",
+"nl": "Snaren zijn nu genummerd zoals muzikanten dat doen: snaar 6 is de lage E van de gitaar",
+"pl": "Struny są teraz numerowane tak, jak robią to muzycy: struna 6 to niskie E gitary",
+"ru": "Струны теперь нумеруются как у музыкантов: 6-я струна — низкая ми на гитаре",
+"tr": "Teller artık müzisyenlerin yaptığı gibi numaralı: 6. tel gitarın kalın mi telidir",
+"id": "Senar kini dinomori seperti kebiasaan musisi: senar 6 adalah E rendah pada gitar",
+"ja": "弦の番号が演奏者の数え方になりました。ギターの6弦は低いミです",
+"ko": "이제 현 번호가 연주자들이 쓰는 방식입니다. 기타 6번 줄은 낮은 미입니다",
+"zh-Hans": "琴弦编号改为乐手习惯的方式：吉他第 6 弦是低音 E"
+}
+},
+{
+"id": "prismencore",
+"texte": {
+"en": "PrismEncore, our new app for building a song on your own, is now listed with our other apps",
+"fr": "PrismEncore, notre nouvelle app pour créer un morceau tout seul, rejoint « Nos autres apps »",
+"es": "PrismEncore, nuestra nueva app para crear una canción por tu cuenta, ya aparece con nuestras otras apps",
+"pt-BR": "PrismEncore, nosso novo app para criar uma música sozinho, agora aparece com nossos outros apps",
+"de": "PrismEncore, unsere neue App, um allein einen Song aufzubauen, steht jetzt bei unseren anderen Apps",
+"it": "PrismEncore, la nostra nuova app per creare un brano da soli, è ora tra le nostre altre app",
+"ar": "‏PrismEncore، تطبيقنا الجديد لبناء أغنية بمفردك، أصبح ضمن تطبيقاتنا الأخرى",
+"nl": "PrismEncore, onze nieuwe app om in je eentje een nummer op te bouwen, staat nu bij onze andere apps",
+"pl": "PrismEncore, nasza nowa aplikacja do samodzielnego tworzenia utworu, jest teraz wśród naszych innych aplikacji",
+"ru": "PrismEncore, наше новое приложение для создания песни в одиночку, теперь в списке других наших приложений",
+"tr": "Tek başınıza şarkı oluşturmanız için yeni uygulamamız PrismEncore artık diğer uygulamalarımız arasında",
+"id": "PrismEncore, aplikasi baru kami untuk membuat lagu sendiri, kini ada di daftar aplikasi lainnya",
+"ja": "ひとりで曲を作れる新しいアプリ「PrismEncore」を「他のアプリ」に追加しました",
+"ko": "혼자서 곡을 만드는 새 앱 PrismEncore가 ‘다른 앱’에 추가되었습니다",
+"zh-Hans": "全新应用 PrismEncore 可让你独自创作一首歌，现已加入“其他应用”"
+}
+},
+{
+"id": "essai-bouton",
+"texte": {
+"en": "Studio Pass: the 3-day free trial now has its own button, for new subscribers",
+"fr": "Studio Pass : les 3 jours d’essai gratuit ont maintenant leur bouton, pour les nouveaux abonnés",
+"es": "Studio Pass: los 3 días de prueba gratis ya tienen su propio botón, para nuevos suscriptores",
+"pt-BR": "Studio Pass: os 3 dias de teste grátis agora têm um botão próprio, para novos assinantes",
+"de": "Studio Pass: Die 3 Gratistage haben jetzt einen eigenen Button, für neue Abonnenten",
+"it": "Studio Pass: i 3 giorni di prova gratuita hanno ora un pulsante dedicato, per i nuovi abbonati",
+"ar": "‏Studio Pass: أصبح للتجربة المجانية لمدة 3 أيام زر خاص بها، للمشتركين الجدد",
+"nl": "Studio Pass: de 3 gratis proefdagen hebben nu een eigen knop, voor nieuwe abonnees",
+"pl": "Studio Pass: 3-dniowy bezpłatny okres próbny ma teraz własny przycisk, dla nowych subskrybentów",
+"ru": "Studio Pass: у 3 бесплатных дней теперь есть своя кнопка, для новых подписчиков",
+"tr": "Studio Pass: 3 günlük ücretsiz denemenin artık kendi düğmesi var, yeni aboneler için",
+"id": "Studio Pass: uji coba gratis 3 hari kini punya tombol sendiri, untuk pelanggan baru",
+"ja": "Studio Pass：3日間の無料トライアルに専用ボタンができました（新規登録の方）",
+"ko": "Studio Pass: 3일 무료 체험 버튼이 따로 생겼습니다(신규 구독자)",
+"zh-Hans": "Studio Pass：3 天免费试用现在有专属按钮，面向新订阅者"
+}
+},
+{
+"id": "quoi-de-neuf-reglages-22",
+"texte": {
+"en": "What’s new can now be read again at any time, in Settings",
+"fr": "« Quoi de neuf » se relit maintenant à tout moment, dans les Réglages",
+"de": "„Neuigkeiten“ lässt sich jetzt jederzeit in den Einstellungen nachlesen",
+"es": "«Novedades» se puede volver a leer cuando quieras, en Ajustes",
+"it": "Le novità si possono ora rileggere in qualsiasi momento, nelle Impostazioni",
+"pt-BR": "As novidades agora podem ser relidas a qualquer momento, nos Ajustes",
+"nl": "Het nieuws is nu altijd terug te lezen, in Instellingen",
+"pl": "Nowości można teraz przeczytać ponownie w dowolnej chwili, w Ustawieniach",
+"ru": "Новости теперь можно перечитать в любой момент в Настройках",
+"tr": "Yenilikler artık istediğiniz an Ayarlar’dan yeniden okunabiliyor",
+"id": "Kabar terbaru kini bisa dibaca lagi kapan saja di Pengaturan",
+"ar": "يمكنك الآن إعادة قراءة صفحة الجديد في أي وقت من الإعدادات",
+"ja": "新着情報は、設定からいつでも読み直せるようになりました",
+"ko": "이제 설정에서 언제든지 새로운 기능을 다시 읽을 수 있습니다",
+"zh-Hans": "现在可随时在设置中重新查看新功能"
+}
+},
+{
+"id": "basse-chinois",
+"texte": {
+"en": "Fixed: the bass now has its correct name in Chinese",
+"fr": "Corrigé : la basse porte enfin son vrai nom en chinois",
+"es": "Corregido: el bajo ya tiene su nombre correcto en chino",
+"pt-BR": "Corrigido: o baixo agora tem o nome certo em chinês",
+"de": "Behoben: Der Bass heißt auf Chinesisch jetzt richtig",
+"it": "Corretto: il basso ha ora il nome giusto in cinese",
+"ar": "إصلاح: أصبح اسم الباص صحيحًا باللغة الصينية",
+"nl": "Opgelost: de bas heeft nu de juiste naam in het Chinees",
+"pl": "Poprawiono: bas ma teraz właściwą nazwę po chińsku",
+"ru": "Исправлено: бас теперь правильно называется на китайском",
+"tr": "Düzeltildi: bas gitarın Çince adı artık doğru",
+"id": "Diperbaiki: nama bas dalam bahasa Mandarin kini benar",
+"ja": "修正：中国語でのベースの名称を正しくしました",
+"ko": "수정: 중국어에서 베이스 이름이 올바르게 표시됩니다",
+"zh-Hans": "修复：贝斯的中文名称现已正确显示"
+}
 }
 ],
 "flow": [
@@ -1126,6 +1526,106 @@
 "ja": "大画面は2列表示に。Premiumページも一新",
 "ko": "큰 화면은 두 열로. 새로운 Premium 페이지",
 "zh-Hans": "大屏双栏显示。全新 Premium 页面"
+}
+},
+{
+"id": "temps-gratuit-minuteur",
+"texte": {
+"en": "The timer now shows the free listening time you really have left today",
+"fr": "Le minuteur montre l'écoute gratuite qu'il vous reste vraiment aujourd'hui",
+"es": "El temporizador muestra el tiempo de escucha gratis que de verdad te queda hoy",
+"de": "Der Timer zeigt jetzt, wie viel kostenlose Hörzeit heute wirklich noch bleibt",
+"it": "Il timer mostra l'ascolto gratuito che ti resta davvero oggi",
+"pt-BR": "O timer mostra o tempo de escuta grátis que realmente resta hoje",
+"ar": "يعرض المؤقت الآن وقت الاستماع المجاني المتبقي لك فعلًا اليوم",
+"nl": "De timer toont nu hoeveel gratis luistertijd je vandaag echt nog hebt",
+"pl": "Minutnik pokazuje, ile darmowego słuchania naprawdę zostało na dziś",
+"ru": "Таймер теперь показывает, сколько бесплатного прослушивания осталось сегодня",
+"tr": "Zamanlayıcı bugün gerçekten kalan ücretsiz dinleme süresini gösteriyor",
+"id": "Timer kini menampilkan sisa waktu dengar gratis hari ini yang sebenarnya",
+"ja": "タイマーに、今日の無料再生の本当の残り時間を表示します",
+"ko": "타이머에 오늘 실제로 남은 무료 듣기 시간이 표시됩니다",
+"zh-Hans": "定时器现在会显示今天实际剩余的免费收听时间"
+}
+},
+{
+"id": "prismencore",
+"texte": {
+"en": "PrismEncore, our new app for building a song on your own, is now listed with our other apps",
+"fr": "PrismEncore, notre nouvelle app pour créer un morceau tout seul, rejoint « Nos autres apps »",
+"es": "PrismEncore, nuestra nueva app para crear una canción por tu cuenta, ya aparece con nuestras otras apps",
+"pt-BR": "PrismEncore, nosso novo app para criar uma música sozinho, agora aparece com nossos outros apps",
+"de": "PrismEncore, unsere neue App, um allein einen Song aufzubauen, steht jetzt bei unseren anderen Apps",
+"it": "PrismEncore, la nostra nuova app per creare un brano da soli, è ora tra le nostre altre app",
+"ar": "‏PrismEncore، تطبيقنا الجديد لبناء أغنية بمفردك، أصبح ضمن تطبيقاتنا الأخرى",
+"nl": "PrismEncore, onze nieuwe app om in je eentje een nummer op te bouwen, staat nu bij onze andere apps",
+"pl": "PrismEncore, nasza nowa aplikacja do samodzielnego tworzenia utworu, jest teraz wśród naszych innych aplikacji",
+"ru": "PrismEncore, наше новое приложение для создания песни в одиночку, теперь в списке других наших приложений",
+"tr": "Tek başınıza şarkı oluşturmanız için yeni uygulamamız PrismEncore artık diğer uygulamalarımız arasında",
+"id": "PrismEncore, aplikasi baru kami untuk membuat lagu sendiri, kini ada di daftar aplikasi lainnya",
+"ja": "ひとりで曲を作れる新しいアプリ「PrismEncore」を「他のアプリ」に追加しました",
+"ko": "혼자서 곡을 만드는 새 앱 PrismEncore가 ‘다른 앱’에 추가되었습니다",
+"zh-Hans": "全新应用 PrismEncore 可让你独自创作一首歌，现已加入“其他应用”"
+}
+},
+{
+"id": "essai-bouton",
+"texte": {
+"en": "Studio Pass: the 3-day free trial now has its own button, for new subscribers",
+"fr": "Studio Pass : les 3 jours d’essai gratuit ont maintenant leur bouton, pour les nouveaux abonnés",
+"es": "Studio Pass: los 3 días de prueba gratis ya tienen su propio botón, para nuevos suscriptores",
+"pt-BR": "Studio Pass: os 3 dias de teste grátis agora têm um botão próprio, para novos assinantes",
+"de": "Studio Pass: Die 3 Gratistage haben jetzt einen eigenen Button, für neue Abonnenten",
+"it": "Studio Pass: i 3 giorni di prova gratuita hanno ora un pulsante dedicato, per i nuovi abbonati",
+"ar": "‏Studio Pass: أصبح للتجربة المجانية لمدة 3 أيام زر خاص بها، للمشتركين الجدد",
+"nl": "Studio Pass: de 3 gratis proefdagen hebben nu een eigen knop, voor nieuwe abonnees",
+"pl": "Studio Pass: 3-dniowy bezpłatny okres próbny ma teraz własny przycisk, dla nowych subskrybentów",
+"ru": "Studio Pass: у 3 бесплатных дней теперь есть своя кнопка, для новых подписчиков",
+"tr": "Studio Pass: 3 günlük ücretsiz denemenin artık kendi düğmesi var, yeni aboneler için",
+"id": "Studio Pass: uji coba gratis 3 hari kini punya tombol sendiri, untuk pelanggan baru",
+"ja": "Studio Pass：3日間の無料トライアルに専用ボタンができました（新規登録の方）",
+"ko": "Studio Pass: 3일 무료 체험 버튼이 따로 생겼습니다(신규 구독자)",
+"zh-Hans": "Studio Pass：3 天免费试用现在有专属按钮，面向新订阅者"
+}
+},
+{
+"id": "quoi-de-neuf-reglages-22",
+"texte": {
+"en": "What’s new can now be read again at any time, in Settings",
+"fr": "« Quoi de neuf » se relit maintenant à tout moment, dans les Réglages",
+"de": "„Neuigkeiten“ lässt sich jetzt jederzeit in den Einstellungen nachlesen",
+"es": "«Novedades» se puede volver a leer cuando quieras, en Ajustes",
+"it": "Le novità si possono ora rileggere in qualsiasi momento, nelle Impostazioni",
+"pt-BR": "As novidades agora podem ser relidas a qualquer momento, nas Configurações",
+"nl": "Het nieuws is nu altijd terug te lezen, in Instellingen",
+"pl": "Nowości można teraz przeczytać ponownie w dowolnej chwili, w Ustawieniach",
+"ru": "Новости теперь можно перечитать в любой момент в Настройках",
+"tr": "Yenilikler artık istediğiniz an Ayarlar’dan yeniden okunabiliyor",
+"id": "Kabar terbaru kini bisa dibaca lagi kapan saja di Pengaturan",
+"ar": "يمكنك الآن إعادة قراءة صفحة الجديد في أي وقت من الإعدادات",
+"ja": "新着情報は、設定からいつでも読み直せるようになりました",
+"ko": "이제 설정에서 언제든지 새로운 기능을 다시 읽을 수 있습니다",
+"zh-Hans": "现在可随时在设置中重新查看新功能"
+}
+},
+{
+"id": "focus-previent",
+"texte": {
+"en": "Focus warns you if today’s remaining free listening time won’t cover the whole session",
+"fr": "Concentration vous prévient si votre écoute gratuite du jour est plus courte que la séance",
+"es": "Concentración te avisa si el tiempo de escucha gratis que te queda hoy no alcanza para toda la sesión",
+"pt-BR": "O modo Foco avisa se o tempo de escuta grátis que resta hoje não for suficiente para a sessão inteira",
+"de": "Fokus warnt dich, wenn deine kostenlose Hörzeit heute nicht mehr für die ganze Einheit reicht",
+"it": "Concentrazione ti avvisa se il tempo di ascolto gratuito che ti resta oggi non basta per tutta la sessione",
+"ar": "ينبّهك وضع «التركيز» إذا لم يكفِ وقت الاستماع المجاني المتبقي لك اليوم لإكمال الجلسة",
+"nl": "Focus waarschuwt je als je vandaag te weinig gratis luistertijd over hebt voor de hele sessie",
+"pl": "Tryb „Skupienie” ostrzega, jeśli pozostały na dziś czas darmowego słuchania nie wystarczy na całą sesję",
+"ru": "«Фокус» предупредит, если оставшегося на сегодня времени бесплатного прослушивания не хватит на весь сеанс",
+"tr": "Bugün kalan ücretsiz dinleme süren tüm oturuma yetmezse Odak seni uyarır",
+"id": "Fokus memberi tahu jika sisa waktu dengar gratis hari ini tidak cukup untuk menyelesaikan sesi",
+"ja": "「集中」では、今日の無料再生の残り時間がセッションの長さに満たない場合にお知らせします",
+"ko": "‘집중’에서 오늘 남은 무료 듣기 시간이 세션보다 짧으면 알려 줍니다",
+"zh-Hans": "如果今天剩余的免费收听时间不够完成本次练习，“专注”会提醒你"
 }
 }
 ]

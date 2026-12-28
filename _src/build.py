@@ -6,7 +6,7 @@ Usage (depuis le dossier du site) : python3 -I _src/build.py
 - Chaque page : une seule langue, titre et description traduits (meta.py), liens hreflang, données schema.org,
   aperçu de partage (Open Graph / X), sélecteur de langue en liens.
 - Menu, pied de page, réseaux, vidéos, versions : studio.py (une seule liste pour tout le site).
-- Crée aussi sitemap.xml. Le dossier _src n'est pas publié par GitHub Pages (Jekyll ignore les dossiers « _ »).
+- Crée aussi sitemap.xml, puis lance guides.py (guides, 404, llms.txt). Le dossier _src n'est pas publié par GitHub Pages (Jekyll ignore les dossiers « _ »).
 Les nouveaux textes {{clé}} viennent de i18n/<langue>.json. Les blocs lang existants restent pris en charge.
 PRISMTUNE_OUTPUT_DIR permet de vérifier les pages dans un dossier distinct, sans remplacer le site.
 """
@@ -269,3 +269,6 @@ if __name__ == "__main__":
             build(p, l)
     sitemap()
     print("ok :", sum(len(langs_of(p)) for p in PAGES), "pages + sitemap.xml")
+    # Les guides se refont à la suite : seul, ce script laisserait un plan du site sans eux.
+    import subprocess
+    subprocess.run([sys.executable, "-I", os.path.join(SRC, "guides.py")], check=True)

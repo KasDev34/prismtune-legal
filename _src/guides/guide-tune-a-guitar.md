@@ -41,6 +41,8 @@ For playing at home, in lessons or with friends, yes, in a quiet room. In loud p
 New strings stretch for a few days, and temperature or humidity moves the wood. Too few turns around the peg, or a string that sticks in the nut, are other common causes.
 ? Should I tune to 440 or 432 Hz?
 Use 440 Hz to play with others or along with most recordings. Another reference is only useful if everyone uses the same one.
+? The open strings are in tune but chords higher up sound wrong. Why?
+That is usually intonation. Here is [how to check it at the 12th fret](guide-check-guitar-intonation.html).
 == fr
 title: Accorder une guitare, une basse ou un ukulélé avec son téléphone
 seo: Accorder sa guitare avec son téléphone : notes, Hz et cents
@@ -80,6 +82,8 @@ Pour jouer chez soi, en cours ou entre amis, oui, dans une pièce calme. Dans un
 Des cordes neuves se détendent pendant quelques jours, et la température ou l'humidité font bouger le bois. Trop peu de tours sur la mécanique, ou une corde qui accroche dans le sillet, sont d'autres causes courantes.
 ? Faut-il s'accorder à 440 ou à 432 Hz ?
 Prenez 440 Hz pour jouer avec d'autres ou sur la plupart des enregistrements. Une autre référence n'est utile que si tout le monde prend la même.
+? Les cordes à vide sont justes mais les accords plus haut sonnent faux. Pourquoi ?
+C'est en général un défaut de justesse. Voici [comment la vérifier à la 12e case](guide-check-guitar-intonation.html).
 == es
 title: Cómo afinar la guitarra, el bajo o el ukelele con el móvil
 seo: Cómo afinar la guitarra con el móvil (notas, Hz y cents)

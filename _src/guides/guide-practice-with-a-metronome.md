@@ -33,6 +33,8 @@ Lower its volume, or use the vibration. A drum groove is also easier to follow t
 Yes. Our [online metronome](metronome.html) works in the browser.
 ? How do I practise with a real song?
 Slow the recording down instead. See [how to slow down a song](guide-slow-down-a-song.html).
+? How do I set the click for 6/8?
+It depends on whether the tempo counts eighth notes or dotted quarters. See [setting a metronome for 6/8](guide-practice-6-8-with-a-metronome.html).
 == fr
 title: Travailler au métronome sans se presser
 seo: Travailler au métronome : tempo, méthode et exercices
@@ -65,6 +67,8 @@ Baissez son volume, ou utilisez la vibration. Un rythme de batterie est aussi pl
 Oui. Notre [métronome en ligne](metronome.html) marche dans le navigateur.
 ? Comment travailler avec un vrai morceau ?
 Ralentissez plutôt l'enregistrement. Voyez [comment ralentir un morceau](guide-slow-down-a-song.html).
+? Comment régler le clic pour un 6/8 ?
+Tout dépend de la note que compte le tempo, croche ou noire pointée. Voir [régler un métronome en 6/8](guide-practice-6-8-with-a-metronome.html).
 == es
 title: Cómo practicar con metrónomo sin acelerar
 seo: Cómo practicar con metrónomo (tempo y ejercicios)

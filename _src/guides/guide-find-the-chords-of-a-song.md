@@ -38,7 +38,7 @@ No. You only need the names of the chords and their shapes.
 == fr
 title: Trouver les accords d'une chanson
 seo: Trouver les accords d'une chanson, à l'oreille ou avec une app
-desc: Trouver la tonalité grâce à la basse, essayer six accords probables, ou laisser une app les lire dans le fichier audio. Comment vérifier à la guitare, au piano ou au ukulélé.
+desc: Trouver la tonalité par la basse, essayer six accords probables ou les faire lire par une app. Vérifier à la guitare, au piano ou au ukulélé.
 short: Cherchez la note la plus grave au début de chaque mesure : c'est en général la base de l'accord. Essayez-la ensuite en majeur et en mineur, et gardez ce qui sonne juste. Si vous avez le fichier audio, une app comme PrismPractice lit les accords pour vous, en suivant la musique. Il ne reste qu'à vérifier ceux qui font douter.
 # À l'oreille, commencez par la basse
 - **Fredonnez la note où la chanson semble finie.** C'est souvent la dernière. Vous avez la tonalité.

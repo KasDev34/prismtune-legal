@@ -29,10 +29,12 @@ Not in PrismPractice. Guitars, keyboards and the other instruments stay together
 It is usually the echo added in the studio, which spreads over the other instruments. Playing or singing over it hides it.
 ? Can I keep the version without vocals?
 Yes, with Premium. The export keeps the passage or the whole song as you hear it, with your track levels, your speed and your key.
+? Can I remove the drums instead?
+Yes, with a separation that gives the drums their own track. See [how to make a drumless track](guide-make-a-drumless-track.html).
 == fr
 title: Enlever la voix d'une chanson sur votre téléphone
 seo: Enlever la voix d'une chanson sur iPhone ou Android
-desc: Baisser la voix pour jouer ou chanter par-dessus, sans envoyer le morceau sur Internet. Ce qui marche, ce qui laisse des traces, et comment faire sur votre téléphone.
+desc: Baisser la voix pour jouer ou chanter par-dessus, sans envoyer le morceau sur Internet. Ce qui marche, ce qui reste et comment faire sur téléphone.
 short: Ouvrez le fichier du morceau dans une app qui sépare les instruments, attendez une à trois minutes, puis baissez la voix à zéro. Les guitares, la basse et la batterie restent. Dans PrismPractice, tout se passe sur le téléphone, sans envoyer le morceau, et l'essai est gratuit sur un morceau.
 # Deux façons de retirer la voix
 - **Annuler le centre.** La voix est souvent placée au milieu d'un enregistrement stéréo. En soustrayant un côté de l'autre, on efface ce qui est au milieu. C'est immédiat, mais la basse et la caisse claire y sont souvent aussi, et partent avec la voix. Sur un enregistrement mono, cela ne fait rien.
@@ -56,6 +58,8 @@ Pas dans PrismPractice. Les guitares, les claviers et les autres instruments res
 C'est en général l'écho ajouté en studio, qui se répand sur les autres instruments. Jouer ou chanter par-dessus le masque.
 ? Peut-on garder la version sans voix ?
 Oui, avec Premium. L'export garde le passage ou tout le morceau comme vous l'entendez, avec vos niveaux, votre vitesse et votre tonalité.
+? Peut-on plutôt enlever la batterie ?
+Oui, avec une séparation qui donne sa propre piste à la batterie. Voir [comment faire un morceau sans batterie](guide-make-a-drumless-track.html).
 == es
 title: Cómo quitar la voz de una canción en el móvil
 seo: Cómo quitar la voz de una canción en iPhone o Android

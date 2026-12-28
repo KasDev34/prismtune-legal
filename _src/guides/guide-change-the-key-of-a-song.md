@@ -37,7 +37,7 @@ Yes, with Premium. The export creates an audio file with your key and your speed
 == fr
 title: Changer la tonalité d'une chanson sans changer la vitesse
 seo: Changer la tonalité d'une chanson sans changer la vitesse
-desc: Monter ou descendre un morceau pour l'adapter à votre voix ou à votre instrument. Combien de demi-tons choisir, un tableau pour les instruments transpositeurs, et l'effet sur le son.
+desc: Monter ou descendre un morceau pour votre voix ou votre instrument : combien de demi-tons, les instruments transpositeurs et l'effet sur le son.
 short: Prenez une app qui déplace la hauteur sans toucher au tempo, et avancez d'un demi-ton à la fois. Si les aigus sont hors d'atteinte, descendez de 2 ou 3 demi-tons. Si les graves disparaissent, montez. Entre 1 et 4 demi-tons, la plupart des morceaux restent naturels.
 # Trouver la bonne tonalité pour votre voix
 - **Allez au passage le plus aigu.** Il est presque toujours dans le refrain. Bouclez-le.
