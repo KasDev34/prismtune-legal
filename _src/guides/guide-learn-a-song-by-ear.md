@@ -1,6 +1,6 @@
 app: prismpractice
 related: guide-slow-down-a-song
-date: 2026-12-26
+date: 2026-12-28
 vue: 3
 == en
 title: Learn a song by ear, step by step
@@ -27,7 +27,7 @@ Set the loop to two bars and end it on the first note of the next one. Start at 
 | 7 | Whole song at full speed, then without the recording |
 Fifteen to twenty minutes a day are enough for a simple song. A long solo takes more.
 # When you get stuck
-- **Too many instruments.** [Isolate the one you are learning](guide-remove-vocals-from-a-song.html) and mute the others.
+- **Too many instruments.** [Turn the voice down](guide-remove-vocals-from-a-song.html) or bring out the bass, and work on one part at a time.
 - **Notes too low.** Raise the song by 12 semitones. The bass moves up an octave and becomes clear.
 - **A single note you cannot name.** Stop on it, sing it, and hold it in front of a tuner.
 - **Fingers that forget overnight.** Start the next day with the hard passage, not with the beginning.
@@ -66,7 +66,7 @@ Réglez la boucle sur deux mesures et terminez-la sur la première note de la su
 | 7 | Tout le morceau à la vitesse d'origine, puis sans l'enregistrement |
 Quinze à vingt minutes par jour suffisent pour une chanson simple. Un long solo demande davantage.
 # Quand vous êtes bloqué
-- **Trop d'instruments.** [Isolez celui que vous apprenez](guide-remove-vocals-from-a-song.html) et coupez les autres.
+- **Trop d'instruments.** [Atténuez la voix](guide-remove-vocals-from-a-song.html) ou faites ressortir la basse, et travaillez une partie à la fois.
 - **Des notes trop graves.** Montez le morceau de 12 demi-tons. La basse passe une octave plus haut et devient claire.
 - **Une note que vous ne reconnaissez pas.** Arrêtez-vous dessus, chantez-la et tenez-la devant un accordeur.
 - **Des doigts qui oublient pendant la nuit.** Commencez le lendemain par le passage difficile, pas par le début.
@@ -105,7 +105,7 @@ Haz un bucle de dos compases que termine en la primera nota del compás siguient
 | 7 | Canción entera a la velocidad original y luego sin la grabación |
 Para una canción sencilla bastan entre quince y veinte minutos al día. Un solo largo lleva más tiempo.
 # Si te atascas
-- **Hay demasiados instrumentos.** [Aísla el instrumento cuya parte quieres sacar](guide-remove-vocals-from-a-song.html) y silencia los demás.
+- **Demasiados instrumentos.** [Reduce la voz](guide-remove-vocals-from-a-song.html) o resalta el bajo, y trabaja una parte cada vez.
 - **Las notas son demasiado graves.** Sube la canción 12 semitonos. El bajo subirá una octava y lo oirás con claridad.
 - **Hay una nota que no identificas.** Para la grabación en esa nota, cántala y mantenla delante de un afinador.
 - **De un día para otro, los dedos se olvidan.** Al día siguiente, empieza por el pasaje difícil en vez de volver al principio.
@@ -144,7 +144,7 @@ Stell die Schleife auf zwei Takte ein und setz den Endpunkt auf den ersten Ton d
 | 7 | Ganzer Song im Originaltempo, dann ohne Aufnahme |
 Für einen einfachen Song reichen fünfzehn bis zwanzig Minuten am Tag. Ein langes Solo braucht mehr Zeit.
 # Wenn du nicht weiterkommst
-- **Zu viele Instrumente.** [Isoliere das Instrument, dessen Part du lernst](guide-remove-vocals-from-a-song.html), und schalte die anderen stumm.
+- **Zu viele Instrumente.** [Reduziere den Gesang](guide-remove-vocals-from-a-song.html) oder hebe den Bass hervor und übe eine Stimme nach der anderen.
 - **Zu tiefe Töne.** Setz den Song um 12 Halbtöne höher. Der Bass klingt dann eine Oktave höher und ist deutlich zu hören.
 - **Ein einzelner Ton, den du nicht benennen kannst.** Drück an der Stelle auf Pause. Sing den Ton nach und halte ihn so lange, bis das Stimmgerät ihn anzeigt.
 - **Über Nacht haben die Finger alles vergessen.** Fang am nächsten Tag gleich mit der schwierigen Stelle an, statt wieder von vorn zu beginnen.
@@ -183,7 +183,7 @@ Marque dois compassos e encerre o loop na primeira nota do compasso seguinte. Co
 | 7 | Música inteira na velocidade original e depois sem a gravação |
 Para uma música simples, bastam de quinze a vinte minutos por dia. Um solo longo leva mais tempo.
 # Quando você empacar
-- **Instrumentos demais.** [Isole o instrumento cuja parte você quer aprender](guide-remove-vocals-from-a-song.html) e silencie os outros.
+- **Instrumentos demais.** [Reduza a voz](guide-remove-vocals-from-a-song.html) ou destaque o baixo, e estude uma parte de cada vez.
 - **Notas graves demais.** Suba a música em 12 semitons. O baixo sobe uma oitava e fica mais fácil de ouvir.
 - **Uma nota que você não consegue identificar.** Pare nela, cante e sustente a nota diante de um afinador.
 - **Os dedos esquecem de um dia para o outro.** No dia seguinte, comece pelo trecho difícil em vez de voltar ao início da música.
@@ -222,7 +222,7 @@ Imposta un loop di due battute e fallo finire sulla prima nota della battuta suc
 | 7 | Brano intero a velocità piena, poi senza la registrazione |
 Per un brano semplice bastano da quindici a venti minuti al giorno. Per un assolo lungo ci vuole più tempo.
 # Quando ti blocchi
-- **Troppi strumenti.** [Isola lo strumento di cui stai studiando la parte](guide-remove-vocals-from-a-song.html) e togli gli altri.
+- **Troppi strumenti.** [Riduci la voce](guide-remove-vocals-from-a-song.html) o metti in risalto il basso, e lavora su una parte alla volta.
 - **Note troppo gravi.** Alza il brano di 12 semitoni. Il basso sale di un’ottava e si sente chiaramente.
 - **Una sola nota che non riesci a riconoscere.** Fermati su quella nota, cantala e tienila davanti a un accordatore.
 - **Il giorno dopo le dita non ricordano più il passaggio.** Riparti dal punto difficile invece di ricominciare dall’inizio.
@@ -261,7 +261,7 @@ short: 曲全体をつかんでから、細かいところに進みます。ま�
 | 7 | 原曲のテンポで通してから、音源なしで演奏 |
 簡単な曲なら1日15～20分で十分です。長いソロにはもう少し時間がかかります。
 # 行き詰まったときは
-- **楽器の数が多すぎる。** [練習中の楽器だけを取り出し](guide-remove-vocals-from-a-song.html)、ほかのパートはミュートします。
+- **楽器が多すぎる。** [ボーカルを低減する](guide-remove-vocals-from-a-song.html)かベースを際立たせて、1パートずつ練習します。
 - **音が低すぎる。** 曲のキーを12半音上げます。ベースが1オクターブ上がり、はっきり聞こえます。
 - **どうしても1音だけわからない。** その音で再生を止めて口ずさみ、チューナーに向かって声を伸ばします。
 - **一晩たつと指が忘れてしまう。** 翌日は曲の頭から通さず、難しいところから始めます。
@@ -278,20 +278,20 @@ short: 曲全体をつかんでから、細かいところに進みます。ま�
 == ar
 title: تعلّم عزف أغنية بالسماع خطوة بخطوة
 seo: كيف تتعلم عزف أغنية بالسماع؟ طريقة عملية
-desc: تعلّم عزف أغنية من دون نوتة أو تاب. ابدأ ببنية الأغنية، ثم الباس والكوردات واللحن، وكرّر مقطعا قصيرا في كل مرة.
-short: ابدأ بالصورة العامة ثم انتقل إلى التفاصيل. استمع إلى الأغنية كاملة ودوّن أجزاءها، ثم استخرج خط الباس فالكوردات فاللحن. خذ مازورتين في كل مرة وكرّرهما ببطء، وغنِّ كل جملة قبل أن تبحث عن نغماتها على آلتك. ما تستطيع غناءه تستطيع أن تجده على آلتك.
+desc: تعلّم عزف أغنية من دون نوتة أو تاب. ابدأ ببنية الأغنية، ثم الباص والكوردات واللحن، وكرّر مقطعا قصيرا في كل مرة.
+short: ابدأ بالصورة العامة ثم انتقل إلى التفاصيل. استمع إلى الأغنية كاملة ودوّن أجزاءها، ثم استخرج خط الباص فالكوردات فاللحن. خذ مازورتين في كل مرة وكرّرهما ببطء، وغنِّ كل جملة قبل أن تبحث عن نغماتها على آلتك. ما تستطيع غناءه تستطيع أن تجده على آلتك.
 # قبل أن تمسك آلتك
 استمع إلى الأغنية ثلاث مرات. في الأولى، اكتفِ بالاستماع. في الثانية، دوّن أجزاء الأغنية من مقدمة وكوبليه ولازمة وجسر. في الثالثة، احسب عدد الموازير في كل جزء. كثيرا ما تجد أن ما لا يتكرر في أغنية مدتها أربع دقائق لا يتجاوز دقيقة واحدة.
 # ترتيب يوفّر عليك الوقت
-- **الباس.** يدلّك على النغمة الأساسية لكل كورد وعلى مواضع تغيّر الكوردات.
-- **الكوردات.** جرّب الماجور والمينور على كل نغمة من نغمات الباس. اقرأ [كيف تستخرج كوردات أغنية](guide-find-the-chords-of-a-song.html).
+- **الباص.** يدلّك على النغمة الأساسية لكل كورد وعلى مواضع تغيّر الكوردات.
+- **الكوردات.** جرّب الماجور والمينور على كل نغمة من نغمات الباص. اقرأ [كيف تستخرج كوردات أغنية](guide-find-the-chords-of-a-song.html).
 - **اللحن.** غنّه أولا. ابحث عن النغمة الأولى ثم اصعد أو انزل منها.
 - **الزخارف.** اترك الانزلاق بين النغمات وشدّ الأوتار والنغمات السريعة للنهاية. فالأغنية تكتمل حتى من دونها.
 # كرّر مازورتين معا
 حدّد مازورتين للتكرار واجعل النهاية عند أول نغمة من المازورة التالية. ابدأ بسرعة 60 أو 70% من السرعة الأصلية. عندما تعزف المقطع ثلاث مرات متتالية بلا أخطاء، زد السرعة 5%. وإذا صعبت عليك جملة، فاستمع إليها عشر مرات من دون أن تعزف. فغالبا ما تكمن الصعوبة في سماع إحدى النغمات لا في عزفها.
 # أسبوع لأغنية واحدة
 | اليوم | ما تتدرّب عليه |
-| 1 | بنية الأغنية وخط الباس |
+| 1 | بنية الأغنية وخط الباص |
 | 2 | كوردات الكوبليه واللازمة |
 | 3 | لحن الكوبليه بسرعة 60% |
 | 4 | لحن اللازمة بسرعة 60% |
@@ -300,8 +300,8 @@ short: ابدأ بالصورة العامة ثم انتقل إلى التفاص�
 | 7 | الأغنية كاملة بالسرعة الأصلية ثم من دون التسجيل |
 يكفي أن تتدرّب من خمس عشرة إلى عشرين دقيقة يوميا لتتعلم أغنية بسيطة. أما العزف المنفرد الطويل فيحتاج إلى وقت أطول.
 # إذا واجهتك صعوبة
-- **الآلات كثيرة.** [اعزل صوت الآلة التي تتعلّم عزف دورها](guide-remove-vocals-from-a-song.html) واكتم بقية الآلات.
-- **النغمات غليظة جدا.** ارفع طبقة الأغنية بمقدار 12 نصف نغمة. يرتفع الباس أوكتافا ويصبح أوضح.
+- **آلات كثيرة.** [خفّض صوت المغني](guide-remove-vocals-from-a-song.html) أو أبرز الباص، وتدرّب على جزء واحد كل مرة.
+- **النغمات غليظة جدا.** ارفع طبقة الأغنية بمقدار 12 نصف نغمة. يرتفع الباص أوكتافا ويصبح أوضح.
 - **نغمة واحدة لا تعرف اسمها.** أوقف التشغيل عندها وغنّها ومدّها أمام موالف.
 - **تنسى أصابعك ما تعلّمته بالأمس.** ابدأ اليوم التالي بالمقطع الصعب قبل أن تعود إلى بداية الأغنية.
 # كيف يساعدك PrismPractice؟
@@ -313,7 +313,7 @@ short: ابدأ بالصورة العامة ثم انتقل إلى التفاص�
 ? هل أستعين بالتاب؟
 جرّب بالسماع أولا ثم قارن. قد تجد أخطاء في التاب الذي يكتبه عازفون آخرون، وستكتشفها بأذنك.
 ? بأي أغنية أبدأ؟
-اختر أغنية تحفظها عن ظهر قلب، فيها باس واضح وآلات قليلة. إذا كنت تستطيع دندنتها، فقد تعلّمت نصفها.
+اختر أغنية تحفظها عن ظهر قلب، فيها باص واضح وآلات قليلة. إذا كنت تستطيع دندنتها، فقد تعلّمت نصفها.
 == nl
 title: Stap voor stap een nummer op het gehoor leren spelen
 seo: Hoe leer je een nummer op het gehoor spelen?
@@ -339,7 +339,7 @@ Stel de loop in op twee maten en laat hem eindigen op de eerste noot van de volg
 | 7 | Het hele nummer op volle snelheid spelen, daarna zonder de opname |
 Voor een eenvoudig nummer is een kwartier tot twintig minuten per dag genoeg. Een lange solo kost meer tijd.
 # Als je vastloopt
-- **Te veel instrumenten.** [Isoleer het instrument waarvan je de partij leert](guide-remove-vocals-from-a-song.html) en zet de andere uit.
+- **Te veel instrumenten.** [Zet de zang zachter](guide-remove-vocals-from-a-song.html) of laat de bas uitkomen, en oefen één partij tegelijk.
 - **Te lage noten.** Zet het nummer 12 halve tonen hoger. De bas klinkt dan een octaaf hoger en is goed te horen.
 - **Eén noot die je niet thuis kunt brengen.** Pauzeer de opname op die noot. Zing de noot na en houd hem aan terwijl je op je stemapparaat kijkt.
 - **De volgende ochtend weten je vingers het niet meer.** Begin de volgende dag meteen bij de lastige passage. Sla het begin even over.
@@ -378,7 +378,7 @@ Ustaw pętlę na dwa takty i zakończ ją na pierwszym dźwięku kolejnego taktu
 | 7 | Cały utwór w pełnym tempie, potem bez nagrania |
 Na prostą piosenkę wystarczy od piętnastu do dwudziestu minut dziennie. Długa solówka wymaga więcej czasu.
 # Gdy utkniesz
-- **Za dużo instrumentów.** [Wyodrębnij instrument, którego partii się uczysz](guide-remove-vocals-from-a-song.html), i wycisz pozostałe.
+- **Za dużo instrumentów.** [Przycisz wokal](guide-remove-vocals-from-a-song.html) lub wyeksponuj bas i ćwicz po jednej partii.
 - **Za niskie dźwięki.** Podnieś tonację utworu o 12 półtonów. Bas zabrzmi o oktawę wyżej i wyraźniej.
 - **Jeden dźwięk, którego nie umiesz nazwać.** Zatrzymaj na nim nagranie i zaśpiewaj ten dźwięk. Przeciągnij go, aż stroik pokaże jego nazwę.
 - **Palce przez noc zapominają, co grać.** Następnego dnia zacznij od trudnego fragmentu zamiast od początku utworu.
@@ -417,7 +417,7 @@ short: Двигайтесь от общего к частному. Прослу�
 | 7 | Вся песня в исходном темпе, затем без записи |
 Для простой песни хватит от пятнадцати до двадцати минут в день. На длинное соло уйдёт больше времени.
 # Если дело застопорилось
-- **Слишком много инструментов.** [Выделите инструмент, партию которого разучиваете](guide-remove-vocals-from-a-song.html), а остальные отключите.
+- **Слишком много инструментов.** [Приглушите вокал](guide-remove-vocals-from-a-song.html) или выделите бас и разбирайте по одной партии.
 - **Ноты слишком низкие.** Поднимите песню на 12 полутонов. Бас зазвучит на октаву выше, и ноты станет легче различить.
 - **Не удаётся определить одну ноту.** Остановитесь на ней, напойте её и тяните, пока тюнер не покажет её название.
 - **За ночь пальцы всё забывают.** На следующий день начните сразу со сложного места.
@@ -456,7 +456,7 @@ Döngüyü iki ölçüye ayarlayın ve bir sonraki ölçünün ilk notasında bi
 | 7 | Önce tam hızda, sonra kayıt olmadan şarkının tamamı |
 Basit bir şarkı için günde on beş ila yirmi dakika yeter. Uzun bir solo daha çok zaman alır.
 # Takıldığınızda ne yapabilirsiniz?
-- **Çok fazla enstrüman var.** [Çalıştığınız enstrümanı ayırın](guide-remove-vocals-from-a-song.html) ve diğerlerini susturun.
+- **Çok fazla enstrüman.** [Vokal sesini azaltın](guide-remove-vocals-from-a-song.html) veya bası öne çıkarın ve her seferinde tek partiye çalışın.
 - **Notalar çok pes.** Şarkıyı 12 yarım ses yükseltin. Bas bir oktav yukarı çıkar ve netleşir.
 - **Bir tek notanın adını bulamıyorsunuz.** Kaydı o notada durdurun. Notayı söyleyin ve akort aletinin önünde sesi uzatın.
 - **Ertesi sabah parmaklarınız takılıyor.** Ertesi gün çalışmaya şarkının başından değil, zor bölümden başlayın.
@@ -495,7 +495,7 @@ Buat loop sepanjang dua birama dengan titik akhir tepat di awal nada pertama bir
 | 7 | Seluruh lagu pada kecepatan penuh, lalu tanpa rekaman |
 Untuk lagu sederhana, lima belas hingga dua puluh menit sehari sudah cukup. Bagian solo yang panjang perlu waktu lebih lama.
 # Jika Anda menemui kesulitan
-- **Terlalu banyak instrumen.** [Pisahkan instrumen yang sedang Anda pelajari](guide-remove-vocals-from-a-song.html) dan bisukan yang lain.
+- **Terlalu banyak instrumen.** [Kurangi vokal](guide-remove-vocals-from-a-song.html) atau tonjolkan bass, lalu latih satu bagian setiap kali.
 - **Nada terlalu rendah.** Naikkan lagu 12 semitone. Bas akan terdengar satu oktaf lebih tinggi dan lebih jelas.
 - **Ada satu nada yang tidak Anda kenali.** Hentikan pemutaran tepat pada nada itu, lalu nyanyikan dan tahan nadanya di depan tuner.
 - **Keesokan harinya jari Anda sudah lupa.** Awali latihan hari berikutnya langsung dari bagian yang sulit. Lewati dulu bagian awal lagu.
@@ -534,7 +534,7 @@ short: 곡의 큰 틀부터 잡고 세부적인 부분으로 들어가세요. �
 | 7 | 원래 속도로 곡 전체를 연주한 뒤 음원 없이 연주하기 |
 간단한 곡은 하루 15~20분이면 충분해요. 긴 솔로는 시간이 더 걸려요.
 # 막히는 부분이 있을 때
-- **악기가 너무 많을 때.** [연습하는 악기만 따로 분리하고](guide-remove-vocals-from-a-song.html) 나머지는 끄세요.
+- **악기가 너무 많을 때.** [보컬을 줄이거나](guide-remove-vocals-from-a-song.html) 베이스를 강조하고 한 파트씩 연습하세요.
 - **음이 너무 낮을 때.** 곡을 12반음 올리세요. 베이스가 한 옥타브 올라가서 또렷하게 들려요.
 - **딱 한 음이 뭔지 모를 때.** 그 음에서 재생을 멈추고 따라 부른 다음 튜너 앞에서 그 음을 길게 내 보세요.
 - **하룻밤 자고 나면 손이 잊어버릴 때.** 다음 날은 곡의 처음부터 치지 말고 어려운 구간부터 시작하세요.
@@ -573,7 +573,7 @@ short: 先听全貌，再抠细节。把整首歌听完，记下各个段落，�
 | 7 | 按原速跟着录音演奏全曲，再关掉录音自己演奏 |
 简单的歌，每天练 15 到 20 分钟就够了。独奏段落长，就要多花点时间。
 # 卡住了怎么办
-- **乐器太多。** [单独听你要学的那件乐器](guide-remove-vocals-from-a-song.html)，把其他声部静音。
+- **乐器太多。** [降低人声](guide-remove-vocals-from-a-song.html)或突出贝斯，一次只练一个声部。
 - **音太低。** 把整首歌升高 12 个半音。贝斯高了 1 个八度，就听得清了。
 - **有个音听不出音名。** 播到那个音时暂停，对着调音器把它唱出来，保持住。
 - **隔了一夜，手就忘了怎么弹。** 第二天先练最难的那一段，别从头开始。

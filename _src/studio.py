@@ -46,6 +46,8 @@ SOCIAL = [
 # nom de l'image, YouTube, app, titre (langue neutre : œuvre ou nom)
 # La seule liste des vidéos du studio : site, YouTube et TikTok (contrôlée par PRISM/equipe/sorties.py)
 VIDEOS = [(v["nom"], v["youtube"], v["app"], v["titre"]) for v in json.load(open(os.path.join(SRC, "videos.json"), encoding="utf-8")) if v["youtube"]]
+# « "accueil": false » dans videos.json : la vidéo reste sur la page Vidéos, mais pas sur l'accueil
+HORS_ACCUEIL = {v["nom"] for v in json.load(open(os.path.join(SRC, "videos.json"), encoding="utf-8")) if not v.get("accueil", True)}
 
 TOOLS = ("tuner", "metronome", "slowdown")  # outils gratuits en ligne : menu, pied de page, données
 LANGS = ["en", "fr", "es", "de", "it", "pt", "ar", "nl", "pl", "ru", "tr", "id", "ja", "ko", "zh"]
@@ -118,7 +120,7 @@ def videos(lang, n=None):
     """Vignettes ; YouTube n'est chargé qu'au clic (studio.js). Sans JavaScript, le lien ouvre YouTube."""
     items = "".join(f'''<a class="vid" href="https://youtube.com/shorts/{y}" data-yt="{y}" target="_blank" rel="noopener" aria-label="{esc(t("vid.play", lang))} – {esc(title)}">
         <img src="img/videos/{f}.jpg" alt="" width="540" height="960" loading="lazy"><i class="go"></i><span><b lang="zxx">{esc(title)}</b><small>{NAME.get(a, "PrismTune Studio")}</small></span></a>'''
-                    for f, y, a, title in VIDEOS[:n])
+                    for f, y, a, title in ([v for v in VIDEOS if v[0] not in HORS_ACCUEIL][:n] if n else VIDEOS))
     return f'<div class="vids{"" if n else " all"}">{items}</div>'
 
 
@@ -205,8 +207,7 @@ def largeur(lang):
 def reglages(scenes, lang):
     out = ""
     if "pistes" in scenes:
-        parts = "".join(f'<button type="button" class="part" data-v="{i}" aria-pressed="true">{e(k, lang)}</button>' for i, k in enumerate(("part.bass", "part.mid", "part.high")))
-        out += f'''<div class="regl" data-s="pistes"><p>{e("speed", lang)}</p><div class="r vit" dir="ltr"><button type="button" data-r="1" aria-pressed="true">100&nbsp;%</button><button type="button" data-r=".75" aria-pressed="false">75&nbsp;%</button><button type="button" data-r=".5" aria-pressed="false">50&nbsp;%</button></div><div class="r voix">{parts}<button type="button" class="seule">{e("part.solo", lang)}</button></div></div>'''
+        out += f'''<div class="regl" data-s="pistes"><p>{e("speed", lang)}</p><div class="r vit" dir="ltr"><button type="button" data-r="1" aria-pressed="true">100&nbsp;%</button><button type="button" data-r=".75" aria-pressed="false">75&nbsp;%</button><button type="button" data-r=".5" aria-pressed="false">50&nbsp;%</button></div><div class="r voix"><button type="button" class="seule">{e("part.solo", lang)}</button></div></div>'''
     if "corde" in scenes:
         out += f'''<div class="regl" data-s="corde"><p role="status" class="dit">{e("string.low", lang)}</p><input type="range" dir="ltr" min="-45" max="45" value="-34" aria-label="{esc(t("string.label", lang))}"></div>'''
     return out

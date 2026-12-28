@@ -1023,6 +1023,66 @@
 "ko": "수정: 방금 잠긴 곡에 무료 분리 기회가 더 이상 사용되지 않습니다",
 "zh-Hans": "已修复：免费分离不再消耗在刚被锁定的歌曲上"
 }
+},
+{
+"id": "separation-retiree",
+"texte": {
+"en": "Instrument separation is removed while we rebuild it, with no date for now",
+"fr": "La séparation d'instruments est retirée pendant que nous la refaisons, sans date pour l'instant",
+"es": "La separación de instrumentos se retira mientras la rehacemos, sin fecha por ahora",
+"pt-BR": "A separação de instrumentos foi retirada enquanto a refazemos, sem data por enquanto",
+"de": "Die Instrumententrennung wurde entfernt, während wir sie neu entwickeln; einen Termin gibt es noch nicht",
+"it": "La separazione degli strumenti è stata tolta mentre la rifacciamo, per ora senza una data",
+"ar": "أزلنا فصل الآلات ريثما نعيد بناءه، ولا يوجد موعد محدد حاليًا",
+"nl": "Het scheiden van instrumenten is verwijderd terwijl we het opnieuw maken, voorlopig zonder datum",
+"pl": "Rozdzielanie instrumentów zostało usunięte na czas tworzenia go od nowa, na razie bez daty powrotu",
+"ru": "Разделение инструментов убрано на время переделки, срок возвращения пока неизвестен",
+"tr": "Enstrüman ayırma, yeniden hazırladığımız süre boyunca kaldırıldı; şimdilik bir tarih yok",
+"id": "Pemisahan instrumen dihapus selama kami membuatnya ulang, belum ada tanggalnya",
+"ja": "楽器の分離は、作り直しのため削除しました。再開の時期は未定です",
+"ko": "악기 분리 기능은 다시 만드는 동안 제공하지 않으며, 재개 일정은 아직 정해지지 않았습니다",
+"zh-Hans": "乐器分离功能已移除，我们正在重新制作，暂无回归日期"
+}
+},
+{
+"id": "pistes-gardees",
+"texte": {
+"en": "Tracks you already separated still play, as long as they stay on your device",
+"fr": "Vos pistes déjà séparées restent lisibles tant qu'elles sont sur l'appareil",
+"es": "Las pistas que ya separaste se siguen reproduciendo mientras estén en tu dispositivo",
+"pt-BR": "As faixas que você já separou continuam tocando enquanto estiverem no aparelho",
+"de": "Bereits getrennte Spuren bleiben abspielbar, solange sie auf deinem Gerät sind",
+"it": "Le tracce già separate restano ascoltabili finché sono sul dispositivo",
+"ar": "تظل المسارات التي فصلتها من قبل قابلة للتشغيل ما دامت على جهازك",
+"nl": "Sporen die je al hebt gescheiden, blijven afspeelbaar zolang ze op je apparaat staan",
+"pl": "Rozdzielone już ścieżki nadal działają, dopóki są na urządzeniu",
+"ru": "Уже разделённые дорожки можно слушать, пока они остаются на устройстве",
+"tr": "Daha önce ayırdığın kanallar, cihazında kaldıkları sürece çalınabilir",
+"id": "Trek yang sudah dipisahkan tetap bisa diputar selama masih ada di perangkatmu",
+"ja": "分離済みのトラックは、端末に残っている間は引き続き再生できます",
+"ko": "이미 분리한 트랙은 기기에 남아 있는 동안 계속 재생할 수 있습니다",
+"zh-Hans": "已分离的音轨只要还在设备上，就能继续播放"
+}
+},
+{
+"id": "micro-coupe",
+"texte": {
+"en": "The microphone turns off when you leave the app",
+"fr": "Le micro se coupe quand vous quittez l'application",
+"es": "El micrófono se apaga cuando sales de la aplicación",
+"pt-BR": "O microfone é desligado quando você sai do aplicativo",
+"de": "Das Mikrofon schaltet sich aus, wenn du die App verlässt",
+"it": "Il microfono si spegne quando esci dall'app",
+"ar": "يتوقف الميكروفون عند مغادرة التطبيق",
+"nl": "De microfoon gaat uit wanneer je de app verlaat",
+"pl": "Mikrofon wyłącza się, gdy opuszczasz aplikację",
+"ru": "Микрофон отключается, когда вы выходите из приложения",
+"tr": "Uygulamadan çıktığında mikrofon kapanır",
+"id": "Mikrofon mati saat kamu keluar dari aplikasi",
+"ja": "アプリを離れるとマイクがオフになります",
+"ko": "앱에서 나가면 마이크가 꺼집니다",
+"zh-Hans": "离开应用时，麦克风会自动关闭"
+}
 }
 ],
 "pitch": [

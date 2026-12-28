@@ -2,6 +2,8 @@ app: prismpractice
 related: metronome
 date: 2026-12-28
 cree: 2026-12-27
+vue: 2
+
 == en
 title: Find the tempo of a song and check the BPM
 seo: How to find a song’s BPM and tell 70 from 140

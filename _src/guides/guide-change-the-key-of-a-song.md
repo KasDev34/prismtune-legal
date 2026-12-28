@@ -1,7 +1,7 @@
 app: prismpractice
 related: guide-find-the-chords-of-a-song
 date: 2026-12-26
-vue: 2
+vue: hauteur
 == en
 title: Change the key of a song without changing its speed
 seo: How to change the key of a song without changing the tempo

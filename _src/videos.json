@@ -1,7 +1,7 @@
 [
  {"nom": "etoffe", "titre": "Hokusai, Van Gogh, Vermeer", "app": "studio", "date": "2026-12-28", "youtube": "vondVeaJ7FE", "tiktok": ["7724274616759340310", "7724274608567815446"]},
  {"nom": "pluie", "titre": "Turn up the rain", "app": "prismflow", "date": "2026-12-27", "youtube": "Q5MHcBa8QJU", "tiktok": ["7724106799825112342"]},
- {"nom": "basse", "titre": "Remove the bass", "app": "prismpractice", "date": "2026-12-25", "youtube": "x2gedvfAJfE", "tiktok": ["7723259032122723606"]},
+ {"nom": "basse", "accueil": false, "titre": "Remove the bass", "app": "prismpractice", "date": "2026-12-25", "youtube": "x2gedvfAJfE", "tiktok": ["7723259032122723606"]},
  {"nom": "corde", "titre": "One string is out of tune", "app": "prismpitch", "date": "2026-12-25", "youtube": "pxhrcOL17eo", "tiktok": ["7723189123703524630"]},
  {"nom": "epoques", "titre": "1978, 1984, 1998, 2026", "app": "prismtune", "date": "2026-12-24", "youtube": "G68KSeje-18", "tiktok": ["7722933794415676694"]},
  {"nom": "bourdon", "titre": "Flight of the Bumblebee", "app": "prismpractice", "date": "2026-12-24", "youtube": "joO2qWkROmA", "tiktok": ["7722641072366685462", "7723932198608325910"]},

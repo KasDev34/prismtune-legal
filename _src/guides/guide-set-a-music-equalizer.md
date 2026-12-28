@@ -30,7 +30,7 @@ No. Try your favourite setting on a voice, a bass line and a sparse acoustic rec
 ? Why does the louder version always seem better?
 A little extra volume can make details easier to hear. Turn that version down until the singing sounds equally loud, then compare again.
 ? Can I turn up just the singer?
-An equalizer also changes instruments in the same frequency range. For separate control, see [how vocal separation works](guide-remove-vocals-from-a-song.html).
+An equaliser also changes the instruments that share the same frequencies. To lower the singing, see [how to turn the voice down](guide-remove-vocals-from-a-song.html).
 == fr
 title: Régler son égaliseur à l’oreille
 seo: Comment régler un égaliseur pour les voix et les basses
@@ -59,7 +59,7 @@ Non. Avant de garder un réglage, essayez-le sur une voix, une ligne de basse et
 ? Pourquoi la version la plus forte semble-t-elle meilleure ?
 Un peu de volume en plus peut faire ressortir les détails. Baissez cette version jusqu’à entendre le chant au même niveau dans les deux versions, puis comparez à nouveau.
 ? Peut-on monter uniquement la voix ?
-L’égaliseur modifie aussi les instruments qui partagent les mêmes fréquences. Pour agir séparément sur le chant, voyez [comment séparer la voix](guide-remove-vocals-from-a-song.html).
+L’égaliseur modifie aussi les instruments qui partagent les mêmes fréquences. Pour baisser le chant, voyez [comment atténuer la voix](guide-remove-vocals-from-a-song.html).
 == es
 title: Ajusta tu ecualizador de oído
 seo: Cómo ecualizar para oír mejor la voz y los graves
@@ -88,7 +88,7 @@ No. Prueba tu ajuste favorito con una voz, una línea de bajo y una grabación a
 ? ¿Por qué la versión más fuerte siempre parece mejor?
 Un poco más de volumen hace que los detalles se oigan mejor. Baja esa versión hasta que la voz suene igual de fuerte y compara otra vez.
 ? ¿Puedo subir solo al cantante?
-El ecualizador también cambia los instrumentos que comparten esas frecuencias. Para controlarlos por separado, mira [cómo funciona la separación de voces](guide-remove-vocals-from-a-song.html).
+El ecualizador también modifica los instrumentos que comparten las mismas frecuencias. Para bajar el canto, mira [cómo reducir la voz](guide-remove-vocals-from-a-song.html).
 == de
 title: Stelle deinen Equalizer nach Gehör ein
 seo: Equalizer einstellen für klare Stimmen und besseren Bass
@@ -117,7 +117,7 @@ Nein. Teste deine Lieblingseinstellung an einer Stimme, einer Basslinie und eine
 ? Warum wirkt die lautere Version immer besser?
 Etwas mehr Lautstärke macht Details leichter hörbar. Dreh diese Version leiser, bis der Gesang gleich laut klingt, und vergleiche erneut.
 ? Kann ich nur den Gesang lauter machen?
-Ein Equalizer verändert auch die Instrumente im selben Frequenzbereich. Für getrennte Regelung sieh dir an, [wie die Gesangstrennung funktioniert](guide-remove-vocals-from-a-song.html).
+Ein Equalizer verändert auch Instrumente im selben Frequenzbereich. Um den Gesang abzusenken, siehe [Gesang reduzieren](guide-remove-vocals-from-a-song.html).
 == it
 title: Regola l'equalizzatore a orecchio
 seo: Come regolare l'equalizzatore per voce chiara e bassi
@@ -146,7 +146,7 @@ No. Prova la tua impostazione preferita su una voce, una linea di basso e una re
 ? Perché la versione più forte sembra sempre migliore?
 Un po' di volume in più rende i dettagli più facili da sentire. Abbassa quella versione finché il canto suona forte uguale, poi confronta di nuovo.
 ? Posso alzare solo il cantante?
-L'equalizzatore cambia anche gli strumenti nella stessa gamma di frequenze. Per regolarli separatamente, leggi [come funziona la separazione della voce](guide-remove-vocals-from-a-song.html).
+L'equalizzatore modifica anche gli strumenti nelle stesse frequenze. Per abbassare il canto, vedi [come ridurre la voce](guide-remove-vocals-from-a-song.html).
 == pt
 title: Ajuste o equalizador de ouvido
 seo: Como equalizar para ouvir melhor a voz e o grave
@@ -175,7 +175,7 @@ Não. Teste seu ajuste preferido em uma voz, uma linha de baixo e uma gravação
 ? Por que a versão mais alta sempre parece melhor?
 Um pouco mais de volume deixa os detalhes mais fáceis de ouvir. Baixe essa versão até o canto soar na mesma altura e compare de novo.
 ? Posso aumentar só o cantor?
-O equalizador também muda os instrumentos na mesma faixa de frequências. Para controlar em separado, veja [como funciona a separação de voz](guide-remove-vocals-from-a-song.html).
+O equalizador também altera os instrumentos nas mesmas frequências. Para baixar o canto, veja [como reduzir a voz](guide-remove-vocals-from-a-song.html).
 == ar
 title: اضبط المعادل بأذنك
 seo: كيف تضبط المعادل لصوت غناء أوضح وباص أفضل؟
@@ -204,7 +204,7 @@ short: ابدأ والمعادل مستوٍ. اختر لازمة تعرفها، 
 ? لماذا تبدو النسخة الأعلى صوتًا أفضل دائمًا؟
 قليل من العلوّ الإضافي قد يجعل التفاصيل أسهل سماعًا. اخفض تلك النسخة حتى يبدو الغناء بالعلوّ نفسه، ثم قارن مرة أخرى.
 ? هل يمكنني رفع صوت المغني وحده؟
-المعادل يغيّر أيضًا الآلات التي تقع في مجال الترددات نفسه. وللتحكم المنفصل، اطّلع على [طريقة عمل فصل الغناء](guide-remove-vocals-from-a-song.html).
+يغيّر معادل الصوت أيضًا الآلات التي تشترك في الترددات نفسها. لخفض الغناء، راجع [كيف تخفض صوت المغني](guide-remove-vocals-from-a-song.html).
 == nl
 title: Stel je equalizer in op gehoor
 seo: Equalizer instellen voor heldere zang en betere bas
@@ -233,7 +233,7 @@ Nee. Test je favoriete instelling op een stem, een baslijn en een spaarzame akoe
 ? Waarom lijkt de luidere versie altijd beter?
 Iets meer volume maakt details makkelijker te horen. Zet die versie zachter tot de zang even hard klinkt en vergelijk opnieuw.
 ? Kan ik alleen de zanger harder zetten?
-Een equalizer verandert ook de instrumenten in hetzelfde frequentiegebied. Voor aparte regeling zie [hoe zang scheiden werkt](guide-remove-vocals-from-a-song.html).
+Een equalizer verandert ook instrumenten in dezelfde frequenties. Om de zang te verlagen, zie [de zang zachter zetten](guide-remove-vocals-from-a-song.html).
 == pl
 title: Ustaw korektor na słuch
 seo: Jak ustawić korektor dla czystego wokalu i lepszego basu?
@@ -262,7 +262,7 @@ Nie. Zanim zachowasz ulubione ustawienie, sprawdź je na głosie, linii basu i s
 ? Dlaczego głośniejsza wersja zawsze wydaje się lepsza?
 Odrobina dodatkowej głośności ułatwia wychwycenie szczegółów. Ścisz tę wersję, aż śpiew będzie równie głośny, i porównaj ponownie.
 ? Czy mogę podgłośnić samego wokalistę?
-Korektor zmienia też instrumenty z tego samego zakresu częstotliwości. Aby regulować osobno, zobacz, [jak działa oddzielanie wokalu](guide-remove-vocals-from-a-song.html).
+Korektor zmienia też instrumenty w tych samych częstotliwościach. Aby ściszyć śpiew, zobacz, [jak przyciszyć wokal](guide-remove-vocals-from-a-song.html).
 == ru
 title: Настройте эквалайзер на слух
 seo: Как настроить эквалайзер для чёткого вокала и баса
@@ -291,7 +291,7 @@ short: Начните с ровного эквалайзера. Возьмите
 ? Почему более громкий вариант всегда кажется лучше?
 Немного лишней громкости помогает расслышать детали. Убавьте этот вариант, пока пение не зазвучит так же громко, и сравните снова.
 ? Можно ли прибавить только певца?
-Эквалайзер меняет и инструменты из того же диапазона частот. Для раздельной регулировки посмотрите, [как работает отделение вокала](guide-remove-vocals-from-a-song.html).
+Эквалайзер меняет и инструменты на тех же частотах. Чтобы убавить пение, см. [как приглушить вокал](guide-remove-vocals-from-a-song.html).
 == tr
 title: Ekolayzeri kulağınızla ayarlayın
 seo: Net vokal ve iyi bas için ekolayzer ayarı nasıl yapılır?
@@ -320,7 +320,7 @@ Hayır. Sevdiğiniz ayarı saklamadan önce bir vokalde, bir bas partisinde ve a
 ? Yüksek sesli olan neden hep daha iyi gelir?
 Biraz fazla ses, ayrıntıları duymayı kolaylaştırabilir. O sürümü, söyleyiş aynı yükseklikte duyulana kadar kısın ve yeniden karşılaştırın.
 ? Yalnızca şarkıcının sesini açabilir miyim?
-Ekolayzer aynı frekans aralığındaki enstrümanları da değiştirir. Ayrı kontrol için [vokal ayırmanın nasıl çalıştığına](guide-remove-vocals-from-a-song.html) bakın.
+Ekolayzer aynı frekanslardaki enstrümanları da değiştirir. Vokali kısmak için [vokal sesini azaltma](guide-remove-vocals-from-a-song.html) sayfasına bakın.
 == id
 title: Atur equalizer dengan telinga
 seo: Cara mengatur equalizer agar vokal jelas dan bas mantap
@@ -349,7 +349,7 @@ Tidak. Coba setelan favorit Anda pada vokal, garis bas, dan rekaman akustik yang
 ? Mengapa versi yang lebih keras selalu terasa lebih bagus?
 Volume sedikit lebih tinggi membuat detail lebih mudah terdengar. Kecilkan versi itu sampai nyanyiannya sama keras, lalu bandingkan lagi.
 ? Bisakah hanya penyanyinya yang dikeraskan?
-Equalizer juga mengubah instrumen di rentang frekuensi yang sama. Untuk kontrol terpisah, lihat [cara kerja pemisahan vokal](guide-remove-vocals-from-a-song.html).
+Ekualiser juga mengubah instrumen pada frekuensi yang sama. Untuk mengecilkan nyanyian, lihat [cara mengurangi vokal](guide-remove-vocals-from-a-song.html).
 == ja
 title: イコライザーは耳で合わせる
 seo: ボーカルと低音を聴きやすくするEQ設定
@@ -378,7 +378,7 @@ Aメロでは歌詞がよく聞こえる歌手を想像してください。ベ�
 ? 音が大きいほうがよく聞こえるのはなぜですか？
 少し音量が上がると、細部が聞き取りやすくなります。歌が同じ大きさに聞こえるまで音量を下げて、もう一度比べてください。
 ? 歌だけを大きくできますか？
-イコライザーは、同じ周波数帯の楽器も一緒に変えます。別々に調整したい場合は、[ボーカル分離の仕組み](guide-remove-vocals-from-a-song.html)をご覧ください。
+イコライザーは同じ周波数帯の楽器も変化させます。歌声を下げたいときは[ボーカルを低減する方法](guide-remove-vocals-from-a-song.html)をご覧ください。
 == ko
 title: 이퀄라이저, 귀로 맞추기
 seo: 보컬과 저음을 살리는 이퀄라이저 설정법
@@ -407,7 +407,7 @@ short: 이퀄라이저를 플랫으로 두고 시작하세요. 익숙한 후렴�
 ? 왜 더 큰 쪽이 항상 좋게 들릴까요?
 음량이 조금만 커져도 세부가 더 잘 들립니다. 노래가 같은 크기로 들릴 때까지 그 버전을 줄인 다음 다시 비교하세요.
 ? 가수 목소리만 키울 수 있나요?
-이퀄라이저는 같은 주파수 범위의 악기도 함께 바꿉니다. 따로 조절하려면 [보컬 분리 방식](guide-remove-vocals-from-a-song.html)을 참고하세요.
+이퀄라이저는 같은 주파수의 악기도 함께 바꿉니다. 노래 소리를 낮추려면 [보컬 줄이는 방법](guide-remove-vocals-from-a-song.html)을 참고하세요.
 == zh
 title: 用耳朵调均衡器
 seo: 怎样调均衡器让人声更清、低音更好
@@ -436,4 +436,4 @@ short: 从均衡器全部归零开始。选一段熟悉的副歌，把最接近�
 ? 为什么声音大的版本总显得更好？
 音量稍大，细节就更容易听见。把那个版本调小到人声一样响，再比较一次。
 ? 可以只把人声调大吗？
-均衡器会同时改变同一频率范围内的乐器。想分开控制，请看[人声分离的原理](guide-remove-vocals-from-a-song.html)。
+均衡器也会改变处于相同频段的乐器。想降低歌声，请参见[如何降低人声](guide-remove-vocals-from-a-song.html)。

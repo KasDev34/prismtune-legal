@@ -174,7 +174,7 @@ def stores(g, lang):
 
 def ecran(app, lang, vue="1"):
     a = app.removeprefix("prism")
-    f = f"img/{a}-ecran-%s.jpg" if a == "tune" else f"img/{a}-ecran{vue}-%s.jpg"
+    f = f"img/{a}-ecran-%s.jpg" if a == "tune" else f"img/{a}-son-%s.jpg" if vue == "son" else f"img/{a}-hauteur-%s.jpg" if vue == "hauteur" else f"img/{a}-ecran{vue}-%s.jpg"
     return f % (lang if os.path.exists(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), f % lang)) else "en")  # capture anglaise tant que l'app n'en a pas dans cette langue
 
 
@@ -209,6 +209,10 @@ def dates():
     json.dump(vu, open(memo, "w", encoding="utf-8"), indent=0, sort_keys=True)
 
 
+# ce que montre la capture de PrismPractice choisie par « vue: » (texte alternatif)
+VUES = {"son": "shot.practice.son", "1": "shot.practice.boucle", "2": "shot.practice.vitesse", "3": "shot.practice.boucle", "4": "shot.practice.accords", "hauteur": "shot.practice.hauteur"}
+
+
 def corps(g, lang, tous):
     d, u = g[lang], UI[lang]
     name = studio.NAME[g["app"]]
@@ -216,7 +220,7 @@ def corps(g, lang, tous):
     s = f'<div class="title"><h1>{ligne(d["title"])}</h1><p class="quiet">{u["by"].format(name, jour(g.get("date", DATE), lang))}</p></div><div class="guide">'
     s += f'<section class="answer"><h2>{u["short"]}</h2><div><p>{ligne(d["short"])}</p></div></section>'
     for k, (t, lines) in enumerate(d["sections"]):
-        vue = f'<figure><img src="{ecran(g["app"], lang, g.get("vue", "1"))}" alt="{name} : {html.escape(d["title"])}" loading="lazy" width="552" height="1200"></figure>' if k == len(d["sections"]) - 1 else ""
+        vue = f'<figure><img src="{ecran(g["app"], lang, g.get("vue", "1"))}" alt="{name} : {html.escape(studio.t(VUES[g.get("vue", "1")], lang) if g["app"] == "prismpractice" else d["title"])}" loading="lazy" width="552" height="1200"></figure>' if k == len(d["sections"]) - 1 else ""
         s += f"<section><h2>{ligne(t)}</h2><div>{vue}{bloc(lines)}</div></section>"
     s += f'<section><h2>{u["faq"]}</h2><div>' + "".join(f"<h3>{ligne(q)}</h3><p>{ligne(a)}</p>" for q, a in d["faq"]) + "</div></section></div>"
     titre = studio.t("more", lang) + " " + name if studio.fiche(g["app"]).get("bientot") else u["get"].format(name)  # pas encore sortie : « Découvrir »

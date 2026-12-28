@@ -13,7 +13,7 @@ const TEINTE = ['#E8305E', '#FF6A4D', '#FFC97A'], rtl = document.documentElement
 function pistes() {
   const [x, w, h] = toile('pistes'), pt = etroit(), X0 = pt ? 0 : rtl ? 0 : w * .5, L0 = pt ? w : w * .5, tete = X0 + L0 * .34, pas = pt ? 24 : 34, y0 = pt ? 62 : h * .13, H = (pt ? h - 74 : h * .6) / 3, p = son.pos(); let but = null;
   for (let v = 0; v < 3; v++) {
-    const y = y0 + (2 - v) * H, on = voix[v]; // l’aigu en haut, la basse en bas
+    const y = y0 + (2 - v) * H, on = voix[v] === 1; // l’aigu en haut, la basse en bas
     x.fillStyle = on ? '#1c110c' : '#130d0b'; x.fillRect(X0, y, L0, H - 6);
     x.save(); x.beginPath(); x.rect(X0, y, L0, H - 6); x.clip();
     for (let k = Math.floor(p) - 20; k < p + 40; k++) {
@@ -79,8 +79,9 @@ const bt = $('.ecoute', S); bt.onclick = async () => { const on = !son.etat.son;
 const ps = $('.pause', S), etatPause = () => { ps.classList.toggle('on', !marche); ps.setAttribute('aria-label', marche ? T.stop : T.go); }; ps.onclick = () => { marche = !marche; etatPause(); const v = plans[vue] && $('video', plans[vue]); if (v) marche ? choisit(vue) : v.pause(); anime(); }; etatPause();
 function vitesse(v) { son.allure(v); $$('.vit button', S).forEach(b => b.setAttribute('aria-pressed', +b.dataset.r === v)); }
 $$('.vit button', S).forEach(b => b.onclick = () => vitesse(+b.dataset.r));
-function pose(v) { voix = v; son.etat.voix = v; parts.forEach((b, i) => b.setAttribute('aria-pressed', !!v[i])); $('.seule', S)?.setAttribute('aria-pressed', v.join() === '1,0,0'); redessine(); }
-parts.forEach((b, i) => { plans.pistes.after(b); b.onclick = () => pose(voix.map((m, k) => k === i ? 1 - m : m)); }); const seule = $('.seule', S); if (seule) { seule.onclick = () => pose(voix.join() === '1,0,0' ? [1, 1, 1] : [1, 0, 0]); seule.setAttribute('aria-pressed', false); }
+const AVANT = '1,0.3,0.3'; // la basse en avant : le reste baisse sans disparaître
+function pose(v) { voix = v; son.etat.voix = v; parts.forEach((b, i) => b.setAttribute('aria-pressed', !!v[i])); $('.seule', S)?.setAttribute('aria-pressed', v.join() === AVANT); redessine(); }
+parts.forEach((b, i) => { plans.pistes.after(b); b.onclick = () => pose(voix.map((m, k) => k === i ? 1 - m : m)); }); const seule = $('.seule', S); if (seule) { seule.onclick = () => pose(voix.join() === AVANT ? [1, 1, 1] : [1, .3, .3]); seule.setAttribute('aria-pressed', false); }
 const cur = $('.regl input', S), valeur = () => cur.setAttribute('aria-valuetext', `${T.note} ${cents} ${T.unite}`); if (cur) valeur(); let pince = 0; if (cur) cur.oninput = () => { cents = +cur.value; son.etat.re = cents; $('.dit', S).textContent = Math.abs(cents) <= 3 ? T.juste : cents < 0 ? T.bas : T.haut; valeur(); if (performance.now() - pince > 320) { pince = performance.now(); son.pince(62, cents); vibre = 1; } redessine(); };
 
 // ---- départ
