@@ -7,7 +7,7 @@ Pour faire évoluer le site, il suffit d'ajouter une ligne ici puis de relancer 
 - nouveau lieu      → une ligne dans moments.json (page PrismFlow)
 - page en quelques langues seulement (ex. un guide) → PAGE_LANGS
 - nouveau réseau    → SOCIAL (une adresse vide = réseau prêt mais pas affiché)
-- nouvelle vidéo    → VIDEOS (la première est la plus récente ; image img/videos/<nom>.jpg)
+- nouvelle vidéo    → videos.json (la première est la plus récente ; image img/videos/<nom>.jpg)
 - nouvelle version  → sorties.json (les phrases viennent du catalogue de fonctions, 15 langues)
 Textes : i18n/commun.json, fabriqué par vf-tc/site-textes.py.
 """
@@ -44,20 +44,8 @@ SOCIAL = [
 ]
 
 # nom de l'image, YouTube, app, titre (langue neutre : œuvre ou nom)
-VIDEOS = [
-    ("pluie", "Q5MHcBa8QJU", "prismflow", "Turn up the rain"),
-    ("basse", "x2gedvfAJfE", "prismpractice", "Remove the bass"),
-    ("corde", "pxhrcOL17eo", "prismpitch", "One string is out of tune"),
-    ("epoques", "G68KSeje-18", "prismtune", "1978, 1984, 1998, 2026"),
-    ("bourdon", "joO2qWkROmA", "prismpractice", "Flight of the Bumblebee"),
-    ("options", "IZ3epY5aDpA", "prismtune", "Still got old MP3s?"),
-    ("radio", "jYjCSYJiEAE", "prismtune", "Radio Around the World"),
-    ("elise", "cK19WxmTAKI", "prismpitch", "Für Elise in Drop D"),
-    ("lune", "QyiAK9X47pI", "prismflow", "Clair de lune"),
-    ("bach", "sJo2oTGWRIo", "prismpractice", "Bach, Cello Prelude"),
-    ("grieg", "4XK_KjyPEDo", "prismtune", "In the Hall of the Mountain King"),
-    ("shard", "uSEYaIPNSWw", "prismtune", "Prism Shard"),
-]
+# La seule liste des vidéos du studio : site, YouTube et TikTok (contrôlée par PRISM/equipe/sorties.py)
+VIDEOS = [(v["nom"], v["youtube"], v["app"], v["titre"]) for v in json.load(open(os.path.join(SRC, "videos.json"), encoding="utf-8")) if v["youtube"]]
 
 TOOLS = ("tuner", "metronome", "slowdown")  # outils gratuits en ligne : menu, pied de page, données
 LANGS = ["en", "fr", "es", "de", "it", "pt", "ar", "nl", "pl", "ru", "tr", "id", "ja", "ko", "zh"]
