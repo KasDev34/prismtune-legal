@@ -117,7 +117,7 @@ def footer(page, lang):
 def videos(lang, n=None):
     """Vignettes ; YouTube n'est chargé qu'au clic (studio.js). Sans JavaScript, le lien ouvre YouTube."""
     items = "".join(f'''<a class="vid" href="https://youtube.com/shorts/{y}" data-yt="{y}" target="_blank" rel="noopener" aria-label="{esc(t("vid.play", lang))} – {esc(title)}">
-        <img src="img/videos/{f}.jpg" alt="" width="540" height="960" loading="lazy"><i class="go"></i><span><b lang="zxx">{esc(title)}</b><small>{NAME[a]}</small></span></a>'''
+        <img src="img/videos/{f}.jpg" alt="" width="540" height="960" loading="lazy"><i class="go"></i><span><b lang="zxx">{esc(title)}</b><small>{NAME.get(a, "PrismTune Studio")}</small></span></a>'''
                     for f, y, a, title in VIDEOS[:n])
     return f'<div class="vids{"" if n else " all"}">{items}</div>'
 
