@@ -174,7 +174,8 @@ def stores(g, lang):
 
 def ecran(app, lang, vue="1"):
     a = app.removeprefix("prism")
-    return f"img/{a}-ecran-{lang}.jpg" if a == "tune" else f"img/{a}-ecran{vue}-{lang}.jpg"
+    f = f"img/{a}-ecran-%s.jpg" if a == "tune" else f"img/{a}-ecran{vue}-%s.jpg"
+    return f % (lang if os.path.exists(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), f % lang)) else "en")  # capture anglaise tant que l'app n'en a pas dans cette langue
 
 
 def introuvable():
