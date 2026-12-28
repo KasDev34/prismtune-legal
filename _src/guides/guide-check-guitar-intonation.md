@@ -128,7 +128,7 @@ Eine Gitarre kann auf den leeren Saiten perfekt gestimmt sein und klingt weiter 
 | Null oder sehr nah | Nichts zu tun | So lassen
 Die meisten E-Gitarren haben eine kleine Schraube für jeden Saitenreiter an einem Ende des Stegs. In welche Richtung du die Schraube drehst, hängt vom Steg ab, also beobachte den Saitenreiter und nicht die Schraube. Bei einem Locking-Tremolo wie einer Floyd Rose ist der Saitenreiter geklemmt und das Verfahren ist anders: Folge den Anweisungen des Herstellers oder suche einen Gitarrenbauer. Lockere die Saite etwas, drehe die Schraube ein kleines Stück, stimme erneut und messe wieder. Kleine Schritte sind schneller als Überschießen und Zurückkommen.
 # Wann du es nicht selbst einstellen solltest
-Viele Akustik- und Klassikgitarren haben einen einzelnen Saitenreiter, der in einem Holzsteg geklebt oder eingesetzt ist, ohne Schraube. Das Korrigieren bedeutet, diesen Teil umzuformen oder zu verschieben, was eine Aufgabe für einen Gitarrenbauer ist. Gleiches gilt, wenn eine Saite mit dem Saitenreiter am Ende seiner Auslenkung immer noch weit daneben liegt oder wenn Noten auf einigen Bünden schnarren oder absterben.
+Viele Akustik- und Klassikgitarren haben eine durchgehende Stegeinlage, die ohne Schraube in einem Holzsteg sitzt. Um die Intonation zu korrigieren, muss man sie nachfeilen oder versetzen; das ist Arbeit für einen Gitarrenbauer. Gleiches gilt, wenn eine Saite auch mit dem Saitenreiter am Ende seines Verstellwegs noch weit daneben liegt oder wenn Töne auf einigen Bünden schnarren oder absterben.
 Wenn die ersten wenigen Bünde zu hoch klingen, während der 12. Bund in Ordnung ist, ist der Saitenreiter nicht die Ursache. Der Sattel könnte zu hoch sein. Ein Gitarrenbauer kann das in wenigen Minuten prüfen.
 ? Wie oft sollte ich die Bundreinheit prüfen?
 Nach dem Wechsel zu einer anderen Saitenstärke oder Stimmung, und immer dann, wenn Akkorde hoch am Hals sauer klingen, obwohl die leeren Saiten gestimmt sind.
@@ -466,9 +466,9 @@ PrismPitch에서 튜너를 열고 도구 탭을 누른 후 인토네이션 확�
 | 높음 | 현이 너무 짧음 | 넥에서 멀리
 | 낮음 | 현이 너무 김 | 넥 쪽으로
 | 0 또는 매우 가까움 | 조정 불필요 | 그대로 둠
-대부분의 일렉트릭 기타에는 브리지 한 끝에 각 새들마다 작은 나사가 있습니다. 돌리는 방향은 브리지 종류에 따라 다르므로, 나사 대신 새들을 주의 깊게 보세요. 플로이드 로즈 같은 잠금 트레몰로는 새들가 고정되어 절차가 다릅니다: 제작사 설명을 따르거나 수리 기사를 방문하세요. 현을 약간 풀고 나사를 조금 돌린 후 다시 튜닝하고 측정하세요. 지나쳤다가 되돌리는 것보다 조금씩 돌리는 편이 빠릅니다.
+대부분의 일렉트릭 기타에는 브리지 한 끝에 각 새들마다 작은 나사가 있습니다. 돌리는 방향은 브리지 종류에 따라 다르므로, 나사 대신 새들을 주의 깊게 보세요. 플로이드 로즈 같은 잠금 트레몰로는 새들이 고정되어 절차가 다릅니다: 제작사 설명을 따르거나 수리 기사를 방문하세요. 현을 약간 풀고 나사를 조금 돌린 후 다시 튜닝하고 측정하세요. 지나쳤다가 되돌리는 것보다 조금씩 돌리는 편이 빠릅니다.
 # 직접 조정하지 않는 것이 좋은 경우
-많은 어쿠스틱과 클래식 기타는 나사 없이 목재 브리지에 새들가 붙어 있거나 끼워져 있습니다. 이를 수정하려면 해당 부분을 재형성하거나 이동시켜야 하므로 수리 기사에게 맡겨야 합니다. 새들을 끝까지 옮겨도 여전히 크게 어긋나거나, 특정 프렛에서 소리가 울리거나 막히는 경우에도 마찬가지입니다.
+많은 어쿠스틱과 클래식 기타는 나사 없이 목재 브리지에 새들이 붙어 있거나 끼워져 있습니다. 이를 수정하려면 해당 부분을 재형성하거나 이동시켜야 하므로 수리 기사에게 맡겨야 합니다. 새들을 끝까지 옮겨도 여전히 크게 어긋나거나, 특정 프렛에서 소리가 울리거나 막히는 경우에도 마찬가지입니다.
 첫 몇 프렛이 높게 들리고 12프렛은 정상이라면 새들이 원인이 아닙니다. 너트가 너무 높을 수 있습니다. 수리 기사라면 몇 분 안에 확인할 수 있습니다.
 ? 인토네이션은 얼마나 자주 확인해야 하나요?
 다른 게이지의 현으로 교체하거나 튜닝한 후, 개방현은 맞는데 넥 위 코드가 어긋나게 들릴 때마다 확인하세요.

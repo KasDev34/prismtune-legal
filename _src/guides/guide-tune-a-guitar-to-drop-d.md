@@ -86,7 +86,7 @@ seo: Drop D stimmen mit Stimmgerät oder nach Gehör
 desc: Stimme die tiefe E-Saite auf D, prüfe sie mit zwei leeren Saiten und erfahre, warum vertraute Griffe in Drop D anders klingen.
 short: Geh von der Standardstimmung aus. Stimme die dickste Saite einen Ganzton tiefer, von E auf D. Lass die anderen fünf Saiten, wie sie sind. Von der dicksten zur dünnsten lautet Drop D: D A D G B E (B entspricht dem deutschen H). Die beiden leeren D-Saiten sollten eine Oktave auseinander klingen.
 # Die richtige Mechanik finden
-Verfolge die dickste Saite vom Sattel, dem schmalen Steg am Ende des Griffbretts, bis zu ihrer Mechanik. Zupfe nur diese Saite. Dreh den Wirbel ein wenig und hör hin. Geht der Ton nach oben, dreh in die andere Richtung. Das hängt davon ab, wie die Saite aufgewickelt ist.
+Verfolge die dickste Saite vom Sattel, der schmalen Leiste am oberen Ende des Griffbretts, bis zu ihrer Mechanik. Zupfe nur diese Saite. Dreh den Wirbel ein wenig und hör hin. Geht der Ton nach oben, dreh in die andere Richtung. Das hängt davon ab, wie die Saite aufgewickelt ist.
 Wenn du nicht sicher bist, wo du startest, prüfe zuerst die [Standardstimmung der Gitarre](guide-tune-a-guitar.html). Die folgenden Kontrollen setzen voraus, dass A- und D-Saite schon stimmen. Nimm vorher den Kapodaster ab.
 # Mit einem chromatischen Stimmgerät
 Dämpfe die anderen Saiten mit der Anschlaghand. Zupfe die tiefe E-Saite sanft und stimme sie in kleinen Schritten tiefer. Auf dem Weg kommst du am Dis vorbei, manchmal als Es angezeigt. Mach weiter, bis du bei D bist. Beim üblichen Kammerton A mit 440 Hz ist dein Ziel D2, etwa 73,4 Hz.

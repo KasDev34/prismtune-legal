@@ -144,7 +144,7 @@ Diese Werte gelten für den üblichen Kammerton A = 440 Hz.
 # Was ist ein Cent?
 Ein Halbton entspricht auf der Gitarre einem Bund und lässt sich in 100 Cent unterteilen. Zeigt das Stimmgerät −20 an, bist du um ein Fünftel eines Halbtons zu tief. Bei einer Abweichung von bis zu etwa 5 Cent klingt der Ton für die meisten Menschen noch rein.
 # Wenn die Anzeige stimmt, aber die Akkorde schief klingen
-Prüf zuerst den Kammerton. Ist ein Stimmgerät auf 440 Hz eingestellt und das andere auf 442, liegen rund 8 Cent dazwischen. Vergleich dann die leere Saite mit derselben Saite am 12. Bund. Ist der gegriffene Ton zu hoch oder zu tief, muss der Steg nachjustiert werden. Alte Saiten können dasselbe Problem verursachen.
+Prüf zuerst den Kammerton. Ist ein Stimmgerät auf 440 Hz eingestellt und das andere auf 442, liegen rund 8 Cent dazwischen. Vergleich dann die leere Saite mit derselben Saite am 12. Bund. Ist der gegriffene Ton zu hoch oder zu tief, muss die Oktavreinheit (in PrismPitch: „Bundreinheit prüfen“) am Steg nachgestellt werden. Alte Saiten können dasselbe Problem verursachen.
 # Zwei Sonderfälle bei Ukulele und Geige
 - **Ukulele.** Bei den meisten Ukulelen ist die oberste Saite ein hohes G. Sie klingt höher als die C-Saite daneben. Neue Nylonsaiten dehnen sich stark. Rechne damit, in der ersten Woche oft nachstimmen zu müssen.
 - **Geige.** Stimm zuerst die A-Saite, dann D, G und E. Für kleine Korrekturen nimm die Feinstimmer. Wenn du einen Wirbel drehst, drück ihn dabei sanft nach innen, damit er hält. Dreh nie weit über den Zielton hinaus.
