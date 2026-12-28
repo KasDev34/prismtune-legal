@@ -28,7 +28,7 @@ From 60% to 100% in steps of 5%, with three laps on each step, is only 27 laps, 
 - **Somewhere different each time.** You went up too soon. Drop 10%.
 - **Fine at 80%, impossible at 90%.** Check the movement. A fingering, a pick stroke or a breath that works slowly can be too long at speed. Change it now, then start again from 70%.
 - **Your hand gets stiff.** Stop, let your arm hang for a moment and restart lower. If it hurts, stop for the day.
-- **Right alone, wrong with the song before it.** Turn the loop off and start four bars earlier.
+- **Fine on its own, lost when you play into it.** Turn the loop off and start four bars earlier.
 # Come back the next day
 Write down the last clean speed. Tomorrow, start 10% below it. If yesterday ended at 85%, begin at 75% and you should be back at 85% within a few laps. Stop on a clean lap rather than on a fight.
 # In PrismPractice
@@ -110,13 +110,13 @@ De un 60% a un 100% en pasos del 5%, con tres vueltas por paso, son solo 27 vuel
 - **En un lugar diferente cada vez.** Subiste demasiado pronto. Baja un 10%.
 - **Bien a un 80%, imposible a un 90%.** Revisa el movimiento. Una digitación, un golpe de púa o una respiración que funciona lento puede ser demasiado larga a velocidad. Cámbialo ahora, luego vuelve a empezar desde un 70%.
 - **Tu mano se pone rígida.** Detente, deja que tu brazo cuelgue un momento y reinicia a una velocidad inferior. Si duele, detente por el día.
-- **Bien solo, mal con la canción anterior.** Desactiva el bucle y empieza cuatro compases antes.
+- **Sale solo, falla al enlazarlo con lo anterior.** Desactiva el bucle y empieza cuatro compases antes.
 # Vuelve al día siguiente
 Escribe la última velocidad limpia. Mañana, empieza un 10% por debajo. Si ayer terminó a un 85%, comienza a un 75% y deberías volver a llegar a un 85% en pocas vueltas. Detente en una vuelta limpia en lugar de luchar.
 # En PrismPractice
 Abre tu archivo de canción, toca A y luego B mientras se reproduce, luego reduce la velocidad con el botón menos. Los pasos son del 5% y las notas se mantienen iguales. El bucle y la velocidad son gratuitos en la canción que elijas con la versión gratuita.
 Dos ajustes gratuitos ayudan. En la tarjeta Una vuelta, Tu turno deja un silencio tan largo como el pasaje. En Vuelta a vuelta, el botón ∞ detiene la reproducción tras un número de vueltas.
-Más rápido cada vuelta es parte de Premium. Añade un 2, 5 o 10% en cada vuelta hasta un 80, 90 o 100%. No puede saber si tocaste bien, así que sube manualmente mientras aprendes. Mantén la subida automática para un pasaje ya limpio, con el paso del 2%.
+Acelerar en cada vuelta es parte de Premium. Añade un 2, 5 o 10% en cada vuelta hasta un 80, 90 o 100%. No puede saber si tocaste bien, así que sube manualmente mientras aprendes. Mantén la subida automática para un pasaje ya limpio, con el paso del 2%.
 ? ¿Debo superar el 100%?
 Unas pocas vueltas a un 105% pueden hacer que el tempo real se sienta más espacioso. Hazlo solo cuando un 100% sea limpio.
 ? ¿Cuánto debe durar una sesión?
@@ -151,7 +151,7 @@ Von 60% auf 100% in Schritten von 5%, mit drei Runden pro Schritt, sind nur 27 R
 - **Jedes Mal woanders.** Du bist zu schnell hochgegangen. Gehe 10% runter.
 - **Gut bei 80%, unmöglich bei 90%.** Prüfe die Bewegung. Ein Fingersatz, ein Pick-Anschlag oder ein Atemzug, der langsam funktioniert, kann bei Geschwindigkeit zu lang sein. Ändere es jetzt und starte wieder von 70% an.
 - **Die Hand wird steif.** Stopp, lass den Arm für einen Moment hängen und starte niedriger neu. Wenn es wehtut, höre für den Tag auf.
-- **Allein richtig, falsch mit dem Song davor.** Schalte den Loop aus und starte vier Takte früher.
+- **Allein klappt es, im Zusammenhang nicht.** Schalte den Loop aus und starte vier Takte früher.
 # Komm am nächsten Tag zurück
 Schreibe die letzte saubere Geschwindigkeit auf. Starte morgen 10% darunter. Wenn gestern bei 85% endete, beginne bei 75% und du solltest innerhalb weniger Runden wieder bei 85% sein. Stoppe auf einer sauberen Runde statt im Kampf.
 # In PrismPractice
@@ -192,13 +192,13 @@ Dal 60% al 100% con passi del 5%, con tre giri su ogni passo, sono solo 27 giri,
 - **Da qualche parte diversa ogni volta.** Sei salito troppo presto. Scendi del 10%.
 - **Ok all'80%, impossibile al 90%.** Controlla il movimento. Una diteggiatura, un colpo di plettro o un respiro che funziona lentamente può essere troppo lungo alla velocità. Cambialo ora, poi ricomincia dal 70%.
 - **La tua mano si irrigidisce.** Ferma, lascia cadere il braccio per un momento e riprendi più in basso. Se fa male, fermati per la giornata.
-- **Giusta da sola, sbagliata arrivando dal resto del brano.** Disattiva il loop e inizia quattro battute prima.
+- **Riesce da sola, si inceppa arrivando dal resto del brano.** Disattiva il loop e inizia quattro battute prima.
 # Torna il giorno dopo
 Scrivi l'ultima velocità pulita. Domani, inizia al 10% sotto quella. Se ieri è finito all'85%, inizia dal 75% e dovresti tornare all'85% entro pochi giri. Ferma su un giro pulito piuttosto che su una lotta.
 # In PrismPractice
 Apri il file della tua canzone, tocca A, poi B, mentre suona, poi abbassa la velocità con il pulsante meno. I passi sono del 5% e le note restano uguali. Loop e velocità sono gratuiti sulla canzone che scegli con la versione gratuita.
 Due impostazioni gratuite aiutano. Sulla scheda Un giro, Tocca a te lascia un silenzio lungo quanto il passaggio. Su Giro dopo giro, il pulsante ∞ ferma la riproduzione dopo un numero di giri.
-Più veloce ogni giro fa parte del Premium. Aggiunge 2, 5 o 10% su ogni giro fino a 80, 90 o 100%. Non può sentire se hai suonato bene, quindi sali a mano mentre impari. Mantieni la salita automatica per un passaggio già pulito, con il passo del 2%.
+Più veloce a ogni giro fa parte del Premium. Aggiunge 2, 5 o 10% su ogni giro fino a 80, 90 o 100%. Non può sentire se hai suonato bene, quindi sali a mano mentre impari. Mantieni la salita automatica per un passaggio già pulito, con il passo del 2%.
 ? Dovrei andare sopra il 100%?
 Alcuni giri al 105% possono far sentire il tempo reale più spazioso. Fallo solo una volta che il 100% è pulito.
 ? Quanto dovrebbe durare una sessione?
@@ -233,7 +233,7 @@ De 60% a 100% em passos de 5%, com três voltas em cada passo, são apenas 27 vo
 - **Em lugar diferente a cada vez.** Você subiu rápido demais. Volte 10%.
 - **Bom a 80%, impossível a 90%.** Verifique o movimento. Um dedilhado, um golpe de palheta ou uma respiração que funciona devagar pode ser longo demais em velocidade. Mude isso agora e recomece de 70%.
 - **Sua mão fica rígida.** Pare, deixe seu braço cair por um momento e recomece mais baixo. Se doer, pare para o dia.
-- **Certo sozinho, errado com a música anterior.** Desligue o loop e comece quatro compassos antes.
+- **Sai sozinho, falha quando emendado.** Desligue o loop e comece quatro compassos antes.
 # Volte no dia seguinte
 Anote a última velocidade limpa. Amanhã, comece 10% abaixo dela. Se ontem terminou em 85%, inicie em 75% e você deve voltar a 85% em poucas voltas. Pare numa volta limpa, não num esforço.
 # No PrismPractice
@@ -315,13 +315,13 @@ Van 60% naar 100% in stappen van 5%, met drie ronden per stap, is slechts 27 ron
 - **Iets anders elke keer.** Je ging te snel omhoog. Daal met 10%.
 - **Oké op 80%, onmogelijk op 90%.** Controleer de beweging. Een vingerzetting, een pickslag of ademhaling die langzaam werkt, kan op snelheid te veel tijd kosten. Verander het nu en start opnieuw vanaf 70%.
 - **Je hand wordt stijf.** Stop, laat je arm even hangen en start lager. Als het pijn doet, stop voor vandaag.
-- **Alles goed alleen, fout met het nummer ervoor.** Zet de loop uit en begin vier maten eerder.
+- **Los lukt het, aansluitend niet.** Zet de loop uit en begin vier maten eerder.
 # Kom de volgende dag terug
 Schrijf je laatste schone snelheid op. Start morgen 10% lager. Als je gisteren eindigde bij 85%, begin dan bij 75% en je zou binnen enkele ronden weer bij 85% moeten zijn. Stop op een schone ronde in plaats van na een worsteling.
 # In PrismPractice
 Open het bestand van je nummer, tik op A en dan op B terwijl het speelt, en verlaag de snelheid met de min-knop. Stappen zijn 5% en de noten blijven hetzelfde. Loop en snelheid zijn gratis op het ene nummer dat je kiest met de gratis versie.
 Twee gratis instellingen helpen. Op de kaart Eén ronde laat Jouw beurt een stilte zo lang als de passage. Op Ronde na ronde stopt de ∞ knop het afspelen na een aantal ronden.
-Sneller elke ronde is onderdeel van Premium. Het voegt 2, 5 of 10% toe op elke ronde tot 80, 90 of 100%. Het kan niet horen of je goed speelde, dus klim met de hand tijdens het leren. Houd de automatische klim voor een passage die al schoon is, met de 2% stap.
+Elke ronde sneller is onderdeel van Premium. Het voegt 2, 5 of 10% toe op elke ronde tot 80, 90 of 100%. Het kan niet horen of je goed speelde, dus klim met de hand tijdens het leren. Houd de automatische klim voor een passage die al schoon is, met de 2% stap.
 ? Moet ik boven 100% gaan?
 Een paar ronden op 105% kunnen het echte tempo ruim laten aanvoelen. Doe dit pas als 100% schoon is.
 ? Hoe lang moet één sessie zijn?
@@ -479,13 +479,13 @@ Dari 60% hingga 100% dalam langkah 5%, dengan tiga putaran pada setiap langkah, 
 - **Di tempat yang berbeda setiap kali.** Anda naik terlalu cepat. Turun 10%.
 - **Bagus di 80%, mustahil di 90%.** Periksa gerakan. Penjarian, stroke pick, atau napas yang bekerja lambat bisa terlalu panjang pada kecepatan tinggi. Ubah sekarang, lalu mulai lagi dari 70%.
 - **Tangan Anda menjadi kaku.** Berhenti, biarkan lengan menggantung sebentar dan mulai lagi lebih rendah. Jika sakit, berhenti untuk hari ini.
-- **Benar sendiri, salah dengan lagu sebelumnya.** Matikan loop dan mulai empat birama lebih awal.
+- **Lancar sendiri, gagal saat disambung.** Matikan loop dan mulai empat birama lebih awal.
 # Kembali keesokan harinya
 Tulis kecepatan bersih terakhir. Besok, mulai 10% di bawahnya. Jika kemarin berakhir di 85%, mulailah dari 75% dan Anda harus kembali ke 85% dalam beberapa putaran. Berhenti pada putaran bersih daripada pada pertempuran.
 # Di PrismPractice
 Buka file lagu Anda, ketuk A, lalu B, saat bermain, lalu turunkan kecepatan dengan tombol minus. Langkahnya 5% dan nada tetap sama. Loop dan kecepatan gratis pada satu lagu yang Anda pilih dengan versi gratis.
 Dua pengaturan gratis membantu. Pada kartu Satu putaran, Giliran Anda meninggalkan keheningan sepanjang bagian tersebut. Pada Putaran demi putaran, tombol ∞ menghentikan pemutaran setelah sejumlah putaran.
-Lebih cepat setiap putaran adalah bagian dari Premium. Ini menambahkan 2, 5 atau 10% pada setiap putaran hingga 80, 90 atau 100%. Tidak dapat mendengar apakah Anda bermain dengan baik, jadi naikkan secara manual saat Anda belajar. Pertahankan kenaikan otomatis untuk bagian yang sudah bersih, dengan langkah 2%.
+Lebih cepat tiap putaran adalah bagian dari Premium. Ini menambahkan 2, 5 atau 10% pada setiap putaran hingga 80, 90 atau 100%. Tidak dapat mendengar apakah Anda bermain dengan baik, jadi naikkan secara manual saat Anda belajar. Pertahankan kenaikan otomatis untuk bagian yang sudah bersih, dengan langkah 2%.
 ? Haruskah saya melebihi 100%?
 Beberapa putaran pada 105% dapat membuat tempo asli terasa lapang. Lakukan hanya setelah 100% sudah bersih.
 ? Berapa lama satu sesi harus berlangsung?
@@ -561,7 +561,7 @@ short: 녹음에서 구간을 반복하며 실수 없이 세 번 연속으로 �
 - **매번 다른 곳에서.** 너무 빨리 올랐습니다. 10% 낮추세요.
 - **80%에서는 괜찮지만 90%에서는 불가능.** 움직임을 확인하세요. 느릴 때는 작동하는 운지나 피크 스트로크, 숨결이 빠를 때는 너무 길 수 있습니다. 지금 변경하고 70%부터 다시 시작하세요.
 - **손이 뻣뻣해짐.** 정지하고 팔을 잠시 내려뜨린 후 더 낮은 속도에서 다시 시작하세요. 통증이 있으면 그날 연습을 중단하세요.
-- **독주에서는 맞지만 곡 앞부분과 함께 틀림.** 구간 반복을 끄고 네 마디 앞에서 시작하세요.
+- **따로 치면 맞는데, 이어서 치면 틀림.** 구간 반복을 끄고 네 마디 앞에서 시작하세요.
 # 다음날 다시 돌아오기
 마지막 깨끗한 속도를 기록하세요. 내일 그보다 10% 낮은 곳에서 시작하세요. 어제 85%에서 끝났다면 75%부터 시작해 몇 바퀴 안에 85%로 돌아올 수 있어야 합니다. 싸우는 순간이 아닌 깨끗한 바퀴에서 정지하세요.
 # PrismPractice에서
@@ -608,7 +608,7 @@ short: 循环播放录音并减速，直到你能连续无错演奏3遍。然后
 # 在PrismPractice中
 打开歌曲文件，点击A和B，播放时通过减号按钮降低速度。步长为5%，音符保持不变。循环和速度在免费版选择的一首歌曲上免费使用。
 两个免费设置很有帮助。在“一圈”卡片上，“轮到你”会留下与段落等长的静音。“逐圈变化”中，∞按钮会在指定遍数后停止播放。
-“每圈加速”属于高级版功能。它每遍增加2%、5%或10%，最高至80%、90%或100%。它无法判断你是否演奏良好，因此学习时手动爬升。对于已干净的段落，保留2%步长的自动爬升。
+“逐圈加速”属于高级版功能。它每遍增加2%、5%或10%，最高至80%、90%或100%。它无法判断你是否演奏良好，因此学习时手动爬升。对于已干净的段落，保留2%步长的自动爬升。
 ? 我应该超过100%吗？
 在105%下练习几遍，可以让原速感觉更从容。只有在100%干净时才这样做。
 ? 一次练习应该持续多久？

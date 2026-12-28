@@ -124,7 +124,7 @@ Digamos que tus dos notas son A2 y F4. De A2 a A3 hay una octava, o 12 semitonos
 - **Canta tu nota grave cómoda** y mantenla un segundo. La app muestra la nota que guardó. Toca Siguiente.
 - **Haz lo mismo con tu nota aguda**, luego toca Ver mi tesitura.
 Obtienes las dos notas, la distancia entre ellas y el tipo de voz más cercano, desde bajo hasta soprano. Toma el tipo de voz como referencia: el color de tu voz y dónde te sientes cómodo también importan.
-Durante cada paso, la app guarda la nota más lejana que mantuviste. Si se guardó un gruñido o ruido en la habitación, termina y toca Repetir.
+Durante cada paso, la app guarda la nota más lejana que mantuviste. Si se guardó un gruñido o ruido en la habitación, termina y toca Repetir (Reintentar en Android).
 # Elegir la tonalidad de una canción
 Encuentra las notas más bajas y altas de la melodía, cantándolas en un afinador. Si una está fuera de alcance, cántala una octava más alta o baja y cambia el número en uno.
 Ejemplo. Tu zona de comodidad es A2 a D4. La melodía va de C3 a F4. El tope está 3 semitonos demasiado alto. Baja toda la canción 3: la melodía ahora va de A2 a D4 y encaja.
@@ -169,7 +169,7 @@ Sagen wir, deine zwei Noten sind A2 und F4. Von A2 bis A3 ist eine Oktave, also 
 - **Singe deine tiefste komfortable Note** und halte sie eine Sekunde. Die App zeigt die behaltene Note an. Tippe auf Weiter.
 - **Mache dasselbe mit deiner höchsten Note**, dann tippe auf Meinen Umfang zeigen.
 Du erhältst die zwei Noten, den Abstand dazwischen und den nächsten Stimmtyp vom Bass bis zur Sopranstimme. Nimm den Stimmtyp als Orientierungspunkt: Die Farbe deiner Stimme und wo sie sich leicht anfühlt, zählen auch.
-Während jedes Schritts behält die App die weiteste Note, die du gehalten hast. Wenn ein Knurren oder Raumgeräusch behalten wurde, beende und tippe auf Nochmal.
+Während jedes Schritts behält die App die weiteste Note, die du gehalten hast. Wenn ein Knurren oder Raumgeräusch behalten wurde, beende und tippe auf Nochmal (auf Android: Erneut versuchen).
 # Wähle die Tonart eines Liedes
 Finde die tiefste und höchste Note der Melodie, indem du sie in einen Tuner singst. Wenn eine unerreichbar ist, singe sie eine Oktave höher oder tiefer und ändere die Zahl um eins.
 Beispiel. Dein Komfortbereich ist A2 bis D4. Die Melodie geht von C3 bis F4. Die Spitze ist 3 Halbtöne zu hoch. Senke das ganze Lied um 3: Die Melodie läuft nun von A2 bis D4 und passt.
@@ -304,7 +304,7 @@ short: غنِ حتى أدنى نغمة يمكنك الاحتفاظ بها بنق
 - **غنِ أدنى نغمة مريحة لك** واحتفظ بها لمدة ثانية. يظهر التطبيق النغمة التي احتفظ بها. اضغط على التالي.
 - **افعل الشيء نفسه مع أعلى نغمة لك**، ثم اضغط على عرض مداي.
 تحصل على النغمتين، والمسافة بينهما وأقرب نوع صوتي، من الباص إلى السوبرانو. خذ نوع الصوت كعلامة مرجعية: لون صوتك وأين يشعر بالراحة مهم أيضًا.
-أثناء كل خطوة، يحتفظ التطبيق بأبعد نغمة احتفظت بها. إذا تم الاحتفاظ بزمجرة أو ضجيج في الغرفة، أنهِ واضغط على إعادة المحاولة.
+أثناء كل خطوة، يحتفظ التطبيق بأبعد نغمة احتفظت بها. إذا تم الاحتفاظ بزمجرة أو ضجيج في الغرفة، أنهِ واضغط على حاول مجددًا (إعادة المحاولة على Android).
 # اختر مقام الأغنية
 اعثر على أدنى وأعلى نغمات اللحن، بغنائها أمام الموالف. إذا كانت واحدة خارج المتناول، غنِّها أوكتافًا أعلى أو أخفض وغيّر الرقم بمقدار واحد.
 مثال. مداك المريح هو من A2 إلى D4. اللحن يمتد من C3 إلى F4. القمة أعلى بـ 3 أنصاف تون. اخفض الأغنية كلها بمقدار 3: اللحن الآن يمتد من A2 إلى D4 ويناسب.
@@ -394,7 +394,7 @@ Powiedzmy, że Twoje dwie nuty to A2 i F4. Od A2 do A3 jest jedna oktawa, czyli 
 - **Zaśpiewaj swoją najniższą wygodną nutę** i utrzymuj ją przez sekundę. Aplikacja pokazuje nutę, którą zapisała. Dotknij Dalej.
 - **Zrób to samo z najwyższą nutą**, a następnie dotknij Pokaż moją skalę.
 Otrzymujesz dwie nuty, odległość między nimi i najbliższy typ głosu, od basu do sopranu. Traktuj typ głosu jako punkt orientacyjny: barwa Twojego głosu i to, gdzie czujesz się swobodnie, też mają znaczenie.
-Podczas każdego kroku aplikacja zapamiętuje najdalszą nutę, którą utrzymała. Jeśli zapisano chrypę lub hałas w pokoju, zakończ i dotknij Spróbuj ponownie.
+Podczas każdego kroku aplikacja zapamiętuje najdalszą nutę, którą utrzymała. Jeśli zapisano chrypę lub hałas w pokoju, zakończ i dotknij Jeszcze raz (na Androidzie: Spróbuj ponownie).
 # Wybierz tonację piosenki
 Znajdź najniższe i najwyższe nuty melodii, śpiewając je do tunera. Jeśli jedna jest poza zasięgiem, śpiewaj ją o oktawę wyżej lub niżej i zmień liczbę o jeden.
 Przykład. Twój zakres komfortu to A2 do D4. Melodia idzie od C3 do F4. Góra jest o 3 półtony za wysoka. Obniż całą piosenkę o 3: melodia teraz biegnie od A2 do D4 i pasuje.
@@ -439,7 +439,7 @@ short: Пойте вниз до самой низкой чистой ноты, �
 - **Спойте свою самую низкую удобную ноту** и удерживайте её секунду. Приложение показывает сохраненную ноту. Нажмите Далее.
 - **Сделайте то же самое с самой высокой нотой**, затем нажмите Показать диапазон.
 Вы получите две ноты, расстояние между ними и ближайший тип голоса от бас до сопрано. Воспринимайте тип голоса как ориентир: цвет голоса и комфорт важны тоже.
-На каждом шаге приложение сохраняет самую дальнюю удержанную ноту. Если был сохранен рык или шум в комнате, завершите и нажмите Попробовать снова.
+На каждом шаге приложение сохраняет самую дальнюю удержанную ноту. Если был сохранен рык или шум в комнате, завершите и нажмите Ещё раз (на Android: Попробовать снова).
 # Выбор тональности песни
 Найдите нижнюю и верхнюю ноты мелодии, попев их в тюнер. Если одна недоступна, пойте её на октаву выше или ниже и измените число на единицу.
 Пример. Ваш комфортный диапазон от A2 до D4. Мелодия идет от C3 до F4. Верхняя нота на 3 полутона выше. Опустите всю песню на 3: мелодия теперь идет от A2 до D4 и подходит.
@@ -619,7 +619,7 @@ short: 깨끗하게 유지할 수 있는 최저음부터 최고음까지 내려�
 - **편안하게 낼 수 있는 최저음을 부르고** 1초간 유지하세요. 앱이 잡은 음이 표시됩니다. 다음을 탭하세요.
 - **가장 높은 음도 동일하게 처리**한 후, 내 음역 보기를 탭하세요.
 베이스부터 소프라노까지 가장 가까운 성악 유형을 포함한 두 음과 그 간격을 얻습니다. 성악 유형은 참고용일 뿐입니다. 목소리의 색감과 편안함이 더 중요합니다.
-각 단계 중 앱은 유지한 가장 먼 음을 기록합니다. 으르렁거림이나 방 소음이 기록되었다면, 끝까지 진행한 뒤 다시 시도를 탭하세요.
+각 단계 중 앱은 유지한 가장 먼 음을 기록합니다. 으르렁거림이나 방 소음이 기록되었다면, 끝까지 진행한 뒤 다시 하기(Android에서는 다시 시도)를 탭하세요.
 # 노래의 키 정하기
 튜너에 멜로디의 최저음과 최고음을 불러 입력하세요. 한 음이 닿지 않으면 한 옥타브 높거나 낮게 부르고 숫자를 하나 변경하세요.
 예시.편안한 구간이 A2에서 D4입니다. 멜로디는 C3에서 F4까지 갑니다. 최고음이 3 반음 너무 높습니다. 전체 노래를 3 반음 낮추면 멜로디는 A2에서 D4가 되어 맞습니다.
@@ -664,7 +664,7 @@ short: 唱到你能干净保持的最低音，再唱到最高音，用调音器�
 - **唱出你最低的舒适音**并保持一秒。应用显示它保持的音符。点击下一步。
 - **对最高音做同样的事**，然后点击查看我的音域。
 你会得到两个音符、它们之间的距离以及最接近的声部，从男低音到女高音。把声部当作路标：你声音的色彩和感到轻松的位置也很重要。
-在每一步中，应用会保留你保持的最远音符。如果保留了嘶吼声或房间噪音，完成并点击再试一次。
+在每一步中，应用会保留你保持的最远音符。如果保留了嘶吼声或房间噪音，完成并点击再试一次（Android 上为“重试”）。
 # 选择歌曲的调
 通过唱给调音器，找到旋律的最低和最高音。如果一个够不着，高一个或低一个八度唱它，并将数字改一。
 例子。你的舒适区是A2到D4。旋律从C3到F4。顶部高了3个半音。把整首歌降3：旋律现在从A2到D4，符合了。
