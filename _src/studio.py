@@ -45,6 +45,8 @@ SOCIAL = [
 
 # nom de l'image, YouTube, app, titre (langue neutre : œuvre ou nom)
 VIDEOS = [
+    ("pluie", "Q5MHcBa8QJU", "prismflow", "Turn up the rain"),
+    ("basse", "x2gedvfAJfE", "prismpractice", "Remove the bass"),
     ("corde", "pxhrcOL17eo", "prismpitch", "One string is out of tune"),
     ("epoques", "G68KSeje-18", "prismtune", "1978, 1984, 1998, 2026"),
     ("bourdon", "joO2qWkROmA", "prismpractice", "Flight of the Bumblebee"),
