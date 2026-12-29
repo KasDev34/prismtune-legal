@@ -1183,6 +1183,66 @@
 "zh-Hans": "可在设置中联系工作室，或删除之前已分离的乐器。麦克风无法启动时，应用会提示",
 "ar": "في الإعدادات: اكتب إلى الاستوديو أو احذف الآلات التي سبق فصلها. وإذا تعذّر تشغيل الميكروفون، يخبرك التطبيق"
 }
+},
+{
+"id": "change-morceau-prise-221",
+"texte": {
+"en": "Changing songs with a take you haven't kept: the question now says what you would lose",
+"fr": "Changer de morceau avec une prise non gardée : la question dit maintenant ce que vous perdriez",
+"de": "Songwechsel mit nicht behaltener Aufnahme: Die Frage nennt jetzt, was du verlieren würdest",
+"es": "Al cambiar de canción con una toma sin guardar, la pregunta ahora dice lo que perderías",
+"it": "Se cambi brano con una ripresa non conservata, la domanda ora dice cosa perderesti",
+"pt-BR": "Ao trocar de música com um take não salvo, a pergunta agora diz o que você perderia",
+"nl": "Van nummer wisselen met een niet bewaarde opname: de vraag zegt nu wat je zou verliezen",
+"pl": "Zmiana utworu z niezachowanym nagraniem: pytanie mówi teraz, co stracisz",
+"tr": "Saklamadığın bir kayıt varken şarkı değiştirme: soru artık neyi kaybedeceğini söylüyor",
+"ru": "Смена песни с несохранённым дублем: вопрос теперь объясняет, что вы потеряете",
+"id": "Ganti lagu saat ada rekaman yang belum disimpan: pertanyaannya kini menjelaskan apa yang akan hilang",
+"ja": "保存していないテイクがあるまま曲を変えると、何が失われるかが確認画面に表示されます",
+"ko": "보관하지 않은 테이크가 있는 상태에서 곡을 바꾸면, 무엇이 사라지는지 알려 줍니다",
+"zh-Hans": "有未保留的录音时切换歌曲，提示框会说明将丢失什么",
+"ar": "عند الانتقال إلى أغنية أخرى مع تسجيل لم تحفظه: يوضّح السؤال الآن ما ستخسره"
+}
+},
+{
+"id": "stockage-plein-221",
+"texte": {
+"en": "If your phone runs out of space during a take, the app tells you why it stopped, whichever tool is open. What was recorded stays",
+"fr": "Si le téléphone n'a plus de place pendant une prise, l'app dit pourquoi elle s'est arrêtée, quel que soit l'outil ouvert. Ce qui est enregistré reste",
+"de": "Ist während einer Aufnahme der Speicher voll, sagt die App, warum sie gestoppt hat, egal welches Werkzeug offen ist. Das Aufgenommene bleibt",
+"es": "Si el teléfono se queda sin espacio durante una toma, la app explica por qué se detuvo, sea cual sea la herramienta abierta. Lo grabado se conserva",
+"it": "Se il telefono esaurisce lo spazio durante una ripresa, l’app spiega perché si è fermata, qualunque funzione sia aperta. Quanto registrato resta",
+"pt-BR": "Se o celular ficar sem espaço durante um take, o app diz por que a gravação parou, seja qual for a ferramenta aberta. O que foi gravado é mantido",
+"nl": "Is de opslag vol tijdens een opname, dan zegt de app waarom die stopte, welk hulpmiddel ook open is. Wat is opgenomen, blijft bewaard",
+"pl": "Gdy podczas nagrywania zabraknie miejsca w telefonie, aplikacja powie, dlaczego nagrywanie się zatrzymało, niezależnie od otwartego narzędzia. To, co nagrane, zostaje",
+"tr": "Kayıt sırasında telefonunda yer kalmazsa, hangi araç açık olursa olsun uygulama kaydın neden durduğunu söylüyor. Kaydedilen kısım kalır",
+"ru": "Если во время дубля на телефоне кончится место, приложение объяснит, почему запись остановилась, какая бы функция ни была открыта. Записанное останется",
+"id": "Jika ruang ponsel habis saat merekam, aplikasi memberi tahu mengapa rekaman berhenti, apa pun alat yang sedang dibuka. Yang sudah direkam tetap tersimpan",
+"ja": "録音中に端末の空き容量がなくなった場合、どのツールを開いていても、録音が止まった理由をお知らせします。録音できた分は残ります",
+"ko": "녹음 중에 휴대폰 저장 공간이 없어지면 어떤 도구를 열어 두었든 녹음이 멈춘 이유를 알려 줍니다. 녹음된 부분은 남습니다",
+"zh-Hans": "录音时如果手机存储空间用完，无论打开的是哪个工具，应用都会说明停止原因。已录下的部分会保留",
+"ar": "إذا امتلأت ذاكرة هاتفك أثناء التسجيل، يخبرك التطبيق بسبب توقف التسجيل، أيًّا كانت الأداة المفتوحة. ويبقى ما سُجّل"
+}
+},
+{
+"id": "carnet-plein-221",
+"texte": {
+"en": "If the take journal is full when you keep a take, the app always tells you",
+"fr": "Si le carnet de prises est plein quand vous gardez une prise, l'app vous le dit toujours",
+"de": "Ist das Aufnahmetagebuch voll, wenn du eine Aufnahme behältst, sagt es dir die App immer",
+"es": "Si el diario de tomas está lleno cuando guardas una toma, la app siempre te avisa",
+"it": "Se il diario delle riprese è pieno quando conservi una ripresa, l’app ti avvisa sempre",
+"pt-BR": "Se o diário de takes estiver cheio quando você salvar um take, o app sempre avisa",
+"nl": "Is het opnamedagboek vol als je een opname bewaart, dan meldt de app dat altijd",
+"pl": "Jeśli dziennik nagrań jest pełny, gdy zachowujesz nagranie, aplikacja zawsze Ci o tym powie",
+"tr": "Bir kaydı saklarken kayıt günlüğü doluysa uygulama bunu her zaman söylüyor",
+"ru": "Если при сохранении дубля журнал дублей заполнен, приложение всегда об этом сообщит",
+"id": "Jika jurnal rekaman penuh saat Anda menyimpan rekaman, aplikasi selalu memberi tahu Anda",
+"ja": "テイクを保存するときにテイクノートがいっぱいの場合は、必ずお知らせします",
+"ko": "테이크를 보관할 때 테이크 노트가 가득 차 있으면 앱이 항상 알려 줍니다",
+"zh-Hans": "保留录音时如果录音日志已满，应用一定会提示你",
+"ar": "إذا كان دفتر التسجيلات ممتلئًا عند حفظ تسجيل، يخبرك التطبيق بذلك دائمًا"
+}
 }
 ],
 "pitch": [
