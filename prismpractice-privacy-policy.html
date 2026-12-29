@@ -48,7 +48,7 @@
   <header>
     <a class="studio" href="./">PrismTune Studio</a>
     <h1><span>PrismPractice</span> — Privacy Policy / Politique de confidentialité</h1>
-    <p class="muted">Effective date / Date d'entrée en vigueur : 27 December 2026 / 27 décembre 2026 (previous version: 2 December 2026) · App: PrismPractice (Android and iPhone, <code>com.prismtune.practice</code>)</p>
+    <p class="muted">Effective date / Date d'entrée en vigueur : 29 December 2026 / 29 décembre 2026 (previous version: 27 December 2026) · App: PrismPractice (Android and iPhone, <code>com.prismtune.practice</code>)</p>
     <nav class="langs" aria-label="Language / Langue">
       <a href="#en" lang="en">English</a>
       <a href="#fr" lang="fr">Français</a>
@@ -61,7 +61,7 @@
     <div class="summary">
       <strong>In short</strong>
       <ul>
-        <li>PrismPractice works entirely on your device. Your songs, markers, loops and settings never leave your phone.</li>
+        <li>PrismPractice works entirely on your device. Your songs, markers, loops, settings and recordings are never sent to us.</li>
         <li>The microphone is used only if you record yourself or turn on “Listen to me”. Nothing it hears is ever sent.</li>
         <li>We (the developer) have no server and receive no data about you. There are no accounts, no ads, no analytics and no trackers.</li>
         <li>The optional Premium purchase is handled entirely by Google Play (Android) or the App Store (iPhone). It is the only reason the app can use the internet.</li>
@@ -71,14 +71,15 @@
     <h3>1. Who we are</h3>
     <p>PrismPractice is published by <strong>PrismTune Studio</strong> (“we”). For any privacy question, contact us at <a href="mailto:contact@prismtunestudio.com">contact@prismtunestudio.com</a>.</p>
 
-    <h3>2. Data that stays on your device</h3>
-    <p>The following information is used <strong>only on your device</strong> to make the app work. It is never sent to us or to anyone else.</p>
+    <h3>2. Data used on your device</h3>
+    <p>The following information is used <strong>on your device</strong> to make the app work. The app does not send it to us or to anyone. Your phone's own backup or transfer tools may copy some of it (section 7).</p>
     <div class="table-wrap">
       <table>
         <tr><th>Information</th><th>Why</th></tr>
         <tr><td>Music files and their metadata (title, artist, duration)</td><td>To list your songs and play the one you practice. Your audio files are never uploaded or modified.</td></tr>
         <tr><td>Practice data for each song: markers, A-B loops, saved loops, speed, pitch, tempo, the song's title and location on the device, last practice date</td><td>Saved in the app's private storage so you find your work again and see your songs in progress.</td></tr>
         <tr><td>Waveform of the song being practiced</td><td>Computed on the device from the audio and kept in the app's cache so it does not have to be computed again.</td></tr>
+        <tr><td>Your recordings (takes), with the song title, date, passage, speed and pitch</td><td>To play back and compare your takes.</td></tr>
         <tr><td>App settings (for example whether the tips were shown) and Premium status</td><td>Saved in the app's private storage.</td></tr>
       </table>
     </div>
@@ -86,7 +87,7 @@
     <h3>3. Permissions</h3>
     <ul>
       <li><strong>Music / audio files</strong> (READ_MEDIA_AUDIO, or storage on Android 12 and earlier): to list and play the songs stored on your device. A file you open with “Open a file” or “Open with” is only read, never changed.</li>
-      <li><strong>Microphone</strong> (RECORD_AUDIO, optional): asked only when you use “Record” or “Listen to me”. “Record” records you over the song so you can play it back: the takes (the last 3 of the open song) are kept in the app's temporary storage on your phone and are deleted when you open another song. “Listen to me” compares the chord you play with the song's, without recording. The microphone is used until you stop or open another song. Nothing is sent.</li>
+      <li><strong>Microphone</strong> (RECORD_AUDIO, optional): asked only when you use “Record” or “Listen to me”. “Record” records you over the song so you can play it back. These recordings are called “takes”. From version 2.2, they are saved in the app's private storage. While the song is open, a new take may replace the oldest of the last 3 you have not kept. Before opening another song, the app asks you to keep or delete each new take you have not kept. If the app is closed before that, these takes stay on your phone and are set aside: you find them again when you reopen the song. To see them again, you need access to the “Record yourself” tool (Premium). Without it, you can erase them by removing the song in the app (iPhone), clearing the app's storage (Android) or uninstalling the app. In earlier versions, the last 3 takes are held in the cache and deleted when you open another song; if the app is closed before that, they can remain there until the phone clears it or version 2.2 first starts. For playback, the Android app may create a louder temporary copy of the take; it is deleted with the take, or at the latest the next time the app starts. From version 2.2, you can also keep a take in the take journal (Premium), up to 6 per passage. A kept take stays in the app's private storage until you delete it or uninstall the app. Removing the song in the app (iPhone) or clearing the app's storage (Android) also erases it. On Android, if the song's file disappears from your phone, its kept takes are not erased. When the app can tell that the file is gone, it lists the song under “File not found”, where you can play its kept takes and delete them one by one. In other cases (music access denied, memory card removed, some files opened from another app), and for a take that was set aside, you need to get the song back, or clear the app's storage or uninstall the app, which erases all its data. A take that could not be kept (journal full or no space left) is set aside until you keep it or delete it. Takes are never sent to us. Android leaves them out of its backups; on iPhone, the app asks iOS to leave them out. A take cannot currently be shared or exported, so do not count on finding your takes on a new phone. “Listen to me” compares the chord you play with the song's, without recording. The microphone is used until you stop, open another song or leave the app. Nothing is sent.</li>
       <li><strong>Notifications</strong>: to show playback controls in the notification and on the lock screen.</li>
       <li><strong>Background playback</strong> (foreground service for media playback, wake lock): to keep playing when the screen is off.</li>
       <li><strong>Internet and network state</strong>: added by the Google Play Billing library and used only for the optional Premium purchase (section 4). PrismPractice itself contacts no server.</li>
@@ -101,8 +102,8 @@
     <h3>5 bis. iPhone version (App Store)</h3>
     <p>The iPhone version follows the same principles: no account, no ads, no analytics, no trackers, and no server of ours. Differences from Android:</p>
     <ul>
-      <li><strong>Your songs</strong>: iOS does not let apps read your music library. You add songs from the Files app (or with “Open with PrismPractice”); the app keeps its own copy in its private storage on your iPhone, so your markers and loops keep working even if the original file is moved. The original file is never changed. Removing a song in the app (“Your songs”, swipe left) deletes this copy and its practice data. These copies are excluded from iCloud backup.</li>
-      <li><strong>Practice data and settings</strong> are saved in the app's private storage on your iPhone. They may be included in your own iCloud or computer backup of the iPhone, like the data of any app; we have no access to it.</li>
+      <li><strong>Your songs</strong>: iOS does not let apps read your music library. You add songs from the Files app (or with “Open with PrismPractice”); the app keeps its own copy in its private storage on your iPhone, so your markers and loops keep working even if the original file is moved. The original file is never changed. Removing a song in the app (“Your songs”, swipe left) deletes this copy and its practice data. The app asks iOS to leave these copies out of iCloud backup.</li>
+      <li><strong>Practice data and settings</strong> are saved in the app's private storage on your iPhone. They may be included in your own iCloud or computer backup of the iPhone, like the data of any app; we have no access to it. Your takes are treated differently: see section 3.</li>
       <li><strong>Microphone</strong>: the only permission asked, and only when you use “Record” or “Listen to me”, which work as described in section 3. No photos, no contacts, no location. Playback continues in the background and on the lock screen like any audio app.</li>
       <li><strong>Premium</strong>: the optional one-time purchase is processed entirely by Apple's <strong>App Store</strong>; we never see your payment details. To unlock and restore Premium, the app asks the App Store whether your Apple Account owns the purchase. Apple's processing of your data is governed by the <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple Privacy Policy</a>. <strong>Studio Pass</strong>, an optional subscription that unlocks Premium in our four apps (PrismTune, PrismPractice, PrismPitch, PrismFlow), is also paid through the App Store. The app where you subscribed stores the end date of the Pass in a space of the iOS keychain that only our apps can read (and that follows your iCloud Keychain if you use it); nothing is sent to us.</li>
       <li><strong>Links</strong> in the settings open the App Store, the iPhone Settings app or your browser only when you tap them.</li>
@@ -112,13 +113,13 @@
     <p>We do not sell, rent or share any data. PrismPractice contains no advertising, no analytics and no third-party tracking SDK.</p>
 
     <h3>7. Backups</h3>
-    <p>Automatic Android cloud backup is disabled for PrismPractice: your practice data stays on the device.</p>
+    <p>Automatic Android cloud backup is turned off for PrismPractice. When you change phones, the direct phone-to-phone transfer of some manufacturers may still copy app data; takes are stored where Android leaves them out. On iPhone, your own iCloud or computer backup may include practice data and settings; the app asks iOS to leave out its copies of your songs and your takes.</p>
 
     <h3>8. Data retention and deletion</h3>
-    <p>All data on your device stays there until you delete it. You can delete markers and loops in the app, or remove everything by clearing the app's storage or uninstalling PrismPractice. Since we hold no data about you, there is nothing for us to delete. You may still contact us with any request.</p>
+    <p>Your data stays in the app until it is deleted, by you or as described in section 3. You can delete markers, loops and takes in the app, and songs on iPhone (for takes of a song that can't be found on Android, see section 3), or remove everything by uninstalling PrismPractice (on Android you can also clear the app's storage). Copies held in your own phone backups are managed by you in your Apple or Google settings. Since we hold no data about you, there is nothing for us to delete. You may still contact us with any request.</p>
 
     <h3>9. Security</h3>
-    <p>Your data is kept in the app's private storage, protected by Android's app sandbox.</p>
+    <p>Your data is kept in the app's private storage, protected by your phone's system (Android or iOS).</p>
 
     <h3>10. Children</h3>
     <p>PrismPractice is a general-audience music practice app. It does not knowingly collect personal information from anyone, including children.</p>
@@ -136,7 +137,7 @@
     <div class="summary">
       <strong>En bref</strong>
       <ul>
-        <li>PrismPractice fonctionne entièrement sur votre appareil. Vos morceaux, repères, boucles et réglages ne quittent jamais votre téléphone.</li>
+        <li>PrismPractice fonctionne entièrement sur votre appareil. Vos morceaux, repères, boucles, réglages et enregistrements ne nous sont jamais envoyés.</li>
         <li>Le micro sert seulement si vous vous enregistrez ou activez « Écoute-moi ». Rien de ce qu'il entend n'est envoyé.</li>
         <li>Nous (l'éditeur) n'avons aucun serveur et ne recevons aucune donnée vous concernant. Pas de compte, pas de publicité, pas de mesure d'audience, pas de traceur.</li>
         <li>L'achat facultatif de Premium est entièrement traité par Google Play (Android) ou l'App Store (iPhone). C'est la seule raison pour laquelle l'application peut utiliser Internet.</li>
@@ -146,14 +147,15 @@
     <h3>1. Qui sommes-nous</h3>
     <p>PrismPractice est éditée par <strong>PrismTune Studio</strong> (« nous »). Pour toute question sur vos données, écrivez-nous à <a href="mailto:contact@prismtunestudio.com">contact@prismtunestudio.com</a>.</p>
 
-    <h3>2. Données qui restent sur votre appareil</h3>
-    <p>Les informations suivantes sont utilisées <strong>uniquement sur votre appareil</strong> pour faire fonctionner l'application. Elles ne nous sont jamais envoyées, ni à personne d'autre.</p>
+    <h3>2. Données utilisées sur votre appareil</h3>
+    <p>Les informations suivantes sont utilisées <strong>sur votre appareil</strong> pour faire fonctionner l'application. L'application ne les envoie ni à nous ni à personne. La sauvegarde ou le transfert de votre téléphone peut en copier une partie (section 7).</p>
     <div class="table-wrap">
       <table>
         <tr><th>Information</th><th>Pourquoi</th></tr>
         <tr><td>Fichiers musicaux et leurs informations (titre, artiste, durée)</td><td>Pour lister vos morceaux et lire celui que vous travaillez. Vos fichiers audio ne sont jamais envoyés ni modifiés.</td></tr>
         <tr><td>Données de travail de chaque morceau : repères, boucles A-B, boucles enregistrées, vitesse, hauteur, tempo, titre et emplacement du morceau sur l'appareil, date du dernier travail</td><td>Enregistrées dans l'espace privé de l'application pour retrouver votre travail et afficher vos morceaux en cours.</td></tr>
         <tr><td>Forme d'onde du morceau travaillé</td><td>Calculée sur l'appareil à partir du son et gardée dans le cache de l'application pour ne pas la recalculer.</td></tr>
+        <tr><td>Vos enregistrements (prises), avec le titre du morceau, la date, le passage, la vitesse et la hauteur</td><td>Pour vous réécouter et comparer vos prises.</td></tr>
         <tr><td>Réglages de l'application (par exemple si les conseils ont été vus) et état de Premium</td><td>Enregistrés dans l'espace privé de l'application.</td></tr>
       </table>
     </div>
@@ -161,7 +163,7 @@
     <h3>3. Autorisations</h3>
     <ul>
       <li><strong>Musique / fichiers audio</strong> (READ_MEDIA_AUDIO, ou stockage jusqu'à Android 12) : pour lister et lire les morceaux enregistrés sur votre appareil. Un fichier ouvert avec « Ouvrir un fichier » ou « Ouvrir avec » est seulement lu, jamais modifié.</li>
-      <li><strong>Micro</strong> (RECORD_AUDIO, facultatif) : demandé seulement quand vous utilisez « Enregistrer » ou « Écoute-moi ». « Enregistrer » vous enregistre par-dessus le morceau pour vous réécouter : les prises (les 3 dernières du morceau ouvert) sont gardées dans l'espace temporaire de l'application sur votre téléphone et effacées quand vous ouvrez un autre morceau. « Écoute-moi » compare l'accord que vous jouez à celui du morceau, sans enregistrer. Le micro sert jusqu'à ce que vous l'arrêtiez ou changiez de morceau. Rien n'est envoyé.</li>
+      <li><strong>Micro</strong> (RECORD_AUDIO, facultatif) : demandé seulement quand vous utilisez « Enregistrer » ou « Écoute-moi ». « Enregistrer » vous enregistre par-dessus le morceau pour vous réécouter. Ces enregistrements s'appellent des « prises ». À partir de la version 2.2, ils sont enregistrés dans l'espace privé de l'application. Pendant que le morceau est ouvert, une nouvelle prise peut remplacer la plus ancienne des 3 dernières non gardées. Avant d'ouvrir un autre morceau, l'application vous demande de garder ou de supprimer chaque nouvelle prise non gardée. Si l'application est fermée avant, ces prises restent sur le téléphone et sont mises de côté : vous les retrouvez en rouvrant le morceau. Pour les revoir, il faut avoir accès à l'outil « S'enregistrer » (Premium). Sans cet accès, vous pouvez les effacer en retirant le morceau dans l'application (iPhone), en vidant le stockage de l'application (Android) ou en désinstallant l'application. Dans les versions précédentes, les 3 dernières prises sont dans le cache et effacées quand vous ouvrez un autre morceau ; si l'application est fermée avant, elles peuvent y rester jusqu'à ce que le téléphone le vide ou jusqu'au premier démarrage de la version 2.2. Pour la réécoute, l'application Android peut créer une copie temporaire plus forte de la prise ; elle est effacée avec la prise, ou au plus tard au prochain démarrage. À partir de la version 2.2, vous pouvez aussi garder une prise dans le carnet de prises (Premium), jusqu'à 6 par passage. Une prise gardée reste dans l'espace privé de l'application jusqu'à ce que vous la supprimiez ou désinstalliez l'application. Retirer le morceau dans l'application (iPhone) ou vider le stockage de l'application (Android) l'efface aussi. Sur Android, si le fichier du morceau disparaît de votre téléphone, ses prises gardées ne sont pas effacées. Quand l'application peut constater cette disparition, elle affiche le morceau sous « Fichier introuvable » : vous pouvez y écouter ses prises gardées et les supprimer une par une. Dans les autres cas (accès à la musique refusé, carte mémoire retirée, certains fichiers ouverts depuis une autre application), et pour une prise mise de côté, il faut retrouver le morceau, ou vider le stockage de l'application ou la désinstaller, ce qui efface toutes ses données. Une prise qui n'a pas pu être gardée (carnet plein ou manque de place) est mise de côté jusqu'à ce que vous la gardiez ou la supprimiez. Les prises ne nous sont jamais envoyées. Android les laisse hors de ses sauvegardes ; sur iPhone, l'application demande à iOS de les laisser de côté. Une prise ne peut pas, pour l'instant, être partagée ni exportée : ne comptez pas retrouver vos prises sur un nouveau téléphone. « Écoute-moi » compare l'accord que vous jouez à celui du morceau, sans enregistrer. Le micro sert jusqu'à ce que vous l'arrêtiez, changiez de morceau ou quittiez l'application. Rien n'est envoyé.</li>
       <li><strong>Notifications</strong> : pour afficher les commandes de lecture dans la notification et sur l'écran de verrouillage.</li>
       <li><strong>Lecture en arrière-plan</strong> (service au premier plan de lecture multimédia, maintien en éveil) : pour continuer la lecture écran éteint.</li>
       <li><strong>Internet et état du réseau</strong> : ajoutés par la bibliothèque Google Play Billing et utilisés seulement pour l'achat facultatif de Premium (section 4). PrismPractice elle-même ne contacte aucun serveur.</li>
@@ -176,8 +178,8 @@
     <h3>5 bis. Version iPhone (App Store)</h3>
     <p>La version iPhone suit les mêmes principes : pas de compte, pas de publicité, pas de statistiques, pas de traceurs, et aucun serveur à nous. Différences avec Android :</p>
     <ul>
-      <li><strong>Vos morceaux</strong> : iOS ne permet pas aux apps de lire votre bibliothèque musicale. Vous ajoutez des morceaux depuis l'app Fichiers (ou avec « Ouvrir avec PrismPractice ») ; l'app en garde sa propre copie dans son espace privé sur votre iPhone, pour que vos repères et boucles restent valables même si le fichier d'origine est déplacé. Le fichier d'origine n'est jamais modifié. Retirer un morceau dans l'app (« Vos morceaux », balayer vers la gauche) efface cette copie et ses données de travail. Ces copies sont exclues de la sauvegarde iCloud.</li>
-      <li><strong>Vos données de travail et réglages</strong> sont enregistrés dans l'espace privé de l'app sur votre iPhone. Ils peuvent faire partie de votre propre sauvegarde iCloud ou sur ordinateur de l'iPhone, comme les données de toute app ; nous n'y avons pas accès.</li>
+      <li><strong>Vos morceaux</strong> : iOS ne permet pas aux apps de lire votre bibliothèque musicale. Vous ajoutez des morceaux depuis l'app Fichiers (ou avec « Ouvrir avec PrismPractice ») ; l'app en garde sa propre copie dans son espace privé sur votre iPhone, pour que vos repères et boucles restent valables même si le fichier d'origine est déplacé. Le fichier d'origine n'est jamais modifié. Retirer un morceau dans l'app (« Vos morceaux », balayer vers la gauche) efface cette copie et ses données de travail. L'application demande à iOS de laisser ces copies hors de la sauvegarde iCloud.</li>
+      <li><strong>Vos données de travail et réglages</strong> sont enregistrés dans l'espace privé de l'app sur votre iPhone. Ils peuvent faire partie de votre propre sauvegarde iCloud ou sur ordinateur de l'iPhone, comme les données de toute app ; nous n'y avons pas accès. Vos prises sont traitées à part : voir la section 3.</li>
       <li><strong>Micro</strong> : la seule autorisation demandée, et seulement quand vous utilisez « Enregistrer » ou « Écoute-moi », qui fonctionnent comme décrit en section 3. Ni photos, ni contacts, ni localisation. La lecture continue en arrière-plan et sur l'écran verrouillé, comme toute app audio.</li>
       <li><strong>Premium</strong> : l'achat unique facultatif est entièrement géré par l'<strong>App Store</strong> d'Apple ; nous ne voyons jamais vos informations de paiement. Pour débloquer et restaurer Premium, l'app demande à l'App Store si votre compte Apple possède l'achat. Le traitement de vos données par Apple relève de la <a href="https://www.apple.com/legal/privacy/" rel="noopener">politique de confidentialité d'Apple</a>. Le <strong>Studio Pass</strong>, un abonnement facultatif qui débloque Premium dans nos quatre applications (PrismTune, PrismPractice, PrismPitch, PrismFlow), se paie aussi par l'App Store. L'application où vous vous êtes abonné inscrit la date de fin du Pass dans un espace du trousseau iOS que seules nos applications peuvent lire (et qui suit votre trousseau iCloud si vous l'utilisez) ; rien ne nous est envoyé.</li>
       <li><strong>Les liens</strong> des réglages n'ouvrent l'App Store, l'app Réglages de l'iPhone ou votre navigateur que lorsque vous les touchez.</li>
@@ -187,13 +189,13 @@
     <p>Nous ne vendons, ne louons et ne partageons aucune donnée. PrismPractice ne contient ni publicité, ni mesure d'audience, ni outil de suivi tiers.</p>
 
     <h3>7. Sauvegardes</h3>
-    <p>La sauvegarde automatique d'Android dans le cloud est désactivée pour PrismPractice : vos données de travail restent sur l'appareil.</p>
+    <p>La sauvegarde automatique d'Android dans le cloud est désactivée pour PrismPractice. Quand vous changez de téléphone, le transfert direct proposé par certains fabricants peut quand même copier des données de l'application ; les prises sont rangées là où Android les laisse de côté. Sur iPhone, votre propre sauvegarde iCloud ou sur ordinateur peut contenir les données de travail et les réglages ; l'application demande à iOS de laisser de côté ses copies de vos morceaux et vos prises.</p>
 
     <h3>8. Conservation et suppression</h3>
-    <p>Toutes les données restent sur votre appareil jusqu'à ce que vous les supprimiez. Vous pouvez supprimer repères et boucles dans l'application, ou tout effacer en vidant le stockage de l'application ou en la désinstallant. Comme nous ne détenons aucune donnée vous concernant, nous n'avons rien à supprimer. Vous pouvez toutefois nous écrire pour toute demande.</p>
+    <p>Vos données restent dans l'application jusqu'à leur suppression, par vous ou dans les cas décrits à la section 3. Vous pouvez supprimer repères, boucles et prises dans l'application, ainsi que les morceaux sur iPhone (pour les prises d'un morceau introuvable sur Android, voir la section 3), ou tout effacer en désinstallant PrismPractice (sur Android, vous pouvez aussi vider le stockage de l'application). Les copies présentes dans les sauvegardes de votre téléphone se gèrent dans vos réglages Apple ou Google. Comme nous ne détenons aucune donnée vous concernant, nous n'avons rien à supprimer. Vous pouvez toutefois nous écrire pour toute demande.</p>
 
     <h3>9. Sécurité</h3>
-    <p>Vos données sont gardées dans l'espace privé de l'application, protégé par le cloisonnement des applications d'Android.</p>
+    <p>Vos données sont gardées dans l'espace privé de l'application, protégé par le système de votre téléphone (Android ou iOS).</p>
 
     <h3>10. Enfants</h3>
     <p>PrismPractice est une application d'entraînement musical destinée à tous les publics. Elle ne collecte sciemment aucune information personnelle, y compris auprès des enfants.</p>
