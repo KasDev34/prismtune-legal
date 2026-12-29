@@ -1083,6 +1083,106 @@
 "ko": "앱에서 나가면 마이크가 꺼집니다",
 "zh-Hans": "离开应用时，麦克风会自动关闭"
 }
+},
+{
+"id": "carnet-prises",
+"texte": {
+"en": "Take journal: keep your takes, compare your first one with today's and star your best",
+"fr": "Carnet de prises : gardez vos prises, comparez la première à celle du jour et marquez la meilleure",
+"de": "Aufnahmetagebuch: Behalte deine Aufnahmen, vergleiche die erste mit der von heute und markiere die beste",
+"es": "Diario de tomas: guarda tus tomas, compara la primera con la de hoy y marca la mejor",
+"it": "Diario delle riprese: conserva le tue riprese, confronta la prima con quella di oggi e segna la migliore",
+"pt-BR": "Diário de takes: guarde seus takes, compare o primeiro com o de hoje e marque o melhor",
+"nl": "Opnamedagboek: bewaar je opnames, vergelijk de eerste met die van vandaag en markeer de beste",
+"pl": "Dziennik nagrań: zachowuj nagrania, porównuj pierwsze z dzisiejszym i oznaczaj najlepsze",
+"tr": "Kayıt günlüğü: kayıtlarını sakla, ilk kaydını bugünküyle karşılaştır ve en iyisini işaretle",
+"ru": "Журнал дублей: сохраняйте дубли, сравнивайте первый с сегодняшним и отмечайте лучший",
+"id": "Jurnal rekaman: simpan rekaman Anda, bandingkan rekaman pertama dengan rekaman hari ini, dan tandai yang terbaik",
+"ja": "テイクノート：録音を保存し、最初のテイクと今日のテイクを聴き比べて、ベストテイクに印を付けられます",
+"ko": "테이크 노트: 녹음을 보관하고, 첫 테이크와 오늘 테이크를 비교하고, 베스트 테이크를 표시하세요",
+"zh-Hans": "录音日志：保存你的录音，对比首次录音和今天的录音，并标记最佳录音",
+"ar": "دفتر التسجيلات: احتفظ بتسجيلاتك، وقارن أول تسجيل بتسجيل اليوم، وميّز الأفضل"
+}
+},
+{
+"id": "prise-seule",
+"texte": {
+"en": "Listen to your take on its own, without the song",
+"fr": "Réécoutez votre prise seule, sans le morceau",
+"de": "Höre deine Aufnahme allein, ohne den Song",
+"es": "Escucha tu toma sola, sin la canción",
+"it": "Riascolta la tua ripresa da sola, senza il brano",
+"pt-BR": "Ouça seu take sozinho, sem a música",
+"nl": "Beluister je opname apart, zonder het nummer",
+"pl": "Posłuchaj samego nagrania, bez utworu",
+"tr": "Kaydını şarkı olmadan, tek başına dinle",
+"ru": "Слушайте свой дубль отдельно, без песни",
+"id": "Dengarkan rekaman Anda saja, tanpa lagunya",
+"ja": "曲なしで、自分のテイクだけを聴けます",
+"ko": "곡 없이 내 테이크만 들을 수 있어요",
+"zh-Hans": "单独回听你的录音，不带歌曲",
+"ar": "استمع إلى تسجيلك وحده من دون الأغنية"
+}
+},
+{
+"id": "fichier-introuvable",
+"texte": {
+"en": "If a song's file disappears from your phone, your takes stay and the app tells you",
+"fr": "Si le fichier d'un morceau disparaît du téléphone, vos prises restent et l'app vous le signale",
+"de": "Wenn die Datei eines Songs vom Telefon verschwindet, bleiben deine Aufnahmen erhalten und die App sagt es dir",
+"es": "Si el archivo de una canción desaparece del teléfono, tus tomas se conservan y la app te avisa",
+"it": "Se il file di un brano sparisce dal telefono, le tue riprese restano e l'app ti avvisa",
+"pt-BR": "Se o arquivo de uma música sumir do celular, seus takes continuam guardados e o app avisa você",
+"nl": "Verdwijnt het bestand van een nummer van je telefoon, dan blijven je opnames bewaard en meldt de app het",
+"pl": "Jeśli plik utworu zniknie z telefonu, nagrania zostaną, a aplikacja Cię o tym poinformuje",
+"tr": "Bir şarkının dosyası telefondan kaybolursa kayıtların kalır ve uygulama sana haber verir",
+"ru": "Если файл песни пропадёт с телефона, ваши дубли останутся, а приложение сообщит об этом",
+"id": "Jika file lagu hilang dari ponsel, rekaman Anda tetap tersimpan dan aplikasi memberi tahu Anda",
+"ja": "曲のファイルが端末から消えてもテイクは残り、アプリがお知らせします",
+"ko": "곡 파일이 휴대폰에서 사라져도 테이크는 그대로 남고 앱이 알려 드려요",
+"zh-Hans": "如果歌曲文件从手机中消失，你的录音仍会保留，应用也会提醒你",
+"ar": "إذا اختفى ملف أغنية من هاتفك، تبقى تسجيلاتك محفوظة وينبّهك التطبيق"
+}
+},
+{
+"id": "clic-pendant-prise",
+"texte": {
+"en": "Fixed: the click can no longer be switched on or off during a recording",
+"fr": "Corrigé : le clic ne peut plus être activé ou coupé pendant un enregistrement",
+"de": "Behoben: Der Klick lässt sich während einer Aufnahme nicht mehr ein- oder ausschalten",
+"es": "Corregido: el clic ya no se puede activar ni desactivar durante una grabación",
+"it": "Corretto: il click non può più essere attivato o disattivato durante una registrazione",
+"pt-BR": "Corrigido: o clique não pode mais ser ligado ou desligado durante uma gravação",
+"nl": "Opgelost: de klik kan niet meer aan of uit worden gezet tijdens een opname",
+"pl": "Naprawiono: podczas nagrywania nie można już włączyć ani wyłączyć kliku",
+"tr": "Düzeltildi: kayıt sırasında klik artık açılıp kapatılamıyor",
+"ru": "Исправлено: во время записи больше нельзя включить или выключить клик",
+"id": "Diperbaiki: klik tidak bisa lagi dinyalakan atau dimatikan saat merekam",
+"ja": "修正：録音中はクリックのオン・オフを切り替えられないようにしました",
+"ko": "수정: 녹음 중에는 클릭을 켜거나 끌 수 없어요",
+"zh-Hans": "修复：录音过程中不能再打开或关闭节拍声",
+"ar": "تم الإصلاح: لم يعد بالإمكان تشغيل النقرة أو إيقافها أثناء التسجيل"
+}
+},
+{
+"id": "reglages-micro-22",
+"texte": {
+"en": "In Settings: write to the studio, or delete your separated instruments. If the microphone can't start, the app now says so",
+"fr": "Dans les Réglages : écrivez au studio ou supprimez vos instruments séparés. Si le micro ne démarre pas, l'app le dit",
+"de": "In den Einstellungen: dem Studio schreiben oder getrennte Instrumente löschen. Startet das Mikrofon nicht, sagt es die App",
+"es": "En Ajustes: escribe al estudio o elimina tus instrumentos separados. Si el micrófono no arranca, la app te avisa",
+"it": "Nelle Impostazioni: scrivi allo studio o elimina gli strumenti separati. Se il microfono non parte, l'app te lo dice",
+"pt-BR": "Nas Configurações: escreva ao estúdio ou exclua seus instrumentos separados. Se o microfone não iniciar, o app avisa",
+"nl": "In Instellingen: schrijf naar de studio of verwijder je gescheiden instrumenten. Start de microfoon niet, dan zegt de app het",
+"pl": "W Ustawieniach: napisz do studia lub usuń rozdzielone instrumenty. Gdy mikrofon się nie włączy, aplikacja o tym powie",
+"tr": "Ayarlar'da: stüdyoya yaz veya ayrılmış enstrümanlarını sil. Mikrofon başlamazsa uygulama bunu söylüyor",
+"ru": "В настройках: напишите в студию или удалите разделённые инструменты. Если микрофон не включится, приложение сообщит об этом",
+"id": "Di Pengaturan: kirim pesan ke studio atau hapus instrumen terpisah Anda. Jika mikrofon tidak menyala, aplikasi memberi tahu",
+"ja": "設定からスタジオへの連絡や、分離済みの楽器の削除ができます。マイクを開始できないときはアプリがお知らせします",
+"ko": "설정에서 스튜디오에 문의하거나 분리된 악기를 삭제할 수 있어요. 마이크가 시작되지 않으면 앱이 알려 드려요",
+"zh-Hans": "可在设置中联系工作室，或删除已分离的乐器。麦克风无法启动时，应用会提示",
+"ar": "في الإعدادات: اكتب إلى الاستوديو أو احذف الآلات المفصولة. وإذا تعذّر تشغيل الميكروفون، يخبرك التطبيق"
+}
 }
 ],
 "pitch": [
@@ -1404,6 +1504,86 @@
 "ja": "修正：中国語でのベースの名称を正しくしました",
 "ko": "수정: 중국어에서 베이스 이름이 올바르게 표시됩니다",
 "zh-Hans": "修复：贝斯的中文名称现已正确显示"
+}
+},
+{
+"id": "seance-du-jour",
+"texte": {
+"en": "Today's session: 10 guided minutes with the tuner, intonation, rhythm and the metronome",
+"fr": "Séance du jour : 10 minutes guidées avec l'accordeur, la justesse, le rythme et le métronome",
+"de": "Heutige Übung: 10 angeleitete Minuten mit Stimmgerät, Intonation, Rhythmus und Metronom",
+"es": "Sesión de hoy: 10 minutos guiados con el afinador, la afinación, el ritmo y el metrónomo",
+"it": "Sessione di oggi: 10 minuti guidati con accordatore, intonazione, ritmo e metronomo",
+"pt-BR": "Sessão de hoje: 10 minutos guiados com o afinador, a afinação, o ritmo e o metrônomo",
+"nl": "Sessie van vandaag: 10 begeleide minuten met de stemmer, zuiverheid, ritme en de metronoom",
+"pl": "Dzisiejsza sesja: 10 minut ćwiczeń krok po kroku ze stroikiem, intonacją, rytmem i metronomem",
+"tr": "Bugünün çalışması: akort cihazı, entonasyon, ritim ve metronomla 10 dakikalık rehberli çalışma",
+"ru": "Занятие на сегодня: 10 минут с подсказками — тюнер, интонация, ритм и метроном",
+"id": "Sesi hari ini: 10 menit terpandu dengan pelaras nada, intonasi, ritme, dan metronom",
+"ja": "今日の練習：チューナー、音程、リズム、メトロノームを順に進める10分間",
+"ko": "오늘의 연습: 튜너, 음정, 리듬, 메트로놈을 차례로 진행하는 10분",
+"zh-Hans": "今日练习：10 分钟引导，依次为调音器、音准、节奏和节拍器",
+"ar": "تمرين اليوم: 10 دقائق موجّهة مع ضابط النغمات ودقة النغمة والإيقاع والمترونوم"
+}
+},
+{
+"id": "metronome-visible-23",
+"texte": {
+"en": "Metronome: the start button now stays visible on small screens and with large text",
+"fr": "Métronome : le bouton Lancer reste visible sur les petits écrans et en texte agrandi",
+"de": "Metronom: Die Starttaste bleibt auf kleinen Bildschirmen und bei großer Schrift sichtbar",
+"es": "Metrónomo: el botón de inicio queda siempre visible en pantallas pequeñas y con texto grande",
+"it": "Metronomo: il pulsante di avvio resta visibile sugli schermi piccoli e con il testo ingrandito",
+"pt-BR": "Metrônomo: o botão de iniciar fica sempre visível em telas pequenas e com texto grande",
+"nl": "Metronoom: de startknop blijft zichtbaar op kleine schermen en met grote tekst",
+"pl": "Metronom: przycisk startu pozostaje widoczny na małych ekranach i przy dużym tekście",
+"tr": "Metronom: başlat düğmesi küçük ekranlarda ve büyük metinde de görünür kalıyor",
+"ru": "Метроном: кнопка запуска остаётся на виду на маленьких экранах и при крупном тексте",
+"id": "Metronom: tombol Mulai tetap terlihat di layar kecil dan dengan teks besar",
+"ja": "メトロノーム：小さい画面や大きな文字でも開始ボタンが常に表示されます",
+"ko": "메트로놈: 작은 화면이나 큰 글자에서도 시작 버튼이 항상 보입니다",
+"zh-Hans": "节拍器：在小屏幕和大字体下，开始按钮始终可见",
+"ar": "المترونوم: يبقى زر التشغيل ظاهرًا على الشاشات الصغيرة ومع النص الكبير"
+}
+},
+{
+"id": "exercices-texte-23",
+"texte": {
+"en": "Fixed: exercise instructions and buttons were cut off with large text",
+"fr": "Corrigé : les consignes et les boutons des exercices étaient coupés en texte agrandi",
+"de": "Behoben: Anleitungen und Schaltflächen der Übungen wurden bei großer Schrift abgeschnitten",
+"es": "Corregido: las instrucciones y los botones de los ejercicios se cortaban con texto grande",
+"it": "Risolto: le istruzioni e i pulsanti degli esercizi venivano tagliati con il testo ingrandito",
+"pt-BR": "Corrigido: as instruções e os botões dos exercícios eram cortados com texto grande",
+"nl": "Opgelost: instructies en knoppen van de oefeningen werden afgekapt bij grote tekst",
+"pl": "Naprawiono: instrukcje i przyciski ćwiczeń były ucinane przy dużym tekście",
+"tr": "Düzeltildi: büyük metinde egzersiz yönergeleri ve düğmeleri kesiliyordu",
+"ru": "Исправлено: указания и кнопки в упражнениях обрезались при крупном тексте",
+"id": "Diperbaiki: petunjuk dan tombol latihan terpotong saat teks diperbesar",
+"ja": "修正：大きな文字で練習の説明やボタンが途切れないようにしました",
+"ko": "수정: 큰 글자에서 연습 안내와 버튼이 잘리던 문제",
+"zh-Hans": "已修复：大字体下练习说明和按钮显示不全的问题",
+"ar": "تم الإصلاح: كانت تعليمات التمارين وأزرارها تظهر مقطوعة مع النص الكبير"
+}
+},
+{
+"id": "notes-polonais-23",
+"texte": {
+"en": "Fixed: note names in Polish (H and B♭) and the word “Stemmer” in Dutch",
+"fr": "Corrigé : le nom des notes en polonais (H et B♭) et le mot « Stemmer » en néerlandais",
+"de": "Behoben: Notennamen auf Polnisch (H und B♭) und das Wort „Stemmer“ auf Niederländisch",
+"es": "Corregido: los nombres de las notas en polaco (H y B♭) y la palabra «Stemmer» en neerlandés",
+"it": "Risolto: i nomi delle note in polacco (H e B♭) e la parola “Stemmer” in olandese",
+"pt-BR": "Corrigido: os nomes das notas em polonês (H e B♭) e a palavra “Stemmer” em holandês",
+"nl": "Opgelost: de notennamen in het Pools (H en B♭) en het woord ‘Stemmer’ in het Nederlands",
+"pl": "Naprawiono: nazwy dźwięków po polsku (H i B♭) oraz słowo „Stemmer” po niderlandzku",
+"tr": "Düzeltildi: Lehçe nota adları (H ve B♭) ve Felemenkçe “Stemmer” sözcüğü",
+"ru": "Исправлено: названия нот на польском (H и B♭) и слово «Stemmer» на нидерландском",
+"id": "Diperbaiki: nama not dalam bahasa Polandia (H dan B♭) dan kata “Stemmer” dalam bahasa Belanda",
+"ja": "修正：ポーランド語の音名（H と B♭）と、オランダ語の「Stemmer」の表記",
+"ko": "수정: 폴란드어 음이름(H와 B♭)과 네덜란드어 ‘Stemmer’ 표기",
+"zh-Hans": "已修复：波兰语音名（H 和 B♭）以及荷兰语“Stemmer”一词",
+"ar": "تم الإصلاح: أسماء النغمات بالبولندية (H وB♭) وكلمة «Stemmer» بالهولندية"
 }
 }
 ],

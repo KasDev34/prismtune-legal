@@ -593,5 +593,17 @@
 "Focus warns you if today’s remaining free listening time won’t cover the whole session": "Focus waarschuwt je als je vandaag te weinig gratis luistertijd over hebt voor de hele sessie",
 "Fixed: the Studio Pass page now tells you right away if Google Play isn’t responding": "Opgelost: als Google Play niet reageert, krijg je meteen een melding op de pagina ‘Studio Pass’",
 "Fixed: the Premium page no longer opens on top of another screen": "Opgelost: de Premium-pagina verschijnt niet meer over een ander scherm heen",
-"Fixed: hours-long audio files no longer use up all available memory": "Opgelost: audiobestanden van meerdere uren nemen niet meer al het werkgeheugen in beslag"
+"Fixed: hours-long audio files no longer use up all available memory": "Opgelost: audiobestanden van meerdere uren nemen niet meer al het werkgeheugen in beslag",
+"Take journal: keep your takes, compare your first one with today's and star your best": "Opnamedagboek: bewaar je opnames, vergelijk de eerste met die van vandaag en markeer de beste",
+"Listen to your take on its own, without the song": "Beluister je opname apart, zonder het nummer",
+"If a song's file disappears from your phone, your takes stay and the app tells you": "Verdwijnt het bestand van een nummer van je telefoon, dan blijven je opnames bewaard en meldt de app het",
+"Fixed: the click can no longer be switched on or off during a recording": "Opgelost: de klik kan niet meer aan of uit worden gezet tijdens een opname",
+"In Settings: write to the studio, or delete your separated instruments. If the microphone can't start, the app now says so": "In Instellingen: schrijf naar de studio of verwijder je gescheiden instrumenten. Start de microfoon niet, dan zegt de app het",
+"Settings: write to the studio, delete your separated instruments. Clearer messages for the microphone and Studio Pass": "Instellingen: schrijf naar de studio, verwijder je gescheiden instrumenten. Duidelijkere meldingen voor microfoon en Studio Pass",
+"Fixed: on some phones, the app closed when you opened the guitar tuner.": "Opgelost: op sommige telefoons sloot de app bij het openen van de stemmer voor gitaar.",
+"Today's session: 10 guided minutes with the tuner, intonation, rhythm and the metronome": "Sessie van vandaag: 10 begeleide minuten met de stemmer, zuiverheid, ritme en de metronoom",
+"Metronome: the start button now stays visible on small screens and with large text": "Metronoom: de startknop blijft zichtbaar op kleine schermen en met grote tekst",
+"Fixed: exercise instructions and buttons were cut off with large text": "Opgelost: instructies en knoppen van de oefeningen werden afgekapt bij grote tekst",
+"Fixed: note names in Polish (H and B♭) and the word “Stemmer” in Dutch": "Opgelost: de notennamen in het Pools (H en B♭) en het woord ‘Stemmer’ in het Nederlands",
+"Fixed: the microphone can be allowed again after a refusal, and Studio Pass says right away if Google Play isn’t responding": "Opgelost: na een weigering kun je de microfoon weer toestaan; Studio Pass meldt het meteen als Google Play niet reageert"
 }

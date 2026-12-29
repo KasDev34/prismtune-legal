@@ -593,5 +593,17 @@
 "Focus warns you if today’s remaining free listening time won’t cover the whole session": "Tryb „Skupienie” ostrzega, jeśli pozostały na dziś czas darmowego słuchania nie wystarczy na całą sesję",
 "Fixed: the Studio Pass page now tells you right away if Google Play isn’t responding": "Naprawiono: gdy Google Play nie odpowiada, na stronie Studio Pass od razu pojawia się komunikat",
 "Fixed: the Premium page no longer opens on top of another screen": "Naprawiono: strona Premium nie zasłania już innego ekranu przy otwieraniu",
-"Fixed: hours-long audio files no longer use up all available memory": "Naprawiono: kilkugodzinne pliki audio nie zajmują już całej pamięci"
+"Fixed: hours-long audio files no longer use up all available memory": "Naprawiono: kilkugodzinne pliki audio nie zajmują już całej pamięci",
+"Take journal: keep your takes, compare your first one with today's and star your best": "Dziennik nagrań: zachowuj nagrania, porównuj pierwsze z dzisiejszym i oznaczaj najlepsze",
+"Listen to your take on its own, without the song": "Posłuchaj samego nagrania, bez utworu",
+"If a song's file disappears from your phone, your takes stay and the app tells you": "Jeśli plik utworu zniknie z telefonu, nagrania zostaną, a aplikacja Cię o tym poinformuje",
+"Fixed: the click can no longer be switched on or off during a recording": "Naprawiono: podczas nagrywania nie można już włączyć ani wyłączyć kliku",
+"In Settings: write to the studio, or delete your separated instruments. If the microphone can't start, the app now says so": "W Ustawieniach: napisz do studia lub usuń rozdzielone instrumenty. Gdy mikrofon się nie włączy, aplikacja o tym powie",
+"Settings: write to the studio, delete your separated instruments. Clearer messages for the microphone and Studio Pass": "Ustawienia: napisz do studia, usuń rozdzielone instrumenty. Jaśniejsze komunikaty o mikrofonie i Studio Pass",
+"Fixed: on some phones, the app closed when you opened the guitar tuner.": "Poprawiono: na niektórych telefonach aplikacja zamykała się po otwarciu stroika do gitary.",
+"Today's session: 10 guided minutes with the tuner, intonation, rhythm and the metronome": "Dzisiejsza sesja: 10 minut ćwiczeń krok po kroku ze stroikiem, intonacją, rytmem i metronomem",
+"Metronome: the start button now stays visible on small screens and with large text": "Metronom: przycisk startu pozostaje widoczny na małych ekranach i przy dużym tekście",
+"Fixed: exercise instructions and buttons were cut off with large text": "Naprawiono: instrukcje i przyciski ćwiczeń były ucinane przy dużym tekście",
+"Fixed: note names in Polish (H and B♭) and the word “Stemmer” in Dutch": "Naprawiono: nazwy dźwięków po polsku (H i B♭) oraz słowo „Stemmer” po niderlandzku",
+"Fixed: the microphone can be allowed again after a refusal, and Studio Pass says right away if Google Play isn’t responding": "Naprawiono: po odmowie można znów zezwolić na mikrofon, a Studio Pass od razu informuje, gdy Google Play nie odpowiada"
 }

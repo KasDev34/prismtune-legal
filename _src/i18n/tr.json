@@ -593,5 +593,17 @@
 "Focus warns you if today’s remaining free listening time won’t cover the whole session": "Bugün kalan ücretsiz dinleme süren tüm oturuma yetmezse Odak seni uyarır",
 "Fixed: the Studio Pass page now tells you right away if Google Play isn’t responding": "Düzeltildi: Google Play yanıt vermezse Studio Pass sayfasında hemen bir uyarı görünür",
 "Fixed: the Premium page no longer opens on top of another screen": "Düzeltildi: Premium sayfası artık başka bir ekranın üzerinde açılmıyor",
-"Fixed: hours-long audio files no longer use up all available memory": "Düzeltildi: birkaç saatlik ses dosyaları artık belleğin tamamını kullanmıyor"
+"Fixed: hours-long audio files no longer use up all available memory": "Düzeltildi: birkaç saatlik ses dosyaları artık belleğin tamamını kullanmıyor",
+"Take journal: keep your takes, compare your first one with today's and star your best": "Kayıt günlüğü: kayıtlarını sakla, ilk kaydını bugünküyle karşılaştır ve en iyisini işaretle",
+"Listen to your take on its own, without the song": "Kaydını şarkı olmadan, tek başına dinle",
+"If a song's file disappears from your phone, your takes stay and the app tells you": "Bir şarkının dosyası telefondan kaybolursa kayıtların kalır ve uygulama sana haber verir",
+"Fixed: the click can no longer be switched on or off during a recording": "Düzeltildi: kayıt sırasında klik artık açılıp kapatılamıyor",
+"In Settings: write to the studio, or delete your separated instruments. If the microphone can't start, the app now says so": "Ayarlar'da: stüdyoya yaz veya ayrılmış enstrümanlarını sil. Mikrofon başlamazsa uygulama bunu söylüyor",
+"Settings: write to the studio, delete your separated instruments. Clearer messages for the microphone and Studio Pass": "Ayarlar: stüdyoya yaz, ayrılmış enstrümanlarını sil. Mikrofon ve Studio Pass için daha açık mesajlar",
+"Fixed: on some phones, the app closed when you opened the guitar tuner.": "Düzeltildi: bazı telefonlarda gitar akort cihazı açılırken uygulama kapanıyordu.",
+"Today's session: 10 guided minutes with the tuner, intonation, rhythm and the metronome": "Bugünün çalışması: akort cihazı, entonasyon, ritim ve metronomla 10 dakikalık rehberli çalışma",
+"Metronome: the start button now stays visible on small screens and with large text": "Metronom: başlat düğmesi küçük ekranlarda ve büyük metinde de görünür kalıyor",
+"Fixed: exercise instructions and buttons were cut off with large text": "Düzeltildi: büyük metinde egzersiz yönergeleri ve düğmeleri kesiliyordu",
+"Fixed: note names in Polish (H and B♭) and the word “Stemmer” in Dutch": "Düzeltildi: Lehçe nota adları (H ve B♭) ve Felemenkçe “Stemmer” sözcüğü",
+"Fixed: the microphone can be allowed again after a refusal, and Studio Pass says right away if Google Play isn’t responding": "Düzeltildi: ret sonrası mikrofona yeniden izin verilebiliyor; Google Play yanıt vermezse Studio Pass hemen bildiriyor"
 }

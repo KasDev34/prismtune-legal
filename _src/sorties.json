@@ -1,4 +1,6 @@
 [
+ {"app":"pitch","version":"2.3","date":"2026-12-29","iphone":"review","ipad":true,"android":"live","points":["seance-du-jour","metronome-visible-23","exercices-texte-23","notes-polonais-23"]},
+ {"app":"practice","version":"2.2","date":"2026-12-29","iphone":"review","ipad":true,"android":"live","points":["carnet-prises","prise-seule","fichier-introuvable","clic-pendant-prise","reglages-micro-22"]},
  {"app":"tune","version":"1.8.1","date":"2026-12-28","iphone":"review","ipad":true,"points":["essai-micro","micro-arret","prismencore","essai-bouton","quoi-de-neuf-reglages-19","noter-reglages","particle-storm-centre","luminosite-energie","premium-accueil","fichiers-longs"]},
  {"app":"pitch","version":"2.2","date":"2026-12-27","iphone":"live","ipad":true,"android":"live","points":["cordes-numeros","prismencore","essai-bouton","quoi-de-neuf-reglages-22","basse-chinois"]},
  {"app":"practice","version":"2.1.2","date":"2026-12-27","iphone":"live","ipad":true,"android":"live","points":["morceau-gratuit-clair","prismencore","essai-bouton","separation-en-cours","separation-gratuite-gardee"]},
