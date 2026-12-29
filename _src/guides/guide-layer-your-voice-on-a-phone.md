@@ -5,8 +5,8 @@ cree: 2026-12-27
 == en
 title: Record several layers of your own voice on a phone
 seo: How to layer vocals on a phone with a short loop
-desc: Plan a two-bar vocal loop, add a second take or a harmony and find the track that makes the words hard to hear. A preview of PrismEncore.
-short: Record a short phrase on one track. Let it repeat while you sing a second part onto another track. Turn the second voice down until the words of the first are clear. PrismEncore has not been released yet. You can try the exercise now with any recorder that can play one track while recording another.
+desc: Plan a two-bar vocal loop, add a second take or a harmony and find the track that makes the words hard to hear. An exercise for PrismEncore.
+short: Record a short phrase on one track. Let it repeat while you sing a second part onto another track. Turn the second voice down until the words of the first are clear. PrismEncore is available on iPhone, and the Android version is in testing. The exercise also works with any recorder that can play one track while recording another.
 # Make room for the second voice
 Choose a short question of your own that you can say comfortably in one breath. Speak it over a steady four-count, then leave four beats empty. Repeat that pattern a few times. If you have to rush the last word to get back to the beginning, shorten the sentence.
 For a first recording, try two bars of four beats at 80 beats per minute. Each beat lasts three quarters of a second, so the loop lasts six seconds. That gives you three seconds to say the line and three to answer it.
@@ -17,22 +17,22 @@ For a first recording, try two bars of four beats at 80 beats per minute. Each b
 # Double the line or sing a harmony?
 For a double, sing the same notes again in a separate take. Match the starts of the vowels and the ends of the words. Two slightly different performances give a different sound from turning one recording up.
 For a harmony, keep the first part playing and try a different note against its last held vowel. Stay on that vowel while you listen to how the two notes fit. Once you like the sound, put the word back in. If the words become muddy, try humming the harmony instead.
-# What is planned for PrismEncore
-PrismEncore is announced as free, with no Premium tier listed for these features. The announced version offers up to four tracks and loops of one, two or four bars at a tempo you choose. You will be able to mute a track, hear it alone, adjust its volume or record it again while keeping the others.
+# What PrismEncore offers
+PrismEncore is free, with no purchases. It offers up to four tracks and loops of one, two or four bars at a tempo you choose. You can mute a track, hear it alone, adjust its volume or record it again while keeping the others.
 Automatic track alignment will still leave a late syllable where you sang it within the phrase. The longest loop is four bars, so plan a short section. See the [PrismEncore page](prismencore.html) for availability.
 ? Can I record without headphones?
 PrismEncore is designed to remove speaker playback from your take. Check the second track alone for traces of the first. Headphones are another option.
 ? Why do I hear two S sounds?
 The singers ended the word at slightly different times. Shorten the S on the quieter take or let just the lead voice pronounce it.
 ? Can I keep the voices separate?
-Yes. Separate WAV tracks are among the announced export options, along with the full mix.
+Yes. You can export separate WAV tracks, as well as the full mix.
 ? How do I know which voice is too loud?
 Mute one track at a time. When the words become clear, bring that track back at a lower level.
 == fr
 title: Superposer plusieurs fois sa voix sur un téléphone
 seo: Comment enregistrer plusieurs voix en boucle sur son téléphone
-desc: Préparez une boucle de deux mesures, doublez une voix ou chantez une harmonie et repérez la piste qui brouille les paroles. Aperçu de PrismEncore.
-short: Enregistrez une phrase courte sur une piste. Laissez-la tourner pendant que vous chantez une seconde partie sur une autre piste. Baissez la deuxième voix jusqu’à bien comprendre la première. PrismEncore n’est pas encore sorti. Vous pouvez déjà essayer avec un enregistreur capable de lire une piste pendant qu’il en enregistre une autre.
+desc: Préparez une boucle de deux mesures, doublez une voix ou chantez une harmonie et repérez la piste qui brouille les paroles. Un exercice pour PrismEncore.
+short: Enregistrez une phrase courte sur une piste. Laissez-la tourner pendant que vous chantez une seconde partie sur une autre piste. Baissez la deuxième voix jusqu’à bien comprendre la première. PrismEncore est disponible sur iPhone et la version Android est en test. L’exercice marche aussi avec tout enregistreur capable de lire une piste pendant qu’il en enregistre une autre.
 # Faire de la place à la deuxième voix
 Inventez une question que vous pouvez dire facilement d’un souffle. Dites-la sur quatre temps réguliers, puis laissez quatre temps vides. Recommencez plusieurs fois. Si vous devez précipiter le dernier mot pour retomber sur le début, raccourcissez la phrase.
 Pour une première prise, essayez deux mesures de quatre temps à 80 battements par minute. Chaque temps dure trois quarts de seconde. La boucle dure donc six secondes, trois pour dire la phrase et trois pour lui répondre.
@@ -43,22 +43,22 @@ Pour une première prise, essayez deux mesures de quatre temps à 80 battements 
 # Doubler la voix ou chanter une harmonie ?
 Pour doubler la voix, rechantez les mêmes notes dans une autre prise. Faites coïncider le début des voyelles et la fin des mots. Deux interprétations légèrement différentes donnent un autre son qu’une seule prise dont on monte le volume.
 Pour une harmonie, laissez tourner la première voix et essayez une autre note sur sa dernière voyelle tenue. Restez sur la voyelle pour écouter comment les deux notes sonnent ensemble. Quand le résultat vous plaît, remettez le mot entier. Si les paroles deviennent confuses, essayez de fredonner l’harmonie bouche fermée.
-# Ce qui est prévu dans PrismEncore
-PrismEncore est annoncé comme gratuit. Aucune formule Premium n’est annoncée pour ces fonctions. L’app prévoit jusqu’à quatre pistes et des boucles d’une, deux ou quatre mesures au tempo choisi. Vous pourrez couper une piste, l’écouter seule, régler son volume ou la refaire en gardant les autres.
+# Ce que propose PrismEncore
+PrismEncore est gratuit et sans achat. L’app propose jusqu’à quatre pistes et des boucles d’une, deux ou quatre mesures au tempo choisi. Vous pouvez couper une piste, l’écouter seule, régler son volume ou la refaire en gardant les autres.
 Le calage automatique des pistes ne corrige pas une syllabe chantée en retard dans la phrase. La boucle la plus longue dure quatre mesures. Préparez donc un extrait court. La [page de PrismEncore](prismencore.html) indique sa disponibilité.
 ? Peut-on enregistrer sans casque ?
 PrismEncore est conçu pour retirer le son du haut-parleur de la prise. Écoutez la deuxième piste seule pour vérifier s’il reste des traces de la première. Le casque reste une possibilité.
 ? Pourquoi entend-on deux S ?
 Les deux voix finissent le mot à des instants différents. Raccourcissez le S sur la prise la plus discrète ou laissez la voix principale le prononcer seule.
 ? Peut-on garder les voix séparées ?
-Oui. L’export en pistes WAV séparées figure parmi les options annoncées, avec l’export du morceau entier.
+Oui. Vous pouvez exporter les pistes en fichiers WAV séparés, ainsi que le morceau entier.
 ? Comment trouver la voix trop forte ?
 Coupez les pistes une par une. Quand les mots redeviennent clairs, remettez la dernière piste coupée à un volume plus bas.
 == es
 title: Graba varias capas de tu propia voz en un móvil
 seo: Cómo superponer voces en el móvil con un bucle corto
-desc: Planifica un bucle vocal de dos compases, añade una segunda toma o armonía y busca la pista que tapa la letra. Una vista previa de PrismEncore.
-short: Graba una frase corta en una pista. Deja que se repita mientras cantas una segunda parte en otra pista. Baja el volumen de la segunda voz hasta que las palabras de la primera sean claras. PrismEncore aún no se ha lanzado. Puedes probar el ejercicio ahora con cualquier grabadora que pueda reproducir una pista mientras graba otra.
+desc: Planifica un bucle vocal de dos compases, añade una segunda toma o armonía y busca la pista que tapa la letra. Un ejercicio para PrismEncore.
+short: Graba una frase corta en una pista. Deja que se repita mientras cantas una segunda parte en otra pista. Baja el volumen de la segunda voz hasta que las palabras de la primera sean claras. PrismEncore está disponible en iPhone y la versión para Android está en pruebas. El ejercicio también funciona con cualquier grabadora que pueda reproducir una pista mientras graba otra.
 # Deja espacio para la segunda voz
 Elige una pregunta corta que puedas decir cómodamente en un solo aliento. Dila sobre un pulso constante de cuatro tiempos, luego deja cuatro tiempos vacíos. Repite ese patrón varias veces. Si tienes que apresurar la última palabra para volver al principio, acorta la frase.
 Para una primera grabación, prueba dos compases de cuatro tiempos a 80 pulsos por minuto. Cada tiempo dura tres cuartos de segundo, así que el bucle dura seis segundos. Eso te da tres segundos para decir la línea y tres para responderla.
@@ -69,22 +69,22 @@ Para una primera grabación, prueba dos compases de cuatro tiempos a 80 pulsos p
 # ¿Duplicar la línea o cantar una armonía?
 Para un doble, canta las mismas notas de nuevo en una toma separada. Alinea los inicios de las vocales y los finales de las palabras. Dos interpretaciones ligeramente diferentes dan un sonido distinto a subir una sola grabación.
 Para una armonía, mantén la primera parte sonando y prueba una nota diferente contra su última vocal sostenida. Mantente en esa vocal mientras escuchas cómo encajan las dos notas. Una vez que te guste el sonido, vuelve a poner la palabra. Si las palabras se vuelven confusas, prueba a tararear la armonía.
-# ¿Qué está planeado para PrismEncore?
-PrismEncore se anuncia como gratuito, sin nivel Premium listado para estas funciones. La versión anunciada ofrece hasta cuatro pistas y bucles de uno, dos o cuatro compases a un tempo que elijas. Podrás silenciar una pista, escucharla sola, ajustar su volumen o grabarla de nuevo manteniendo las demás.
+# Lo que ofrece PrismEncore
+PrismEncore es gratis y sin compras. Ofrece hasta cuatro pistas y bucles de uno, dos o cuatro compases al tempo que elijas. Puedes silenciar una pista, escucharla sola, ajustar su volumen o grabarla de nuevo manteniendo las demás.
 La alineación automática de pistas dejará una sílaba tardía donde la cantaste dentro de la frase. El bucle más largo es cuatro compases, así que planifica una sección corta. Consulta la [página de PrismEncore](prismencore.html) para ver la disponibilidad.
 ? ¿Puedo grabar sin auriculares?
 PrismEncore está diseñado para eliminar la reproducción por altavoz de tu toma. Comprueba solo la segunda pista en busca de rastros de la primera. Los auriculares son otra opción.
 ? ¿Por qué oigo dos S?
 Los cantantes terminaron la palabra en momentos ligeramente diferentes. Acorta la S en la toma más silenciosa o deja que solo la voz principal la pronuncie.
 ? ¿Puedo mantener las voces separadas?
-Sí. Las pistas WAV separadas están entre las opciones de exportación anunciadas, junto con la mezcla completa.
+Sí. Puedes exportar las pistas WAV por separado, además de la mezcla completa.
 ? ¿Cómo sé qué voz es demasiado alta?
 Silencia una pista a la vez. Cuando las palabras sean claras, vuelve a activar esa pista con menos volumen.
 == de
 title: Nimm deine Stimme mehrfach übereinander mit dem Handy auf
 seo: So legst du Vocals auf dem Handy mit einem kurzen Loop an
-desc: Plane einen zweitaktigen Gesangsloop, füge eine zweite Aufnahme oder Harmonie hinzu und finde den Track, der die Wörter undeutlich macht. Ein Ausblick auf PrismEncore.
-short: Nimm eine kurze Phrase auf einem Track auf. Lass sie wiederholen, während du einen zweiten Teil auf einem anderen Track singst. Mach die zweite Stimme leiser, bis die Wörter der ersten klar sind. PrismEncore ist noch nicht veröffentlicht. Du kannst die Übung jetzt mit jedem Recorder versuchen, der einen Track abspielen und gleichzeitig aufnehmen kann.
+desc: Plane einen zweitaktigen Gesangsloop, füge eine zweite Aufnahme oder Harmonie hinzu und finde den Track, der die Wörter undeutlich macht. Eine Übung für PrismEncore.
+short: Nimm eine kurze Phrase auf einem Track auf. Lass sie wiederholen, während du einen zweiten Teil auf einem anderen Track singst. Mach die zweite Stimme leiser, bis die Wörter der ersten klar sind. PrismEncore ist für das iPhone erhältlich, die Android-Version wird gerade getestet. Die Übung klappt auch mit jedem Recorder, der einen Track abspielen und gleichzeitig einen weiteren aufnehmen kann.
 # Mache Platz für die zweite Stimme
 Wähle eine kurze Frage, die du bequem in einem Atemzug sagen kannst. Sprich sie über einen gleichmäßigen vierzähligen Takt, dann lasse vier Schläge leer. Wiederhole dieses Muster ein paar Mal. Wenn du das letzte Wort hetzen musst, um wieder anzufangen, kürze den Satz.
 Nimm für die erste Aufnahme zwei Takte mit vier Schlägen bei 80 bpm auf. Jeder Schlag dauert drei Viertel einer Sekunde, also dauert der Loop sechs Sekunden. Das gibt dir drei Sekunden für den Satz und drei für die Antwort.
@@ -95,22 +95,22 @@ Nimm für die erste Aufnahme zwei Takte mit vier Schlägen bei 80 bpm auf. Jeder
 # Verdopple den Satz oder singe eine Harmonie?
 Für die Verdopplung singe dieselben Töne erneut in einer separaten Aufnahme. Passe den Beginn der Vokale und das Ende der Wörter an. Zwei leicht unterschiedliche Darstellungen ergeben einen anderen Klang als eine einzelne Aufnahme lauter zu drehen.
 Für eine Harmonie lasse den ersten Teil weiterlaufen und versuche einen anderen Ton gegen den letzten gehaltenen Vokal. Bleibe auf diesem Vokal, während du hörst, wie die beiden Töne passen. Wenn dir der Klang gefällt, bringe das Wort wieder herein. Wenn die Wörter matschig werden, versuche stattdessen die Harmonie zu summen.
-# Was ist für PrismEncore geplant?
-PrismEncore wird als kostenlos angekündigt, ohne Premium-Tier für diese Funktionen. Die angekündigte Version bietet bis zu vier Tracks und Loops von einem, zwei oder vier Takten in einem Tempo deiner Wahl. Du kannst einen Track stummschalten, ihn allein hören, seine Lautstärke anpassen oder ihn neu aufnehmen, während die anderen bleiben.
+# Was PrismEncore bietet
+PrismEncore ist kostenlos und ohne Käufe. Die App bietet bis zu vier Tracks und Loops von einem, zwei oder vier Takten in einem Tempo deiner Wahl. Du kannst einen Track stummschalten, ihn allein hören, seine Lautstärke anpassen oder ihn neu aufnehmen, während die anderen bleiben.
 Die automatische Track-Ausrichtung lässt eine zu späte Silbe dort, wo du es innerhalb des Satzes gesungen hast. Der längste Loop ist vier Takte, also plane einen kurzen Abschnitt. Siehe die [PrismEncore-Seite](prismencore.html) zur Verfügbarkeit.
 ? Kann ich ohne Kopfhörer aufnehmen?
 PrismEncore ist so ausgelegt, dass es die Lautsprecherwiedergabe aus deiner Aufnahme entfernt. Prüfe den zweiten Track allein auf Spuren des ersten. Kopfhörer sind eine weitere Option.
 ? Warum höre ich zwei S-Laute?
 Die Stimmen haben das Wort nicht ganz gleichzeitig beendet. Kürze das S auf der leiseren Aufnahme oder lasse nur die Lead-Stimme es aussprechen.
 ? Kann ich die Stimmen getrennt halten?
-Ja. Separate WAV-Tracks sind unter den angekündigten Exportoptionen, zusammen mit der vollständigen Mischung.
+Ja. Du kannst separate WAV-Tracks und die vollständige Mischung exportieren.
 ? Wie weiß ich, welche Stimme zu laut ist?
 Schalte einen Track nach dem anderen stumm. Wenn die Wörter klar werden, bringe diesen Track auf einem niedrigeren Pegel zurück.
 == it
 title: Registra più strati della tua voce su un telefono
 seo: Come stratificare le voci su un telefono con un breve loop
-desc: Prepara un loop vocale di due battute, aggiungi una seconda voce o un'armonia e scopri quale traccia copre le parole. Un'anteprima di PrismEncore.
-short: Registra una breve frase su una traccia. Lasciala ripetere mentre canti una seconda parte su un'altra traccia. Abbassa la seconda voce finché le parole della prima sono chiare. PrismEncore non è stato ancora rilasciato. Puoi provare l'esercizio ora con qualsiasi registratore che possa riprodurre una traccia mentre registra un'altra.
+desc: Prepara un loop vocale di due battute, aggiungi una seconda voce o un'armonia e scopri quale traccia copre le parole. Un esercizio per PrismEncore.
+short: Registra una breve frase su una traccia. Lasciala ripetere mentre canti una seconda parte su un'altra traccia. Abbassa la seconda voce finché le parole della prima sono chiare. PrismEncore è disponibile su iPhone e la versione Android è in fase di test. L’esercizio funziona anche con qualsiasi registratore che possa riprodurre una traccia mentre ne registra un’altra.
 # Crea spazio per la seconda voce
 Scegli una breve domanda tua che puoi dire comodamente in un solo respiro. Pronunciala su un ritmo costante di quattro movimenti, poi lascia quattro movimenti vuoti. Ripeti quel pattern alcune volte. Se devi affrettare l'ultima parola per tornare all'inizio, accorcia la frase.
 Per una prima registrazione, prova due battute di quattro movimenti a 80 movimenti al minuto. Ogni movimento dura tre quarti di secondo, quindi il loop dura sei secondi. Questo ti dà tre secondi per dire la frase e tre per rispondere.
@@ -121,22 +121,22 @@ Per una prima registrazione, prova due battute di quattro movimenti a 80 movimen
 # Raddoppia la frase o canta un'armonia?
 Per un raddoppio, canta le stesse note di nuovo in una registrazione separata. Abbina l'inizio delle vocali e la fine delle parole. Due esecuzioni leggermente diverse danno un suono diverso dall'aumentare una singola registrazione.
 Per un'armonia, mantieni la prima parte in riproduzione e prova una nota diversa contro la sua ultima vocale tenuta. Resta su quella vocale mentre ascolti come si adattano le due note. Una volta che ti piace il suono, rimetti la parola. Se le parole diventano confuse, prova invece a canticchiare l'armonia a bocca chiusa.
-# Cosa è previsto per PrismEncore
-PrismEncore è annunciato come gratuito, senza un livello Premium indicato per queste funzionalità. La versione annunciata offre fino a quattro tracce e loop di una, due o quattro battute a un tempo che scegli. Potrai silenziare una traccia, sentirla da sola, regolare il suo volume o registrarla di nuovo mantenendo le altre.
+# Cosa offre PrismEncore
+PrismEncore è gratuito e senza acquisti. Offre fino a quattro tracce e loop di una, due o quattro battute al tempo che scegli. Puoi silenziare una traccia, sentirla da sola, regolare il suo volume o registrarla di nuovo mantenendo le altre.
 L'allineamento automatico delle tracce lascerà ancora una sillaba tardiva dove l'hai cantata all'interno della frase. Il loop più lungo è di quattro battute, quindi pianifica una sezione breve. Vedi la [pagina PrismEncore](prismencore.html) per la disponibilità.
 ? Posso registrare senza cuffie?
 PrismEncore è progettato per rimuovere la riproduzione degli altoparlanti dalla tua registrazione. Controlla la seconda traccia da sola per tracce della prima. Le cuffie sono un'altra opzione.
 ? Perché sento due suoni S?
 I cantanti hanno terminato la parola in momenti leggermente diversi. Accorcia la S nella registrazione più silenziosa o lascia che solo la voce principale la pronunci.
 ? Posso mantenere le voci separate?
-Sì. Tracce WAV separate sono tra le opzioni di esportazione annunciate, insieme al mix completo.
+Sì. Puoi esportare tracce WAV separate, oltre al mix completo.
 ? Come faccio a sapere quale voce è troppo alta?
 Silenzia una traccia alla volta. Quando le parole diventano chiare, riporta quella traccia a un livello più basso.
 == pt
 title: Grave várias camadas da sua voz no celular
 seo: Como fazer camadas vocais no celular com loop curto
-desc: Planeje um loop vocal de dois compassos, adicione uma segunda tomada ou harmonia e ache a faixa que deixa as palavras difíceis de ouvir. Uma prévia do PrismEncore.
-short: Grave uma frase curta em uma faixa. Deixe-a repetir enquanto você canta uma segunda parte em outra faixa. Baixe a segunda voz até que as palavras da primeira estejam claras. O PrismEncore ainda não foi lançado. Você pode tentar o exercício agora com qualquer gravador que possa reproduzir uma faixa enquanto grava outra.
+desc: Planeje um loop vocal de dois compassos, adicione uma segunda tomada ou harmonia e ache a faixa que deixa as palavras difíceis de ouvir. Um exercício para o PrismEncore.
+short: Grave uma frase curta em uma faixa. Deixe-a repetir enquanto você canta uma segunda parte em outra faixa. Baixe a segunda voz até que as palavras da primeira estejam claras. O PrismEncore está disponível no iPhone e a versão para Android está em teste. O exercício também funciona com qualquer gravador que possa reproduzir uma faixa enquanto grava outra.
 # Deixe espaço para a segunda voz
 Escolha uma pergunta curta sua que você possa dizer confortavelmente em um só fôlego. Fale-a sobre um compasso de quatro tempos constante, depois deixe quatro tempos vazios. Repita esse padrão algumas vezes. Se você tiver que apressar a última palavra para voltar ao início, encurte a frase.
 Para uma primeira gravação, tente dois compassos de quatro tempos a 80 batidas por minuto. Cada tempo dura três quartos de segundo, então o loop dura seis segundos. Isso te dá três segundos para dizer a frase e três para respondê-la.
@@ -147,22 +147,22 @@ Para uma primeira gravação, tente dois compassos de quatro tempos a 80 batidas
 # Dobrar a frase ou cantar uma harmonia?
 Para dobrar, cante as mesmas notas novamente em uma tomada separada. Combine os inícios das vogais e os finais das palavras. Duas performances ligeiramente diferentes dão um som diferente de aumentar uma gravação.
 Para uma harmonia, mantenha a primeira parte tocando e tente uma nota diferente contra sua última vogal sustentada. Fique nessa vogal enquanto ouve como as duas notas se encaixam. Quando gostar do som, coloque a palavra de volta. Se as palavras ficarem confusas, tente fazer a harmonia de boca fechada.
-# O que está planejado para o PrismEncore
-O PrismEncore é anunciado como gratuito, sem nenhum nível Premium indicado para esses recursos. A versão anunciada oferece até quatro faixas e loops de um, dois ou quatro compassos em um tempo que você escolhe. Você poderá silenciar uma faixa, ouvi-la sozinha, ajustar seu volume ou gravá-la novamente mantendo as outras.
+# O que o PrismEncore oferece
+O PrismEncore é gratuito e sem compras. Ele oferece até quatro faixas e loops de um, dois ou quatro compassos no andamento que você escolher. Você pode silenciar uma faixa, ouvi-la sozinha, ajustar seu volume ou gravá-la novamente mantendo as outras.
 O alinhamento automático de faixas ainda deixará uma sílaba atrasada onde você a cantou dentro da frase. O loop mais longo é de quatro compassos, então planeje uma seção curta. Veja a [página do PrismEncore](prismencore.html) para disponibilidade.
 ? Posso gravar sem fones de ouvido?
 O PrismEncore foi projetado para remover a reprodução do alto-falante da sua tomada. Verifique a segunda faixa sozinha em busca de traços da primeira. Fones de ouvido são outra opção.
 ? Por que ouço dois sons S?
 As vozes terminaram a palavra em momentos um pouco diferentes. Encurte o S na tomada mais baixa ou deixe apenas a voz principal pronunciá-lo.
 ? Posso manter as vozes separadas?
-Sim. Faixas WAV separadas estão entre as opções de exportação anunciadas, junto com a mixagem completa.
+Sim. Você pode exportar faixas WAV separadas, além da mixagem completa.
 ? Como sei qual voz está muito alta?
 Silencie uma faixa de cada vez. Quando as palavras ficarem claras, traga essa faixa de volta em um nível mais baixo.
 == ar
 title: سجل عدة طبقات من صوتك على الهاتف
 seo: كيفية إضافة طبقات صوتية على الهاتف بتكرار قصير
-desc: خطط لتكرار صوتي من مازورتين، أضف تسجيلًا ثانيًا أو توافقًا واكتشف المسار الذي يجعل الكلمات غير واضحة. مقدمة عن PrismEncore.
-short: سجل عبارة قصيرة على مسار واحد. دعها تتكرر بينما تغني جزءًا ثانيًا على مسار آخر. اخفض صوت الصوت الثاني حتى تكون كلمات الأول واضحة. لم يُصدر PrismEncore بعد. يمكنك تجربة التمرين الآن بأي مسجل يمكنه تشغيل مسار واحد أثناء تسجيل آخر.
+desc: خطط لتكرار صوتي من مازورتين، أضف تسجيلًا ثانيًا أو توافقًا واكتشف المسار الذي يجعل الكلمات غير واضحة. تمرين لـ PrismEncore.
+short: سجل عبارة قصيرة على مسار واحد. دعها تتكرر بينما تغني جزءًا ثانيًا على مسار آخر. اخفض صوت الصوت الثاني حتى تكون كلمات الأول واضحة. PrismEncore متوفر على iPhone، ونسخة Android قيد الاختبار. ويمكن أداء التمرين أيضًا بأي مسجل يمكنه تشغيل مسار أثناء تسجيل آخر.
 # اترك مساحة للصوت الثاني
 اختر سؤالًا قصيرًا من كلامك يمكنك قوله بسهولة في نفس واحد. انطقه على عدٍّ رباعي ثابت، ثم اترك أربع نبضات فارغة. كرر هذا النمط عدة مرات. إذا اضطررت لتسريع الكلمة الأخيرة للعودة للبداية، قصّر الجملة.
 للتسجيل الأول، جرّب مازورتين بأربع نبضات بسرعة 80 نبضة في الدقيقة. كل نبضة تستغرق ثلاثة أرباع ثانية، لذا يستمر التكرار ست ثوانٍ. هذا يعطيك ثلاثًا لقول الجملة وثلاثًا للرد عليها.
@@ -173,22 +173,22 @@ short: سجل عبارة قصيرة على مسار واحد. دعها تتكر�
 # هل تضاعف الجملة بصوتك أم تغني هارموني؟
 للمضاعفة، غنِّ نفس النغمات مرة أخرى في تسجيل منفصل. طابق بدايات الحركات ونهايات الكلمات. أدائان مختلفان قليلاً يعطيان صوتًا مختلفًا عن رفع تسجيل واحد.
 للتوافق، اترك الجزء الأول يعمل وجرب نغمة مختلفة مع آخر حرف مدّ تطيله. التزم بتلك الحركة أثناء استماعك لكيفية توافق النغمتين. بمجرد إعجابك بالصوت، أعد الكلمة. إذا أصبحت الكلمات غير واضحة، جرّب همس التوافق بدلاً من ذلك.
-# ما المخطط لـ PrismEncore
-أعلن عن PrismEncore كمنتج مجاني، بدون مستوى Premium لهذه الميزات. النسخة المعلنة توفر حتى أربعة مسارات وتكرارات من مازورة واحدة أو اثنتين أو أربع بسرعة تختارها. ستتمكن من كتم مسار، سماعه وحده، ضبط حجمه أو إعادة تسجيله مع الحفاظ على المسارات الأخرى.
+# ما يقدمه PrismEncore
+PrismEncore مجاني وبلا أي مشتريات. يوفر حتى أربعة مسارات وتكرارات من مازورة واحدة أو اثنتين أو أربع بالسرعة التي تختارها. يمكنك كتم مسار، وسماعه وحده، وضبط حجمه أو إعادة تسجيله مع الحفاظ على المسارات الأخرى.
 حتى مع المحاذاة التلقائية للمسارات، سيبقى المقطع المتأخر حيث غنيته داخل الجملة. أطول تكرار هو أربع مازورات، لذا خطط لقسم قصير. انظر [صفحة PrismEncore](prismencore.html) للتوفر.
 ? هل يمكنني التسجيل بدون سماعات؟
 صُمم PrismEncore لإزالة تشغيل السماعات من تسجيلك. تحقق من المسار الثاني وحده لآثار الأول. استخدام السماعات خيار آخر.
 ? لماذا أسمع صوت S مزدوج؟
 أنهى المغنيان الكلمة في أوقات مختلفة قليلاً. قصّر الـ S في التسجيل الأهدأ أو دع الصوت الرئيسي فقط ينطقه.
 ? هل يمكنني إبقاء الأصوات منفصلة؟
-نعم. مسارات WAV المنفصلة من خيارات التصدير المعلنة، إلى جانب المزج الكامل.
+نعم. يمكنك تصدير مسارات WAV منفصلة، إضافة إلى المزج الكامل.
 ? كيف أعرف أي صوت مرتفع جدًا؟
 اكتم مسارًا واحدًا في كل مرة. عندما تصبح الكلمات واضحة، أعد ذلك المسار بمستوى أقل.
 == nl
 title: Neem meerdere lagen van je eigen stem op met een telefoon
 seo: Zang in lagen opnemen op je telefoon met een korte loop
-desc: Plan een zangloop van twee maten, voeg een tweede opname of harmonie toe en ontdek welke track de woorden overstemt. Een preview van PrismEncore.
-short: Neem een korte zin op één track. Laat hem herhalen terwijl je een tweede deel zingt op een andere track. Verlaag het volume van de tweede stem totdat de woorden van de eerste duidelijk hoorbaar zijn. PrismEncore is nog niet uitgebracht. Je kunt deze oefening nu proberen met elke recorder die één track afspeelt terwijl hij een andere opneemt.
+desc: Plan een zangloop van twee maten, voeg een tweede opname of harmonie toe en ontdek welke track de woorden overstemt. Een oefening voor PrismEncore.
+short: Neem een korte zin op één track. Laat hem herhalen terwijl je een tweede deel zingt op een andere track. Verlaag het volume van de tweede stem totdat de woorden van de eerste duidelijk hoorbaar zijn. PrismEncore is beschikbaar op iPhone en de Android-versie wordt getest. De oefening werkt ook met elke recorder die één track kan afspelen terwijl hij een andere opneemt.
 # Maak ruimte voor de tweede stem
 Kies een korte vraag die je comfortabel in één adem kunt zeggen. Zeg hem op een gelijkmatige telling van vier, laat dan vier tellen leeg. Herhaal dit patroon een paar keer. Als je het laatste woord moet haasten om terug naar het begin te komen, maak de zin dan korter.
 Neem voor je eerste opname twee maten van vier tellen bij 80 tellen per minuut. Elke tel duurt drie kwart seconde, dus de loop duurt zes seconden. Dat geeft je drie seconden om de zin te zeggen en drie om hem te beantwoorden.
@@ -199,22 +199,22 @@ Neem voor je eerste opname twee maten van vier tellen bij 80 tellen per minuut. 
 # De zin verdubbelen of een harmonie zingen?
 Zing voor een dubbeling dezelfde noten opnieuw in een aparte opname. Stem het begin van de klinkers en het einde van de woorden op elkaar af. Twee licht verschillende uitvoeringen geven een ander geluid dan het verhogen van één opname.
 Voor een harmonie, laat het eerste deel spelen en probeer een andere noot tegen de laatste vastgehouden klinker. Blijf op die klinker terwijl je luistert hoe de twee noten passen. Als het geluid je bevalt, voeg het woord dan weer toe. Als de woorden modderig worden, neurie de harmonie dan in plaats van haar te zingen.
-# Wat is gepland voor PrismEncore
-PrismEncore wordt aangekondigd als gratis, zonder vermelde Premium-versie voor deze functies. De aangekondigde versie biedt tot vier tracks en loops van één, twee of vier maten bij een tempo naar keuze. Je kunt een track dempen, alleen horen, het volume aanpassen of opnieuw opnemen terwijl je de anderen behoudt.
+# Wat PrismEncore biedt
+PrismEncore is gratis en zonder aankopen. De app biedt tot vier tracks en loops van één, twee of vier maten in een tempo naar keuze. Je kunt een track dempen, apart beluisteren, het volume aanpassen of opnieuw opnemen terwijl je de andere behoudt.
 Automatische trackuitlijning laat een late lettergreep nog steeds achter waar je hem binnen de zin zong. De langste loop is vier maten, dus plan een kort deel. Zie de [PrismEncore pagina](prismencore.html) voor beschikbaarheid.
 ? Kan ik opnemen zonder koptelefoon?
 PrismEncore is ontworpen om het geluid van de speaker uit je opname te halen. Controleer de tweede track apart op resten van de eerste. Een koptelefoon is een andere optie.
 ? Waarom hoor ik twee S-klanken?
 De zangers eindigden het woord op licht verschillende tijdstippen. Kort de S in de zachtste opname in of laat alleen de lead-stem hem uitspreken.
 ? Kan ik de stemmen gescheiden houden?
-Ja. Gescheiden WAV-tracks behoren tot de aangekondigde exportopties, samen met de volledige mix.
+Ja. Je kunt aparte WAV-tracks exporteren, en ook de volledige mix.
 ? Hoe weet ik welke stem te luid is?
 Demp één track tegelijk. Als de woorden duidelijk worden, breng die track terug op een lager niveau.
 == pl
 title: Nagraj kilka warstw własnego głosu na telefonie
 seo: Jak nakładać wokale na telefonie krótką pętlą
-desc: Zaplanuj dwutaktową pętlę wokalu, dodaj drugie podejście lub harmonię i znajdź ścieżkę, w którym słowa są trudne do usłyszenia. Zapowiedź PrismEncore.
-short: Nagraj krótką frazę na jednej ścieżce. Pozwól jej się powtarzać, podczas gdy nagrywasz drugą część na innej ścieżce. Ściszaj drugi głos, aż słowa pierwszego będą wyraźne. PrismEncore nie został jeszcze wydany. Możesz wypróbować ćwiczenie teraz za pomocą dowolnego rejestratora, który odtwarza jedną ścieżkę podczas nagrywania drugiej.
+desc: Zaplanuj dwutaktową pętlę wokalu, dodaj drugie podejście lub harmonię i znajdź ścieżkę, w której słowa są trudne do usłyszenia. Ćwiczenie do PrismEncore.
+short: Nagraj krótką frazę na jednej ścieżce. Pozwól jej się powtarzać, podczas gdy nagrywasz drugą część na innej ścieżce. Ściszaj drugi głos, aż słowa pierwszego będą wyraźne. PrismEncore jest dostępny na iPhone’a, a wersja na Androida jest w fazie testów. Ćwiczenie można też wykonać na dowolnym rejestratorze, który odtwarza jedną ścieżkę podczas nagrywania drugiej.
 # Zrób miejsce na drugi głos
 Wybierz krótkie pytanie, które możesz wypowiedzieć swobodnie w jednym oddechu. Wypowiedz je do równego liczenia na cztery, a następnie pozostaw cztery uderzenia puste. Powtórz ten wzór kilka razy. Jeśli musisz przyspieszyć ostatnie słowo, aby wrócić do początku, skróć zdanie.
 Na pierwsze nagranie spróbuj dwóch taktów po cztery uderzenia w tempie 80 uderzeń na minutę. Każde uderzenie trwa trzy czwarte sekundy, więc pętla trwa sześć sekund. To daje ci trzy sekundy na wypowiedzenie frazy i trzy na odpowiedź.
@@ -225,22 +225,22 @@ Na pierwsze nagranie spróbuj dwóch taktów po cztery uderzenia w tempie 80 ude
 # Podwój linię czy zaśpiewaj harmonię?
 W przypadku podwojenia, zaśpiewaj te same nuty ponownie w osobnym podejściu. Dopasuj początki samogłosek i końcówki słów. Dwa nieco różne wykonania dają inny efekt niż podniesienie głośności jednego nagrania.
 W przypadku harmonii, utrzymuj odtwarzanie pierwszej części i spróbuj innej nuty wobec jej ostatniej utrzymywanej samogłoski. Zostań na tej samogłosce, podczas gdy słuchasz, jak dwie nuty do siebie pasują. Gdy podoba ci się brzmienie, wróć ze słowem. Jeśli słowa stają się nieczytelne, spróbuj zamiast tego buczeć harmonię.
-# Co zaplanowano dla PrismEncore
-PrismEncore jest zapowiedziany jako darmowy, bez wymienionego poziomu Premium dla tych funkcji. Zapowiedziana wersja oferuje do czterech ścieżek i pętle jednego, dwóch lub czterech taktów w wybranym przez ciebie tempie. Będziesz mógł wyciszyć ścieżkę, słuchać jej solo, regulować jej głośność lub nagrać ją ponownie, zachowując pozostałe.
+# Co oferuje PrismEncore
+PrismEncore jest darmowy i bez zakupów. Oferuje do czterech ścieżek i pętle jednego, dwóch lub czterech taktów w wybranym tempie. Możesz wyciszyć ścieżkę, słuchać jej solo, regulować jej głośność lub nagrać ją ponownie, zachowując pozostałe.
 Automatyczne wyrównanie ścieżek nadal pozostawi spóźnioną sylabę tam, gdzie ją zaśpiewałeś w ramach frazy. Najdłuższa pętla to cztery takty, więc zaplanuj krótki fragment. Zobacz stronę [PrismEncore](prismencore.html) aby sprawdzić dostępność.
 ? Czy mogę nagrywać bez słuchawek?
 PrismEncore jest zaprojektowany tak, aby usunąć odtwarzanie z głośnika z twojego nagrania. Sprawdź drugą ścieżkę osobno pod kątem śladów pierwszej. Słuchawki są inną opcją.
 ? Dlaczego słyszę dwa dźwięki S?
 Wokaliści zakończyli słowo w nieco innym czasie. Skróć dźwięk S na cichszym nagraniu lub pozwól tylko głównemu głosowi go wymawiać.
 ? Czy mogę zachować głosy oddzielnie?
-Tak. Oddzielne pliki WAV są wśród zapowiedzianych opcji eksportu, wraz z pełnym miksem.
+Tak. Możesz wyeksportować osobne ścieżki WAV, a także pełny miks.
 ? Skąd mam wiedzieć, który głos jest za głośny?
 Wyciszaj jedną ścieżkę po drugiej. Gdy słowa staną się wyraźne, przywróć tę ścieżkę na niższym poziomie.
 == ru
 title: Запишите несколько голосовых дорожек на телефоне
 seo: Как наслоить вокал на телефоне с короткой петлей
-desc: Запланируйте двухтактовый вокальный луп, добавьте второй дубль или гармонию и найдите дорожку, где слова плохо слышны. Превью PrismEncore.
-short: Запишите короткую фразу на одну дорожку. Пусть она повторяется, пока вы поете вторую часть на другой. Уменьшите громкость второго голоса, чтобы слова первого были четкими. PrismEncore еще не выпущен. Вы можете попробовать упражнение сейчас с любым диктофоном, который может воспроизводить одну дорожку при записи другой.
+desc: Запланируйте двухтактовый вокальный луп, добавьте второй дубль или гармонию и найдите дорожку, где слова плохо слышны. Упражнение для PrismEncore.
+short: Запишите короткую фразу на одну дорожку. Пусть она повторяется, пока вы поете вторую часть на другой. Уменьшите громкость второго голоса, чтобы слова первого были четкими. PrismEncore доступен на iPhone, а версия для Android проходит тестирование. Упражнение можно выполнить и с любым диктофоном, который воспроизводит одну дорожку во время записи другой.
 # Освободите место для второго голоса
 Выберите короткий вопрос, который вы можете произнести комфортно за один вдох. Произнесите его под ровный четырехдолевой счет, затем оставьте четыре доли пустыми. Повторите этот узор несколько раз. Если вам приходится торопиться с последним словом, чтобы вернуться к началу, сократите предложение.
 Для первой записи попробуйте два такта по четыре доли со скоростью 80 долей в минуту. Каждая доля длится три четверти секунды, поэтому петля длится шесть секунд. Это дает вам три секунды на произнесение строки и три секунды на ответ.
@@ -251,22 +251,22 @@ short: Запишите короткую фразу на одну дорожку
 # Дублировать строку или петь гармонию?
 Для дубля пойте те же ноты снова в отдельном дубле. Совместите начало гласных и конец слов. Два немного разных исполнения дают другой звук, чем просто увеличение громкости одной записи.
 Для гармонии продолжайте играть первую часть и попробуйте другую ноту на фоне ее последней удерживаемой гласной. Держитесь этой гласной, пока слушаете, как две ноты сочетаются. Как только звук понравится, верните слово. Если слова становятся неразборчивыми, попробуйте прогудеть гармонию вместо этого.
-# Что запланировано для PrismEncore
-PrismEncore объявлен как бесплатный, без уровня Premium для этих функций. Объявленная версия предлагает до четырех дорожек и петли одного, двух или четырех тактов с выбранной вами скоростью. Вы сможете отключить дорожку, прослушать ее отдельно, регулировать громкость или перезаписывать ее, сохраняя остальные.
+# Что предлагает PrismEncore
+PrismEncore бесплатен и не содержит покупок. В нём до четырёх дорожек и петли в один, два или четыре такта в выбранном темпе. Вы можете отключить дорожку, прослушать её отдельно, отрегулировать громкость или перезаписать её, сохраняя остальные.
 Автоматическое выравнивание дорожек не уберет опоздание слога: он останется там, где вы его спели внутри фразы. Самая длинная петля — четыре такта, поэтому планируйте короткий раздел. См. [страницу PrismEncore](prismencore.html) о доступности.
 ? Можно ли записывать без наушников?
 PrismEncore разработан, чтобы исключить воспроизведение с динамиков из вашей записи. Проверьте вторую дорожку отдельно на следы первой. Наушники — ещё один вариант.
 ? Почему я слышу два звука S?
 Певцы закончили слово в немного разное время. Сократите звук S на тихом дубле или позвольте только ведущему голосу произнести его.
 ? Можно ли сохранить голоса отдельно?
-Да. Отдельные WAV-треки входят в объявленные варианты экспорта, наряду с полным миксом.
+Да. Можно экспортировать отдельные WAV-треки, а также полный микс.
 ? Как узнать, какой голос слишком громкий?
 Отключите одну дорожку за раз. Когда слова станут четкими, верните эту дорожку на более низком уровне.
 == tr
 title: Telefonunda kendi sesini birkaç katmanla kaydet
 seo: Kısa bir döngüyle telefonda vokalleri nasıl katmanlarsın
-desc: İki ölçülük bir vokal döngüsü planla, ikinci bir kayıt veya armoni ekle ve kelimelerin duyulmasını zorlaştıran parçayı bul. PrismEncore'dan bir önizleme.
-short: Tek bir parçada kısa bir cümle kaydet. Tekrarlarken başka bir parçaya ikinci kısmını söyle. İlk sesin kelimeleri net olana kadar ikinci sesi kıs. PrismEncore henüz yayınlanmadı. Şimdi, bir parçayı çalarken diğerini kaydedebilen herhangi bir kayıt cihazıyla alıştırmayı deneyebilirsin.
+desc: İki ölçülük bir vokal döngüsü planla, ikinci bir kayıt veya armoni ekle ve kelimelerin duyulmasını zorlaştıran parçayı bul. PrismEncore için bir alıştırma.
+short: Tek bir parçada kısa bir cümle kaydet. Tekrarlarken başka bir parçaya ikinci kısmını söyle. İlk sesin kelimeleri net olana kadar ikinci sesi kıs. PrismEncore iPhone’da kullanılabilir, Android sürümü ise test aşamasında. Alıştırma, bir parçayı çalarken diğerini kaydedebilen herhangi bir kayıt cihazıyla da yapılabilir.
 # İkinci ses için yer aç
 Tek nefeste rahatça söyleyebileceğin, kendi sözlerinle kısa bir soru seç. Onu sabit bir dörtlü sayımın üzerinde söyle, sonra dört vuruş boş bırak. Bu deseni birkaç kez tekrarla. Son kelimeye yetişmek için acele etmen gerekiyorsa, cümleyi kısalt.
 İlk kayıt için 80 vuruş/dakika hızında iki ölçü dört vuruş dene. Her vuruş saniyenin dörtte üçü kadar sürer, böylece döngü altı saniye olur. Bu, cümleyi söylemek için üç saniye ve cevaplamak için üç saniye verir.
@@ -277,22 +277,22 @@ Tek nefeste rahatça söyleyebileceğin, kendi sözlerinle kısa bir soru seç. 
 # Cümleyi ikinci kez mi söylemeli, yoksa armoni mi?
 Double için, ayrı bir kayıtta aynı notaları tekrar söyle. Ünlülerin başlarını ve kelimelerin sonlarını eşle. Hafifçe farklı iki performans, tek bir kaydı yükseltmekten farklı bir ses verir.
 Armoni için, ilk parçayı çalmaya devam et ve son tuttuğu ünlüyle farklı bir nota dene. İki notanın nasıl uyduğunu dinlerken o ünlüde kal. Sesi beğendiğinde kelimeyi geri koy. Kelimeler bulanıklaşırsa, bunun yerine armoniyi mırıldanmayı dene.
-# PrismEncore için planlananlar
-PrismEncore, bu özellikler için Premium katmanı listelenmeden ücretsiz olarak duyuruldu. Duyurulan sürüm, seçtiğin bir tempoda bir, iki veya dört ölçülük döngüler ve en fazla dört parça sunar. Diğerlerini korurken bir parçayı susturabilir, onu yalnız duyabilir, sesini ayarlayabilir veya tekrar kaydedebilirsin.
+# PrismEncore neler sunuyor
+PrismEncore ücretsizdir ve satın alma içermez. Seçtiğin tempoda bir, iki veya dört ölçülük döngüler ve en fazla dört parça sunar. Diğerlerini korurken bir parçayı susturabilir, onu yalnız duyabilir, sesini ayarlayabilir veya tekrar kaydedebilirsin.
 Otomatik parça hizalama, cümle içinde söylediğin geç bir heceyi orada bırakacaktır. En uzun döngü dört ölçüdür, kısa bir bölüm planla. Kullanılabilirlik için [PrismEncore sayfasına](prismencore.html) bak.
 ? Kulaklıksız kayıt yapabilir miyim?
 PrismEncore, hoparlörden çalan sesi kaydından çıkarmak için tasarlandı. İkinci parçayı tek başına dinleyip birinciden iz kalıp kalmadığını kontrol et. Kulaklık başka bir seçenektir.
 ? İki S sesi duyuyorum, neden?
 Şarkıcılar kelimeyi biraz farklı zamanlarda bitirdi. Daha sessiz kayıtta S'yi kısalt veya sadece baş sesin onu telaffuz etmesine izin ver.
 ? Sesleri ayrı tutabilir miyim?
-Evet. Ayrı WAV parçaları, tam karışımın yanı sıra duyurulan dışa aktarma seçenekleri arasındadır.
+Evet. Ayrı WAV parçalarını ve tam karışımı dışa aktarabilirsin.
 ? Hangi sesin çok yüksek olduğunu nasıl anlarım?
 Bir seferde bir parçayı sustur. Kelimeler netleştiğinde, o parçayı daha düşük seviyede geri getir.
 == id
 title: Rekam beberapa lapisan suara Anda sendiri di ponsel
 seo: Cara berlapis vokal di ponsel dengan loop pendek
-desc: Rencanakan loop vokal dua birama, tambahkan rekaman kedua atau harmoni dan temukan trek yang membuat kata-kata sulit didengar. Pratinjau PrismEncore.
-short: Rekam frasa pendek di satu trek. Biarkan itu berulang sementara Anda bernyanyi bagian kedua ke trek lain. Turunkan suara kedua hingga kata-kata dari suara pertama jelas. PrismEncore belum dirilis. Anda dapat mencoba latihan ini sekarang dengan perekam apa pun yang dapat memutar satu trek sambil merekam trek lain.
+desc: Rencanakan loop vokal dua birama, tambahkan rekaman kedua atau harmoni dan temukan trek yang membuat kata-kata sulit didengar. Latihan untuk PrismEncore.
+short: Rekam frasa pendek di satu trek. Biarkan itu berulang sementara Anda bernyanyi bagian kedua ke trek lain. Turunkan suara kedua hingga kata-kata dari suara pertama jelas. PrismEncore tersedia di iPhone, dan versi Android sedang diuji. Latihan ini juga bisa dilakukan dengan perekam apa pun yang dapat memutar satu trek sambil merekam trek lain.
 # Buat ruang untuk suara kedua
 Pilih pertanyaan pendek dari Anda sendiri yang dapat Anda ucapkan dengan nyaman dalam satu napas. Ucapkan itu di atas hitungan empat yang stabil, lalu tinggalkan empat ketukan kosong. Ulangi pola itu beberapa kali. Jika Anda harus terburu-buru dengan kata terakhir untuk kembali ke awal, pendekkan kalimatnya.
 Untuk rekaman pertama, coba dua birama empat ketukan pada 80 ketukan per menit. Setiap ketukan berlangsung tiga perempat detik, sehingga loop berlangsung enam detik. Itu memberi Anda tiga detik untuk mengucapkan baris dan tiga detik untuk menjawabnya.
@@ -303,22 +303,22 @@ Untuk rekaman pertama, coba dua birama empat ketukan pada 80 ketukan per menit. 
 # Gandakan baris atau nyanyikan harmoni?
 Untuk pengulangan, nyanyikan nada yang sama lagi dalam rekaman terpisah. Cocokkan awal vokal dan akhir kata-kata. Dua penampilan yang sedikit berbeda memberikan suara yang berbeda dari menaikkan satu rekaman.
 Untuk harmoni, pertahankan bagian pertama bermain dan coba nada berbeda terhadap vokal terakhir yang dipegang. Tetap pada vokal itu saat Anda mendengarkan bagaimana dua nada cocok. Setelah Anda menyukai suaranya, masukkan kembali kata-katanya. Jika kata-kata menjadi buram, coba dengungkan harmoninya sebagai gantinya.
-# Apa yang direncanakan untuk PrismEncore
-PrismEncore diumumkan sebagai gratis, tanpa tingkat Premium yang terdaftar untuk fitur-fitur ini. Versi yang diumumkan menawarkan hingga empat trek dan loop satu, dua atau empat birama pada tempo pilihan Anda. Anda akan dapat membisukan trek, mendengarkannya saja, menyesuaikan volumenya atau merekamnya lagi sambil mempertahankan yang lain.
+# Yang ditawarkan PrismEncore
+PrismEncore gratis tanpa pembelian. Aplikasi ini menawarkan hingga empat trek dan loop satu, dua atau empat birama pada tempo pilihan Anda. Anda bisa membisukan trek, mendengarkannya saja, menyesuaikan volumenya atau merekamnya lagi sambil mempertahankan yang lain.
 Penjajaran trek otomatis masih akan meninggalkan suku kata terlambat di mana Anda menyanyikannya dalam frasa. Loop terpanjang adalah empat birama, jadi rencanakan bagian pendek. Lihat [halaman PrismEncore](prismencore.html) untuk ketersediaan.
 ? Bisakah saya merekam tanpa headphone?
 PrismEncore dirancang untuk menghilangkan pemutaran speaker dari rekaman Anda. Periksa trek kedua saja untuk jejak trek pertama. Headphone adalah opsi lain.
 ? Mengapa saya mendengar dua suara S?
 Para penyanyi mengakhiri kata pada waktu yang sedikit berbeda. Pendekkan S pada rekaman yang lebih pelan atau biarkan hanya suara utama yang mengucapkannya.
 ? Bisakah saya menjaga suara tetap terpisah?
-Ya. Trek WAV terpisah adalah di antara opsi ekspor yang diumumkan, bersama dengan mix penuh.
+Ya. Anda bisa mengekspor trek WAV terpisah, juga mix penuh.
 ? Bagaimana saya tahu suara mana yang terlalu keras?
 Bisukan satu trek pada satu waktu. Ketika kata-kata menjadi jelas, kembalikan trek itu pada level yang lebih rendah.
 == ja
 title: 携帯電話で自分の声を何層にも録音する
 seo: 短いループで携帯ボカルを重ねる方法
-desc: 2小節のボーカルループを計画し、2番目のテイクやハーモニーを追加して、言葉が聞き取りにくくなるトラックを見つける。PrismEncoreのプレビューです。
-short: 1つのトラックに短いフレーズを録音します。ループ中に別のトラックで2番目のパートを歌います。1つ目の声の言葉がはっきり聞こえるまで、2番目の声を下げます。PrismEncoreはまだリリースされていません。1トラックを再生しながら別のトラックを録音できるレコーダーで、今すぐこの練習を試すことができます。
+desc: 2小節のボーカルループを計画し、2番目のテイクやハーモニーを追加して、言葉が聞き取りにくくなるトラックを見つける。PrismEncore向けの練習です。
+short: 1つのトラックに短いフレーズを録音します。ループ中に別のトラックで2番目のパートを歌います。1つ目の声の言葉がはっきり聞こえるまで、2番目の声を下げます。PrismEncoreはiPhoneで利用でき、Android版はテスト中です。この練習は、1トラックを再生しながら別のトラックを録音できるレコーダーでもできます。
 # 2番目の声のスペースを作る
 自分の短い質問を選び、一息で楽に言えるものを選びます。一定の4拍でそれを話し、その後4拍空けます。そのパターンを数回繰り返します。最初の言葉に戻るために最後の言葉を急ぐ必要がある場合は、文を短くしてください。
 最初の録音では、80ビート/分の4拍×2小節を試してください。各拍は3/4秒続くので、ループは6秒間続きます。これで、セリフを言うのに3秒、答えるのに3秒が与えられます。
@@ -329,22 +329,22 @@ short: 1つのトラックに短いフレーズを録音します。ループ中
 # 声を重ねるかハーモニーを歌うか？
 ダブルの場合、別のテイクで同じ音を再度歌います。母音の始まりと言葉の終わりを合わせます。わずかに異なる2つのパフォーマンスは、1つの録音を上げるのとは異なる音を提供します。
 ハーモニーの場合、最初のパートを再生したまま、その最後の維持母音に対して異なる音を試してください。2つの音がどのように適合するかを聴きながら、その母音に留まります。音が気に入ったら、言葉を戻します。言葉が濁る場合は、代わりにハーモニーをハミングしてみてください。
-# PrismEncoreで計画されているもの
-PrismEncoreは無料として発表されており、これらの機能に対してプレミアムティアはリストされていません。発表されたバージョンでは、最大4トラックと、選択したテンポで1、2、または4小節のループが提供されます。トラックをミュートし、それを単独で聴き、音量を調整したり、他のトラックを保ったまま再録音したりできるようになります。
+# PrismEncoreでできること
+PrismEncoreは無料で、購入はありません。最大4トラックと、選んだテンポで1、2、または4小節のループが使えます。トラックのミュート、単独再生、音量調整、ほかのトラックを残したままの録り直しができます。
 トラックの自動位置合わせをしても、フレーズの中で遅れて歌った音節は遅れたまま残ります。ループは最長4小節なので、短い部分を考えておきましょう。公開状況は[PrismEncoreのページ](prismencore.html)をご覧ください。
 ? ヘッドホンなしで録音できますか？
 PrismEncoreは、スピーカーから出る再生音を録音から取り除くように設計されています。2番目のトラックを単独で聴いて、1番目の音が残っていないか確認してください。ヘッドホンを使う方法もあります。
 ? なぜ2つのS音が聞こえるのですか？
 歌手は言葉をわずかに異なる時間で終了しました。静かなテイクのSを短くするか、リードボイスのみが発音するようにします。
 ? 声を別々に保つことができますか？
-はい。個別のWAVトラックは、完全なミックスとともに発表されたエクスポートオプションの一部です。
+はい。個別のWAVトラックと、全体のミックスを書き出せます。
 ? どの声が大きすぎるかどうわかりますか？
 トラックを1つずつミュートします。言葉がはっきりしたら、そのトラックを低いレベルで戻します。
 == ko
 title: 스마트폰으로 내 목소리 여러 레이어 녹음하기
 seo: 짧은 구간 반복으로 스마트폰 보컬 레이어링 방법
-desc: 2마디 보컬 루프를 계획하고 두 번째 테이크나 하모니를 추가해 가사가 잘 안 들리는 트랙을 찾습니다. PrismEncore 미리보기입니다.
-short: 한 트랙에 짧은 구절을 녹음합니다. 반복되는 동안 다른 트랙으로 두 번째 파트를 부릅니다. 첫 번째 목소리의 가사가 선명해질 때까지 두 번째 음성을 낮춥니다. PrismEncore는 아직 출시되지 않았습니다. 한 트랙을 재생하며 다른 트랙을 녹음할 수 있는 레코더로 지금 연습해 보세요.
+desc: 2마디 보컬 루프를 계획하고 두 번째 테이크나 하모니를 추가해 가사가 잘 안 들리는 트랙을 찾습니다. PrismEncore를 위한 연습입니다.
+short: 한 트랙에 짧은 구절을 녹음합니다. 반복되는 동안 다른 트랙으로 두 번째 파트를 부릅니다. 첫 번째 목소리의 가사가 선명해질 때까지 두 번째 음성을 낮춥니다. PrismEncore는 iPhone에서 사용할 수 있으며 Android 버전은 테스트 중입니다. 한 트랙을 재생하며 다른 트랙을 녹음할 수 있는 레코더로도 연습할 수 있습니다.
 # 두 번째 목소리를 위한 공간 만들기
 한 숨에 편안하게 말할 수 있는 짧은 질문을 정하세요. 일정한 4박자에 말한 후, 4박자만큼 비워둡니다. 그 패턴을 몇 번 반복합니다. 마지막 단어를 급하게 말해 시작점으로 돌아가야 한다면 문장을 줄입니다.
 첫 녹음은 분당 80박으로 4박자 2마디를 시도하세요. 박당 3/4초이므로 루프는 6초입니다. 문장을 말하고 답하는 데 각각 3초씩 주어집니다.
@@ -355,22 +355,22 @@ short: 한 트랙에 짧은 구절을 녹음합니다. 반복되는 동안 다�
 # 문장을 겹쳐서 부를까요, 하모니를 부를까요?
 겹쳐 부르려면 별도의 테이크에서 같은 음정을 다시 부릅니다. 모음의 시작과 단어 끝을 맞춥니다. 약간 다른 두 연주는 하나의 녹음을 키우는 것과 다른 소리를 줍니다.
 하모니를 부르려면 첫 번째 파트가 재생되는 동안 마지막 모음에 다른 음정을 시도합니다. 두 음이 어떻게 어울리는지 들으며 그 모음을 유지하세요. 소리가 마음에 들면 단어를 다시 넣습니다. 가사가 흐려지면 대신 하모니를 허밍해 보세요.
-# PrismEncore의 계획된 기능
-PrismEncore는 무료이며, 이 기능에 대한 프리미엄 등급은 없습니다. 발표된 버전은 최대 4개 트랙과 선택한 템포의 1, 2, 4마디 루프를 제공합니다. 다른 트랙을 유지한 채로 트랙을 음소거하거나, 혼자 듣거나, 볼륨 조정 또는 다시 녹음할 수 있습니다.
+# PrismEncore의 기능
+PrismEncore는 무료이며 구매 항목이 없습니다. 최대 4개 트랙과 선택한 템포의 1, 2, 4마디 루프를 제공합니다. 다른 트랙을 유지한 채로 트랙을 음소거하거나, 혼자 듣거나, 볼륨을 조정하거나 다시 녹음할 수 있습니다.
 자동 트랙 정렬은 문장 내에서 부른 늦은 음절을 그대로 남깁니다. 가장 긴 루프는 4마디이므로 짧은 구간을 계획하세요. 가용성은 [PrismEncore 페이지](prismencore.html)를 참조하세요.
 ? 헤드폰 없이 녹음할 수 있나요?
 PrismEncore는 스피커로 나오는 재생음을 녹음에서 제거하도록 설계되었습니다. 두 번째 트랙만 따로 들어 첫 번째 트랙의 흔적이 있는지 확인하세요. 헤드폰을 쓰는 방법도 있습니다.
 ? S 소리가 두 개 들리는 이유는 무엇인가요?
 두 목소리가 단어를 조금 다른 시점에 끝냈기 때문입니다. 조용한 테이크에서 S를 줄이거나 리드 보이스만 발음하게 하세요.
 ? 목소리를 분리해서 유지할 수 있나요?
-네. 별도의 WAV 트랙은 전체 믹스와 함께 발표된 내보내기 옵션 중 하나입니다.
+네. 별도의 WAV 트랙과 전체 믹스를 내보낼 수 있습니다.
 ? 어떤 목소리가 너무 큰지 어떻게 알 수 있나요?
 트랙을 하나씩 음소거합니다. 가사가 선명해질 때, 그 트랙의 볼륨을 낮춰서 다시 가져옵니다.
 == zh
 title: 用手机录制多层自己的声音
 seo: 如何在手机上用短循环叠加人声
-desc: 规划两小节的人声循环，加入第二遍或和声，并找到让歌词模糊的音轨。PrismEncore预览版。
-short: 在一条音轨上录制短句。让它循环，同时在另一条音轨唱第二部分。降低第二声直到第一个声部的歌词清晰。PrismEncore尚未发布。你现在可用任何能边播边录的录音机尝试此练习。
+desc: 规划两小节的人声循环，加入第二遍或和声，并找到让歌词模糊的音轨。适用于 PrismEncore 的练习。
+short: 在一条音轨上录制短句。让它循环，同时在另一条音轨唱第二部分。降低第二声直到第一个声部的歌词清晰。PrismEncore 已登陆 iPhone，Android 版本正在测试中。任何能边播边录的录音机也可以做这个练习。
 # 为第二声留出空间
 选一个你自己能一口气舒适说出的短句。以稳定的四拍节奏说出它，然后留空四拍。重复几次该模式。如果必须赶最后一个字才能回到开头，缩短句子。
 首次录制，尝试80 BPM下两小节四拍。每拍持续0.75秒，所以循环长六秒。这给你三秒说词和三秒回答的空间。
@@ -381,14 +381,14 @@ short: 在一条音轨上录制短句。让它循环，同时在另一条音轨�
 # 叠加双声还是唱和声？
 对于双声，在单独一遍中再次唱相同的音符。匹配元音的开头和单词的结尾。两次略有不同的演绎比单纯提高一个录音音量带来不同声音。
 对于和声，保持第一部分播放并对着它最后那个拖长的元音试唱另一个音。在听两个音符如何契合时保持该元音。一旦喜欢声音，再把词加回去。如果歌词变浑浊，尝试哼唱和声代替。
-# PrismEncore的计划内容
-PrismEncore宣布为免费，未列出这些功能的高级版。公告版本提供最多四音轨和一、二或四小节的循环，速度由你定。你将能静音一音轨，只听它，调整音量或在保留其他时重录。
+# PrismEncore 能做什么
+PrismEncore 免费，没有任何购买项目。它提供最多四条音轨以及一、二或四小节的循环，速度由你定。你可以将某条音轨静音、单独收听、调整音量，或在保留其他音轨的同时重录。
 即使自动对齐音轨，你在乐句里唱晚了的音节仍然是晚的。循环最长四小节，所以请安排短一点的段落。是否已经推出，请看[PrismEncore页面](prismencore.html)。
 ? 我能不用耳机录制吗？
 PrismEncore设计为从你的录音中移除扬声器回放。单独检查第二音轨是否有第一音轨的痕迹。耳机是另一种选择。
 ? 为什么我听到两个S音？
 歌手结束单词的时间略有不同。缩短较安静一遍的S，或只让主唱发出它。
 ? 我能保持声音分离吗？
-可以。单独的WAV音轨是公告的导出选项之一，还有完整混音。
+可以。你可以导出单独的 WAV 音轨，也可以导出完整混音。
 ? 我怎么知道哪个声音太大？
 一次静音一个音轨。当歌词清晰时，以较低电平将该音轨带回。
