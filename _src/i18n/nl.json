@@ -604,6 +604,12 @@
 "Today's session: 10 guided minutes with the tuner, intonation, rhythm and the metronome": "Sessie van vandaag: 10 begeleide minuten met de stemmer, zuiverheid, ritme en de metronoom",
 "Metronome: the start button now stays visible on small screens and with large text": "Metronoom: de startknop blijft zichtbaar op kleine schermen en met grote tekst",
 "Fixed: exercise instructions and buttons were cut off with large text": "Opgelost: instructies en knoppen van de oefeningen werden afgekapt bij grote tekst",
-"Fixed: note names in Polish (H and B♭) and the word “Stemmer” in Dutch": "Opgelost: de notennamen in het Pools (H en B♭) en het woord ‘Stemmer’ in het Nederlands",
-"Fixed: the microphone can be allowed again after a refusal, and Studio Pass says right away if Google Play isn’t responding": "Opgelost: na een weigering kun je de microfoon weer toestaan; Studio Pass meldt het meteen als Google Play niet reageert"
+"Fixed: note names in Polish (H and B♭)": "Opgelost: de notennamen in het Pools (H en B♭)",
+"Fixed: the microphone can be allowed again after a refusal, and Studio Pass says right away if Google Play isn’t responding": "Opgelost: na een weigering kun je de microfoon weer toestaan; Studio Pass meldt het meteen als Google Play niet reageert",
+"features.android_live": "Beschikbaar",
+"features.ios_soon": "Binnenkort",
+"Fixed: Gentle wake-up now also rings after your phone restarts, even if it is still locked": "Opgelost: ‘Zacht wakker worden’ gaat nu ook af nadat je telefoon opnieuw is opgestart, zelfs als die nog vergrendeld is",
+"Fixed: the alarm also rings during a call, or if you open the app just as it is due to go off": "Opgelost: de wekker gaat ook af tijdens een telefoongesprek of als je de app precies op de wektijd opent",
+"features.news": "Nieuw",
+"In Settings: write to the studio, or delete previously separated instruments. If the microphone can't start, the app now says so": "In Instellingen: schrijf naar de studio of verwijder de eerder gescheiden instrumenten. Start de microfoon niet, dan zegt de app het"
 }

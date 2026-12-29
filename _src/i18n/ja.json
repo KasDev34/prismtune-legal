@@ -604,6 +604,12 @@
 "Today's session: 10 guided minutes with the tuner, intonation, rhythm and the metronome": "今日の練習：チューナー、音程、リズム、メトロノームを順に進める10分間",
 "Metronome: the start button now stays visible on small screens and with large text": "メトロノーム：小さい画面や大きな文字でも開始ボタンが常に表示されます",
 "Fixed: exercise instructions and buttons were cut off with large text": "修正：大きな文字で練習の説明やボタンが途切れないようにしました",
-"Fixed: note names in Polish (H and B♭) and the word “Stemmer” in Dutch": "修正：ポーランド語の音名（H と B♭）と、オランダ語の「Stemmer」の表記",
-"Fixed: the microphone can be allowed again after a refusal, and Studio Pass says right away if Google Play isn’t responding": "修正：マイクの使用を一度拒否しても、あとから許可できるようになりました。Google Play が応答しないときは Studio Pass がすぐにお知らせします"
+"Fixed: note names in Polish (H and B♭)": "修正：ポーランド語の音名（H と B♭）",
+"Fixed: the microphone can be allowed again after a refusal, and Studio Pass says right away if Google Play isn’t responding": "修正：マイクの使用を一度拒否しても、あとから許可できるようになりました。Google Play が応答しないときは Studio Pass がすぐにお知らせします",
+"features.android_live": "配信中",
+"features.ios_soon": "まもなく",
+"Fixed: Gentle wake-up now also rings after your phone restarts, even if it is still locked": "修正：スマートフォンを再起動したあと、ロックを解除していなくても「やさしい目覚め」が鳴るようになりました",
+"Fixed: the alarm also rings during a call, or if you open the app just as it is due to go off": "修正：通話中や、設定時刻ちょうどにアプリを開いたときにも、アラームが鳴るようになりました",
+"features.news": "新着情報",
+"In Settings: write to the studio, or delete previously separated instruments. If the microphone can't start, the app now says so": "設定からスタジオへの連絡や、すでに分離した楽器の削除ができます。マイクを開始できないときはアプリがお知らせします"
 }

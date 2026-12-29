@@ -1167,21 +1167,21 @@
 {
 "id": "reglages-micro-22",
 "texte": {
-"en": "In Settings: write to the studio, or delete your separated instruments. If the microphone can't start, the app now says so",
-"fr": "Dans les Réglages : écrivez au studio ou supprimez vos instruments séparés. Si le micro ne démarre pas, l'app le dit",
-"de": "In den Einstellungen: dem Studio schreiben oder getrennte Instrumente löschen. Startet das Mikrofon nicht, sagt es die App",
-"es": "En Ajustes: escribe al estudio o elimina tus instrumentos separados. Si el micrófono no arranca, la app te avisa",
-"it": "Nelle Impostazioni: scrivi allo studio o elimina gli strumenti separati. Se il microfono non parte, l'app te lo dice",
-"pt-BR": "Nas Configurações: escreva ao estúdio ou exclua seus instrumentos separados. Se o microfone não iniciar, o app avisa",
-"nl": "In Instellingen: schrijf naar de studio of verwijder je gescheiden instrumenten. Start de microfoon niet, dan zegt de app het",
-"pl": "W Ustawieniach: napisz do studia lub usuń rozdzielone instrumenty. Gdy mikrofon się nie włączy, aplikacja o tym powie",
-"tr": "Ayarlar'da: stüdyoya yaz veya ayrılmış enstrümanlarını sil. Mikrofon başlamazsa uygulama bunu söylüyor",
-"ru": "В настройках: напишите в студию или удалите разделённые инструменты. Если микрофон не включится, приложение сообщит об этом",
-"id": "Di Pengaturan: kirim pesan ke studio atau hapus instrumen terpisah Anda. Jika mikrofon tidak menyala, aplikasi memberi tahu",
-"ja": "設定からスタジオへの連絡や、分離済みの楽器の削除ができます。マイクを開始できないときはアプリがお知らせします",
-"ko": "설정에서 스튜디오에 문의하거나 분리된 악기를 삭제할 수 있어요. 마이크가 시작되지 않으면 앱이 알려 드려요",
-"zh-Hans": "可在设置中联系工作室，或删除已分离的乐器。麦克风无法启动时，应用会提示",
-"ar": "في الإعدادات: اكتب إلى الاستوديو أو احذف الآلات المفصولة. وإذا تعذّر تشغيل الميكروفون، يخبرك التطبيق"
+"en": "In Settings: write to the studio, or delete previously separated instruments. If the microphone can't start, the app now says so",
+"fr": "Dans les Réglages : écrivez au studio ou supprimez les instruments déjà séparés. Si le micro ne démarre pas, l'app le dit",
+"de": "In den Einstellungen: dem Studio schreiben oder bereits getrennte Instrumente löschen. Startet das Mikrofon nicht, sagt es die App",
+"es": "En Ajustes: escribe al estudio o elimina los instrumentos ya separados. Si el micrófono no arranca, la app te avisa",
+"it": "Nelle Impostazioni: scrivi allo studio o elimina gli strumenti già separati. Se il microfono non parte, l'app te lo dice",
+"pt-BR": "Nas Configurações: escreva ao estúdio ou exclua os instrumentos já separados. Se o microfone não iniciar, o app avisa",
+"nl": "In Instellingen: schrijf naar de studio of verwijder de eerder gescheiden instrumenten. Start de microfoon niet, dan zegt de app het",
+"pl": "W Ustawieniach: napisz do studia lub usuń już rozdzielone instrumenty. Gdy mikrofon się nie włączy, aplikacja o tym powie",
+"tr": "Ayarlar'da: stüdyoya yaz veya daha önce ayrılmış enstrümanları sil. Mikrofon başlamazsa uygulama bunu söylüyor",
+"ru": "В настройках: напишите в студию или удалите уже разделённые инструменты. Если микрофон не включится, приложение сообщит об этом",
+"id": "Di Pengaturan: kirim pesan ke studio atau hapus instrumen yang sudah dipisahkan. Jika mikrofon tidak menyala, aplikasi memberi tahu",
+"ja": "設定からスタジオへの連絡や、すでに分離した楽器の削除ができます。マイクを開始できないときはアプリがお知らせします",
+"ko": "설정에서 스튜디오에 문의하거나 이미 분리한 악기를 삭제할 수 있어요. 마이크가 시작되지 않으면 앱이 알려 드려요",
+"zh-Hans": "可在设置中联系工作室，或删除之前已分离的乐器。麦克风无法启动时，应用会提示",
+"ar": "في الإعدادات: اكتب إلى الاستوديو أو احذف الآلات التي سبق فصلها. وإذا تعذّر تشغيل الميكروفون، يخبرك التطبيق"
 }
 }
 ],
@@ -1569,21 +1569,21 @@
 {
 "id": "notes-polonais-23",
 "texte": {
-"en": "Fixed: note names in Polish (H and B♭) and the word “Stemmer” in Dutch",
-"fr": "Corrigé : le nom des notes en polonais (H et B♭) et le mot « Stemmer » en néerlandais",
-"de": "Behoben: Notennamen auf Polnisch (H und B♭) und das Wort „Stemmer“ auf Niederländisch",
-"es": "Corregido: los nombres de las notas en polaco (H y B♭) y la palabra «Stemmer» en neerlandés",
-"it": "Risolto: i nomi delle note in polacco (H e B♭) e la parola “Stemmer” in olandese",
-"pt-BR": "Corrigido: os nomes das notas em polonês (H e B♭) e a palavra “Stemmer” em holandês",
-"nl": "Opgelost: de notennamen in het Pools (H en B♭) en het woord ‘Stemmer’ in het Nederlands",
-"pl": "Naprawiono: nazwy dźwięków po polsku (H i B♭) oraz słowo „Stemmer” po niderlandzku",
-"tr": "Düzeltildi: Lehçe nota adları (H ve B♭) ve Felemenkçe “Stemmer” sözcüğü",
-"ru": "Исправлено: названия нот на польском (H и B♭) и слово «Stemmer» на нидерландском",
-"id": "Diperbaiki: nama not dalam bahasa Polandia (H dan B♭) dan kata “Stemmer” dalam bahasa Belanda",
-"ja": "修正：ポーランド語の音名（H と B♭）と、オランダ語の「Stemmer」の表記",
-"ko": "수정: 폴란드어 음이름(H와 B♭)과 네덜란드어 ‘Stemmer’ 표기",
-"zh-Hans": "已修复：波兰语音名（H 和 B♭）以及荷兰语“Stemmer”一词",
-"ar": "تم الإصلاح: أسماء النغمات بالبولندية (H وB♭) وكلمة «Stemmer» بالهولندية"
+"en": "Fixed: note names in Polish (H and B♭)",
+"fr": "Corrigé : le nom des notes en polonais (H et B♭)",
+"de": "Behoben: Notennamen auf Polnisch (H und B♭)",
+"es": "Corregido: los nombres de las notas en polaco (H y B♭)",
+"it": "Risolto: i nomi delle note in polacco (H e B♭)",
+"pt-BR": "Corrigido: os nomes das notas em polonês (H e B♭)",
+"nl": "Opgelost: de notennamen in het Pools (H en B♭)",
+"pl": "Naprawiono: nazwy dźwięków po polsku (H i B♭)",
+"tr": "Düzeltildi: Lehçe nota adları (H ve B♭)",
+"ru": "Исправлено: названия нот на польском (H и B♭)",
+"id": "Diperbaiki: nama not dalam bahasa Polandia (H dan B♭)",
+"ja": "修正：ポーランド語の音名（H と B♭）",
+"ko": "수정: 폴란드어 음이름(H와 B♭)",
+"zh-Hans": "已修复：波兰语音名（H 和 B♭）",
+"ar": "تم الإصلاح: أسماء النغمات بالبولندية (H وB♭)"
 }
 }
 ],
@@ -1866,6 +1866,46 @@
 "ja": "「集中」では、今日の無料再生の残り時間がセッションの長さに満たない場合にお知らせします",
 "ko": "‘집중’에서 오늘 남은 무료 듣기 시간이 세션보다 짧으면 알려 줍니다",
 "zh-Hans": "如果今天剩余的免费收听时间不够完成本次练习，“专注”会提醒你"
+}
+},
+{
+"id": "reveil-redemarrage-212",
+"texte": {
+"en": "Fixed: Gentle wake-up now also rings after your phone restarts, even if it is still locked",
+"fr": "Corrigé : le « Réveil en douceur » sonne aussi après un redémarrage du téléphone, même s’il est encore verrouillé",
+"de": "Behoben: „Sanftes Wecken“ klingelt jetzt auch nach einem Neustart des Handys, selbst wenn es noch gesperrt ist",
+"es": "Corregido: «Despertar suave» ahora también suena después de reiniciar el teléfono, aunque siga bloqueado",
+"it": "Corretto: «Risveglio dolce» ora suona anche dopo il riavvio del telefono, persino se è ancora bloccato",
+"pt-BR": "Corrigido: o “Despertar suave” agora também toca depois de reiniciar o celular, mesmo que ele ainda esteja bloqueado",
+"nl": "Opgelost: ‘Zacht wakker worden’ gaat nu ook af nadat je telefoon opnieuw is opgestart, zelfs als die nog vergrendeld is",
+"pl": "Naprawiono: „Łagodna pobudka” dzwoni teraz także po ponownym uruchomieniu telefonu, nawet jeśli nadal jest zablokowany",
+"tr": "Düzeltildi: “Nazik uyanış” artık telefon yeniden başlatıldıktan sonra, kilidi henüz açılmamış olsa bile çalıyor",
+"ru": "Исправлено: «Мягкое пробуждение» теперь срабатывает и после перезагрузки телефона, даже если он ещё заблокирован",
+"id": "Diperbaiki: “Bangun lembut” kini tetap berbunyi setelah ponsel dimulai ulang, meski masih terkunci",
+"ja": "修正：スマートフォンを再起動したあと、ロックを解除していなくても「やさしい目覚め」が鳴るようになりました",
+"ko": "수정: 휴대전화를 다시 시작한 후 잠금을 해제하지 않아도 ‘부드러운 기상’이 울립니다",
+"zh-Hans": "修复：手机重启后，即使尚未解锁，“轻柔唤醒”也会响铃",
+"ar": "إصلاح: يرنّ «استيقاظ هادئ» الآن حتى بعد إعادة تشغيل الهاتف، ولو كان لا يزال مقفلًا"
+}
+},
+{
+"id": "reveil-en-appel-212",
+"texte": {
+"en": "Fixed: the alarm also rings during a call, or if you open the app just as it is due to go off",
+"fr": "Corrigé : le réveil sonne aussi pendant un appel, ou si vous ouvrez l’app pile à l’heure prévue",
+"de": "Behoben: Der Wecker klingelt auch während eines Anrufs oder wenn du die App genau zur Weckzeit öffnest",
+"es": "Corregido: el despertar también suena durante una llamada o si abres la app justo a la hora prevista",
+"it": "Corretto: la sveglia suona anche durante una chiamata o se apri l’app proprio all’ora prevista",
+"pt-BR": "Corrigido: o despertar também toca durante uma ligação ou se você abrir o app bem na hora marcada",
+"nl": "Opgelost: de wekker gaat ook af tijdens een telefoongesprek of als je de app precies op de wektijd opent",
+"pl": "Naprawiono: budzik dzwoni także podczas rozmowy oraz gdy otworzysz aplikację dokładnie o ustawionej godzinie",
+"tr": "Düzeltildi: alarm artık telefon görüşmesi sırasında da, uygulamayı tam çalma saatinde açtığında da çalıyor",
+"ru": "Исправлено: будильник срабатывает и во время звонка, а также если открыть приложение точно в назначенное время",
+"id": "Diperbaiki: alarm kini juga berbunyi saat Anda sedang menelepon, atau jika aplikasi dibuka tepat pada jam alarm",
+"ja": "修正：通話中や、設定時刻ちょうどにアプリを開いたときにも、アラームが鳴るようになりました",
+"ko": "수정: 통화 중일 때나 알람 시각에 앱을 열었을 때도 알람이 울립니다",
+"zh-Hans": "修复：通话中，或恰好在设定时间打开应用时，闹钟也会响铃",
+"ar": "إصلاح: يرنّ المنبّه أيضًا أثناء المكالمة، أو إذا فتحت التطبيق في الموعد المحدد"
 }
 }
 ]

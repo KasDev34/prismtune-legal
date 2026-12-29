@@ -604,6 +604,12 @@
 "Today's session: 10 guided minutes with the tuner, intonation, rhythm and the metronome": "Sesi hari ini: 10 menit terpandu dengan pelaras nada, intonasi, ritme, dan metronom",
 "Metronome: the start button now stays visible on small screens and with large text": "Metronom: tombol Mulai tetap terlihat di layar kecil dan dengan teks besar",
 "Fixed: exercise instructions and buttons were cut off with large text": "Diperbaiki: petunjuk dan tombol latihan terpotong saat teks diperbesar",
-"Fixed: note names in Polish (H and B♭) and the word “Stemmer” in Dutch": "Diperbaiki: nama not dalam bahasa Polandia (H dan B♭) dan kata “Stemmer” dalam bahasa Belanda",
-"Fixed: the microphone can be allowed again after a refusal, and Studio Pass says right away if Google Play isn’t responding": "Diperbaiki: mikrofon dapat diizinkan lagi setelah ditolak, dan Studio Pass langsung memberi tahu jika Google Play tidak merespons"
+"Fixed: note names in Polish (H and B♭)": "Diperbaiki: nama not dalam bahasa Polandia (H dan B♭)",
+"Fixed: the microphone can be allowed again after a refusal, and Studio Pass says right away if Google Play isn’t responding": "Diperbaiki: mikrofon dapat diizinkan lagi setelah ditolak, dan Studio Pass langsung memberi tahu jika Google Play tidak merespons",
+"features.android_live": "Tersedia",
+"features.ios_soon": "Segera hadir",
+"Fixed: Gentle wake-up now also rings after your phone restarts, even if it is still locked": "Diperbaiki: “Bangun lembut” kini tetap berbunyi setelah ponsel dimulai ulang, meski masih terkunci",
+"Fixed: the alarm also rings during a call, or if you open the app just as it is due to go off": "Diperbaiki: alarm kini juga berbunyi saat Anda sedang menelepon, atau jika aplikasi dibuka tepat pada jam alarm",
+"features.news": "Yang baru",
+"In Settings: write to the studio, or delete previously separated instruments. If the microphone can't start, the app now says so": "Di Pengaturan: kirim pesan ke studio atau hapus instrumen yang sudah dipisahkan. Jika mikrofon tidak menyala, aplikasi memberi tahu"
 }

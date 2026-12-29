@@ -604,6 +604,12 @@
 "Today's session: 10 guided minutes with the tuner, intonation, rhythm and the metronome": "Занятие на сегодня: 10 минут с подсказками — тюнер, интонация, ритм и метроном",
 "Metronome: the start button now stays visible on small screens and with large text": "Метроном: кнопка запуска остаётся на виду на маленьких экранах и при крупном тексте",
 "Fixed: exercise instructions and buttons were cut off with large text": "Исправлено: указания и кнопки в упражнениях обрезались при крупном тексте",
-"Fixed: note names in Polish (H and B♭) and the word “Stemmer” in Dutch": "Исправлено: названия нот на польском (H и B♭) и слово «Stemmer» на нидерландском",
-"Fixed: the microphone can be allowed again after a refusal, and Studio Pass says right away if Google Play isn’t responding": "Исправлено: микрофон можно разрешить после отказа, а Studio Pass сразу сообщает, если Google Play не отвечает"
+"Fixed: note names in Polish (H and B♭)": "Исправлено: названия нот на польском (H и B♭)",
+"Fixed: the microphone can be allowed again after a refusal, and Studio Pass says right away if Google Play isn’t responding": "Исправлено: микрофон можно разрешить после отказа, а Studio Pass сразу сообщает, если Google Play не отвечает",
+"features.android_live": "Доступна",
+"features.ios_soon": "Скоро",
+"Fixed: Gentle wake-up now also rings after your phone restarts, even if it is still locked": "Исправлено: «Мягкое пробуждение» теперь срабатывает и после перезагрузки телефона, даже если он ещё заблокирован",
+"Fixed: the alarm also rings during a call, or if you open the app just as it is due to go off": "Исправлено: будильник срабатывает и во время звонка, а также если открыть приложение точно в назначенное время",
+"features.news": "Новинки",
+"In Settings: write to the studio, or delete previously separated instruments. If the microphone can't start, the app now says so": "В настройках: напишите в студию или удалите уже разделённые инструменты. Если микрофон не включится, приложение сообщит об этом"
 }
