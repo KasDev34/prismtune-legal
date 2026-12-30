@@ -611,5 +611,8 @@
 "Fixed: Gentle wake-up now also rings after your phone restarts, even if it is still locked": "Opgelost: ‘Zacht wakker worden’ gaat nu ook af nadat je telefoon opnieuw is opgestart, zelfs als die nog vergrendeld is",
 "Fixed: the alarm also rings during a call, or if you open the app just as it is due to go off": "Opgelost: de wekker gaat ook af tijdens een telefoongesprek of als je de app precies op de wektijd opent",
 "features.news": "Nieuw",
-"In Settings: write to the studio, or delete previously separated instruments. If the microphone can't start, the app now says so": "In Instellingen: schrijf naar de studio of verwijder de eerder gescheiden instrumenten. Start de microfoon niet, dan zegt de app het"
+"In Settings: write to the studio, or delete previously separated instruments. If the microphone can't start, the app now says so": "In Instellingen: schrijf naar de studio of verwijder de eerder gescheiden instrumenten. Start de microfoon niet, dan zegt de app het",
+"Changing songs with a take you haven't kept: the question now says what you would lose": "Van nummer wisselen met een niet bewaarde opname: de vraag zegt nu wat je zou verliezen",
+"If your phone runs out of space during a take, the app tells you why it stopped, whichever tool is open. What was recorded stays": "Is de opslag vol tijdens een opname, dan zegt de app waarom die stopte, welk hulpmiddel ook open is. Wat is opgenomen, blijft bewaard",
+"If the take journal is full when you keep a take, the app always tells you": "Is het opnamedagboek vol als je een opname bewaart, dan meldt de app dat altijd"
 }

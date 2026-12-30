@@ -611,5 +611,8 @@
 "Fixed: Gentle wake-up now also rings after your phone restarts, even if it is still locked": "수정: 휴대전화를 다시 시작한 후 잠금을 해제하지 않아도 ‘부드러운 기상’이 울립니다",
 "Fixed: the alarm also rings during a call, or if you open the app just as it is due to go off": "수정: 통화 중일 때나 알람 시각에 앱을 열었을 때도 알람이 울립니다",
 "features.news": "새로운 소식",
-"In Settings: write to the studio, or delete previously separated instruments. If the microphone can't start, the app now says so": "설정에서 스튜디오에 문의하거나 이미 분리한 악기를 삭제할 수 있어요. 마이크가 시작되지 않으면 앱이 알려 드려요"
+"In Settings: write to the studio, or delete previously separated instruments. If the microphone can't start, the app now says so": "설정에서 스튜디오에 문의하거나 이미 분리한 악기를 삭제할 수 있어요. 마이크가 시작되지 않으면 앱이 알려 드려요",
+"Changing songs with a take you haven't kept: the question now says what you would lose": "보관하지 않은 테이크가 있는 상태에서 곡을 바꾸면, 무엇이 사라지는지 알려 줍니다",
+"If your phone runs out of space during a take, the app tells you why it stopped, whichever tool is open. What was recorded stays": "녹음 중에 휴대폰 저장 공간이 없어지면 어떤 도구를 열어 두었든 녹음이 멈춘 이유를 알려 줍니다. 녹음된 부분은 남습니다",
+"If the take journal is full when you keep a take, the app always tells you": "테이크를 보관할 때 테이크 노트가 가득 차 있으면 앱이 항상 알려 줍니다"
 }

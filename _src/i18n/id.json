@@ -611,5 +611,8 @@
 "Fixed: Gentle wake-up now also rings after your phone restarts, even if it is still locked": "Diperbaiki: “Bangun lembut” kini tetap berbunyi setelah ponsel dimulai ulang, meski masih terkunci",
 "Fixed: the alarm also rings during a call, or if you open the app just as it is due to go off": "Diperbaiki: alarm kini juga berbunyi saat Anda sedang menelepon, atau jika aplikasi dibuka tepat pada jam alarm",
 "features.news": "Yang baru",
-"In Settings: write to the studio, or delete previously separated instruments. If the microphone can't start, the app now says so": "Di Pengaturan: kirim pesan ke studio atau hapus instrumen yang sudah dipisahkan. Jika mikrofon tidak menyala, aplikasi memberi tahu"
+"In Settings: write to the studio, or delete previously separated instruments. If the microphone can't start, the app now says so": "Di Pengaturan: kirim pesan ke studio atau hapus instrumen yang sudah dipisahkan. Jika mikrofon tidak menyala, aplikasi memberi tahu",
+"Changing songs with a take you haven't kept: the question now says what you would lose": "Ganti lagu saat ada rekaman yang belum disimpan: pertanyaannya kini menjelaskan apa yang akan hilang",
+"If your phone runs out of space during a take, the app tells you why it stopped, whichever tool is open. What was recorded stays": "Jika ruang ponsel habis saat merekam, aplikasi memberi tahu mengapa rekaman berhenti, apa pun alat yang sedang dibuka. Yang sudah direkam tetap tersimpan",
+"If the take journal is full when you keep a take, the app always tells you": "Jika jurnal rekaman penuh saat Anda menyimpan rekaman, aplikasi selalu memberi tahu Anda"
 }
