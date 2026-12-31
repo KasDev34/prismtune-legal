@@ -1423,6 +1423,46 @@
 "ru": "Очень крупный шрифт: число долей в петле остаётся на одной строке",
 "pl": "Bardzo duży tekst: liczba miar w pętli mieści się w jednym wierszu"
 }
+},
+{
+"id": "annuler-plus-long-225",
+"texte": {
+"en": "“Undo” stays on screen longer: at least 30 seconds with TalkBack, or the time set on your phone",
+"fr": "« Annuler l'action » reste affiché plus longtemps : au moins 30 secondes avec TalkBack, ou le délai réglé sur le téléphone",
+"de": "„Rückgängig“ bleibt länger sichtbar: mindestens 30 Sekunden mit TalkBack oder so lange, wie am Handy eingestellt",
+"es": "«Deshacer» permanece más tiempo en pantalla: al menos 30 segundos con TalkBack, o el tiempo ajustado en el teléfono",
+"it": "“Annulla” resta visibile più a lungo: almeno 30 secondi con TalkBack, o il tempo impostato sul telefono",
+"pt-BR": "“Desfazer” fica mais tempo na tela: pelo menos 30 segundos com o TalkBack, ou o tempo definido no celular",
+"nl": "‘Ongedaan maken’ blijft langer in beeld: minstens 30 seconden met TalkBack, of zo lang als op je telefoon is ingesteld",
+"ja": "「元に戻す」の表示時間が長くなりました。TalkBack使用時は30秒以上、またはスマートフォンで設定した時間",
+"ko": "‘되돌리기’가 더 오래 표시됩니다. TalkBack 사용 시 30초 이상 또는 휴대전화에 설정된 시간 동안 유지됩니다",
+"zh-Hans": "“撤销”显示时间更长：使用 TalkBack 时至少 30 秒，或按手机中设置的时间",
+"id": "“Urungkan” tampil lebih lama: minimal 30 detik dengan TalkBack, atau sesuai waktu yang diatur di ponsel",
+"ar": "يبقى «تراجع» ظاهرًا مدة أطول: 30 ثانية على الأقل مع TalkBack، أو المدة المضبوطة في الهاتف",
+"tr": "“Geri al” ekranda daha uzun kalır: TalkBack ile en az 30 saniye veya telefonda ayarlanan süre kadar",
+"ru": "«Отменить» дольше остаётся на экране: не менее 30 секунд с TalkBack или столько, сколько задано в телефоне",
+"pl": "„Cofnij” pozostaje dłużej na ekranie: co najmniej 30 sekund z TalkBack lub tyle, ile ustawiono w telefonie"
+}
+},
+{
+"id": "grand-texte-lecteur-225",
+"texte": {
+"en": "Very large text: player, speed, pitch, loop and tracks are better laid out",
+"fr": "Très grand texte : lecteur, vitesse, hauteur, boucle et pistes mieux disposés",
+"de": "Sehr große Schrift: Player, Tempo, Tonhöhe, Loop und Spuren sind besser angeordnet",
+"es": "Texto muy grande: reproductor, velocidad, tono, bucle y pistas, mejor distribuidos",
+"it": "Testo molto grande: lettore, velocità, intonazione, loop e tracce disposti meglio",
+"pt-BR": "Texto muito grande: player, velocidade, tom, loop e faixas mais bem organizados",
+"nl": "Zeer grote tekst: speler, snelheid, toonhoogte, loop en sporen zijn beter ingedeeld",
+"ja": "文字を特大にしたときの、プレーヤー、速度、ピッチ、ループ、トラックのレイアウトを改善しました",
+"ko": "글자를 아주 크게 했을 때 플레이어, 속도, 피치, 루프, 트랙 배치가 개선되었습니다",
+"zh-Hans": "使用超大字体时，播放器、速度、音高、循环和音轨的布局更合理",
+"id": "Teks sangat besar: tata letak pemutar, kecepatan, nada, loop, dan trek lebih baik",
+"ar": "مع الخط الكبير جدًا، ترتيب أفضل للمشغّل والسرعة وطبقة الصوت والحلقة والمسارات",
+"tr": "Çok büyük yazıda oynatıcı, hız, perde, döngü ve parçalar daha düzgün yerleşir",
+"ru": "Очень крупный шрифт: плеер, скорость, высота тона, петля и дорожки расположены удобнее",
+"pl": "Bardzo duży tekst: lepszy układ odtwarzacza, szybkości, wysokości, pętli i ścieżek"
+}
 }
 ],
 "pitch": [
