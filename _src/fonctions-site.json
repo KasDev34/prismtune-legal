@@ -1243,6 +1243,46 @@
 "zh-Hans": "保留录音时如果录音日志已满，应用一定会提示你",
 "ar": "إذا كان دفتر التسجيلات ممتلئًا عند حفظ تسجيل، يخبرك التطبيق بذلك دائمًا"
 }
+},
+{
+"id": "ajout-attente-222",
+"texte": {
+"en": "Adding songs: the wait shows right away, and a file that can't be read is reported, not added",
+"fr": "Ajout de morceaux : l’attente s’affiche dès votre choix, et un fichier illisible est signalé sans être ajouté",
+"de": "Songs hinzufügen: Die Wartezeit wird sofort angezeigt, unlesbare Dateien werden gemeldet, nicht hinzugefügt",
+"es": "Al añadir canciones, la espera se ve al instante y un archivo ilegible se avisa sin añadirse",
+"it": "Aggiunta di brani: l’attesa appare subito e un file illeggibile viene segnalato senza essere aggiunto",
+"pt-BR": "Ao adicionar músicas, a espera aparece na hora, e um arquivo ilegível é avisado sem ser adicionado",
+"ar": "إضافة الأغاني: يظهر مؤشر الانتظار فور اختيارك، ويُبلَّغ عن الملف غير المقروء دون إضافته",
+"nl": "Nummers toevoegen: het wachten is meteen zichtbaar, en een onleesbaar bestand wordt gemeld, niet toegevoegd",
+"pl": "Dodawanie utworów: wskaźnik oczekiwania widać od razu, a nieczytelny plik jest zgłaszany i nie zostaje dodany",
+"ru": "Добавление песен: индикатор ожидания появляется сразу, а о нечитаемом файле сообщается, и он не добавляется",
+"tr": "Şarkı ekleme: bekleme hemen görünüyor; okunamayan dosya eklenmiyor, size bildiriliyor",
+"id": "Menambah lagu: indikator proses langsung muncul, dan file yang tak terbaca diberitahukan tanpa ditambahkan",
+"ja": "曲の追加：選ぶとすぐに処理中の表示が出ます。読み込めないファイルは追加せずにお知らせします",
+"ko": "곡 추가: 선택하면 바로 로딩 표시가 나오고, 읽을 수 없는 파일은 추가하지 않고 알려 줍니다",
+"zh-Hans": "添加歌曲：选择后立即显示加载提示；无法读取的文件会提示，且不会添加"
+}
+},
+{
+"id": "morceau-autre-app-222",
+"texte": {
+"en": "A song opened from another app stays in your songs with your markers, even if the original file is gone",
+"fr": "Un morceau ouvert depuis une autre app reste dans vos morceaux avec vos repères, même si le fichier d’origine disparaît",
+"de": "Ein aus einer anderen App geöffneter Song bleibt mit deinen Markern bei deinen Songs, auch ohne die Originaldatei",
+"es": "Una canción abierta desde otra app se queda en tus canciones con tus marcadores, aunque el archivo original desaparezca",
+"it": "Un brano aperto da un’altra app resta tra i tuoi brani con i segnaposti, anche se il file originale sparisce",
+"pt-BR": "Uma música aberta em outro app fica nas suas músicas com seus marcadores, mesmo que o arquivo original suma",
+"ar": "الأغنية المفتوحة من تطبيق آخر تبقى ضمن أغانيك مع علاماتك، حتى لو اختفى الملف الأصلي",
+"nl": "Een nummer dat je vanuit een andere app opent, blijft met je markeringen bij je nummers, ook als het origineel weg is",
+"pl": "Utwór otwarty z innej aplikacji zostaje w Twoich utworach razem ze znacznikami, nawet gdy oryginalny plik zniknie",
+"ru": "Песня, открытая из другого приложения, остаётся в вашей музыке с маркерами, даже если исходный файл исчезнет",
+"tr": "Başka bir uygulamadan açtığınız şarkı, asıl dosya silinse bile işaretlerinizle şarkılarınız arasında kalıyor",
+"id": "Lagu yang dibuka dari aplikasi lain tetap ada di Lagu Anda beserta penanda, meski file aslinya hilang",
+"ja": "ほかのアプリから開いた曲は、元のファイルがなくなっても、マーカーと一緒に「あなたの曲」に残ります",
+"ko": "다른 앱에서 연 곡은 원본 파일이 없어져도 마커와 함께 내 곡에 남습니다",
+"zh-Hans": "从其他应用打开的歌曲会连同标记点保留在您的歌曲中，即使原文件已消失"
+}
 }
 ],
 "pitch": [
@@ -1645,6 +1685,26 @@
 "zh-Hans": "已修复：波兰语音名（H 和 B♭）",
 "ar": "تم الإصلاح: أسماء النغمات بالبولندية (H وB♭)"
 }
+},
+{
+"id": "metronome-notification-231",
+"texte": {
+"en": "Fix: the metronome notification no longer stays on screen after the sound has stopped",
+"fr": "Correction : la notification du métronome ne reste plus affichée quand le son s’est arrêté",
+"de": "Behoben: Die Metronom-Benachrichtigung bleibt nicht mehr stehen, wenn der Ton gestoppt hat",
+"es": "Corregido: la notificación del metrónomo ya no se queda en pantalla cuando el sonido se ha detenido",
+"it": "Corretto: la notifica del metronomo non resta più sullo schermo quando il suono si è fermato",
+"pt-BR": "Corrigido: a notificação do metrônomo não fica mais na tela depois que o som para",
+"ar": "إصلاح: لم يعد إشعار المترونوم يبقى على الشاشة بعد توقف الصوت",
+"nl": "Opgelost: de melding van de metronoom blijft niet meer staan nadat het geluid is gestopt",
+"pl": "Poprawka: powiadomienie metronomu nie zostaje już na ekranie po zatrzymaniu dźwięku",
+"ru": "Исправление: уведомление метронома больше не остаётся на экране после остановки звука",
+"tr": "Düzeltme: ses durduktan sonra metronom bildirimi artık ekranda kalmıyor",
+"id": "Diperbaiki: notifikasi metronom tidak lagi tetap tampil setelah suaranya berhenti",
+"ja": "修正：音が止まったあとに、メトロノームの通知が表示されたままになることがなくなりました",
+"ko": "수정: 소리가 멈춘 뒤에도 메트로놈 알림이 계속 남아 있지 않습니다",
+"zh-Hans": "修复：声音停止后，节拍器通知不会再一直停留在屏幕上"
+}
 }
 ],
 "flow": [
@@ -1966,6 +2026,166 @@
 "ko": "수정: 통화 중일 때나 알람 시각에 앱을 열었을 때도 알람이 울립니다",
 "zh-Hans": "修复：通话中，或恰好在设定时间打开应用时，闹钟也会响铃",
 "ar": "إصلاح: يرنّ المنبّه أيضًا أثناء المكالمة، أو إذا فتحت التطبيق في الموعد المحدد"
+}
+},
+{
+"id": "sieste-22",
+"texte": {
+"en": "New: naps of 10 to 30 minutes. Your sounds stop just before the end, then the wake-up rings",
+"fr": "Nouveau : la sieste, de 10 à 30 minutes. Vos sons s'arrêtent juste avant la fin, puis le réveil sonne",
+"de": "Neu: Nickerchen von 10 bis 30 Minuten. Kurz vor Schluss stoppen deine Klänge, dann klingelt der Wecker",
+"es": "Nuevo: siestas de 10 a 30 minutos. Tus sonidos se paran justo antes del final y luego suena el despertar",
+"it": "Novità: il pisolino, da 10 a 30 minuti. I suoni si fermano poco prima della fine, poi suona la sveglia",
+"pt-BR": "Novo: cochilos de 10 a 30 minutos. Seus sons param logo antes do fim e então o despertar toca",
+"nl": "Nieuw: dutjes van 10 tot 30 minuten. Je geluiden stoppen vlak voor het einde, dan gaat de wekker",
+"pl": "Nowość: drzemka od 10 do 30 minut. Dźwięki cichną tuż przed końcem, potem dzwoni pobudka",
+"tr": "Yeni: 10 ila 30 dakikalık kısa uyku. Seslerin bitişten hemen önce durur, ardından alarm çalar",
+"ru": "Новое: дневной сон от 10 до 30 минут. Звуки стихают перед самым концом, затем звонит будильник",
+"id": "Baru: tidur siang 10 sampai 30 menit. Suara Anda berhenti sesaat sebelum selesai, lalu alarm berbunyi",
+"ja": "新機能：10～30分の仮眠。終了の少し前にサウンドが止まり、そのあと目覚ましが鳴ります",
+"ko": "새로운 기능: 10~30분 낮잠. 끝나기 직전에 소리가 멈추고, 이어서 알람이 울립니다",
+"zh-Hans": "新功能：10 到 30 分钟的小睡。结束前不久声音停止，随后闹钟响起",
+"ar": "جديد: القيلولة، من 10 إلى 30 دقيقة. تتوقف أصواتك قبل النهاية مباشرة، ثم يرنّ المنبّه"
+}
+},
+{
+"id": "reveil-arreter-22",
+"texte": {
+"en": "When the wake-up rings, “Stop the wake-up” is always on screen",
+"fr": "Quand le réveil sonne, « Arrêter le réveil » est toujours à l’écran",
+"de": "Klingelt der Wecker, ist „Wecker stoppen“ immer auf dem Bildschirm",
+"es": "Cuando suena el despertar, «Parar el despertar» está siempre en pantalla",
+"it": "Quando la sveglia suona, “Ferma la sveglia” è sempre sullo schermo",
+"pt-BR": "Quando o despertar toca, “Parar o despertar” fica sempre na tela",
+"nl": "Gaat de wekker af, dan staat ‘Wekker stoppen’ altijd op het scherm",
+"pl": "Gdy dzwoni budzik, przycisk „Wyłącz pobudkę” jest zawsze na ekranie",
+"tr": "Alarm çalarken “Alarmı durdur” düğmesi her zaman ekranda",
+"ru": "Когда звонит будильник, кнопка «Выключить будильник» всегда на экране",
+"id": "Saat alarm berbunyi, “Matikan alarm” selalu tampil di layar",
+"ja": "目覚ましが鳴っている間は、「目覚ましを止める」がいつも画面に表示されます",
+"ko": "알람이 울릴 때는 ‘알람 끄기’ 버튼이 항상 화면에 표시됩니다",
+"zh-Hans": "闹钟响起时，“关闭闹钟”始终显示在屏幕上",
+"ar": "عندما يرنّ المنبّه، يظل زر «إيقاف المنبّه» ظاهرًا على الشاشة دائمًا"
+}
+},
+{
+"id": "reveil-casque-22",
+"texte": {
+"en": "Fixed: if your headphones get unplugged, the wake-up keeps ringing",
+"fr": "Corrigé : si le casque se débranche, le réveil continue",
+"de": "Behoben: Wird der Kopfhörer abgezogen, klingelt der Wecker weiter",
+"es": "Corregido: si se desconectan los auriculares, el despertar sigue sonando",
+"it": "Corretto: se le cuffie si scollegano, la sveglia continua a suonare",
+"pt-BR": "Corrigido: se os fones forem desconectados, o despertar continua tocando",
+"nl": "Opgelost: als je koptelefoon losschiet, blijft de wekker gaan",
+"pl": "Naprawiono: po odłączeniu słuchawek budzik dzwoni dalej",
+"tr": "Düzeltildi: kulaklık çıkarsa alarm çalmaya devam ediyor",
+"ru": "Исправлено: если отсоединить наушники, будильник продолжает звонить",
+"id": "Diperbaiki: jika headphone terlepas, alarm tetap berbunyi",
+"ja": "修正：ヘッドホンの接続が切れても、目覚ましは鳴り続けます",
+"ko": "수정: 헤드폰 연결이 끊겨도 알람이 계속 울립니다",
+"zh-Hans": "修复：即使耳机断开连接，闹钟也会继续响",
+"ar": "إصلاح: إذا فُصلت سماعات الرأس، يستمر المنبّه في الرنين"
+}
+},
+{
+"id": "reveil-dix-minutes-22",
+"texte": {
+"en": "The wake-up stops on its own after 10 minutes",
+"fr": "Le réveil s’arrête seul après 10 minutes",
+"de": "Der Wecker hört nach 10 Minuten von selbst auf",
+"es": "El despertar se para solo a los 10 minutos",
+"it": "La sveglia si ferma da sola dopo 10 minuti",
+"pt-BR": "O despertar para sozinho depois de 10 minutos",
+"nl": "De wekker stopt vanzelf na 10 minuten",
+"pl": "Budzik sam wyłącza się po 10 minutach",
+"tr": "Alarm 10 dakika sonra kendiliğinden durur",
+"ru": "Будильник сам выключается через 10 минут",
+"id": "Alarm berhenti sendiri setelah 10 menit",
+"ja": "目覚ましは10分後に自動で止まります",
+"ko": "알람은 10분 후 저절로 꺼집니다",
+"zh-Hans": "闹钟响 10 分钟后会自动停止",
+"ar": "يتوقف المنبّه من تلقاء نفسه بعد 10 دقائق"
+}
+},
+{
+"id": "reveil-apres-appel-22",
+"texte": {
+"en": "Fixed: if a call interrupts the alarm, it resumes on its own afterwards",
+"fr": "Corrigé : si un appel coupe le réveil, il reprend tout seul ensuite",
+"de": "Behoben: Unterbricht ein Anruf den Wecker, klingelt er danach von selbst weiter",
+"es": "Corregido: si una llamada corta el despertar, después se reanuda solo",
+"it": "Corretto: se una chiamata interrompe la sveglia, poi riprende da sola",
+"pt-BR": "Corrigido: se uma ligação interromper o despertar, ele volta sozinho depois",
+"nl": "Opgelost: onderbreekt een telefoongesprek de wekker, dan gaat die daarna vanzelf verder",
+"pl": "Naprawiono: jeśli połączenie przerwie budzik, po nim sam włączy się ponownie",
+"tr": "Düzeltildi: bir arama alarmı keserse, alarm sonrasında kendiliğinden devam eder",
+"ru": "Исправлено: если звонок прерывает будильник, потом он возобновляется сам",
+"id": "Diperbaiki: jika panggilan memotong alarm, alarm berbunyi lagi dengan sendirinya setelahnya",
+"ja": "修正：通話でアラームが中断されても、通話のあと自動でまた鳴ります",
+"ko": "수정: 전화 때문에 알람이 끊겨도 통화가 끝나면 저절로 다시 울립니다",
+"zh-Hans": "修复：如果来电打断了闹钟，通话结束后闹钟会自动继续响",
+"ar": "إصلاح: إذا قطعت مكالمة رنين المنبّه، يعود إلى الرنين من تلقاء نفسه بعدها"
+}
+},
+{
+"id": "reveil-fuseau-22",
+"texte": {
+"en": "Fixed: the alarm follows local time as soon as you change time zones",
+"fr": "Corrigé : le réveil suit l'heure locale dès que vous changez de fuseau horaire",
+"de": "Behoben: Der Wecker folgt der Ortszeit, sobald du die Zeitzone wechselst",
+"es": "Corregido: el despertar sigue la hora local en cuanto cambias de zona horaria",
+"it": "Corretto: la sveglia segue l’ora locale appena cambi fuso orario",
+"pt-BR": "Corrigido: o despertar segue a hora local assim que você muda de fuso horário",
+"nl": "Opgelost: de wekker volgt de lokale tijd zodra je van tijdzone verandert",
+"pl": "Naprawiono: budzik przestawia się na czas lokalny, gdy tylko zmienisz strefę czasową",
+"tr": "Düzeltildi: saat dilimini değiştirir değiştirmez alarm yerel saate uyar",
+"ru": "Исправлено: будильник переходит на местное время, как только вы меняете часовой пояс",
+"id": "Diperbaiki: alarm langsung mengikuti waktu setempat saat Anda berganti zona waktu",
+"ja": "修正：タイムゾーンを変えると、アラームはすぐに現地の時刻に合わせて鳴ります",
+"ko": "수정: 시간대를 바꾸면 알람이 바로 현지 시간에 맞춰 울립니다",
+"zh-Hans": "修复：更换时区后，闹钟会立即按当地时间响铃",
+"ar": "إصلاح: يتبع المنبّه التوقيت المحلي فور تغيير المنطقة الزمنية"
+}
+},
+{
+"id": "quoi-de-neuf-numero-22",
+"texte": {
+"en": "What’s new shows the full version number",
+"fr": "« Quoi de neuf » affiche le numéro complet de la version",
+"de": "„Neuigkeiten“ zeigt die vollständige Versionsnummer",
+"es": "«Novedades» muestra el número de versión completo",
+"it": "“Novità” mostra il numero di versione completo",
+"pt-BR": "“Novidades” mostra o número completo da versão",
+"nl": "‘Wat is er nieuw’ toont het volledige versienummer",
+"pl": "„Co nowego” pokazuje pełny numer wersji",
+"tr": "“Yenilikler” artık sürüm numarasının tamamını gösteriyor",
+"ru": "«Что нового» показывает полный номер версии",
+"id": "“Yang baru” menampilkan nomor versi lengkap",
+"ja": "「新機能」にバージョン番号がすべて表示されます",
+"ko": "‘새로운 기능’에 전체 버전 번호가 표시됩니다",
+"zh-Hans": "“新功能”现在显示完整的版本号",
+"ar": "«ما الجديد» يعرض رقم الإصدار كاملًا"
+}
+},
+{
+"id": "studio-pass-page-22",
+"texte": {
+"en": "Studio Pass page: up-to-date PrismPractice description, layout fixed in Arabic",
+"fr": "Page Studio Pass : présentation de PrismPractice à jour, mise en page corrigée en arabe",
+"de": "Studio-Pass-Seite: PrismPractice aktualisiert, Darstellung auf Arabisch korrigiert",
+"es": "Página de Studio Pass: PrismPractice al día y diseño corregido en árabe",
+"it": "Pagina Studio Pass: PrismPractice aggiornato, grafica corretta in arabo",
+"pt-BR": "Página do Studio Pass: PrismPractice atualizado e layout corrigido em árabe",
+"nl": "Studio Pass-pagina: PrismPractice bijgewerkt, weergave in het Arabisch hersteld",
+"pl": "Strona Studio Pass: aktualny opis PrismPractice, poprawiony układ po arabsku",
+"tr": "Studio Pass sayfası: güncel PrismPractice tanıtımı, Arapçada görünüm düzeltildi",
+"ru": "Страница Studio Pass: обновлённое описание PrismPractice, исправлено отображение на арабском",
+"id": "Halaman Studio Pass: penjelasan PrismPractice diperbarui, tampilan bahasa Arab diperbaiki",
+"ja": "Studio Passのページ：PrismPracticeの紹介を最新にし、アラビア語の表示を修正しました",
+"ko": "Studio Pass 페이지: PrismPractice 소개를 최신 내용으로 바꾸고 아랍어 화면 표시를 수정했습니다",
+"zh-Hans": "Studio Pass 页面：更新了 PrismPractice 的介绍，修复了阿拉伯语下的显示问题",
+"ar": "صفحة Studio Pass: وصف محدَّث لـ PrismPractice، وإصلاح العرض بالعربية"
 }
 }
 ]

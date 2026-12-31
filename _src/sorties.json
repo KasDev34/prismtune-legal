@@ -1,4 +1,39 @@
 [
+ {
+  "app": "flow",
+  "version": "2.2",
+  "date": "2026-12-30",
+  "android": "live",
+  "points": [
+   "sieste-22",
+   "reveil-arreter-22",
+   "reveil-casque-22",
+   "reveil-dix-minutes-22",
+   "reveil-apres-appel-22",
+   "reveil-fuseau-22",
+   "quoi-de-neuf-numero-22",
+   "studio-pass-page-22"
+  ]
+ },
+ {
+  "app": "practice",
+  "version": "2.2.2",
+  "date": "2026-12-30",
+  "android": "live",
+  "points": [
+   "ajout-attente-222",
+   "morceau-autre-app-222"
+  ]
+ },
+ {
+  "app": "pitch",
+  "version": "2.3.1",
+  "date": "2026-12-30",
+  "android": "live",
+  "points": [
+   "metronome-notification-231"
+  ]
+ },
  {"app":"tune","version":"1.8.1","date":"2026-12-29","iphone":"live","ipad":true,"points":["essai-micro","micro-arret","prismencore","essai-bouton","quoi-de-neuf-reglages-19","noter-reglages","particle-storm-centre","luminosite-energie","premium-accueil","fichiers-longs"]},
  {"app":"encore","version":"1.0","date":"2026-12-29","iphone":"live","android":"test","points":["quatre-pistes","sans-casque","boucles","cristal","export"]},
  {"app":"flow","version":"2.1.2","date":"2026-12-29","android":"live","points":["reveil-redemarrage-212","reveil-en-appel-212"]},
