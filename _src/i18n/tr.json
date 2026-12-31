@@ -624,5 +624,19 @@
 "What’s new shows the full version number": "“Yenilikler” artık sürüm numarasının tamamını gösteriyor",
 "Studio Pass page: up-to-date PrismPractice description, layout fixed in Arabic": "Studio Pass sayfası: güncel PrismPractice tanıtımı, Arapçada görünüm düzeltildi",
 "Adding songs: the wait shows right away, and a file that can't be read is reported, not added": "Şarkı ekleme: bekleme hemen görünüyor; okunamayan dosya eklenmiyor, size bildiriliyor",
-"A song opened from another app stays in your songs with your markers, even if the original file is gone": "Başka bir uygulamadan açtığınız şarkı, asıl dosya silinse bile işaretlerinizle şarkılarınız arasında kalıyor"
+"A song opened from another app stays in your songs with your markers, even if the original file is gone": "Başka bir uygulamadan açtığınız şarkı, asıl dosya silinse bile işaretlerinizle şarkılarınız arasında kalıyor",
+"Fix: the metronome notification no longer stays on screen after the sound has stopped": "Düzeltme: ses durduktan sonra metronom bildirimi artık ekranda kalmıyor",
+"Your setlist is better protected, with “Undo” after deleting": "Şarkı listeniz daha iyi korunuyor, sildikten sonra “Geri al” seçeneğiyle",
+"The review request and Premium page wait for a quiet moment, never while you play": "Değerlendirme isteği ve Premium sayfası sakin bir anı bekler, siz çalarken asla çıkmaz",
+"After a review, no Premium page for 24 hours": "Değerlendirme yaptıktan sonra 24 saat Premium sayfası çıkmaz",
+"“Write to the studio” in Settings": "Ayarlar’da “Stüdyoya yazın”",
+"Larger text: labels and tuner instructions are no longer cut off": "Büyük yazıda etiketler ve akort cihazı yönergeleri artık kesilmiyor",
+"Takes are better protected if the app closes, storage runs out or the journal is damaged": "Uygulama kapanırsa, depolama dolarsa veya günlük bozulursa kayıtlar daha iyi korunur",
+"New setting: include your takes in the phone's backup (off by default)": "Yeni ayar: kayıtlarınızı telefon yedeğine ekleyin (başlangıçta kapalı)",
+"An unreadable song can be removed right from its message, once you confirm; your takes stay": "Okunamayan şarkı, onayınızla doğrudan mesajından kaldırılabilir; kayıtlarınız kalır",
+"Had the app before 2.1? You keep your tools even after clearing its data": "Uygulama 2.1 sürümünden önce de sizde miydi? Verilerini sildikten sonra bile araçlarınız sizde kalır",
+"Fixes for the free trial and purchases": "Ücretsiz deneme ve satın almalarla ilgili düzeltmeler",
+"“Undo” after deleting a mix or resetting levels": "Bir karışımı sildikten veya ses düzeylerini sıfırladıktan sonra “Geri al”",
+"The review request and Premium page wait for a quiet moment, with a 24-hour break after a review": "Değerlendirme isteği ve Premium sayfası sakin bir anı bekler; değerlendirmeden sonra 24 saat ara verilir",
+"Had the app before 2.1? You keep unlimited listening even after clearing its data": "Uygulama 2.1 sürümünden önce de sende miydi? Verilerini sildikten sonra bile sınırsız dinleme sende kalır"
 }

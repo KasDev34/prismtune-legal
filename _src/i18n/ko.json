@@ -624,5 +624,19 @@
 "What’s new shows the full version number": "‘새로운 기능’에 전체 버전 번호가 표시됩니다",
 "Studio Pass page: up-to-date PrismPractice description, layout fixed in Arabic": "Studio Pass 페이지: PrismPractice 소개를 최신 내용으로 바꾸고 아랍어 화면 표시를 수정했습니다",
 "Adding songs: the wait shows right away, and a file that can't be read is reported, not added": "곡 추가: 선택하면 바로 로딩 표시가 나오고, 읽을 수 없는 파일은 추가하지 않고 알려 줍니다",
-"A song opened from another app stays in your songs with your markers, even if the original file is gone": "다른 앱에서 연 곡은 원본 파일이 없어져도 마커와 함께 내 곡에 남습니다"
+"A song opened from another app stays in your songs with your markers, even if the original file is gone": "다른 앱에서 연 곡은 원본 파일이 없어져도 마커와 함께 내 곡에 남습니다",
+"Fix: the metronome notification no longer stays on screen after the sound has stopped": "수정: 소리가 멈춘 뒤에도 메트로놈 알림이 계속 남아 있지 않습니다",
+"Your setlist is better protected, with “Undo” after deleting": "내 곡 목록을 더 안전하게 지키고, 삭제 후에는 ‘되돌리기’를 쓸 수 있습니다",
+"The review request and Premium page wait for a quiet moment, never while you play": "리뷰 요청과 Premium 화면은 한가할 때만 뜨고, 연주 중에는 뜨지 않습니다",
+"After a review, no Premium page for 24 hours": "리뷰를 남긴 뒤 24시간 동안 Premium 화면이 뜨지 않습니다",
+"“Write to the studio” in Settings": "설정에 ‘스튜디오에 문의하기’ 추가",
+"Larger text: labels and tuner instructions are no longer cut off": "글자를 키워도 항목 이름과 튜너 안내가 잘리지 않습니다",
+"Takes are better protected if the app closes, storage runs out or the journal is damaged": "앱이 닫히거나 공간이 부족하거나 노트가 손상되어도 테이크를 더 안전하게 지킵니다",
+"New setting: include your takes in the phone's backup (off by default)": "새 설정: 휴대전화 백업에 테이크 포함(기본값은 꺼짐)",
+"An unreadable song can be removed right from its message, once you confirm; your takes stay": "읽을 수 없는 곡은 안내 메시지에서 확인 후 바로 뺄 수 있고, 테이크는 남습니다",
+"Had the app before 2.1? You keep your tools even after clearing its data": "2.1 이전부터 쓰던 분이라면, 앱 데이터를 지워도 도구를 그대로 쓸 수 있습니다",
+"Fixes for the free trial and purchases": "무료 체험과 구매 관련 문제를 수정했습니다",
+"“Undo” after deleting a mix or resetting levels": "믹스를 삭제하거나 음량 조절을 초기화한 후 ‘되돌리기’를 쓸 수 있습니다",
+"The review request and Premium page wait for a quiet moment, with a 24-hour break after a review": "리뷰 요청과 Premium 화면은 한가할 때만 뜨고, 리뷰 후 24시간은 쉽니다",
+"Had the app before 2.1? You keep unlimited listening even after clearing its data": "2.1 이전부터 쓰던 분이라면, 앱 데이터를 지워도 무제한 듣기가 유지됩니다"
 }

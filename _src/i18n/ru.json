@@ -624,5 +624,19 @@
 "What’s new shows the full version number": "«Что нового» показывает полный номер версии",
 "Studio Pass page: up-to-date PrismPractice description, layout fixed in Arabic": "Страница Studio Pass: обновлённое описание PrismPractice, исправлено отображение на арабском",
 "Adding songs: the wait shows right away, and a file that can't be read is reported, not added": "Добавление песен: индикатор ожидания появляется сразу, а о нечитаемом файле сообщается, и он не добавляется",
-"A song opened from another app stays in your songs with your markers, even if the original file is gone": "Песня, открытая из другого приложения, остаётся в вашей музыке с маркерами, даже если исходный файл исчезнет"
+"A song opened from another app stays in your songs with your markers, even if the original file is gone": "Песня, открытая из другого приложения, остаётся в вашей музыке с маркерами, даже если исходный файл исчезнет",
+"Fix: the metronome notification no longer stays on screen after the sound has stopped": "Исправление: уведомление метронома больше не остаётся на экране после остановки звука",
+"Your setlist is better protected, with “Undo” after deleting": "Список песен защищён надёжнее, а после удаления есть «Отменить»",
+"The review request and Premium page wait for a quiet moment, never while you play": "Просьба об отзыве и страница Premium ждут спокойного момента и не появляются, пока вы играете",
+"After a review, no Premium page for 24 hours": "После отзыва страница Premium не появляется 24 часа",
+"“Write to the studio” in Settings": "«Написать в студию» в настройках",
+"Larger text: labels and tuner instructions are no longer cut off": "Крупный текст: подписи и подсказки тюнера больше не обрезаются",
+"Takes are better protected if the app closes, storage runs out or the journal is damaged": "Дубли защищены лучше, если приложение закрылось, память заполнена или журнал повреждён",
+"New setting: include your takes in the phone's backup (off by default)": "Новая настройка: включать дубли в резервную копию телефона (по умолчанию выключено)",
+"An unreadable song can be removed right from its message, once you confirm; your takes stay": "Нечитаемую песню можно удалить прямо из сообщения после подтверждения, дубли останутся",
+"Had the app before 2.1? You keep your tools even after clearing its data": "Приложение было у вас до версии 2.1? Ваши инструменты остаются даже после очистки его данных",
+"Fixes for the free trial and purchases": "Исправления пробного периода и покупок",
+"“Undo” after deleting a mix or resetting levels": "«Отменить» после удаления микса или сброса уровней",
+"The review request and Premium page wait for a quiet moment, with a 24-hour break after a review": "Просьба об отзыве и страница Premium ждут спокойного момента, а после отзыва — пауза 24 часа",
+"Had the app before 2.1? You keep unlimited listening even after clearing its data": "Приложение было у вас до версии 2.1? Прослушивание без ограничений остаётся даже после очистки его данных"
 }

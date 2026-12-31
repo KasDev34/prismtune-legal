@@ -624,5 +624,19 @@
 "What’s new shows the full version number": "‘Wat is er nieuw’ toont het volledige versienummer",
 "Studio Pass page: up-to-date PrismPractice description, layout fixed in Arabic": "Studio Pass-pagina: PrismPractice bijgewerkt, weergave in het Arabisch hersteld",
 "Adding songs: the wait shows right away, and a file that can't be read is reported, not added": "Nummers toevoegen: het wachten is meteen zichtbaar, en een onleesbaar bestand wordt gemeld, niet toegevoegd",
-"A song opened from another app stays in your songs with your markers, even if the original file is gone": "Een nummer dat je vanuit een andere app opent, blijft met je markeringen bij je nummers, ook als het origineel weg is"
+"A song opened from another app stays in your songs with your markers, even if the original file is gone": "Een nummer dat je vanuit een andere app opent, blijft met je markeringen bij je nummers, ook als het origineel weg is",
+"Fix: the metronome notification no longer stays on screen after the sound has stopped": "Opgelost: de melding van de metronoom blijft niet meer staan nadat het geluid is gestopt",
+"Your setlist is better protected, with “Undo” after deleting": "Je setlist is beter beschermd, met ‘Ongedaan maken’ na het wissen",
+"The review request and Premium page wait for a quiet moment, never while you play": "De vraag om een beoordeling en de Premium-pagina wachten op een rustig moment, nooit tijdens het spelen",
+"After a review, no Premium page for 24 hours": "Na een beoordeling 24 uur geen Premium-pagina",
+"“Write to the studio” in Settings": "‘Schrijf naar de studio’ in Instellingen",
+"Larger text: labels and tuner instructions are no longer cut off": "Grote tekst: labels en de aanwijzing in de tuner blijven volledig",
+"Takes are better protected if the app closes, storage runs out or the journal is damaged": "Opnames beter beschermd: app gesloten, telefoon vol of dagboek beschadigd",
+"New setting: include your takes in the phone's backup (off by default)": "Nieuwe instelling: je opnames in de back-up van de telefoon (standaard uit)",
+"An unreadable song can be removed right from its message, once you confirm; your takes stay": "Een onleesbaar nummer verwijder je via de melding, na een vraag; je opnames blijven",
+"Had the app before 2.1? You keep your tools even after clearing its data": "Had je de app al vóór 2.1? Je houdt je tools, ook na het wissen van de gegevens",
+"Fixes for the free trial and purchases": "Verbeteringen voor de proefperiode en aankopen",
+"“Undo” after deleting a mix or resetting levels": "‘Ongedaan maken’ na het wissen van een mix of het op nul zetten van de niveaus",
+"The review request and Premium page wait for a quiet moment, with a 24-hour break after a review": "De vraag om een beoordeling en de Premium-pagina wachten op een rustig moment, met 24 uur pauze erna",
+"Had the app before 2.1? You keep unlimited listening even after clearing its data": "Had je de app al vóór 2.1? Onbeperkt luisteren blijft, ook na het wissen van de gegevens"
 }

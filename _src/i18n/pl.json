@@ -624,5 +624,19 @@
 "What’s new shows the full version number": "„Co nowego” pokazuje pełny numer wersji",
 "Studio Pass page: up-to-date PrismPractice description, layout fixed in Arabic": "Strona Studio Pass: aktualny opis PrismPractice, poprawiony układ po arabsku",
 "Adding songs: the wait shows right away, and a file that can't be read is reported, not added": "Dodawanie utworów: wskaźnik oczekiwania widać od razu, a nieczytelny plik jest zgłaszany i nie zostaje dodany",
-"A song opened from another app stays in your songs with your markers, even if the original file is gone": "Utwór otwarty z innej aplikacji zostaje w Twoich utworach razem ze znacznikami, nawet gdy oryginalny plik zniknie"
+"A song opened from another app stays in your songs with your markers, even if the original file is gone": "Utwór otwarty z innej aplikacji zostaje w Twoich utworach razem ze znacznikami, nawet gdy oryginalny plik zniknie",
+"Fix: the metronome notification no longer stays on screen after the sound has stopped": "Poprawka: powiadomienie metronomu nie zostaje już na ekranie po zatrzymaniu dźwięku",
+"Your setlist is better protected, with “Undo” after deleting": "Lista utworów jest lepiej chroniona, a po usunięciu jest „Cofnij”",
+"The review request and Premium page wait for a quiet moment, never while you play": "Prośba o opinię i strona Premium czekają na spokojną chwilę i nie pojawiają się, gdy grasz",
+"After a review, no Premium page for 24 hours": "Po dodaniu opinii przez 24 godziny bez strony Premium",
+"“Write to the studio” in Settings": "„Napisz do studia” w Ustawieniach",
+"Larger text: labels and tuner instructions are no longer cut off": "Powiększony tekst: etykiety i wskazówki stroika nie są już ucinane",
+"Takes are better protected if the app closes, storage runs out or the journal is damaged": "Nagrania są lepiej chronione, gdy aplikacja się zamknie, zabraknie miejsca lub dziennik się uszkodzi",
+"New setting: include your takes in the phone's backup (off by default)": "Nowe ustawienie: dołączanie nagrań do kopii zapasowej telefonu (domyślnie wyłączone)",
+"An unreadable song can be removed right from its message, once you confirm; your takes stay": "Nieczytelny utwór można usunąć prosto z komunikatu po potwierdzeniu, a nagrania zostają",
+"Had the app before 2.1? You keep your tools even after clearing its data": "Korzystasz z aplikacji od czasów przed wersją 2.1? Twoje narzędzia zostają nawet po wyczyszczeniu jej danych",
+"Fixes for the free trial and purchases": "Poprawki okresu próbnego i zakupów",
+"“Undo” after deleting a mix or resetting levels": "„Cofnij” po usunięciu miksu lub wyzerowaniu poziomów",
+"The review request and Premium page wait for a quiet moment, with a 24-hour break after a review": "Prośba o opinię i strona Premium czekają na spokojną chwilę, a po opinii jest 24 godziny przerwy",
+"Had the app before 2.1? You keep unlimited listening even after clearing its data": "Korzystasz z aplikacji od czasów przed wersją 2.1? Słuchanie bez limitu zostaje nawet po wyczyszczeniu jej danych"
 }

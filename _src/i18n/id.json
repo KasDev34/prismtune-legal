@@ -624,5 +624,19 @@
 "What’s new shows the full version number": "“Yang baru” menampilkan nomor versi lengkap",
 "Studio Pass page: up-to-date PrismPractice description, layout fixed in Arabic": "Halaman Studio Pass: penjelasan PrismPractice diperbarui, tampilan bahasa Arab diperbaiki",
 "Adding songs: the wait shows right away, and a file that can't be read is reported, not added": "Menambah lagu: indikator proses langsung muncul, dan file yang tak terbaca diberitahukan tanpa ditambahkan",
-"A song opened from another app stays in your songs with your markers, even if the original file is gone": "Lagu yang dibuka dari aplikasi lain tetap ada di Lagu Anda beserta penanda, meski file aslinya hilang"
+"A song opened from another app stays in your songs with your markers, even if the original file is gone": "Lagu yang dibuka dari aplikasi lain tetap ada di Lagu Anda beserta penanda, meski file aslinya hilang",
+"Fix: the metronome notification no longer stays on screen after the sound has stopped": "Diperbaiki: notifikasi metronom tidak lagi tetap tampil setelah suaranya berhenti",
+"Your setlist is better protected, with “Undo” after deleting": "Daftar “Lagu saya” lebih terlindungi, dengan “Urungkan” setelah menghapus",
+"The review request and Premium page wait for a quiet moment, never while you play": "Permintaan ulasan dan halaman Premium menunggu saat tenang, tidak pernah saat Anda bermain",
+"After a review, no Premium page for 24 hours": "Setelah memberi ulasan, tidak ada halaman Premium selama 24 jam",
+"“Write to the studio” in Settings": "“Kirim pesan ke studio” di Pengaturan",
+"Larger text: labels and tuner instructions are no longer cut off": "Teks besar: label dan petunjuk tuner tidak lagi terpotong",
+"Takes are better protected if the app closes, storage runs out or the journal is damaged": "Rekaman lebih terlindungi saat aplikasi ditutup, penyimpanan penuh, atau jurnal rusak",
+"New setting: include your takes in the phone's backup (off by default)": "Pengaturan baru: sertakan rekaman dalam cadangan ponsel (awalnya nonaktif)",
+"An unreadable song can be removed right from its message, once you confirm; your takes stay": "Lagu yang tak terbaca bisa dikeluarkan langsung dari pesannya, setelah Anda setuju; rekaman tetap ada",
+"Had the app before 2.1? You keep your tools even after clearing its data": "Memakai aplikasinya sebelum versi 2.1? Alat Anda tetap ada meski data aplikasi dihapus",
+"Fixes for the free trial and purchases": "Perbaikan pada uji coba gratis dan pembelian",
+"“Undo” after deleting a mix or resetting levels": "“Urungkan” setelah menghapus mix atau mengatur ulang tingkat suara",
+"The review request and Premium page wait for a quiet moment, with a 24-hour break after a review": "Permintaan ulasan dan halaman Premium menunggu saat tenang, dengan jeda 24 jam setelah ulasan",
+"Had the app before 2.1? You keep unlimited listening even after clearing its data": "Memakai aplikasinya sebelum versi 2.1? Dengar tanpa batas tetap ada meski data aplikasi dihapus"
 }

@@ -624,5 +624,19 @@
 "What’s new shows the full version number": "“新功能”现在显示完整的版本号",
 "Studio Pass page: up-to-date PrismPractice description, layout fixed in Arabic": "Studio Pass 页面：更新了 PrismPractice 的介绍，修复了阿拉伯语下的显示问题",
 "Adding songs: the wait shows right away, and a file that can't be read is reported, not added": "添加歌曲：选择后立即显示加载提示；无法读取的文件会提示，且不会添加",
-"A song opened from another app stays in your songs with your markers, even if the original file is gone": "从其他应用打开的歌曲会连同标记点保留在您的歌曲中，即使原文件已消失"
+"A song opened from another app stays in your songs with your markers, even if the original file is gone": "从其他应用打开的歌曲会连同标记点保留在您的歌曲中，即使原文件已消失",
+"Fix: the metronome notification no longer stays on screen after the sound has stopped": "修复：声音停止后，节拍器通知不会再一直停留在屏幕上",
+"Your setlist is better protected, with “Undo” after deleting": "“我的曲目”保护得更好，删除后可以“撤销”",
+"The review request and Premium page wait for a quiet moment, never while you play": "评分请求和 Premium 页面只在空闲时出现，演奏时绝不打扰",
+"After a review, no Premium page for 24 hours": "发表评价后，24 小时内不显示 Premium 页面",
+"“Write to the studio” in Settings": "设置中新增“联系工作室”",
+"Larger text: labels and tuner instructions are no longer cut off": "放大文字后，标签和调音器提示不再被截断",
+"Takes are better protected if the app closes, storage runs out or the journal is damaged": "应用关闭、空间不足或日志损坏时，录音保护得更好",
+"New setting: include your takes in the phone's backup (off by default)": "新设置：在手机备份中包含录音（默认关闭）",
+"An unreadable song can be removed right from its message, once you confirm; your takes stay": "无法读取的歌曲可在提示中确认后移除，录音会保留",
+"Had the app before 2.1? You keep your tools even after clearing its data": "2.1 版之前就在用？即使清除应用数据，你的工具依然保留",
+"Fixes for the free trial and purchases": "修复了免费试用和购买相关问题",
+"“Undo” after deleting a mix or resetting levels": "删除混音或重置音量配比后，可以“撤销”",
+"The review request and Premium page wait for a quiet moment, with a 24-hour break after a review": "评分请求和 Premium 页面只在空闲时出现，发表评价后 24 小时内不打扰",
+"Had the app before 2.1? You keep unlimited listening even after clearing its data": "2.1 版之前就在用？即使清除应用数据，无限收听依然保留"
 }

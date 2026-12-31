@@ -624,5 +624,19 @@
 "What’s new shows the full version number": "「新機能」にバージョン番号がすべて表示されます",
 "Studio Pass page: up-to-date PrismPractice description, layout fixed in Arabic": "Studio Passのページ：PrismPracticeの紹介を最新にし、アラビア語の表示を修正しました",
 "Adding songs: the wait shows right away, and a file that can't be read is reported, not added": "曲の追加：選ぶとすぐに処理中の表示が出ます。読み込めないファイルは追加せずにお知らせします",
-"A song opened from another app stays in your songs with your markers, even if the original file is gone": "ほかのアプリから開いた曲は、元のファイルがなくなっても、マーカーと一緒に「あなたの曲」に残ります"
+"A song opened from another app stays in your songs with your markers, even if the original file is gone": "ほかのアプリから開いた曲は、元のファイルがなくなっても、マーカーと一緒に「あなたの曲」に残ります",
+"Fix: the metronome notification no longer stays on screen after the sound has stopped": "修正：音が止まったあとに、メトロノームの通知が表示されたままになることがなくなりました",
+"Your setlist is better protected, with “Undo” after deleting": "マイソングをより安全に保護。削除のあとは「元に戻す」が使えます",
+"The review request and Premium page wait for a quiet moment, never while you play": "レビュー依頼とPremiumの画面は落ち着いたときに。演奏中には出ません",
+"After a review, no Premium page for 24 hours": "レビューを書いた後は、24時間Premiumの画面が出ません",
+"“Write to the studio” in Settings": "設定に「スタジオに連絡する」を追加",
+"Larger text: labels and tuner instructions are no longer cut off": "文字を大きくしても、ラベルやチューナーの案内が途切れません",
+"Takes are better protected if the app closes, storage runs out or the journal is damaged": "アプリの終了、容量不足、ノートの破損があっても、テイクがより安全に守られます",
+"New setting: include your takes in the phone's backup (off by default)": "新しい設定：端末のバックアップにテイクを含める（初期状態はオフ）",
+"An unreadable song can be removed right from its message, once you confirm; your takes stay": "読み込めない曲は、確認のうえ、そのメッセージから外せます。テイクは残ります",
+"Had the app before 2.1? You keep your tools even after clearing its data": "バージョン2.1より前からお使いの方へ：アプリのデータを消しても、ツールはそのまま使えます",
+"Fixes for the free trial and purchases": "無料トライアルと購入の不具合を修正しました",
+"“Undo” after deleting a mix or resetting levels": "ミックスの削除や音量バランスのリセットは「元に戻す」で取り消せます",
+"The review request and Premium page wait for a quiet moment, with a 24-hour break after a review": "レビュー依頼とPremiumの画面は落ち着いたときに。レビュー後は24時間お休みします",
+"Had the app before 2.1? You keep unlimited listening even after clearing its data": "バージョン2.1より前からお使いの方へ：アプリのデータを消しても、無制限の再生はそのままです"
 }
