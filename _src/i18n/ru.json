@@ -638,5 +638,7 @@
 "Fixes for the free trial and purchases": "Исправления пробного периода и покупок",
 "“Undo” after deleting a mix or resetting levels": "«Отменить» после удаления микса или сброса уровней",
 "The review request and Premium page wait for a quiet moment, with a 24-hour break after a review": "Просьба об отзыве и страница Premium ждут спокойного момента, а после отзыва — пауза 24 часа",
-"Had the app before 2.1? You keep unlimited listening even after clearing its data": "Приложение было у вас до версии 2.1? Прослушивание без ограничений остаётся даже после очистки его данных"
+"Had the app before 2.1? You keep unlimited listening even after clearing its data": "Приложение было у вас до версии 2.1? Прослушивание без ограничений остаётся даже после очистки его данных",
+"“Undo” after deleting a marker or a loop": "«Отменить» после удаления маркера или петли",
+"Very large text: the number of beats in a loop stays on one line": "Очень крупный шрифт: число долей в петле остаётся на одной строке"
 }

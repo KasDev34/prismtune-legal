@@ -638,5 +638,7 @@
 "Fixes for the free trial and purchases": "Poprawki okresu próbnego i zakupów",
 "“Undo” after deleting a mix or resetting levels": "„Cofnij” po usunięciu miksu lub wyzerowaniu poziomów",
 "The review request and Premium page wait for a quiet moment, with a 24-hour break after a review": "Prośba o opinię i strona Premium czekają na spokojną chwilę, a po opinii jest 24 godziny przerwy",
-"Had the app before 2.1? You keep unlimited listening even after clearing its data": "Korzystasz z aplikacji od czasów przed wersją 2.1? Słuchanie bez limitu zostaje nawet po wyczyszczeniu jej danych"
+"Had the app before 2.1? You keep unlimited listening even after clearing its data": "Korzystasz z aplikacji od czasów przed wersją 2.1? Słuchanie bez limitu zostaje nawet po wyczyszczeniu jej danych",
+"“Undo” after deleting a marker or a loop": "„Cofnij” po usunięciu znacznika lub pętli",
+"Very large text: the number of beats in a loop stays on one line": "Bardzo duży tekst: liczba miar w pętli mieści się w jednym wierszu"
 }

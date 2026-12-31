@@ -1383,6 +1383,46 @@
 "ru": "Исправления пробного периода и покупок",
 "pl": "Poprawki okresu próbnego i zakupów"
 }
+},
+{
+"id": "annuler-repere-boucle-224",
+"texte": {
+"en": "“Undo” after deleting a marker or a loop",
+"fr": "« Annuler l'action » après un repère ou une boucle supprimés",
+"de": "„Rückgängig“ nach dem Löschen eines Markers oder einer Schleife",
+"es": "«Deshacer» tras eliminar un marcador o un bucle",
+"it": "“Annulla” dopo aver eliminato un segnaposto o un loop",
+"pt-BR": "“Desfazer” após excluir um marcador ou um loop",
+"nl": "‘Ongedaan maken’ na het verwijderen van een marker of loop",
+"ja": "マーカーやループを削除したあと、「元に戻す」で取り消せます",
+"ko": "마커나 루프를 삭제한 후 ‘되돌리기’를 쓸 수 있습니다",
+"zh-Hans": "删除标记点或循环后，可以“撤销”",
+"id": "“Urungkan” setelah menghapus penanda atau loop",
+"ar": "«تراجع» بعد حذف علامة أو حلقة",
+"tr": "Bir işaret veya döngü sildikten sonra “Geri al”",
+"ru": "«Отменить» после удаления маркера или петли",
+"pl": "„Cofnij” po usunięciu znacznika lub pętli"
+}
+},
+{
+"id": "grand-texte-boucle-224",
+"texte": {
+"en": "Very large text: the number of beats in a loop stays on one line",
+"fr": "Très grand texte : le nombre de temps d'une boucle reste sur une ligne",
+"de": "Sehr große Schrift: Die Zahl der Schläge pro Schleife bleibt in einer Zeile",
+"es": "Texto muy grande: el número de tiempos de un bucle se mantiene en una línea",
+"it": "Testo molto grande: il numero di tempi di un loop resta su una riga",
+"pt-BR": "Texto muito grande: o número de tempos de um loop fica em uma só linha",
+"nl": "Zeer grote tekst: het aantal tellen van een loop blijft op één regel",
+"ja": "文字を特大にしても、ループの拍数は1行で表示されます",
+"ko": "글자를 아주 크게 해도 루프의 박 수가 한 줄로 표시됩니다",
+"zh-Hans": "使用超大字体时，循环的拍数仍显示在一行",
+"id": "Teks sangat besar: jumlah ketukan dalam loop tetap dalam satu baris",
+"ar": "مع الخط الكبير جدًا، يبقى عدد نبضات الحلقة في سطر واحد",
+"tr": "Çok büyük yazıda döngünün vuruş sayısı tek satırda kalır",
+"ru": "Очень крупный шрифт: число долей в петле остаётся на одной строке",
+"pl": "Bardzo duży tekst: liczba miar w pętli mieści się w jednym wierszu"
+}
 }
 ],
 "pitch": [

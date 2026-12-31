@@ -638,5 +638,7 @@
 "Fixes for the free trial and purchases": "無料トライアルと購入の不具合を修正しました",
 "“Undo” after deleting a mix or resetting levels": "ミックスの削除や音量バランスのリセットは「元に戻す」で取り消せます",
 "The review request and Premium page wait for a quiet moment, with a 24-hour break after a review": "レビュー依頼とPremiumの画面は落ち着いたときに。レビュー後は24時間お休みします",
-"Had the app before 2.1? You keep unlimited listening even after clearing its data": "バージョン2.1より前からお使いの方へ：アプリのデータを消しても、無制限の再生はそのままです"
+"Had the app before 2.1? You keep unlimited listening even after clearing its data": "バージョン2.1より前からお使いの方へ：アプリのデータを消しても、無制限の再生はそのままです",
+"“Undo” after deleting a marker or a loop": "マーカーやループを削除したあと、「元に戻す」で取り消せます",
+"Very large text: the number of beats in a loop stays on one line": "文字を特大にしても、ループの拍数は1行で表示されます"
 }

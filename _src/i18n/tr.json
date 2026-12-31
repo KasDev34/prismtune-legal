@@ -638,5 +638,7 @@
 "Fixes for the free trial and purchases": "Ücretsiz deneme ve satın almalarla ilgili düzeltmeler",
 "“Undo” after deleting a mix or resetting levels": "Bir karışımı sildikten veya ses düzeylerini sıfırladıktan sonra “Geri al”",
 "The review request and Premium page wait for a quiet moment, with a 24-hour break after a review": "Değerlendirme isteği ve Premium sayfası sakin bir anı bekler; değerlendirmeden sonra 24 saat ara verilir",
-"Had the app before 2.1? You keep unlimited listening even after clearing its data": "Uygulama 2.1 sürümünden önce de sende miydi? Verilerini sildikten sonra bile sınırsız dinleme sende kalır"
+"Had the app before 2.1? You keep unlimited listening even after clearing its data": "Uygulama 2.1 sürümünden önce de sende miydi? Verilerini sildikten sonra bile sınırsız dinleme sende kalır",
+"“Undo” after deleting a marker or a loop": "Bir işaret veya döngü sildikten sonra “Geri al”",
+"Very large text: the number of beats in a loop stays on one line": "Çok büyük yazıda döngünün vuruş sayısı tek satırda kalır"
 }

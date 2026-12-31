@@ -638,5 +638,7 @@
 "Fixes for the free trial and purchases": "修复了免费试用和购买相关问题",
 "“Undo” after deleting a mix or resetting levels": "删除混音或重置音量配比后，可以“撤销”",
 "The review request and Premium page wait for a quiet moment, with a 24-hour break after a review": "评分请求和 Premium 页面只在空闲时出现，发表评价后 24 小时内不打扰",
-"Had the app before 2.1? You keep unlimited listening even after clearing its data": "2.1 版之前就在用？即使清除应用数据，无限收听依然保留"
+"Had the app before 2.1? You keep unlimited listening even after clearing its data": "2.1 版之前就在用？即使清除应用数据，无限收听依然保留",
+"“Undo” after deleting a marker or a loop": "删除标记点或循环后，可以“撤销”",
+"Very large text: the number of beats in a loop stays on one line": "使用超大字体时，循环的拍数仍显示在一行"
 }

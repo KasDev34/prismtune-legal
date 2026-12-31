@@ -1,4 +1,5 @@
 [
+{"app": "practice", "version": "2.2.4", "date": "2026-12-31", "android": "live", "points": ["annuler-repere-boucle-224", "grand-texte-boucle-224"]},
 {"app": "pitch", "version": "2.3.2", "date": "2026-12-31", "android": "live", "points": ["scene-annuler-232", "moment-calme-232", "avis-24h-232", "ecrire-studio-232", "grand-texte-accordeur-232"]},
 {"app": "practice", "version": "2.2.3", "date": "2026-12-31", "android": "live", "points": ["prises-protegees-223", "prises-sauvegarde-223", "morceau-illisible-223", "anciens-outils-android-223", "essai-achats-223"]},
 {"app": "flow", "version": "2.2.1", "date": "2026-12-31", "android": "live", "points": ["melange-annuler-221", "moment-calme-221", "anciens-ecoute-android-221", "essai-achats-221"]},
