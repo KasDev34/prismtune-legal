@@ -614,5 +614,15 @@
 "In Settings: write to the studio, or delete previously separated instruments. If the microphone can't start, the app now says so": "В настройках: напишите в студию или удалите уже разделённые инструменты. Если микрофон не включится, приложение сообщит об этом",
 "Changing songs with a take you haven't kept: the question now says what you would lose": "Смена песни с несохранённым дублем: вопрос теперь объясняет, что вы потеряете",
 "If your phone runs out of space during a take, the app tells you why it stopped, whichever tool is open. What was recorded stays": "Если во время дубля на телефоне кончится место, приложение объяснит, почему запись остановилась, какая бы функция ни была открыта. Записанное останется",
-"If the take journal is full when you keep a take, the app always tells you": "Если при сохранении дубля журнал дублей заполнен, приложение всегда об этом сообщит"
+"If the take journal is full when you keep a take, the app always tells you": "Если при сохранении дубля журнал дублей заполнен, приложение всегда об этом сообщит",
+"New: naps of 10 to 30 minutes. Your sounds stop just before the end, then the wake-up rings": "Новое: дневной сон от 10 до 30 минут. Звуки стихают перед самым концом, затем звонит будильник",
+"When the wake-up rings, “Stop the wake-up” is always on screen": "Когда звонит будильник, кнопка «Выключить будильник» всегда на экране",
+"Fixed: if your headphones get unplugged, the wake-up keeps ringing": "Исправлено: если отсоединить наушники, будильник продолжает звонить",
+"The wake-up stops on its own after 10 minutes": "Будильник сам выключается через 10 минут",
+"Fixed: if a call interrupts the alarm, it resumes on its own afterwards": "Исправлено: если звонок прерывает будильник, потом он возобновляется сам",
+"Fixed: the alarm follows local time as soon as you change time zones": "Исправлено: будильник переходит на местное время, как только вы меняете часовой пояс",
+"What’s new shows the full version number": "«Что нового» показывает полный номер версии",
+"Studio Pass page: up-to-date PrismPractice description, layout fixed in Arabic": "Страница Studio Pass: обновлённое описание PrismPractice, исправлено отображение на арабском",
+"Adding songs: the wait shows right away, and a file that can't be read is reported, not added": "Добавление песен: индикатор ожидания появляется сразу, а о нечитаемом файле сообщается, и он не добавляется",
+"A song opened from another app stays in your songs with your markers, even if the original file is gone": "Песня, открытая из другого приложения, остаётся в вашей музыке с маркерами, даже если исходный файл исчезнет"
 }

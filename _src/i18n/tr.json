@@ -614,5 +614,15 @@
 "In Settings: write to the studio, or delete previously separated instruments. If the microphone can't start, the app now says so": "Ayarlar'da: stüdyoya yaz veya daha önce ayrılmış enstrümanları sil. Mikrofon başlamazsa uygulama bunu söylüyor",
 "Changing songs with a take you haven't kept: the question now says what you would lose": "Saklamadığın bir kayıt varken şarkı değiştirme: soru artık neyi kaybedeceğini söylüyor",
 "If your phone runs out of space during a take, the app tells you why it stopped, whichever tool is open. What was recorded stays": "Kayıt sırasında telefonunda yer kalmazsa, hangi araç açık olursa olsun uygulama kaydın neden durduğunu söylüyor. Kaydedilen kısım kalır",
-"If the take journal is full when you keep a take, the app always tells you": "Bir kaydı saklarken kayıt günlüğü doluysa uygulama bunu her zaman söylüyor"
+"If the take journal is full when you keep a take, the app always tells you": "Bir kaydı saklarken kayıt günlüğü doluysa uygulama bunu her zaman söylüyor",
+"New: naps of 10 to 30 minutes. Your sounds stop just before the end, then the wake-up rings": "Yeni: 10 ila 30 dakikalık kısa uyku. Seslerin bitişten hemen önce durur, ardından alarm çalar",
+"When the wake-up rings, “Stop the wake-up” is always on screen": "Alarm çalarken “Alarmı durdur” düğmesi her zaman ekranda",
+"Fixed: if your headphones get unplugged, the wake-up keeps ringing": "Düzeltildi: kulaklık çıkarsa alarm çalmaya devam ediyor",
+"The wake-up stops on its own after 10 minutes": "Alarm 10 dakika sonra kendiliğinden durur",
+"Fixed: if a call interrupts the alarm, it resumes on its own afterwards": "Düzeltildi: bir arama alarmı keserse, alarm sonrasında kendiliğinden devam eder",
+"Fixed: the alarm follows local time as soon as you change time zones": "Düzeltildi: saat dilimini değiştirir değiştirmez alarm yerel saate uyar",
+"What’s new shows the full version number": "“Yenilikler” artık sürüm numarasının tamamını gösteriyor",
+"Studio Pass page: up-to-date PrismPractice description, layout fixed in Arabic": "Studio Pass sayfası: güncel PrismPractice tanıtımı, Arapçada görünüm düzeltildi",
+"Adding songs: the wait shows right away, and a file that can't be read is reported, not added": "Şarkı ekleme: bekleme hemen görünüyor; okunamayan dosya eklenmiyor, size bildiriliyor",
+"A song opened from another app stays in your songs with your markers, even if the original file is gone": "Başka bir uygulamadan açtığınız şarkı, asıl dosya silinse bile işaretlerinizle şarkılarınız arasında kalıyor"
 }

@@ -614,5 +614,15 @@
 "In Settings: write to the studio, or delete previously separated instruments. If the microphone can't start, the app now says so": "設定からスタジオへの連絡や、すでに分離した楽器の削除ができます。マイクを開始できないときはアプリがお知らせします",
 "Changing songs with a take you haven't kept: the question now says what you would lose": "保存していないテイクがあるまま曲を変えると、何が失われるかが確認画面に表示されます",
 "If your phone runs out of space during a take, the app tells you why it stopped, whichever tool is open. What was recorded stays": "録音中に端末の空き容量がなくなった場合、どのツールを開いていても、録音が止まった理由をお知らせします。録音できた分は残ります",
-"If the take journal is full when you keep a take, the app always tells you": "テイクを保存するときにテイクノートがいっぱいの場合は、必ずお知らせします"
+"If the take journal is full when you keep a take, the app always tells you": "テイクを保存するときにテイクノートがいっぱいの場合は、必ずお知らせします",
+"New: naps of 10 to 30 minutes. Your sounds stop just before the end, then the wake-up rings": "新機能：10～30分の仮眠。終了の少し前にサウンドが止まり、そのあと目覚ましが鳴ります",
+"When the wake-up rings, “Stop the wake-up” is always on screen": "目覚ましが鳴っている間は、「目覚ましを止める」がいつも画面に表示されます",
+"Fixed: if your headphones get unplugged, the wake-up keeps ringing": "修正：ヘッドホンの接続が切れても、目覚ましは鳴り続けます",
+"The wake-up stops on its own after 10 minutes": "目覚ましは10分後に自動で止まります",
+"Fixed: if a call interrupts the alarm, it resumes on its own afterwards": "修正：通話でアラームが中断されても、通話のあと自動でまた鳴ります",
+"Fixed: the alarm follows local time as soon as you change time zones": "修正：タイムゾーンを変えると、アラームはすぐに現地の時刻に合わせて鳴ります",
+"What’s new shows the full version number": "「新機能」にバージョン番号がすべて表示されます",
+"Studio Pass page: up-to-date PrismPractice description, layout fixed in Arabic": "Studio Passのページ：PrismPracticeの紹介を最新にし、アラビア語の表示を修正しました",
+"Adding songs: the wait shows right away, and a file that can't be read is reported, not added": "曲の追加：選ぶとすぐに処理中の表示が出ます。読み込めないファイルは追加せずにお知らせします",
+"A song opened from another app stays in your songs with your markers, even if the original file is gone": "ほかのアプリから開いた曲は、元のファイルがなくなっても、マーカーと一緒に「あなたの曲」に残ります"
 }

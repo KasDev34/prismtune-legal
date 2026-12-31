@@ -614,5 +614,15 @@
 "In Settings: write to the studio, or delete previously separated instruments. If the microphone can't start, the app now says so": "Di Pengaturan: kirim pesan ke studio atau hapus instrumen yang sudah dipisahkan. Jika mikrofon tidak menyala, aplikasi memberi tahu",
 "Changing songs with a take you haven't kept: the question now says what you would lose": "Ganti lagu saat ada rekaman yang belum disimpan: pertanyaannya kini menjelaskan apa yang akan hilang",
 "If your phone runs out of space during a take, the app tells you why it stopped, whichever tool is open. What was recorded stays": "Jika ruang ponsel habis saat merekam, aplikasi memberi tahu mengapa rekaman berhenti, apa pun alat yang sedang dibuka. Yang sudah direkam tetap tersimpan",
-"If the take journal is full when you keep a take, the app always tells you": "Jika jurnal rekaman penuh saat Anda menyimpan rekaman, aplikasi selalu memberi tahu Anda"
+"If the take journal is full when you keep a take, the app always tells you": "Jika jurnal rekaman penuh saat Anda menyimpan rekaman, aplikasi selalu memberi tahu Anda",
+"New: naps of 10 to 30 minutes. Your sounds stop just before the end, then the wake-up rings": "Baru: tidur siang 10 sampai 30 menit. Suara Anda berhenti sesaat sebelum selesai, lalu alarm berbunyi",
+"When the wake-up rings, “Stop the wake-up” is always on screen": "Saat alarm berbunyi, “Matikan alarm” selalu tampil di layar",
+"Fixed: if your headphones get unplugged, the wake-up keeps ringing": "Diperbaiki: jika headphone terlepas, alarm tetap berbunyi",
+"The wake-up stops on its own after 10 minutes": "Alarm berhenti sendiri setelah 10 menit",
+"Fixed: if a call interrupts the alarm, it resumes on its own afterwards": "Diperbaiki: jika panggilan memotong alarm, alarm berbunyi lagi dengan sendirinya setelahnya",
+"Fixed: the alarm follows local time as soon as you change time zones": "Diperbaiki: alarm langsung mengikuti waktu setempat saat Anda berganti zona waktu",
+"What’s new shows the full version number": "“Yang baru” menampilkan nomor versi lengkap",
+"Studio Pass page: up-to-date PrismPractice description, layout fixed in Arabic": "Halaman Studio Pass: penjelasan PrismPractice diperbarui, tampilan bahasa Arab diperbaiki",
+"Adding songs: the wait shows right away, and a file that can't be read is reported, not added": "Menambah lagu: indikator proses langsung muncul, dan file yang tak terbaca diberitahukan tanpa ditambahkan",
+"A song opened from another app stays in your songs with your markers, even if the original file is gone": "Lagu yang dibuka dari aplikasi lain tetap ada di Lagu Anda beserta penanda, meski file aslinya hilang"
 }

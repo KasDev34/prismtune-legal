@@ -1,4 +1,6 @@
 [
+ {"app": "flow", "version": "2.2", "date": "2026-12-31", "iphone": "live", "ipad": true, "points": ["sieste-22", "reveil-arreter-22", "reveil-casque-22", "reveil-dix-minutes-22", "reveil-apres-appel-22", "quoi-de-neuf-numero-22", "studio-pass-page-22"]},
+ {"app": "practice", "version": "2.2.2", "date": "2026-12-31", "iphone": "live", "ipad": true, "points": ["ajout-attente-222", "change-morceau-prise-221", "stockage-plein-221", "carnet-plein-221"]},
  {
   "app": "flow",
   "version": "2.2",

@@ -614,5 +614,15 @@
 "In Settings: write to the studio, or delete previously separated instruments. If the microphone can't start, the app now says so": "설정에서 스튜디오에 문의하거나 이미 분리한 악기를 삭제할 수 있어요. 마이크가 시작되지 않으면 앱이 알려 드려요",
 "Changing songs with a take you haven't kept: the question now says what you would lose": "보관하지 않은 테이크가 있는 상태에서 곡을 바꾸면, 무엇이 사라지는지 알려 줍니다",
 "If your phone runs out of space during a take, the app tells you why it stopped, whichever tool is open. What was recorded stays": "녹음 중에 휴대폰 저장 공간이 없어지면 어떤 도구를 열어 두었든 녹음이 멈춘 이유를 알려 줍니다. 녹음된 부분은 남습니다",
-"If the take journal is full when you keep a take, the app always tells you": "테이크를 보관할 때 테이크 노트가 가득 차 있으면 앱이 항상 알려 줍니다"
+"If the take journal is full when you keep a take, the app always tells you": "테이크를 보관할 때 테이크 노트가 가득 차 있으면 앱이 항상 알려 줍니다",
+"New: naps of 10 to 30 minutes. Your sounds stop just before the end, then the wake-up rings": "새로운 기능: 10~30분 낮잠. 끝나기 직전에 소리가 멈추고, 이어서 알람이 울립니다",
+"When the wake-up rings, “Stop the wake-up” is always on screen": "알람이 울릴 때는 ‘알람 끄기’ 버튼이 항상 화면에 표시됩니다",
+"Fixed: if your headphones get unplugged, the wake-up keeps ringing": "수정: 헤드폰 연결이 끊겨도 알람이 계속 울립니다",
+"The wake-up stops on its own after 10 minutes": "알람은 10분 후 저절로 꺼집니다",
+"Fixed: if a call interrupts the alarm, it resumes on its own afterwards": "수정: 전화 때문에 알람이 끊겨도 통화가 끝나면 저절로 다시 울립니다",
+"Fixed: the alarm follows local time as soon as you change time zones": "수정: 시간대를 바꾸면 알람이 바로 현지 시간에 맞춰 울립니다",
+"What’s new shows the full version number": "‘새로운 기능’에 전체 버전 번호가 표시됩니다",
+"Studio Pass page: up-to-date PrismPractice description, layout fixed in Arabic": "Studio Pass 페이지: PrismPractice 소개를 최신 내용으로 바꾸고 아랍어 화면 표시를 수정했습니다",
+"Adding songs: the wait shows right away, and a file that can't be read is reported, not added": "곡 추가: 선택하면 바로 로딩 표시가 나오고, 읽을 수 없는 파일은 추가하지 않고 알려 줍니다",
+"A song opened from another app stays in your songs with your markers, even if the original file is gone": "다른 앱에서 연 곡은 원본 파일이 없어져도 마커와 함께 내 곡에 남습니다"
 }

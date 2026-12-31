@@ -614,5 +614,15 @@
 "In Settings: write to the studio, or delete previously separated instruments. If the microphone can't start, the app now says so": "In Instellingen: schrijf naar de studio of verwijder de eerder gescheiden instrumenten. Start de microfoon niet, dan zegt de app het",
 "Changing songs with a take you haven't kept: the question now says what you would lose": "Van nummer wisselen met een niet bewaarde opname: de vraag zegt nu wat je zou verliezen",
 "If your phone runs out of space during a take, the app tells you why it stopped, whichever tool is open. What was recorded stays": "Is de opslag vol tijdens een opname, dan zegt de app waarom die stopte, welk hulpmiddel ook open is. Wat is opgenomen, blijft bewaard",
-"If the take journal is full when you keep a take, the app always tells you": "Is het opnamedagboek vol als je een opname bewaart, dan meldt de app dat altijd"
+"If the take journal is full when you keep a take, the app always tells you": "Is het opnamedagboek vol als je een opname bewaart, dan meldt de app dat altijd",
+"New: naps of 10 to 30 minutes. Your sounds stop just before the end, then the wake-up rings": "Nieuw: dutjes van 10 tot 30 minuten. Je geluiden stoppen vlak voor het einde, dan gaat de wekker",
+"When the wake-up rings, “Stop the wake-up” is always on screen": "Gaat de wekker af, dan staat ‘Wekker stoppen’ altijd op het scherm",
+"Fixed: if your headphones get unplugged, the wake-up keeps ringing": "Opgelost: als je koptelefoon losschiet, blijft de wekker gaan",
+"The wake-up stops on its own after 10 minutes": "De wekker stopt vanzelf na 10 minuten",
+"Fixed: if a call interrupts the alarm, it resumes on its own afterwards": "Opgelost: onderbreekt een telefoongesprek de wekker, dan gaat die daarna vanzelf verder",
+"Fixed: the alarm follows local time as soon as you change time zones": "Opgelost: de wekker volgt de lokale tijd zodra je van tijdzone verandert",
+"What’s new shows the full version number": "‘Wat is er nieuw’ toont het volledige versienummer",
+"Studio Pass page: up-to-date PrismPractice description, layout fixed in Arabic": "Studio Pass-pagina: PrismPractice bijgewerkt, weergave in het Arabisch hersteld",
+"Adding songs: the wait shows right away, and a file that can't be read is reported, not added": "Nummers toevoegen: het wachten is meteen zichtbaar, en een onleesbaar bestand wordt gemeld, niet toegevoegd",
+"A song opened from another app stays in your songs with your markers, even if the original file is gone": "Een nummer dat je vanuit een andere app opent, blijft met je markeringen bij je nummers, ook als het origineel weg is"
 }
