@@ -250,7 +250,7 @@ def corps(g, lang, tous):
     s += f'<section class="onphone"><img src="{icon}" alt="" width="96" height="96"><div><h2>{titre}</h2><p>{u["free"]} <a href="{g["app"]}.html">{name}</a></p>{stores(g, lang)}</div></section>'
     s += f'<section class="others"><h2>{u["more"]}</h2><ul>' + "".join(f'<li><a href="{o["slug"]}.html">{ligne(o[lang]["title"])}</a></li>' for o in sorted(tous, key=lambda o: o["app"] != g["app"]) if o is not g and lang in o) + "</ul></section>"
     if noms:  # chargés seulement sur les pages qui ont un outil
-        s += '<link rel="stylesheet" href="outils-style.css?v=2">' + "".join(f'<script src="outils-{n}.js?v=2" defer></script>' for n in ["commun", *(["calculs"] if set(noms) & set(CALCULS) else []), *noms])
+        s += '<link rel="stylesheet" href="outils-style.css?v=3">' + "".join(f'<script src="outils-{n}.js?v=3" defer></script>' for n in ["commun", *(["calculs"] if set(noms) & set(CALCULS) else []), *noms])
     return s
 
 

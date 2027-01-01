@@ -28,7 +28,7 @@
 .outil .cercle { position: relative; width: 100%; max-width: 28rem; aspect-ratio: 1; margin: 0 auto 14px; }
 .outil .cercle button { position: absolute; transform: translate(-50%, -50%); width: 19%; height: 19%; border-radius: 50%; background: var(--champ); font-size: clamp(.68rem, 2.6vw, .95rem); line-height: 1.15; }
 .outil .cercle b, .outil .cercle small { display: block; }
-.outil .cercle small { font-size: .8em; }
+.outil .cercle small { font-size: max(11px, .8em); line-height: 1.1; } /* jamais sous 11 px ; un nom long passe à la ligne */
 .outil .cercle button[aria-pressed=true] { background: var(--texte); color: var(--fond); }
 .outil input[type=range] { width: 100%; min-width: 14em; accent-color: var(--appui); background: none; }
 /* temps d'une mesure */
@@ -43,3 +43,4 @@
 /* page de droite à gauche : la première colonne reste à droite, l'ombre passe à gauche */
 [dir=rtl] .defile { background: linear-gradient(to right, var(--fond) 40%, transparent) 0 0 / 56px 100% no-repeat local, linear-gradient(to right, rgb(255 255 255 / .28), transparent) 0 0 / 28px 100% no-repeat scroll; }
 @media (max-width: 420px) { main table th { hyphens: auto; padding-inline: 5px; } }
+@media (max-width: 350px) { .outil .cercle { width: calc(100% + 20px); margin-inline: -10px; } } /* petits écrans : le cercle prend la marge du cadre */

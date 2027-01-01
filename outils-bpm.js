@@ -12,7 +12,9 @@ Outil.monte('bpm', function (box, T) {
   }
   // « click » couvre le doigt, la souris, Entrée et Espace ; une pause de 2,5 s recommence la mesure
   frappe.addEventListener('click', () => {
-    const t = performance.now(); if (frappes.length && t - frappes[frappes.length - 1] > 2500) frappes = [];
+    const t = performance.now(), ecart = t - frappes[frappes.length - 1];
+    if (ecart < 150) return; // double clic ou rebond : ce n'est pas un tempo
+    if (ecart > 2500) frappes = [];
     frappes.push(t); if (frappes.length > 8) frappes.shift();
     const bpm = C.tapBpm(frappes); if (bpm) { champ.value = bpm; montre(); }
   });
