@@ -1101,6 +1101,86 @@
 "zh-Hans": "修复了免费试用和购买相关问题",
 "ar": "إصلاحات للتجربة المجانية وعمليات الشراء"
 }
+},
+{
+"id": "reveil-181",
+"texte": {
+"en": "Fixed: the alarm keeps going with the app closed. If nothing can play, a ringtone takes over.",
+"fr": "Corrigé : le réveil continue même appli fermée. S’il n’y a rien à jouer, une sonnerie prend le relais.",
+"de": "Behoben: Der Wecker läuft auch bei geschlossener App. Ist nichts abspielbar, springt ein Klingelton ein.",
+"es": "Corregido: la alarma sigue con la app cerrada. Si no hay nada que reproducir, suena un tono.",
+"it": "Corretto: la sveglia continua anche ad app chiusa. Se non c’è nulla da suonare, parte una suoneria.",
+"pt-BR": "Corrigido: o alarme continua com o app fechado. Se não houver o que tocar, entra um toque.",
+"nl": "Opgelost: het alarm gaat door als de app dicht is. Is er niets af te spelen, dan klinkt een beltoon.",
+"pl": "Poprawka: budzik działa też po zamknięciu aplikacji. Gdy nie ma czego odtworzyć, włącza się dzwonek.",
+"tr": "Düzeltildi: alarm, uygulama kapalıyken de devam ediyor. Hiçbir şey çalınamazsa zil sesi devreye giriyor.",
+"ru": "Исправлено: будильник работает и при закрытом приложении. Если воспроизвести нечего, зазвучит рингтон.",
+"id": "Diperbaiki: alarm tetap berbunyi meski aplikasi ditutup. Jika tidak ada yang bisa diputar, nada dering menggantikannya.",
+"ja": "修正：アプリを閉じてもアラームは鳴り続けます。何も再生できないときは着信音が鳴ります。",
+"ko": "수정: 앱을 닫아도 알람이 계속 울립니다. 재생할 수 있는 것이 없으면 벨소리가 대신 울립니다.",
+"zh-Hans": "修复：关闭应用后闹钟仍会继续响。如果没有可播放的内容，将改用铃声。",
+"ar": "تم الإصلاح: يستمر المنبه حتى مع إغلاق التطبيق. وإذا تعذّر تشغيل أي شيء، تحلّ محله نغمة رنين."
+}
+},
+{
+"id": "sons-courts-18",
+"texte": {
+"en": "Only sounds under 30 seconds on your phone? A button on the Listen screen now shows them",
+"fr": "Seulement des sons de moins de 30 secondes sur votre téléphone ? Un bouton de l’écran Écouter les affiche maintenant",
+"de": "Nur Sounds unter 30 Sekunden auf dem Handy? Eine Taste unter „Hören“ zeigt sie jetzt an",
+"es": "¿Solo hay sonidos de menos de 30 segundos en tu teléfono? Un botón en la pantalla Escuchar ahora los muestra",
+"it": "Sul telefono ci sono solo suoni sotto i 30 secondi? Un pulsante nella schermata Ascolta ora li mostra",
+"pt-BR": "Só há sons com menos de 30 segundos no celular? Um botão na tela Ouvir agora mostra esses sons",
+"nl": "Alleen geluiden korter dan 30 seconden op je telefoon? Een knop in Luisteren toont ze nu",
+"pl": "W telefonie są tylko dźwięki krótsze niż 30 sekund? Przycisk na ekranie Słuchaj teraz je pokazuje",
+"ru": "На телефоне только звуки короче 30 секунд? Кнопка на экране «Слушать» теперь их показывает",
+"tr": "Telefonunuzda yalnızca 30 saniyeden kısa sesler mi var? Dinle ekranındaki bir düğme artık onları gösteriyor",
+"id": "Hanya ada suara di bawah 30 detik di ponselmu? Tombol di layar Dengarkan kini menampilkannya",
+"ar": "لا يوجد على هاتفك سوى أصوات أقصر من 30 ثانية؟ زر في شاشة الاستماع يعرضها الآن",
+"ja": "スマートフォンに30秒未満の音しかない場合、「聴く」画面のボタンで表示できるようになりました",
+"ko": "휴대폰에 30초 미만의 소리만 있나요? 이제 듣기 화면의 버튼으로 표시할 수 있습니다",
+"zh-Hans": "手机里只有 30 秒以下的声音？现在可在“播放”页面一键显示"
+}
+},
+{
+"id": "accessibilite-18",
+"texte": {
+"en": "Visualizers and the playback bar now work with TalkBack, and you can clearly see when shuffle or repeat is on",
+"fr": "Les visualizers et la barre de lecture s’utilisent maintenant avec TalkBack, et on voit clairement si la lecture aléatoire ou la répétition est activée",
+"de": "Visualizer und Wiedergabeleiste lassen sich jetzt mit TalkBack bedienen, und man sieht deutlich, ob Zufall oder Wiederholen an ist",
+"es": "Los visualizadores y la barra de reproducción ya se pueden usar con TalkBack, y se ve claramente si el modo aleatorio o la repetición están activados",
+"it": "I visualizer e la barra di riproduzione ora si usano con TalkBack, e si vede chiaramente se casuale o ripetizione sono attivi",
+"pt-BR": "Os visualizadores e a barra de reprodução agora funcionam com o TalkBack, e dá para ver claramente se o aleatório ou a repetição está ativado",
+"nl": "Visualizers en de afspeelbalk werken nu met TalkBack, en je ziet duidelijk of willekeurig of herhalen aan staat",
+"pl": "Wizualizery i pasek odtwarzania działają teraz z TalkBack, a włączone losowanie lub powtarzanie jest wyraźnie widoczne",
+"tr": "Görselleştiriciler ve oynatma çubuğu artık TalkBack ile kullanılabiliyor; karıştırma veya tekrarın açık olduğu net görülüyor",
+"ru": "Визуализаторы и полоса воспроизведения теперь работают с TalkBack, а включённое перемешивание или повтор хорошо видны",
+"id": "Visualizer dan bilah pemutaran kini bisa dipakai dengan TalkBack, dan terlihat jelas saat acak atau ulangi aktif",
+"ja": "ビジュアライザーと再生バーがTalkBackで操作できるようになり、シャッフルや繰り返しのオンがはっきり分かります",
+"ko": "이제 비주얼라이저와 재생 막대를 TalkBack으로 조작할 수 있고, 무작위 재생이나 반복이 켜져 있는지 또렷이 보입니다",
+"zh-Hans": "可视化效果和播放进度条现已支持 TalkBack，随机播放或重复播放是否开启也一目了然",
+"ar": "يمكن الآن استخدام المؤثرات المرئية وشريط التشغيل مع TalkBack، ويظهر بوضوح إن كان العشوائي أو التكرار مفعّلًا"
+}
+},
+{
+"id": "textes-galerie-18",
+"texte": {
+"en": "Fixed: unclear texts in the visualizer gallery, in eight languages",
+"fr": "Corrigé : des textes peu clairs dans la galerie des visualizers, dans huit langues",
+"de": "Behoben: unklare Texte in der Galerie der Visualisierungen, in acht Sprachen",
+"es": "Corregido: textos poco claros en la galería de visualizadores, en ocho idiomas",
+"it": "Corretto: testi poco chiari nella galleria dei visualizer, in otto lingue",
+"pt-BR": "Corrigido: textos pouco claros na galeria de visualizadores, em oito idiomas",
+"nl": "Opgelost: onduidelijke teksten in de galerij met visualizers, in acht talen",
+"pl": "Naprawiono: niejasne teksty w galerii wizualizerów, w ośmiu językach",
+"ru": "Исправлено: непонятные тексты в галерее визуализаторов на восьми языках",
+"tr": "Düzeltildi: görselleştirici galerisindeki anlaşılmaz metinler, sekiz dilde",
+"id": "Diperbaiki: teks yang kurang jelas di galeri visualizer, dalam delapan bahasa",
+"ar": "تم الإصلاح: نصوص غير واضحة في معرض المؤثرات المرئية، بثماني لغات",
+"ja": "修正：ビジュアライザー一覧のわかりにくい文章を8言語で直しました",
+"ko": "수정: 비주얼라이저 갤러리의 불분명한 문구를 8개 언어에서 바로잡았습니다",
+"zh-Hans": "已修复：可视化效果库中八种语言的不清晰文字"
+}
 }
 ],
 "practice": [

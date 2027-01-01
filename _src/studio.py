@@ -136,8 +136,10 @@ def news(lang, n=None, live=False):
         y, m, d = r["date"].split("-")
         states = "".join(f'<li class="{r[k]}"><b>{label}</b> {e("news." + r[k], lang)}</li>' for k, label in (("iphone", "iPhone, iPad" if r.get("ipad") else "iPhone"), ("android", "Android")) if r.get(k))
         lines = "".join(f"<li>{esc(cat[r['app']][i][CATALOGUE.get(lang, lang)], quote=False)}</li>" for i in (r["points"][:3] if n else r["points"]))
-        ancre = f'{r["app"]}-{r["version"].replace(".", "-")}'
-        ancre += "-bis" if ancre in ancres else ""  # même version sortie à deux dates (iPhone, Android) : une ancre chacune
+        ancre = r.get("ancre")  # rang ajouté après coup : ancre propre, celle déjà publiée ne change pas de version
+        if not ancre:
+            ancre = f'{r["app"]}-{r["version"].replace(".", "-")}'
+            ancre += "-bis" if ancre in ancres else ""  # même version sortie à deux dates (iPhone, Android) : une ancre chacune
         ancres.add(ancre)
         out.append(f'''<article class="ver" id="{ancre}">
         <header><a href="prism{r["app"]}.html"><img src="{icon["prism" + r["app"]]}" alt="" width="56" height="56"></a><div><h{3 if n else 2}>{NAME["prism" + r["app"]]} {r["version"]}</h{3 if n else 2}><time datetime="{r["date"]}">{r["date"]}</time><ul class="where">{states}</ul></div></header>

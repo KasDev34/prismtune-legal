@@ -1,5 +1,6 @@
 [
 {"app":"tune","version":"1.9","date":"2027-01-01","iphone":"live","ipad":true,"points":["etendard-19","moins-demandes-19","reveil-secours-19","sauvegarde-complete-19","sauvegarde-abimee-19","fichiers-proteges-19","supprimer-importe-19","ajout-fichiers-ios-19","plein-ecran-ios-19","annuler-playlist-19","radio-telephone-plein-19","ecoutes-gardees-19","ecrire-studio-19","arabe-grand-texte-19","essai-achats-19"]},
+{"app":"tune","version":"1.8.1","date":"2027-01-01","android":"live","ancre":"tune-1-8-1-android","points":["reveil-181"]},
 {"app":"pitch","version":"2.3.2","date":"2027-01-01","iphone":"live","ipad":true,"points":["scene-annuler-232","moment-calme-232","avis-24h-232","ecrire-studio-232","essai-achats-ios-232"]},
 {"app":"practice","version":"2.2.3","date":"2027-01-01","iphone":"live","ipad":true,"points":["prises-protegees-223","prises-sauvegarde-223","retirer-introuvable-ios-223","grand-texte-tempo-ios-223","anciens-outils-ios-223","essai-achats-223"]},
 {"app":"flow","version":"2.2.1","date":"2027-01-01","iphone":"live","ipad":true,"points":["melange-annuler-221","calme-ios-221","alarmes-accueil-ios-221","grand-texte-minuteur-ios-221","anciens-ecoute-ios-221","essai-achats-221"]},
@@ -12,6 +13,7 @@
 {"app": "flow", "version": "2.2.1", "date": "2026-12-31", "android": "live", "points": ["melange-annuler-221", "moment-calme-221", "anciens-ecoute-android-221", "essai-achats-221"]},
  {"app": "flow", "version": "2.2", "date": "2026-12-31", "iphone": "live", "ipad": true, "points": ["sieste-22", "reveil-arreter-22", "reveil-casque-22", "reveil-dix-minutes-22", "reveil-apres-appel-22", "quoi-de-neuf-numero-22", "studio-pass-page-22"]},
  {"app": "practice", "version": "2.2.2", "date": "2026-12-31", "iphone": "live", "ipad": true, "points": ["ajout-attente-222", "change-morceau-prise-221", "stockage-plein-221", "carnet-plein-221"]},
+{"app":"tune","version":"1.8","date":"2026-12-30","android":"live","ancre":"tune-1-8-android","points":["prism-caliber","premiers-pas","studio-pass-page","ouverture-animee","sons-courts-18","essai-micro","prismencore","essai-bouton","quoi-de-neuf-reglages-18","accessibilite-18","textes-galerie-18","particle-storm-centre","premium-accueil","fichiers-longs"]},
  {
   "app": "flow",
   "version": "2.2",
