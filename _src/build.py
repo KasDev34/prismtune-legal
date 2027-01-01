@@ -240,7 +240,7 @@ def build(page, lang):
     # lang.js dans l'en-tête (redirection éventuelle avant l'affichage, page anglaise seulement)
     js = "lang.js?v=3" if lang == "en" else "../lang.js?v=3"
     s = re.sub(r'\s*<script src="(\.\./)?lang\.js[^"]*"></script>', "", s)
-    s = s.replace("</head>", f'<script src="{js}"></script>\n<script>document.documentElement.classList.add("js")</script>\n</head>', 1)
+    s = s.replace("</head>", f'<script src="{js}"></script>\n<script src="{"" if lang == "en" else "../"}mesure.js?v=1"></script>\n<script>document.documentElement.classList.add("js")</script>\n</head>', 1)
     s = keep_together(s, lang)
     if lang == "ar":
         s = s.replace('<html lang="ar"', '<html lang="ar" dir="rtl"', 1)

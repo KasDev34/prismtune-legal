@@ -52,6 +52,7 @@ HORS_ACCUEIL = {v["nom"] for v in json.load(open(os.path.join(SRC, "videos.json"
 TOOLS = ("tuner", "metronome", "slowdown")  # outils gratuits en ligne : menu, pied de page, données
 LANGS = ["en", "fr", "es", "de", "it", "pt", "ar", "nl", "pl", "ru", "tr", "id", "ja", "ko", "zh"]
 T = json.load(open(os.path.join(SRC, "i18n", "commun.json"), encoding="utf-8"))
+T.update(json.load(open(os.path.join(SRC, "site-privacy.json"), encoding="utf-8")))  # page « Ce site »
 CATALOGUE = {"pt": "pt-BR", "zh": "zh-Hans"}
 
 
@@ -111,7 +112,7 @@ def footer(page, lang):
       <div><h2>{e("nav.apps", lang)}</h2><ul>{apps}</ul></div>
       <div><h2>{e("nav.tools", lang)}</h2><ul>{links([(p + ".html", "nav." + p) for p in TOOLS])}</ul></div>
       <div><h2>{e("foot.studio", lang)}</h2><ul>{links([("news.html", "nav.news"), ("videos.html", "nav.videos"), ("press.html", "nav.press")])}{guides}{links([("./#contact", "nav.contact")])}</ul></div>
-      <div><h2>{e("foot.privacy", lang)}</h2><ul>{policies}</ul></div>
+      <div><h2>{e("foot.privacy", lang)}</h2><ul><li><a href="site-privacy.html">{e("site.nav", lang)}</a></li>{policies}</ul></div>
     </div>
     <p class="mentions"><a href="mailto:{adresse}">{adresse}</a><br>{e("foot.hosting", lang)}<br>© 2026 PrismTune Studio. {e("foot.marks", lang)}</p>
   </footer>'''
@@ -356,7 +357,7 @@ def fill(s, page, lang):
 
 # Pages construites entièrement depuis la table commune : titre et description pour les moteurs de recherche.
 SUFFIX = " – PrismTune Studio"
-PAGE_META = {"videos": ("nav.videos", "vid.meta"), "news": ("nav.news", "news.sub"), "press": ("nav.press", "press.about"),
+PAGE_META = {"site-privacy": ("site.title", "site.meta"), "videos": ("nav.videos", "vid.meta"), "news": ("nav.news", "news.sub"), "press": ("nav.press", "press.about"),
              "tuner": ("nav.tuner", "tuner.meta"), "metronome": ("nav.metronome", "metro.meta"), "slowdown": ("nav.slowdown", "slow.meta")}
 
 

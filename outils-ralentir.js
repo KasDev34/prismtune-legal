@@ -81,5 +81,6 @@
   onde.addEventListener('keydown', function (e) { const d = { ArrowLeft: -2, ArrowDown: -2, ArrowRight: 2, ArrowUp: 2, PageDown: -15, PageUp: 15 }[e.key]; if (d) { e.preventDefault(); va(son.currentTime + d); } else if (e.key === 'Home') { e.preventDefault(); va(a || 0); } });
   document.addEventListener('keydown', function (e) { if (e.code === 'Space' && !$('.table').hidden && !e.target.closest('button, input, summary, a')) { e.preventDefault(); joue(); } });
   addEventListener('resize', dessine);
+  if (window.Compte) Compte.suit(box, 'ralentir');
   regle(75);
 })();

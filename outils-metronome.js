@@ -57,8 +57,9 @@
     const t = performance.now(); if (taps.length && t - taps[taps.length - 1] > 2200) taps = [];
     taps.push(t); if (taps.length > 6) taps.shift(); if (taps.length > 1) setBpm(60000 * (taps.length - 1) / (t - taps[0]));
   });
-  document.addEventListener('keydown', function (e) { if (e.code === 'Space' && !e.target.closest('button, input, summary, a')) { e.preventDefault(); toggle(); } });
+  document.addEventListener('keydown', function (e) { if (e.code === 'Space' && !e.target.closest('button, input, summary, a')) { e.preventDefault(); toggle(); if (window.Compte) Compte.outil('metronome'); } });
   options('beats', [2, 3, 4, 5, 6, 7, 8, 9, 12], () => beats, function (v) { beats = v; acc = Array.from({ length: v }, (_, i) => i ? 1 : 2); tick = 0; queue = []; drawBeats(); });
   options('div', [1, 2, 3, 4], () => div, function (v) { div = v; tick = 0; });
+  if (window.Compte) Compte.suit(box, 'metronome');
   setBpm(bpm); drawBeats();
 })();

@@ -294,7 +294,7 @@ def corps(g, lang, tous):
     s += f'<section class="onphone"><img src="{icon}" alt="" width="96" height="96"><div><h2>{titre}</h2><p>{u["free"]} <a href="{g["app"]}.html">{name}</a></p>{stores(g, lang)}</div></section>'
     s += suite(g, lang, tous)
     if noms:  # chargés seulement sur les pages qui ont un outil
-        s += '<link rel="stylesheet" href="outils-style.css?v=5">' + "".join(f'<script src="outils-{n}.js?v=5" defer></script>' for n in ["commun", *(["calculs"] if set(noms) & set(CALCULS) else []), *noms])
+        s += '<link rel="stylesheet" href="outils-style.css?v=5">' + "".join(f'<script src="outils-{n}.js?v=6" defer></script>' for n in ["compte", "commun", *(["calculs"] if set(noms) & set(CALCULS) else []), *noms])
     return s
 
 

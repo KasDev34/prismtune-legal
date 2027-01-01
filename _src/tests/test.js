@@ -59,4 +59,46 @@ assert.strictEqual(tousGuides.length >= 38, true);
   });
   assert.deepStrictEqual(liste.filter(g => !(cite[g] >= 3)), []);
 });
+// Mesure des outils : un seul événement par outil et par page, sans contenu ; l'outil marche sans le service.
+const source = lire('outils-compte.js');
+function monde(plus) {
+  const envois = [], attente = [];
+  const w = Object.assign({ navigator: {}, goatcounter: { count: e => envois.push(e) },
+    document: { documentElement: { lang: 'fr' }, querySelector: q => q === 'script[data-goatcounter]' ? { addEventListener: (t, f) => attente.push(f) } : null } }, plus);
+  new Function('window', source)(w);
+  return { w: w, envois: envois, attente: attente };
+}
+let m = monde();
+const ecoute = {}, zone = { addEventListener: (t, f) => { ecoute[t] = f; } };
+m.w.Compte.suit(zone, 'accordeur');
+assert.strictEqual(m.envois.length, 0); // le simple affichage ne compte pas
+ecoute.click({ target: { closest: () => null } }); // un clic à côté des boutons non plus
+assert.strictEqual(m.envois.length, 0);
+ecoute.click({ target: { closest: () => ({}) } });
+ecoute.change({ target: { value: '442', files: ['mon morceau.mp3'] } });
+ecoute.input({ target: { value: '120' } });
+m.w.Compte.outil('accordeur');
+m.w.Compte.outil('metronome');
+assert.deepStrictEqual(m.envois, [
+  { path: 'outil/accordeur/fr', title: 'outil/accordeur', referrer: '', event: true },
+  { path: 'outil/metronome/fr', title: 'outil/metronome', referrer: '', event: true }]);
+[{ navigator: { doNotTrack: '1' } }, { navigator: { globalPrivacyControl: true } }].forEach(refus => {
+  const x = monde(refus); x.w.Compte.outil('ralentir'); assert.strictEqual(x.envois.length, 0);
+});
+[{ goatcounter: undefined }, { goatcounter: { count: () => { throw new Error('bloqué'); } } }, { goatcounter: undefined, document: { documentElement: { lang: 'fr' }, querySelector: () => null } }]
+  .forEach(absent => monde(absent).w.Compte.outil('ton')); // aucune erreur
+m = monde({ goatcounter: undefined }); m.w.Compte.outil('bpm'); // service lent : l'événement part quand il arrive
+assert.strictEqual(m.attente.length, 1);
+m.w.goatcounter = { count: e => m.envois.push(e) }; m.attente[0]();
+assert.strictEqual(m.envois.length, 1);
+// Chaque outil appelle la mesure.
+['accordeur', 'metronome', 'ralentir'].forEach(n => assert.strictEqual(lire('outils-' + n + '.js').includes("Compte.suit(box, '" + n + "')"), true));
+assert.strictEqual(lire('outils-commun.js').includes('Compte.suit(box, nom)'), true);
+// Réglage de la mesure : ni campagne (utm) ni requête de provenance ne partent.
+const reglage = {};
+new Function('window', lire('mesure.js'))(reglage);
+reglage.goatcounter.get_data = () => ({ p: '/x', q: '?utm_source=a' }); // ce que fait le script de mesure en arrivant
+assert.deepStrictEqual(reglage.goatcounter.get_data(), { p: '/x', q: '' });
+assert.strictEqual(reglage.goatcounter.referrer('https://exemple.org/page?q=secret#a'), 'https://exemple.org/page');
+assert.strictEqual(reglage.goatcounter.path('/404.html?utm_source=a'), '/404.html');
 console.log('Calculs : tout est bon.');

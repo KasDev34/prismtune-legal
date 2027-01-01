@@ -2,6 +2,7 @@
 Outil.monte('frequences', function (box, T) {
   const { el, hz, joue } = Outil;
   const table = box.parentNode.querySelector('table'); if (!table) return;
+  if (window.Compte) Compte.suit(table, 'frequences');   // le tableau sonore est hors du bloc
   const champ = el('input', { type: 'number', min: '415', max: '466', step: 'any', value: '440', inputmode: 'numeric' });
   const dit = el('p', { class: 'resultat', role: 'status', text: T.aide });
   box.appendChild(el('label', {}, [el('span', { text: T.diapason }), champ]));

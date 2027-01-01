@@ -49,6 +49,6 @@ window.Outil = (function () {
       });
     },
     // chaque outil reçoit son bloc et ses textes (_src/outils.json)
-    monte: function (nom, faire) { document.querySelectorAll('.outil[data-outil="' + nom + '"]').forEach(box => faire(box, JSON.parse(box.dataset.textes))); }
+    monte: function (nom, faire) { document.querySelectorAll('.outil[data-outil="' + nom + '"]').forEach(box => { if (window.Compte) Compte.suit(box, nom); faire(box, JSON.parse(box.dataset.textes)); }); }
   };
 })();

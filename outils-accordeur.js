@@ -103,5 +103,6 @@
     b.addEventListener('click', function () { inst = b.dataset.i; box.querySelectorAll('.picks button').forEach(o => o.setAttribute('aria-pressed', o === b)); hist = []; draw(); idle(); });
   });
   box.querySelector('.dial').append(go);
+  if (window.Compte) Compte.suit(box, 'accordeur');
   draw(); idle();
 })();
