@@ -2,13 +2,14 @@
 Un guide n'est publié que dans les langues qu'il contient : on peut l'écrire en anglais et français, puis ajouter les autres.
 guides.html = centre d'aide rangé par app, avec recherche ; visualizers.html (visualizers.json, 15 langues) et glossary.html (glossaire.md) sont faits ici aussi.
 Usage (après build.py) : python3 -I _src/guides.py   → pages guide-*.html, guides.html, fr/…, sitemap.xml et llms.txt.
-Outil dans un guide : une ligne « @outil nom » dans une section ; script outils-nom.js, textes dans outils.json.
+Outil dans un guide : une ligne « @outil nom » dans une section ; script outils-nom.js, textes dans mots/<langue>.json.
 Format : « app: », « related: », puis « == langue » avec title, seo, desc, short, « # section », « - **mot** texte », « | tableau | », « ? question ».
 """
 import datetime, glob, hashlib, html, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import build as B  # noqa: E402
 import studio  # noqa: E402
+import tableaux  # noqa: E402
 
 DATE = "2026-12-25"
 LANGS = studio.GUIDE_LANGS
@@ -133,6 +134,7 @@ def lire(path):
     head, *parts = re.split(r"^== (\w+)\n", open(path, encoding="utf-8").read(), flags=re.M)
     g = {"slug": os.path.basename(path)[:-3], **dict(re.findall(r"^(\w+): *(.*)$", head, re.M))}
     for lang, body in zip(parts[::2], parts[1::2]):
+        body = tableaux.developpe(body, lang)
         d = {"sections": [], "faq": []}
         for line in body.strip().splitlines():
             m = re.match(r"(title|seo|desc|short): (.*)", line)
@@ -145,7 +147,6 @@ def lire(path):
     return g
 
 
-TEXTES = json.load(open(os.path.join(B.SRC, "outils.json"), encoding="utf-8"))
 OUTILS_APP = {**{n: "practice" for n in ("capo", "transposition", "bourdon", "bpm", "etirement", "centre")}, "aveugle": "tune", "analyse": "tune"}  # couleur du bloc ; les autres sont aux couleurs de PrismPitch
 
 
@@ -154,7 +155,7 @@ CALCULS = ("ton", "bourdon", "groupes", "bpm")  # ces outils partagent outils-ca
 
 def outil(nom, lang):
     """Bloc vide que le script de l'outil remplit ; une langue sans textes arrête la fabrication."""
-    t = {**TEXTES[lang].get("commun", {}), **TEXTES[lang][nom]}
+    t = tableaux.outil(nom, lang)
     return f'<div class="bench outil {OUTILS_APP.get(nom, "")}" data-outil="{nom}" data-textes="{html.escape(json.dumps(t, ensure_ascii=False))}"></div>'
 
 
@@ -249,8 +250,13 @@ def corps(g, lang, tous):
     s += f'<section class="onphone"><img src="{icon}" alt="" width="96" height="96"><div><h2>{titre}</h2><p>{u["free"]} <a href="{g["app"]}.html">{name}</a></p>{stores(g, lang)}</div></section>'
     s += f'<section class="others"><h2>{u["more"]}</h2><ul>' + "".join(f'<li><a href="{o["slug"]}.html">{ligne(o[lang]["title"])}</a></li>' for o in sorted(tous, key=lambda o: o["app"] != g["app"]) if o is not g and lang in o) + "</ul></section>"
     if noms:  # chargés seulement sur les pages qui ont un outil
-        s += '<link rel="stylesheet" href="outils-style.css?v=1">' + "".join(f'<script src="outils-{n}.js?v=1" defer></script>' for n in ["commun", *(["calculs"] if set(noms) & set(CALCULS) else []), *noms])
+        s += '<link rel="stylesheet" href="outils-style.css?v=2">' + "".join(f'<script src="outils-{n}.js?v=2" defer></script>' for n in ["commun", *(["calculs"] if set(noms) & set(CALCULS) else []), *noms])
     return s
+
+
+def liens(corps, lang, langues):
+    """Lien vers une page qui n'existe pas encore dans cette langue (guide, glossaire) : on va à la version anglaise."""
+    return re.sub(r'href="((?:guide-[\w-]+|glossary))\.html', lambda m: m[0] if lang == "en" or lang in langues.get(m[1], ()) else f'href="../{m[1]}.html', corps)
 
 
 def main():
@@ -262,6 +268,8 @@ def main():
     pages["guides"] = {l: centre(l, tous) for l in LANGS}
     pages["visualizers"] = {l: page_visus(l) for l in LANGS}
     pages["glossary"] = {l: page_glossaire(l, tous) for l in GLOS}
+    langues = {p: set(c) for p, c in pages.items()}
+    pages = {p: {l: liens(c, l, langues) for l, c in cs.items()} for p, cs in pages.items()}
     studio.PAGE_LANGS.update({p: list(c) for p, c in pages.items()})
     metas = {"guides": lambda l: (UI[l]["seo"], UI[l]["sub"]), "visualizers": lambda l: (f"{visus(l)[0]} – PrismTune", visus(l)[1]), "glossary": lambda l: (GLOS[l][0] + studio.SUFFIX, GLOS[l][1])}
     ancien, toutes = B.schema, B.LANGS

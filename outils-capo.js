@@ -3,7 +3,7 @@ Outil.monte('capo', function (box, T) {
   const { el, choix } = Outil;
   const MAJ = ['C', 'D♭', 'D', 'E♭', 'E', 'F', 'F♯', 'G', 'A♭', 'A', 'B♭', 'B'], MIN = ['C', 'C♯', 'D', 'E♭', 'E', 'F', 'F♯', 'G', 'G♯', 'A', 'B♭', 'B'];
   const FORMES = [[0], [9], [7], [4], [2], [9, true], [4, true], [2, true]];
-  const nom = (pc, min) => { const n = (min ? MIN : MAJ)[pc], s = min ? 'm' : ''; return T.solfege ? T.solfege[n[0]] + n.slice(1) + (min ? ' m' : '') + ' (' + n + s + ')' : n + s; };
+  const nom = (pc, min) => Outil.accord(T, (min ? MIN : MAJ)[pc], min);
   const sens = choix(T.cherche, [['son', T.entendu], ['forme', T.ajouer]]);
   const forme = choix(T.forme, FORMES.map((f, i) => [i, nom(f[0], f[1])]), 2);
   const accords = []; [false, true].forEach(m => { for (let p = 0; p < 12; p++) accords.push([p + (m ? 'm' : ''), nom(p, m)]); });

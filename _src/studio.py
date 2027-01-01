@@ -317,7 +317,8 @@ def guide(slug, lang):
     texte = open(os.path.join(SRC, "guides", f"guide-{slug}.md"), encoding="utf-8").read()
     if f"== {lang}\n" not in texte:
         return ""
-    texte = texte.split(f"== {lang}\n")[1]
+    import tableaux
+    texte = tableaux.developpe(re.split(r"^== \w+$", texte.split(f"== {lang}\n")[1], maxsplit=1, flags=re.M)[0], lang)
     d = dict(re.findall(r"^(title|desc): (.*)$", texte.split("\n# ")[0], re.M))
     return f'<section class="twoq"><div><h2><a href="guide-{slug}.html">{esc(d["title"], quote=False)}</a></h2></div><div><p>{esc(d["desc"], quote=False)}</p></div></section>'
 

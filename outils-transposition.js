@@ -5,10 +5,8 @@ Outil.monte('transposition', function (box, T) {
   const NOTE = ['C', 'C♯', 'D', 'E♭', 'E', 'F', 'F♯', 'G', 'A♭', 'A', 'B♭', 'B'];
   // demi-tons entre le son entendu et la note écrite
   const INSTRUMENTS = { trumpet: 2, soprano: 2, alto: 9, clarinet_a: 3, tenor: 14, baritone: 21, horn: 7, guitar: 12 };
-  // « D4 », « Dm » ; avec le solfège « Ré4 (D4) », « Ré m (Dm) »
-  const nom = (n, min, oct) => { const s = (min ? 'm' : '') + (oct === undefined ? '' : oct);
-    return T.solfege ? T.solfege[n[0]] + n.slice(1) + (min ? ' m' : '') + (oct === undefined ? '' : oct) + ' (' + n + s + ')' : n + s; };
-  const inst = choix(T.instrument, Object.keys(INSTRUMENTS).map(k => [k, T.instruments[k]]), 'alto');
+  const nom = (n, min, oct) => oct === undefined ? Outil.accord(T, n, min) : Outil.note(T, n, oct);
+  const inst = choix(T.instrument, Object.keys(INSTRUMENTS).map(k => [k, T['instr_' + k]]), 'alto');
   const sens = choix(T.sens, [['ecrit', T.versPartie], ['reel', T.versReel]]);
   const quoi = choix(T.convertis, [['note', T.unenote], ['maj', T.majeure], ['min', T.mineure]]);
   const note = choix(T.note, NOTE.map((n, i) => [i, nom(n)]), 0);

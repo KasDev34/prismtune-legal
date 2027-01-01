@@ -1,6 +1,7 @@
 // Douze bourdons en cercle des quintes, à jouer sur son morceau. Rien ne sonne sans un appui.
 Outil.monte('bourdon', function (box, T) {
-  const { el, nom, hz } = Outil, C = window.Calc;
+  const { el, accord, hz } = Outil, C = window.Calc;
+  const nom = n => accord(T, n, false);
   const NOTE = ['C', 'D♭', 'D', 'E♭', 'E', 'F', 'F♯', 'G', 'A♭', 'A', 'B♭', 'B'];
   const cercle = el('div', { class: 'cercle', dir: 'ltr' }), dit = el('p', { class: 'resultat', role: 'status', text: T.aide });
   const volume = el('input', { type: 'range', min: '0', max: '0.2', step: '0.01', value: '0.08' });
@@ -22,11 +23,11 @@ Outil.monte('bourdon', function (box, T) {
     courant = bouton; bouton.setAttribute('aria-pressed', 'true');
   }
   for (let i = 0; i < 12; i++) {
-    const pc = i * 7 % 12, mineur = C.keyName(C.relative(pc), true, T.code), a = i / 12 * 2 * Math.PI, n = i <= 6 ? i : 12 - i;
+    const pc = i * 7 % 12, mineur = T.tonalites_mineures[C.relative(pc)], ligne = T.format_tonalite_mineure.replace('{nom}', mineur), a = i / 12 * 2 * Math.PI, n = i <= 6 ? i : 12 - i;
     const armure = i === 0 ? T.aucune : (i <= 6 ? (n === 1 ? T.diese1 : T.dieseN) : (n === 1 ? T.bemol1 : T.bemolN)).replace('{n}', n);
-    const b = el('button', { type: 'button', 'aria-pressed': 'false' }, [el('b', { text: nom(T, NOTE[pc]) }), el('small', { text: mineur + ' ' + T.mineur })]);
+    const b = el('button', { type: 'button', 'aria-pressed': 'false' }, [el('b', { text: nom(NOTE[pc]) }), el('small', { text: ligne })]);
     b.style.left = 50 + 41 * Math.sin(a) + '%'; b.style.top = 50 - 41 * Math.cos(a) + '%';
-    b.addEventListener('click', () => { dit.textContent = T.info.replace('{M}', nom(T, NOTE[pc])).replace('{m}', mineur).replace('{s}', armure); joue(pc, b); });
+    b.addEventListener('click', () => { dit.textContent = T.info.replace('{M}', nom(NOTE[pc])).replace('{m}', mineur).replace('{s}', armure); joue(pc, b); });
     cercle.appendChild(b);
   }
   volume.addEventListener('input', () => { if (courant) gain.gain.setTargetAtTime(Number(volume.value), ctx.currentTime, .03); });

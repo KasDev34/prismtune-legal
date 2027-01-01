@@ -2,6 +2,7 @@
 window.Outil = (function () {
   let ctx, actuel;
   const NOTES = { C: 0, D: 2, E: 4, F: 5, G: 7, A: 9, B: 11 };
+  const dit = (T, quoi, n) => T[quoi + (n.includes('♯') ? '_dieses' : '_bemols')][(NOTES[n[0]] + (n.includes('♯') ? 1 : n.includes('♭') ? -1 : 0) + 12) % 12];
   function el(tag, attrs, enfants) {
     const e = document.createElement(tag);
     Object.entries(attrs || {}).forEach(([k, v]) => { if (k === 'text') e.textContent = v; else e.setAttribute(k, v); });
@@ -17,8 +18,10 @@ window.Outil = (function () {
       if (valeur !== undefined) s.value = valeur;
       return { boite: el('label', {}, [el('span', { text: titre }), s]), s: s };
     },
-    // « E♭ » ou « F♯2 » dans la langue de la page : « Mi♭ (E♭) » quand elle utilise le solfège
-    nom: function (T, n) { return T.solfege ? T.solfege[n[0]] + n.slice(1) + ' (' + n + ')' : n; },
+    // « E♭ » dans la langue de la page : accord (mineur ou non) ou note avec son octave ; les mots viennent de _src/mots
+    accord: (T, n, mineur) => T[mineur ? 'format_accord_mineur' : 'format_accord'].replace(/\{nom\}/g, dit(T, 'notes', n)).replace(/\{lettre\}/g, dit(T, 'accords', n)),
+    note: (T, n, octave) => { const s = T.format_note.replace(/\{nom\}/g, dit(T, 'notes', n)).replace(/\{lettre\}/g, dit(T, 'accords', n)).replace(/\{octave\}/g, octave); return T.code === 'ar' ? '\u2066' + s + '\u2069' : s; },
+    pluriel: (formes, n) => { const k = Object.keys(formes).find(c => { const [a, b] = c.replace('+', '').split('-').map(Number); return a === n || (b && n >= a && n <= b) || (c.endsWith('+') && n >= a); }); return formes[k].replace('{n}', n); },
     hz: function (midi, la) { return (la || 440) * Math.pow(2, (midi - 69) / 12); },
     midi: function (n) { const m = /^([A-G])(♯|♭)?(\d)$/.exec(n); return (Number(m[3]) + 1) * 12 + NOTES[m[1]] + (m[2] === '♯' ? 1 : m[2] ? -1 : 0); },
     joue: function (hz) {

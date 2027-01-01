@@ -23,7 +23,8 @@ Outil.monte('frequences', function (box, T) {
     const pas = { ArrowUp: [-1, 0], ArrowDown: [1, 0], ArrowLeft: [0, -1], ArrowRight: [0, 1] }[e.key]; if (!pas) return;
     const p = boutons.findIndex(l => l.includes(e.target)); if (p < 0) return;
     e.preventDefault();
-    viser(Math.min(11, Math.max(0, p + pas[0])), Math.min(8, Math.max(0, boutons[p].indexOf(e.target) + pas[1])));
+    const sens = getComputedStyle(table).direction === 'rtl' ? -1 : 1;
+    viser(Math.min(11, Math.max(0, p + pas[0])), Math.min(8, Math.max(0, boutons[p].indexOf(e.target) + pas[1] * sens)));
     ici.focus();
   });
   function dessine() {
