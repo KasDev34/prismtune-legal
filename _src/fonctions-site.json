@@ -801,6 +801,306 @@
 "ko": "수정: 몇 시간짜리 오디오 파일도 더 이상 메모리를 전부 차지하지 않습니다",
 "zh-Hans": "已修复：时长达数小时的音频文件不再耗尽内存"
 }
+},
+{
+"id": "etendard-19",
+"texte": {
+"en": "New: Étendard. The song’s cover art becomes silk that moves with the music",
+"fr": "Nouveau : Étendard. La pochette du morceau devient une soie qui bouge avec la musique",
+"de": "Neu: Étendard. Das Cover des Songs wird zu Seide und bewegt sich mit der Musik",
+"es": "Nuevo: Étendard. La portada de la canción se vuelve seda y se mueve con la música",
+"it": "Novità: Étendard. La copertina del brano diventa seta che si muove con la musica",
+"pt-BR": "Novo: Étendard. A capa da música vira seda e se move com o som",
+"nl": "Nieuw: Étendard. De albumhoes wordt zijde die meebeweegt met de muziek",
+"pl": "Nowość: Étendard. Okładka utworu staje się jedwabiem, który porusza się w rytm muzyki",
+"ru": "Новое: Étendard. Обложка песни превращается в шёлк, который движется под музыку",
+"tr": "Yeni: Étendard. Şarkının kapağı, müzikle hareket eden bir ipeğe dönüşür",
+"id": "Baru: Étendard. Sampul lagu menjadi sutra yang bergerak mengikuti musik",
+"ja": "新登場：Étendard。曲のジャケットがシルクになり、音楽に合わせて揺れます",
+"ko": "새 효과 Étendard: 곡의 앨범 커버가 비단이 되어 음악에 맞춰 움직입니다",
+"zh-Hans": "新增 Étendard：歌曲封面化为丝绸，随音乐舞动",
+"ar": "جديد: Étendard. يتحول غلاف الأغنية إلى حرير يتحرك مع الموسيقى"
+}
+},
+{
+"id": "moins-demandes-19",
+"texte": {
+"en": "Fewer interruptions: no review or Premium prompt after an alarm, a sleep timer or unplugged headphones",
+"fr": "Avis et Premium : plus de demande après un réveil, une minuterie ou un casque débranché",
+"de": "Weniger Unterbrechungen: Keine Bewertungs- oder Premium-Anfrage nach Wecker, Timer oder abgezogenem Kopfhörer",
+"es": "Menos interrupciones: ni reseña ni Premium tras una alarma, un temporizador o desconectar los auriculares",
+"it": "Meno interruzioni: niente richiesta di recensione o Premium dopo sveglia, timer o cuffie scollegate",
+"pt-BR": "Menos interrupções: sem pedido de avaliação ou Premium após alarme, timer ou fone desconectado",
+"nl": "Minder onderbrekingen: geen vraag om beoordeling of Premium na alarm, timer of losse koptelefoon",
+"pl": "Mniej przerw: po budziku, wyłączniku uśpienia lub odłączeniu słuchawek nie ma już próśb o ocenę ani o Premium",
+"ru": "Меньше лишних окон: после будильника, таймера сна или отключения наушников больше нет просьб об отзыве и предложений Premium",
+"tr": "Daha az kesinti: alarm, uyku zamanlayıcısı ya da kulaklığın çıkarılmasından sonra artık değerlendirme veya Premium isteği çıkmıyor",
+"id": "Lebih sedikit gangguan: tanpa permintaan ulasan atau tawaran Premium setelah alarm, timer tidur, atau headphone dicabut",
+"ja": "アラームやスリープタイマーの後、ヘッドフォンを抜いた後に、レビュー依頼やPremiumの案内が出ないようになりました",
+"ko": "알람이나 수면 타이머 후, 또는 헤드폰을 분리한 후에는 리뷰 요청이나 Premium 안내가 뜨지 않습니다",
+"zh-Hans": "闹钟、睡眠定时器结束或拔出耳机后，不再弹出评分请求和 Premium 页面",
+"ar": "مقاطعات أقل: لا طلب تقييم ولا عرض Premium بعد المنبه أو مؤقت النوم أو فصل السماعات"
+}
+},
+{
+"id": "reveil-secours-19",
+"texte": {
+"en": "Alarm: it rings even if the music can’t play, and tells you why",
+"fr": "Réveil : il sonne même si la musique ne peut pas jouer, et vous dit pourquoi",
+"de": "Wecker: Er klingelt auch, wenn die Musik nicht starten kann, und sagt dir warum",
+"es": "Alarma: suena aunque la música no pueda reproducirse y te dice por qué",
+"it": "Sveglia: suona anche se la musica non può partire e ti dice perché",
+"pt-BR": "Alarme: toca mesmo se a música não puder tocar, e diz o motivo",
+"nl": "Alarm: het gaat af, ook als de muziek niet kan spelen, en zegt waarom",
+"pl": "Budzik: dzwoni, nawet gdy muzyka nie może zagrać, i mówi dlaczego",
+"ru": "Будильник: звонит, даже если музыку не удаётся воспроизвести, и объясняет почему",
+"tr": "Alarm: müzik çalınamasa bile çalar ve nedenini bildirir",
+"id": "Alarm: tetap berbunyi meski musik tak bisa diputar, dan memberi tahu alasannya",
+"ja": "アラーム：音楽を再生できないときも音が鳴り、理由をお知らせします",
+"ko": "알람: 음악을 재생할 수 없어도 소리가 울리고 이유를 알려 줍니다",
+"zh-Hans": "闹钟：即使音乐无法播放也会响铃，并告诉你原因",
+"ar": "المنبه: يرن حتى لو تعذّر تشغيل الموسيقى، ويخبرك بالسبب"
+}
+},
+{
+"id": "sauvegarde-complete-19",
+"texte": {
+"en": "Backup now also includes radios, saved queues, covers, lyrics and listening stats",
+"fr": "Sauvegarde plus complète : radios, files d’attente, pochettes, paroles et statistiques d’écoute",
+"de": "Vollständigere Sicherung: Radiosender, Warteschlangen, Cover, Songtexte und Hörstatistik",
+"es": "Copia de seguridad más completa: radios, colas, carátulas, letras y estadísticas de escucha",
+"it": "Backup più completo: radio, code, copertine, testi e statistiche di ascolto",
+"pt-BR": "Backup mais completo: rádios, filas, capas, letras e estatísticas de reprodução",
+"nl": "Completere back-up: zenders, wachtrijen, hoezen, teksten en luisterstatistieken",
+"pl": "Pełniejsza kopia zapasowa: stacje radiowe, kolejki, okładki, teksty i statystyki słuchania",
+"ru": "Более полная резервная копия: радиостанции, очереди, обложки, тексты песен и статистика прослушивания",
+"tr": "Daha kapsamlı yedekleme: radyolar, kuyruklar, kapaklar, sözler ve dinleme istatistikleri",
+"id": "Cadangan lebih lengkap: radio, antrean, sampul, lirik, dan statistik mendengarkan",
+"ja": "バックアップの対象が増えました：ラジオ局、キュー、ジャケット、歌詞、再生の統計",
+"ko": "백업 항목이 늘었습니다: 라디오 방송국, 대기열, 커버, 가사, 청취 통계",
+"zh-Hans": "备份内容更完整：电台、播放队列、封面、歌词和收听统计",
+"ar": "نسخة احتياطية أشمل: الإذاعات وقوائم الانتظار والأغلفة وكلمات الأغاني وإحصاءات الاستماع"
+}
+},
+{
+"id": "sauvegarde-abimee-19",
+"texte": {
+"en": "Backup: a damaged file is refused, and an interrupted restore is undone",
+"fr": "Sauvegarde : un fichier abîmé est refusé, une restauration interrompue est annulée",
+"de": "Sicherung: Eine beschädigte Datei wird abgelehnt, eine unterbrochene Wiederherstellung rückgängig gemacht",
+"es": "Copia de seguridad: se rechaza un archivo dañado y se anula una restauración interrumpida",
+"it": "Backup: un file danneggiato viene rifiutato e un ripristino interrotto viene annullato",
+"pt-BR": "Backup: um arquivo danificado é recusado, e uma restauração interrompida é desfeita",
+"nl": "Back-up: een beschadigd bestand wordt geweigerd en een onderbroken herstel wordt ongedaan gemaakt",
+"pl": "Kopia zapasowa: uszkodzony plik jest odrzucany, a przerwane przywracanie jest cofane",
+"ru": "Резервная копия: повреждённый файл не принимается, а прерванное восстановление отменяется",
+"tr": "Yedekleme: bozuk dosya kabul edilmez, yarım kalan geri yükleme geri alınır",
+"id": "Cadangan: file yang rusak ditolak, dan pemulihan yang terputus dibatalkan",
+"ja": "バックアップ：破損したファイルは読み込まず、途中で止まった復元は元に戻します",
+"ko": "백업: 손상된 파일은 거부하고, 중단된 복원은 되돌립니다",
+"zh-Hans": "备份：损坏的文件会被拒绝，中断的恢复会被撤销",
+"ar": "النسخ الاحتياطي: يُرفض الملف التالف، ويتم التراجع عن أي استعادة لم تكتمل"
+}
+},
+{
+"id": "fichiers-proteges-19",
+"texte": {
+"en": "Favorites, playlists, queues, radios and presets are protected if a file gets damaged",
+"fr": "Favoris, listes, files d’attente, radios et préréglages protégés si un fichier s’abîme",
+"de": "Favoriten, Playlists, Warteschlangen, Radiosender und Presets sind geschützt, falls eine Datei beschädigt wird",
+"es": "Favoritos, listas, colas, radios y preajustes protegidos si un archivo se daña",
+"it": "Preferiti, playlist, code, radio e preset protetti se un file si danneggia",
+"pt-BR": "Favoritos, playlists, filas, rádios e predefinições protegidos se um arquivo for danificado",
+"nl": "Favorieten, afspeellijsten, wachtrijen, zenders en voorinstellingen zijn beschermd als een bestand beschadigd raakt",
+"pl": "Ulubione, playlisty, kolejki, stacje radiowe i presety są chronione w razie uszkodzenia pliku",
+"ru": "Избранное, плейлисты, очереди, радиостанции и пресеты защищены на случай повреждения файла",
+"tr": "Bir dosya bozulursa favoriler, çalma listeleri, kuyruklar, radyolar ve önayarlar korunur",
+"id": "Favorit, playlist, antrean, radio, dan preset terlindungi jika ada file rusak",
+"ja": "ファイルが破損しても、お気に入り、プレイリスト、キュー、ラジオ局、プリセットを保護します",
+"ko": "파일이 손상되어도 즐겨찾기, 재생목록, 대기열, 라디오 방송국, 프리셋을 보호합니다",
+"zh-Hans": "即使某个文件损坏，收藏、播放列表、播放队列、电台和预设也会受到保护",
+"ar": "المفضلة وقوائم التشغيل وقوائم الانتظار والإذاعات والإعدادات المسبقة محمية إذا تلف أحد الملفات"
+}
+},
+{
+"id": "supprimer-importe-19",
+"texte": {
+"en": "You asked for it: you can now delete an imported song, duplicates included. Thank you!",
+"fr": "Vous nous l’avez demandé : supprimez un morceau importé, doublons compris. Merci !",
+"de": "Ihr habt es gewünscht: Importierte Titel lassen sich löschen, auch doppelte. Danke!",
+"es": "Nos lo pediste: ya puedes eliminar una canción importada, también las duplicadas. ¡Gracias!",
+"it": "Ce l’avete chiesto: ora potete eliminare un brano importato, doppioni compresi. Grazie!",
+"pt-BR": "Você pediu: agora dá para excluir uma música importada, inclusive as duplicadas. Obrigado!",
+"nl": "Jullie vroegen erom: verwijder nu een geïmporteerd nummer, ook dubbele. Bedankt!",
+"pl": "Prosiliście i jest: zaimportowane utwory można teraz usuwać, także duplikaty. Dziękujemy!",
+"ru": "Вы просили — готово: импортированные песни теперь можно удалять, и дубликаты тоже. Спасибо!",
+"tr": "İstediniz, geldi: içe aktarılan şarkıları, yinelenenler dahil, artık silebilirsiniz. Teşekkürler!",
+"id": "Sesuai permintaan Anda: lagu impor kini bisa dihapus, termasuk duplikat. Terima kasih!",
+"ja": "ご要望にお応えして、読み込んだ曲を削除できるようになりました（重複した曲も）。ありがとうございます！",
+"ko": "요청해 주신 대로, 이제 가져온 곡을 삭제할 수 있습니다(중복 곡 포함). 감사합니다!",
+"zh-Hans": "应你们的要求，现在可以删除导入的歌曲了，重复的也可以。谢谢！",
+"ar": "طلبتم ذلك، وها هو: يمكنكم حذف أي أغنية مستوردة، حتى المكررة. شكرًا لكم!"
+}
+},
+{
+"id": "ajout-fichiers-ios-19",
+"texte": {
+"en": "Songs added with Files or the Finder appear as soon as you return to the app",
+"fr": "Morceaux ajoutés avec Fichiers ou le Finder : ils apparaissent dès votre retour dans l’app",
+"de": "Mit „Dateien“ oder dem Finder hinzugefügte Titel erscheinen, sobald du zur App zurückkehrst",
+"es": "Las canciones añadidas con Archivos o el Finder aparecen en cuanto vuelves a la app",
+"it": "I brani aggiunti con File o dal Finder compaiono appena torni nell’app",
+"pt-BR": "As músicas adicionadas pelo Arquivos ou pelo Finder aparecem assim que você volta ao app",
+"nl": "Nummers die je met Bestanden of de Finder toevoegt, verschijnen zodra je teruggaat naar de app",
+"pl": "Utwory dodane przez Pliki lub Finder pojawiają się od razu po powrocie do aplikacji",
+"ru": "Песни, добавленные через «Файлы» или Finder, появляются сразу после возвращения в приложение",
+"tr": "Dosyalar veya Finder ile eklenen şarkılar, uygulamaya döndüğünüz anda görünür",
+"id": "Lagu yang ditambahkan lewat File atau Finder muncul begitu Anda kembali ke aplikasi",
+"ja": "「ファイル」やFinderで追加した曲が、アプリに戻るとすぐに表示されます",
+"ko": "파일 앱이나 Finder로 추가한 곡이 앱으로 돌아오면 바로 나타납니다",
+"zh-Hans": "通过“文件”或访达添加的歌曲，回到 App 后会立即显示",
+"ar": "تظهر الأغاني المضافة عبر «الملفات» أو Finder فور عودتك إلى التطبيق"
+}
+},
+{
+"id": "plein-ecran-ios-19",
+"texte": {
+"en": "Full screen: controls are easier to read on bright visualizers",
+"fr": "Plein écran : commandes plus lisibles sur les visualizers clairs",
+"de": "Vollbild: Bedienelemente auf hellen Visualizern besser lesbar",
+"es": "Pantalla completa: controles más legibles sobre visualizers claros",
+"it": "Schermo intero: comandi più leggibili sui visualizer chiari",
+"pt-BR": "Tela cheia: controles mais legíveis em visualizers claros",
+"nl": "Volledig scherm: knoppen beter leesbaar op lichte visualizers",
+"pl": "Pełny ekran: przyciski lepiej widoczne na jasnych wizualizacjach",
+"ru": "Полный экран: кнопки лучше видны на светлых визуализаторах",
+"tr": "Tam ekran: açık renkli görselleştiricilerde kontroller daha okunaklı",
+"id": "Layar penuh: kontrol lebih mudah terbaca pada visualizer terang",
+"ja": "フルスクリーン：明るいビジュアライザーでも操作ボタンが見やすくなりました",
+"ko": "전체 화면: 밝은 비주얼라이저에서도 조작 버튼이 잘 보입니다",
+"zh-Hans": "全屏：在明亮的可视化效果上，控制按钮更易看清",
+"ar": "ملء الشاشة: أزرار التحكم أوضح على المؤثرات المرئية الفاتحة"
+}
+},
+{
+"id": "annuler-playlist-19",
+"texte": {
+"en": "“Undo” after deleting a playlist or removing missing songs",
+"fr": "« Annuler » après une playlist effacée ou des morceaux introuvables retirés",
+"de": "„Rückgängig“ nach dem Löschen einer Playlist oder fehlender Titel",
+"es": "«Deshacer» tras borrar una lista o quitar canciones que faltan",
+"it": "“Annulla” dopo aver eliminato una playlist o rimosso i brani mancanti",
+"pt-BR": "“Desfazer” após apagar uma playlist ou remover músicas ausentes",
+"nl": "‘Ongedaan maken’ na het wissen van een afspeellijst of ontbrekende nummers",
+"pl": "„Cofnij” po usunięciu playlisty lub brakujących utworów",
+"ru": "«Отменить» после удаления плейлиста или ненайденных песен",
+"tr": "Çalma listesi silindikten veya bulunamayan şarkılar kaldırıldıktan sonra “Geri al”",
+"id": "“Urungkan” setelah menghapus playlist atau mengeluarkan lagu yang hilang",
+"ja": "プレイリストの削除や見つからない曲の除去は「元に戻す」で取り消せます",
+"ko": "재생목록 삭제나 없어진 곡 제거 후에 ‘되돌리기’를 쓸 수 있습니다",
+"zh-Hans": "删除播放列表或移除缺失的歌曲后，可以“撤销”",
+"ar": "«تراجع» بعد حذف قائمة تشغيل أو إزالة الأغاني المفقودة"
+}
+},
+{
+"id": "radio-telephone-plein-19",
+"texte": {
+"en": "A radio recording is no longer lost when your phone's storage is full",
+"fr": "Un enregistrement radio n'est plus perdu quand le téléphone est plein",
+"de": "Eine Radioaufnahme geht bei vollem Speicher nicht mehr verloren",
+"es": "Una grabación de radio ya no se pierde cuando el teléfono está lleno",
+"it": "Una registrazione radio non si perde più quando il telefono è pieno",
+"pt-BR": "Uma gravação de rádio não se perde mais com o celular cheio",
+"nl": "Een radio-opname gaat niet meer verloren als de telefoon vol is",
+"pl": "Nagranie radia nie przepada już, gdy pamięć telefonu jest pełna",
+"ru": "Запись радио больше не пропадает, когда память телефона заполнена",
+"tr": "Telefonun depolaması dolunca radyo kaydı artık kaybolmuyor",
+"id": "Rekaman radio tidak lagi hilang saat penyimpanan ponsel penuh",
+"ja": "端末の空き容量がなくなっても、ラジオの録音が失われなくなりました",
+"ko": "휴대전화 저장 공간이 가득 차도 라디오 녹음이 사라지지 않습니다",
+"zh-Hans": "手机存储已满时，电台录音也不会再丢失",
+"ar": "لم يعد تسجيل الإذاعة يضيع عندما تمتلئ مساحة الهاتف"
+}
+},
+{
+"id": "ecoutes-gardees-19",
+"texte": {
+"en": "Last.fm and ListenBrainz plays are kept if the service is down",
+"fr": "Écoutes Last.fm et ListenBrainz gardées si le service est en panne",
+"de": "Last.fm- und ListenBrainz-Wiedergaben bleiben erhalten, wenn der Dienst ausfällt",
+"es": "Las escuchas de Last.fm y ListenBrainz se conservan si el servicio falla",
+"it": "Gli ascolti per Last.fm e ListenBrainz restano salvati se il servizio non risponde",
+"pt-BR": "Reproduções do Last.fm e do ListenBrainz guardadas se o serviço cair",
+"nl": "Luisterbeurten voor Last.fm en ListenBrainz blijven bewaard bij een storing",
+"pl": "Odsłuchania dla Last.fm i ListenBrainz są zachowywane, gdy usługa nie działa",
+"ru": "Прослушивания для Last.fm и ListenBrainz сохраняются, если сервис недоступен",
+"tr": "Hizmet çalışmadığında Last.fm ve ListenBrainz dinlemeleriniz saklanır",
+"id": "Riwayat Last.fm dan ListenBrainz tetap tersimpan jika layanan sedang gangguan",
+"ja": "Last.fmやListenBrainzに障害があっても、再生記録は保持されます",
+"ko": "Last.fm이나 ListenBrainz에 장애가 생겨도 청취 기록이 보관됩니다",
+"zh-Hans": "Last.fm 或 ListenBrainz 服务中断时，收听记录会保留",
+"ar": "تبقى مرات الاستماع الخاصة بـ Last.fm وListenBrainz محفوظة إذا تعطلت الخدمة"
+}
+},
+{
+"id": "ecrire-studio-19",
+"texte": {
+"en": "You can now write to us from Settings",
+"fr": "Vous pouvez maintenant nous écrire depuis les Réglages",
+"de": "Du kannst uns jetzt über die Einstellungen schreiben",
+"es": "Ahora puedes escribirnos desde Ajustes",
+"it": "Ora puoi scriverci dalle Impostazioni",
+"pt-BR": "Agora você pode escrever para nós pelas Configurações",
+"nl": "Je kunt ons nu schrijven via Instellingen",
+"pl": "Możesz teraz napisać do nas z Ustawień",
+"ru": "Теперь нам можно написать из настроек",
+"tr": "Artık bize Ayarlar’dan yazabilirsiniz",
+"id": "Kini Anda bisa menulis kepada kami dari Pengaturan",
+"ja": "設定から私たちにメッセージを送れるようになりました",
+"ko": "이제 설정에서 저희에게 메일을 보낼 수 있습니다",
+"zh-Hans": "现在可以在设置中给我们写信",
+"ar": "يمكنك الآن مراسلتنا من الإعدادات"
+}
+},
+{
+"id": "arabe-grand-texte-19",
+"texte": {
+"en": "Fixed: controls and arrows in Arabic, button names cut off with large text",
+"fr": "Corrigé : commandes et flèches en arabe, noms de boutons coupés avec un grand texte",
+"de": "Behoben: Bedienelemente und Pfeile auf Arabisch, abgeschnittene Tastennamen bei großer Schrift",
+"es": "Corregido: controles y flechas en árabe, nombres de botones cortados con texto grande",
+"it": "Corretto: comandi e frecce in arabo, nomi dei pulsanti tagliati con il testo grande",
+"pt-BR": "Corrigido: controles e setas em árabe, nomes de botões cortados com texto grande",
+"nl": "Opgelost: knoppen en pijlen in het Arabisch, afgekapte knopnamen bij grote tekst",
+"pl": "Poprawiono: przyciski i strzałki w wersji arabskiej, nazwy przycisków ucinane przy dużym tekście",
+"ru": "Исправлено: кнопки и стрелки в арабской версии, обрезанные названия кнопок при крупном тексте",
+"tr": "Düzeltildi: Arapçada kontroller ve oklar, büyük metinde kesilen düğme adları",
+"id": "Diperbaiki: kontrol dan panah dalam bahasa Arab, nama tombol yang terpotong pada teks besar",
+"ja": "修正：アラビア語表示の操作ボタンと矢印、文字を大きくしたときに途切れるボタン名",
+"ko": "수정: 아랍어 화면의 조작 버튼과 화살표, 큰 글자에서 잘리던 버튼 이름",
+"zh-Hans": "已修复：阿拉伯语界面的控制按钮和箭头，以及大字体下按钮名称显示不全的问题",
+"ar": "تم الإصلاح: أزرار التحكم والأسهم في الواجهة العربية، وأسماء الأزرار المقطوعة مع النص الكبير"
+}
+},
+{
+"id": "essai-achats-19",
+"texte": {
+"en": "Fixes for the free trial and purchases",
+"fr": "Corrections de l'essai gratuit et des achats",
+"de": "Korrekturen bei Probezeit und Käufen",
+"es": "Correcciones de la prueba y de las compras",
+"it": "Correzioni per la prova gratuita e gli acquisti",
+"pt-BR": "Correções no teste grátis e nas compras",
+"nl": "Verbeteringen voor de proefperiode en aankopen",
+"pl": "Poprawki okresu próbnego i zakupów",
+"ru": "Исправления пробного периода и покупок",
+"tr": "Ücretsiz deneme ve satın almalarla ilgili düzeltmeler",
+"id": "Perbaikan pada uji coba gratis dan pembelian",
+"ja": "無料トライアルと購入の不具合を修正しました",
+"ko": "무료 체험과 구매 관련 문제를 수정했습니다",
+"zh-Hans": "修复了免费试用和购买相关问题",
+"ar": "إصلاحات للتجربة المجانية وعمليات الشراء"
+}
 }
 ],
 "practice": [
@@ -1703,6 +2003,66 @@
 "ru": "Петли в файлах M4A и MP3 стали точнее; проверьте уже сохранённые петли",
 "pl": "Dokładniejsze pętle w plikach M4A i MP3; sprawdź już zapisane pętle"
 }
+},
+{
+"id": "retirer-introuvable-ios-223",
+"texte": {
+"en": "Before removing a missing song, the app tells you what will be deleted",
+"fr": "Avant de retirer un morceau introuvable, l'application dit ce qui sera effacé",
+"de": "Bevor ein fehlender Song entfernt wird, sagt die App, was gelöscht wird",
+"es": "Antes de quitar una canción que falta, la app dice qué se borrará",
+"it": "Prima di rimuovere un brano mancante, l’app dice cosa verrà cancellato",
+"pt-BR": "Antes de remover uma música ausente, o app diz o que será apagado",
+"nl": "Voor een ontbrekend nummer wordt verwijderd, zegt de app wat er wordt gewist",
+"pl": "Przed usunięciem brakującego utworu aplikacja mówi, co zostanie skasowane",
+"ru": "Перед удалением ненайденной песни приложение покажет, что будет стёрто",
+"tr": "Bulunamayan bir şarkıyı kaldırmadan önce uygulama nelerin silineceğini söyler",
+"id": "Sebelum mengeluarkan lagu yang hilang, aplikasi memberi tahu apa yang akan dihapus",
+"ja": "見つからない曲を外す前に、何が消えるかをお知らせします",
+"ko": "없어진 곡을 빼기 전에 무엇이 삭제되는지 알려 줍니다",
+"zh-Hans": "移除缺失的歌曲前，应用会说明将删除哪些内容",
+"ar": "قبل إزالة أغنية مفقودة، يخبرك التطبيق بما سيُحذف"
+}
+},
+{
+"id": "grand-texte-tempo-ios-223",
+"texte": {
+"en": "Very large text: the tempo is no longer cut off",
+"fr": "Très grand texte : le tempo reste entier",
+"de": "Sehr große Schrift: Das Tempo bleibt vollständig",
+"es": "Texto muy grande: el tempo se ve entero",
+"it": "Testo molto grande: il tempo resta intero",
+"pt-BR": "Texto muito grande: o andamento aparece inteiro",
+"nl": "Zeer grote tekst: het tempo blijft volledig",
+"pl": "Bardzo duży tekst: tempo nie jest już ucinane",
+"ru": "Очень крупный текст: темп больше не обрезается",
+"tr": "Çok büyük yazıda tempo artık kesilmiyor",
+"id": "Teks sangat besar: tempo tidak lagi terpotong",
+"ja": "文字をとても大きくしても、テンポが途切れません",
+"ko": "글자를 아주 크게 해도 템포가 잘리지 않습니다",
+"zh-Hans": "使用超大文字时，速度数值不再被截断",
+"ar": "مع النص الكبير جدًا: تظهر السرعة كاملة"
+}
+},
+{
+"id": "anciens-outils-ios-223",
+"texte": {
+"en": "Had the app before 2.1? Your tools come back after reinstalling or on a new iPhone",
+"fr": "Vous aviez l'application avant la 2.1 ? Vos outils reviennent après réinstallation ou sur un nouvel iPhone",
+"de": "Hattest du die App vor 2.1? Deine Werkzeuge sind nach Neuinstallation oder auf neuem iPhone wieder da",
+"es": "¿Tenías la app antes de la 2.1? Tus herramientas vuelven al reinstalarla o en un iPhone nuevo",
+"it": "Avevi l’app prima della 2.1? I tuoi strumenti tornano dopo la reinstallazione o su un nuovo iPhone",
+"pt-BR": "Tinha o app antes da 2.1? Suas ferramentas voltam após reinstalar ou em um iPhone novo",
+"nl": "Had je de app al vóór 2.1? Je tools komen terug na opnieuw installeren of op een nieuwe iPhone",
+"pl": "Korzystasz z aplikacji od czasów przed wersją 2.1? Twoje narzędzia wrócą po ponownej instalacji lub na nowym iPhonie",
+"ru": "Приложение было у вас до версии 2.1? Ваши инструменты вернутся после переустановки или на новом iPhone",
+"tr": "Uygulama 2.1 sürümünden önce de sizde miydi? Araçlarınız yeniden yükleyince veya yeni bir iPhone'da geri gelir",
+"id": "Memakai aplikasinya sebelum versi 2.1? Alat Anda kembali setelah pasang ulang atau di iPhone baru",
+"ja": "バージョン2.1より前からお使いの方へ：再インストールや新しいiPhoneでもツールが戻ります",
+"ko": "2.1 이전부터 쓰던 분이라면, 다시 설치하거나 새 iPhone에서도 도구가 돌아옵니다",
+"zh-Hans": "2.1 版之前就在用？重新安装或换新 iPhone 后，你的工具会回来",
+"ar": "كان التطبيق لديك قبل الإصدار 2.1؟ تعود أدواتك بعد إعادة التثبيت أو على iPhone جديد"
+}
 }
 ],
 "pitch": [
@@ -2224,6 +2584,26 @@
 "tr": "Büyük yazıda etiketler ve akort cihazı yönergeleri artık kesilmiyor",
 "ru": "Крупный текст: подписи и подсказки тюнера больше не обрезаются",
 "pl": "Powiększony tekst: etykiety i wskazówki stroika nie są już ucinane"
+}
+},
+{
+"id": "essai-achats-ios-232",
+"texte": {
+"en": "Fixes for the free trial and purchases",
+"fr": "Corrections de l'essai gratuit et des achats",
+"de": "Korrekturen bei Probezeit und Käufen",
+"es": "Correcciones de la prueba y de las compras",
+"it": "Correzioni per la prova gratuita e gli acquisti",
+"pt-BR": "Correções no teste grátis e nas compras",
+"nl": "Verbeteringen voor de proefperiode en aankopen",
+"pl": "Poprawki okresu próbnego i zakupów",
+"ru": "Исправления пробного периода и покупок",
+"tr": "Ücretsiz deneme ve satın almalarla ilgili düzeltmeler",
+"id": "Perbaikan pada uji coba gratis dan pembelian",
+"ja": "無料トライアルと購入の不具合を修正しました",
+"ko": "무료 체험과 구매 관련 문제를 수정했습니다",
+"zh-Hans": "修复了免费试用和购买相关问题",
+"ar": "إصلاحات للتجربة المجانية وعمليات الشراء"
 }
 }
 ],
@@ -2786,6 +3166,86 @@
 "tr": "Ücretsiz deneme ve satın almalarla ilgili düzeltmeler",
 "ru": "Исправления пробного периода и покупок",
 "pl": "Poprawki okresu próbnego i zakupów"
+}
+},
+{
+"id": "calme-ios-221",
+"texte": {
+"en": "No more Premium page during a soundscape, a timer, around your alarm or for 24 hours after a review",
+"fr": "Plus de page Premium pendant une ambiance, un minuteur, près du réveil ou 24 heures après un avis",
+"de": "Keine Premium-Seite bei Klangwelt, Timer, rund ums Wecken oder 24 Stunden nach einer Bewertung",
+"es": "Sin página Premium durante un ambiente, un temporizador, cerca del despertar o 24 h tras una reseña",
+"it": "Niente pagina Premium durante un’atmosfera, un timer, vicino alla sveglia o 24 ore dopo una recensione",
+"pt-BR": "Sem página Premium durante um ambiente, um timer, perto do alarme ou 24 horas após uma avaliação",
+"nl": "Geen Premium-pagina tijdens een sfeer, een timer, rond de wekker of 24 uur na een beoordeling",
+"pl": "Bez strony Premium podczas nastroju i timera, w porze budzika i przez 24 godziny po opinii",
+"ru": "Без страницы Premium во время атмосферы или таймера, около будильника и 24 часа после отзыва",
+"tr": "Ortam veya zamanlayıcı çalışırken, alarm saatine yakın ve değerlendirmeden sonraki 24 saat Premium sayfası yok",
+"id": "Tidak ada lagi halaman Premium saat suasana atau timer berjalan, di sekitar alarm, atau 24 jam setelah ulasan",
+"ja": "サウンドスケープやタイマーの最中、アラーム前後、レビュー後24時間はPremiumの画面が出ません",
+"ko": "사운드스케이프나 타이머 중, 알람 전후, 리뷰 후 24시간 동안은 Premium 화면이 뜨지 않습니다",
+"zh-Hans": "播放氛围、计时、闹钟前后以及发表评价后 24 小时内，不再弹出 Premium 页面",
+"ar": "لا صفحة Premium أثناء الأجواء أو المؤقّت، ولا قرب موعد المنبّه، ولا لمدة 24 ساعة بعد التقييم"
+}
+},
+{
+"id": "alarmes-accueil-ios-221",
+"texte": {
+"en": "The home screen warns you if alarms are no longer allowed",
+"fr": "L'accueil prévient si les alarmes ne sont plus autorisées",
+"de": "Die Startseite warnt, wenn Wecker nicht mehr erlaubt sind",
+"es": "La pantalla de inicio avisa si las alarmas ya no están permitidas",
+"it": "La schermata iniziale avvisa se le sveglie non sono più consentite",
+"pt-BR": "A tela inicial avisa se os alarmes não estão mais permitidos",
+"nl": "Het startscherm waarschuwt als wekkers niet meer zijn toegestaan",
+"pl": "Ekran główny ostrzeże, jeśli alarmy nie są już dozwolone",
+"ru": "Главный экран предупредит, если будильники больше не разрешены",
+"tr": "Alarmlara artık izin verilmiyorsa ana ekran seni uyarır",
+"id": "Layar utama memberi tahu jika alarm tidak lagi diizinkan",
+"ja": "アラームが許可されていないと、ホーム画面でお知らせします",
+"ko": "알람 권한이 꺼지면 홈 화면에서 알려 줍니다",
+"zh-Hans": "如果闹钟不再被允许，首页会提醒你",
+"ar": "تنبّهك الشاشة الرئيسية إذا لم تعد المنبّهات مسموحًا بها"
+}
+},
+{
+"id": "grand-texte-minuteur-ios-221",
+"texte": {
+"en": "Very large text: the timer is no longer cut off",
+"fr": "Très grand texte : l'heure du minuteur reste entière",
+"de": "Sehr große Schrift: Die Uhrzeit des Timers bleibt vollständig",
+"es": "Texto muy grande: la hora del temporizador se ve entera",
+"it": "Testo molto grande: l’ora del timer resta intera",
+"pt-BR": "Texto muito grande: o horário do timer aparece inteiro",
+"nl": "Zeer grote tekst: de tijd van de timer blijft volledig",
+"pl": "Bardzo duży tekst: czas timera nie jest już ucinany",
+"ru": "Очень крупный текст: время таймера больше не обрезается",
+"tr": "Çok büyük yazıda zamanlayıcının süresi artık kesilmiyor",
+"id": "Teks sangat besar: timer tidak lagi terpotong",
+"ja": "文字をとても大きくしても、タイマーの表示が途切れません",
+"ko": "글자를 아주 크게 해도 타이머 시간이 잘리지 않습니다",
+"zh-Hans": "使用超大文字时，计时器时间不再被截断",
+"ar": "مع النص الكبير جدًا: يظهر وقت المؤقّت كاملًا"
+}
+},
+{
+"id": "anciens-ecoute-ios-221",
+"texte": {
+"en": "Had the app before 2.1? Unlimited listening comes back after reinstalling or on a new iPhone",
+"fr": "Vous aviez l'application avant la 2.1 ? L'écoute sans limite revient après réinstallation ou sur un nouvel iPhone",
+"de": "Hattest du die App vor 2.1? Unbegrenztes Hören ist nach Neuinstallation oder neuem iPhone wieder da",
+"es": "¿Tenías la app antes de la 2.1? La escucha sin límite vuelve al reinstalarla o en un iPhone nuevo",
+"it": "Avevi l’app prima della 2.1? L’ascolto senza limiti torna dopo la reinstallazione o su un nuovo iPhone",
+"pt-BR": "Tinha o app antes da 2.1? A escuta sem limite volta após reinstalar ou em um iPhone novo",
+"nl": "Had je de app al vóór 2.1? Onbeperkt luisteren komt terug na herinstalleren of op een nieuwe iPhone",
+"pl": "Korzystasz z aplikacji od czasów przed wersją 2.1? Słuchanie bez limitu wróci po ponownej instalacji lub na nowym iPhonie",
+"ru": "Приложение было у вас до версии 2.1? Прослушивание без ограничений вернётся после переустановки или на новом iPhone",
+"tr": "Uygulama 2.1 sürümünden önce de sende miydi? Sınırsız dinleme yeniden yükleyince veya yeni bir iPhone'da geri gelir",
+"id": "Memakai aplikasinya sebelum versi 2.1? Dengar tanpa batas kembali setelah pasang ulang atau di iPhone baru",
+"ja": "バージョン2.1より前からお使いの方へ：再インストールや新しいiPhoneでも、無制限の再生が戻ります",
+"ko": "2.1 이전부터 쓰던 분이라면, 다시 설치하거나 새 iPhone에서도 무제한 듣기가 돌아옵니다",
+"zh-Hans": "2.1 版之前就在用？重新安装或换新 iPhone 后，无限收听会恢复",
+"ar": "كان التطبيق لديك قبل الإصدار 2.1؟ يعود الاستماع بلا حدود بعد إعادة التثبيت أو على iPhone جديد"
 }
 }
 ]

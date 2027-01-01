@@ -127,7 +127,7 @@ def videos(lang, n=None):
 
 def news(lang, n=None, live=False):
     cat = {a: {x["id"]: x["texte"] for x in v} for a, v in json.load(open(os.path.join(SRC, "fonctions-site.json"), encoding="utf-8")).items()}
-    out = []
+    out, ancres = [], set()
     icon = {p: i for p, _, i, *_ in APPS_LIST}
     rows = json.load(open(os.path.join(SRC, "sorties.json"), encoding="utf-8"))
     if live:  # accueil : seulement ce que l'on peut déjà télécharger
@@ -136,7 +136,10 @@ def news(lang, n=None, live=False):
         y, m, d = r["date"].split("-")
         states = "".join(f'<li class="{r[k]}"><b>{label}</b> {e("news." + r[k], lang)}</li>' for k, label in (("iphone", "iPhone, iPad" if r.get("ipad") else "iPhone"), ("android", "Android")) if r.get(k))
         lines = "".join(f"<li>{esc(cat[r['app']][i][CATALOGUE.get(lang, lang)], quote=False)}</li>" for i in (r["points"][:3] if n else r["points"]))
-        out.append(f'''<article class="ver" id="{r["app"]}-{r["version"].replace(".", "-")}">
+        ancre = f'{r["app"]}-{r["version"].replace(".", "-")}'
+        ancre += "-bis" if ancre in ancres else ""  # même version sortie à deux dates (iPhone, Android) : une ancre chacune
+        ancres.add(ancre)
+        out.append(f'''<article class="ver" id="{ancre}">
         <header><a href="prism{r["app"]}.html"><img src="{icon["prism" + r["app"]]}" alt="" width="56" height="56"></a><div><h{3 if n else 2}>{NAME["prism" + r["app"]]} {r["version"]}</h{3 if n else 2}><time datetime="{r["date"]}">{r["date"]}</time><ul class="where">{states}</ul></div></header>
         <ul class="points">{lines}</ul></article>''')
     return f'<div class="vers{" short" if n else ""}">{"".join(out)}</div>'

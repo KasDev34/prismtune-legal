@@ -1,4 +1,8 @@
 [
+{"app":"tune","version":"1.9","date":"2027-01-01","iphone":"live","ipad":true,"points":["etendard-19","moins-demandes-19","reveil-secours-19","sauvegarde-complete-19","sauvegarde-abimee-19","fichiers-proteges-19","supprimer-importe-19","ajout-fichiers-ios-19","plein-ecran-ios-19","annuler-playlist-19","radio-telephone-plein-19","ecoutes-gardees-19","ecrire-studio-19","arabe-grand-texte-19","essai-achats-19"]},
+{"app":"pitch","version":"2.3.2","date":"2027-01-01","iphone":"live","ipad":true,"points":["scene-annuler-232","moment-calme-232","avis-24h-232","ecrire-studio-232","essai-achats-ios-232"]},
+{"app":"practice","version":"2.2.3","date":"2027-01-01","iphone":"live","ipad":true,"points":["prises-protegees-223","prises-sauvegarde-223","retirer-introuvable-ios-223","grand-texte-tempo-ios-223","anciens-outils-ios-223","essai-achats-223"]},
+{"app":"flow","version":"2.2.1","date":"2027-01-01","iphone":"live","ipad":true,"points":["melange-annuler-221","calme-ios-221","alarmes-accueil-ios-221","grand-texte-minuteur-ios-221","anciens-ecoute-ios-221","essai-achats-221"]},
 {"app": "encore", "version": "1.1", "date": "2027-01-01", "iphone": "live", "android": "test", "points": ["premier-morceau-11", "huit-voix-11", "couleurs-voix-11", "rythme-balancement-11", "ecrans-11", "annuler-voix-11", "quinze-langues-11", "noter-autres-apps-11", "micro-ferme-11", "morceau-abime-11"]},
 {"app": "practice", "version": "2.3.0", "date": "2027-01-01", "android": "live", "points": ["morceau-demo-230", "boucles-m4a-mp3-230"]},
 {"app": "practice", "version": "2.2.5", "date": "2026-12-31", "android": "live", "points": ["annuler-plus-long-225", "grand-texte-lecteur-225"]},
