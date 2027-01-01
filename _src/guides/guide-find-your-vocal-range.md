@@ -226,7 +226,7 @@ Può variare da giorno a giorno, e spesso si amplia con una pratica regolare e g
 ? Il mio insegnante di francese chiama il do centrale "do 3". Chi ha ragione?
 Entrambi. La numerazione differisce tra le tradizioni. PrismPitch scrive il do centrale come C4, o Do4 quando le note sono mostrate come Do Ré Mi.
 ? Posso farlo senza l'app?
-Sì. Usa il nostro [accordatore online](tuner.html) con Qualsiasi nota selezionata, e scrivi da solo le note più basse e più alte.
+Sì. Usa il nostro [accordatore online](tuner.html) con Tutte le note selezionato, e scrivi da solo le note più basse e più alte.
 ? E se mi fa male la gola?
 Fermati. Il dolore non fa parte del trovare la tua estensione vocale.
 == pt
@@ -451,7 +451,7 @@ short: Пойте вниз до самой низкой чистой ноты, �
 ? Мой французский учитель называет среднее до "до 3". Кто прав?
 Оба. Нумерация различается в традициях. PrismPitch пишет среднее до как C4, или До4, когда ноты показаны как До Ре Ми.
 ? Можно сделать это без приложения?
-Да. Используйте наш [онлайн тюнер](tuner.html) с выбранной Любой нотой и запишите нижнюю и верхнюю ноты сами.
+Да. Используйте наш [онлайн тюнер](tuner.html) в режиме «Любая нота» и запишите нижнюю и верхнюю ноты сами.
 ? Что если горло болит?
 Остановитесь. Боль не является частью поиска диапазона голоса.
 == tr
@@ -541,7 +541,7 @@ Itu bisa bergerak dari hari ke hari, dan sering melebar dengan latihan rutin yan
 ? Guru bahasa Prancis saya menyebut C tengah "do 3". Siapa yang benar?
 Keduanya. Penomoran berbeda antara tradisi. PrismPitch menulis C tengah sebagai C4, atau Do4 ketika nada ditampilkan sebagai Do Ré Mi.
 ? Bisakah saya melakukannya tanpa aplikasi?
-Ya. Gunakan [tuner online](tuner.html) kami dengan pilihan Nada apa saja, dan tuliskan sendiri nada terendah dan tertinggi.
+Ya. Gunakan [tuner online](tuner.html) kami dengan pilihan Semua nada, dan tuliskan sendiri nada terendah dan tertinggi.
 ? Bagaimana jika tenggorokan saya sakit?
 Berhenti. Rasa sakit bukan bagian dari menemukan rentangmu.
 == ja
@@ -586,7 +586,7 @@ short: きれいに伸ばせる最低音まで下がり、次に最高音まで�
 ? フランス語の先生は中央のドを「ド3」と呼びます。どちらが正しいのですか？
 どちらも正しいです。番号の付け方は流派によって違います。PrismPitchでは中央のドをC4、ドレミ表示ではDo4と書きます。
 ? アプリがなくてもできますか？
-はい。[オンラインチューナー](tuner.html)で「任意の音」を選び、最低音と最高音を自分で書き留めてください。
+はい。[オンラインチューナー](tuner.html)で「すべての音」を選び、最低音と最高音を自分で書き留めてください。
 ? 喉が痛くなったら？
 中止してください。声域を調べるのに、痛みは必要ありません。
 == ko
@@ -676,6 +676,6 @@ short: 唱到你能干净保持的最低音，再唱到最高音，用调音器�
 ? 我的法语老师称中央C为“do 3”。谁对？
 都对。编号因传统而异。PrismPitch将中央C写为C4，或以Do Ré Mi显示音符时为Do4。
 ? 我可以不用应用做吗？
-可以。使用我们的[在线调音器](tuner.html)，选中任何音符，自己记下最低和最高音。
+可以。使用我们的[在线调音器](tuner.html)，选中任意音，自己记下最低和最高音。
 ? 如果嗓子疼怎么办？
 停止。疼痛不是寻找音域的一部分。

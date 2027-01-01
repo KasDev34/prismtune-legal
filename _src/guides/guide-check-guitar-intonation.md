@@ -137,7 +137,7 @@ Ja. Berühre die Saite leicht über dem 12. Bund, um den Flageolettton zu erzeug
 ? Funktioniert das für Bass?
 Die Methode ist dieselbe: leere Saite, dann 12. Bund. Tiefe Töne brauchen länger zum Abklingen, also lass sie nachklingen.
 ? Ich habe die App nicht. Was kann ich verwenden?
-Jeder chromatische Tuner, der Cents anzeigt, reicht, einschließlich unseres [Online-Tuners](tuner.html): Wähle zuerst Beliebiger Ton, nicht Gitarre oder Bass. Du führst den Vergleich selbst durch, mit der Tabelle oben.
+Jeder chromatische Tuner, der Cents anzeigt, reicht, einschließlich unseres [Online-Tuners](tuner.html): Wähle zuerst Alle Töne, nicht Gitarre oder Bass. Du führst den Vergleich selbst durch, mit der Tabelle oben.
 == it
 title: Controlla l'intonazione della tua chitarra con il telefono
 seo: Come controllare l'intonazione della chitarra con un'app
@@ -409,7 +409,7 @@ Ya. Sentuh senar ringan di atas fret 12 untuk mendapatkan harmonik, lalu banding
 ? Apakah ini berfungsi untuk bass?
 Metodenya sama: senar lepas, lalu fret 12. Nada rendah membutuhkan waktu lebih lama untuk mereda, jadi biarkan mereka bergetar.
 ? Saya tidak memiliki aplikasi. Apa yang bisa saya gunakan?
-Setiap tuner kromatik yang menunjukkan cents bisa dipakai, termasuk [tuner online](tuner.html) kami: pilih dulu Nada apa saja, bukan Gitar atau Bass. Kamu melakukan perbandingan sendiri, dengan tabel di atas.
+Setiap tuner kromatik yang menunjukkan cents bisa dipakai, termasuk [tuner online](tuner.html) kami: pilih dulu Semua nada, bukan Gitar atau Bass. Kamu melakukan perbandingan sendiri, dengan tabel di atas.
 == ja
 title: スマホでギターのオクターブ調整をチェックしよう
 seo: チューナーアプリでギターをオクターブ調整する方法
@@ -443,7 +443,7 @@ PrismPitchでは、チューナーを開き「ツール」をタップし、「�
 ? ベースでも使えますか？
 方法は同じです：開放弦、次に12フレット。低音は落ち着くまで時間がかかるので、長く響かせてください。
 ? アプリを持っていません。何を使えますか？
-セントを表示するクロマチックチューナーなら何でも使えます。当社の[オンラインチューナー](tuner.html)も含まれます：「ギター」や「ベース」ではなく、「任意の音」を選んでください。上記の表を使って自分で比較します。
+セントを表示するクロマチックチューナーなら何でも使えます。当社の[オンラインチューナー](tuner.html)も含まれます：「ギター」や「ベース」ではなく、「すべての音」を選んでください。上記の表を使って自分で比較します。
 == ko
 title: 스마트폰으로 기타 인토네이션 확인하기
 seo: 튜너 앱으로 기타 인토네이션 확인하는 법
@@ -477,7 +477,7 @@ PrismPitch에서 튜너를 열고 도구 탭을 누른 후 인토네이션 확�
 ? 베이스에도 적용되나요?
 방법은 동일합니다: 개방현, 그 다음 12프렛. 낮은 음은 안정되는 데 시간이 더 걸리므로 충분히 울려 주세요.
 ? 앱이 없습니다. 무엇을 사용할 수 있나요?
-센트를 표시하는 모든 크로매틱 튜너를 사용할 수 있으며, 우리의 [온라인 튜너](tuner.html)도 포함됩니다: 기타나 베이스가 아닌 임의 음을 먼저 선택하세요. 위 표를 사용해 직접 비교합니다.
+센트를 표시하는 모든 크로매틱 튜너를 사용할 수 있으며, 우리의 [온라인 튜너](tuner.html)도 포함됩니다: 기타나 베이스가 아닌 모든 음을 먼저 선택하세요. 위 표를 사용해 직접 비교합니다.
 == zh
 title: 用手机检查吉他的八度音准
 seo: 如何用调音器App检查吉他八度
@@ -511,4 +511,4 @@ short: 调准空弦，然后按12品弹奏。按下的音应与空弦相同，�
 ? 这适用于贝斯（bass）吗？
 方法相同：空弦，然后12品。低音需要更长时间稳定，因此请让它们持续发声。
 ? 我没有这个App，我可以使用什么？
-任何能显示音分的半音阶调音器都可以，包括我们的[在线调音器](tuner.html)：先选择任意音符，而不是吉他或贝斯。然后对照上面的表格自己比较。
+任何能显示音分的半音阶调音器都可以，包括我们的[在线调音器](tuner.html)：先选择任意音，而不是吉他或贝斯。然后对照上面的表格自己比较。
