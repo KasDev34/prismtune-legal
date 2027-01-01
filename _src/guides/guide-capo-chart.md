@@ -53,7 +53,7 @@ Cherchez à gauche la forme que font vos doigts, puis suivez la ligne jusqu'à l
 | Mi m (Em) | Fa m (Fm) | Fa♯ m (F♯m) | Sol m (Gm) | Sol♯ m (G♯m) | La m (Am) | Si♭ m (B♭m) | Si m (Bm) |
 | Ré m (Dm) | Mi♭ m (E♭m) | Mi m (Em) | Fa m (Fm) | Fa♯ m (F♯m) | Sol m (Gm) | Sol♯ m (G♯m) | La m (Am) |
 Chaque accord n'est écrit que d'une façon ici. Do♯ et ré♭, ou sol♯ et la♭, sont le même son sous deux noms.
-Les accords 7 et m7 se décalent pareil : avec le capo en case 2, une forme de A7 sonne Si7 et une forme de Em7 sonne Fa♯m7. De même, les formes Sol, Do, Ré et Mim avec le capo en case 2 sonnent La, Ré, Mi et Fa♯m.
+Les accords 7 et m7 se décalent pareil : avec le capo en case 2, une forme de A7 sonne Si7 et une forme de Em7 sonne Fa♯ m7. De même, les formes Sol, Do, Ré et Mi m avec le capo en case 2 sonnent La, Ré, Mi et Fa♯ m.
 # Dans l'autre sens : quelle forme donne l'accord voulu ?
 Cherchez dans le tableau l'accord que vous voulez entendre. La ligne donne la forme, la colonne donne la case. Pour entendre un si♭, vous pouvez jouer une forme de la avec le capo en case 1, ou une forme de sol avec le capo en case 3.
 # Comptez les cases à partir du capo

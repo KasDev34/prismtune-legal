@@ -90,12 +90,12 @@ short: Partez de l'accordage standard et détendez les cordes marquées « baiss
 La corde 6 est la plus grosse, la corde 1 la plus fine. Les notes sont les sons réellement entendus, avec la4 = 440 Hz. Les octaves suivent la notation internationale : en solfège français, retirez 1 (la corde 6, Mi2, s'y appelle mi1).
 **Un demi-ton plus bas**
 | Corde | Note | Hz | Par rapport au standard |
-| 6 | Mi♭2 (E♭2) | 77,78 | baisser de 1 demi-ton |
-| 5 | La♭2 (A♭2) | 103,83 | baisser de 1 demi-ton |
-| 4 | Ré♭3 (D♭3) | 138,59 | baisser de 1 demi-ton |
-| 3 | Sol♭3 (G♭3) | 185,00 | baisser de 1 demi-ton |
-| 2 | Si♭3 (B♭3) | 233,08 | baisser de 1 demi-ton |
-| 1 | Mi♭4 (E♭4) | 311,13 | baisser de 1 demi-ton |
+| 6 | Mi♭2 (E♭2) | 77,78 | baisser d'un demi-ton |
+| 5 | La♭2 (A♭2) | 103,83 | baisser d'un demi-ton |
+| 4 | Ré♭3 (D♭3) | 138,59 | baisser d'un demi-ton |
+| 3 | Sol♭3 (G♭3) | 185,00 | baisser d'un demi-ton |
+| 2 | Si♭3 (B♭3) | 233,08 | baisser d'un demi-ton |
+| 1 | Mi♭4 (E♭4) | 311,13 | baisser d'un demi-ton |
 **DADGAD**
 | Corde | Note | Hz | Par rapport au standard |
 | 6 | Ré2 (D2) | 73,42 | baisser de 2 demi-tons |
@@ -117,7 +117,7 @@ La corde 6 est la plus grosse, la corde 1 la plus fine. Les notes sont les sons 
 | 6 | Ré2 (D2) | 73,42 | baisser de 2 demi-tons |
 | 5 | La2 (A2) | 110,00 | inchangée |
 | 4 | Ré3 (D3) | 146,83 | inchangée |
-| 3 | Fa♯3 (F♯3) | 185,00 | baisser de 1 demi-ton |
+| 3 | Fa♯3 (F♯3) | 185,00 | baisser d'un demi-ton |
 | 2 | La3 (A3) | 220,00 | baisser de 2 demi-tons |
 | 1 | Ré4 (D4) | 293,66 | baisser de 2 demi-tons |
 **Drop C**

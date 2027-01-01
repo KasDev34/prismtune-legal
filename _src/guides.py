@@ -52,6 +52,8 @@ def jour(d, lang):
     a, m, j = d.split("-")
     if lang == "en":
         return f"{datetime.date(2000, int(m), 1):%B} {int(j)}, {a}"
+    if lang == "fr" and int(j) == 1:
+        return f"1er {MOIS[lang].split()[int(m) - 1]} {a}"
     return DATES[lang].format(a=a, j=int(j), n=int(m), m=MOIS[lang].split()[int(m) - 1] if lang in MOIS else "")
 
 
@@ -235,14 +237,14 @@ def corps(g, lang, tous):
     icon = next(i for p, _, i, *_ in studio.APPS_LIST if p == g["app"])
     s = f'<div class="title"><h1>{ligne(d["title"])}</h1><p class="quiet">{u["by"].format(name, jour(g.get("date", DATE), lang))}</p></div><div class="guide">'
     s += f'<section class="answer"><h2>{u["short"]}</h2><div><p>{ligne(d["short"])}</p></div></section>'
+    noms = list(dict.fromkeys(x[7:].strip() for _, lines in d["sections"] for x in lines if x.startswith("@outil ")))
     for k, (t, lines) in enumerate(d["sections"]):
-        vue = f'<figure><img src="{ecran(g["app"], lang, g.get("vue", "1"))}" alt="{name} : {html.escape(studio.t(VUES[g.get("vue", "1")], lang) if g["app"] == "prismpractice" else d["title"])}" loading="lazy" width="552" height="1200"></figure>' if k == len(d["sections"]) - 1 else ""
+        vue = f'<figure><img src="{ecran(g["app"], lang, g.get("vue", "1"))}" alt="{name} : {html.escape(studio.t(VUES[g.get("vue", "1")], lang) if g["app"] == "prismpractice" else d["title"])}" loading="lazy" width="552" height="1200"></figure>' if k == len(d["sections"]) - 1 and not noms else ""  # pas de capture sous un outil : elle laissait un grand vide
         s += f"<section><h2>{ligne(t)}</h2><div>{vue}{bloc(lines, lang, t)}</div></section>"
     s += f'<section><h2>{u["faq"]}</h2><div>' + "".join(f"<h3>{ligne(q)}</h3><p>{ligne(a)}</p>" for q, a in d["faq"]) + "</div></section></div>"
     titre = studio.t("more", lang) + " " + name if studio.fiche(g["app"]).get("bientot") else u["get"].format(name)  # pas encore sortie : « Découvrir »
     s += f'<section class="onphone"><img src="{icon}" alt="" width="96" height="96"><div><h2>{titre}</h2><p>{u["free"]} <a href="{g["app"]}.html">{name}</a></p>{stores(g, lang)}</div></section>'
     s += f'<section class="others"><h2>{u["more"]}</h2><ul>' + "".join(f'<li><a href="{o["slug"]}.html">{ligne(o[lang]["title"])}</a></li>' for o in sorted(tous, key=lambda o: o["app"] != g["app"]) if o is not g and lang in o) + "</ul></section>"
-    noms = list(dict.fromkeys(x[7:].strip() for _, lines in d["sections"] for x in lines if x.startswith("@outil ")))
     if noms:  # chargés seulement sur les pages qui ont un outil
         s += '<link rel="stylesheet" href="outils-style.css?v=1">' + "".join(f'<script src="outils-{n}.js?v=1" defer></script>' for n in ["commun", *noms])
     return s

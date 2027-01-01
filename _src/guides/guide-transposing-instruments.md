@@ -52,7 +52,7 @@ C4 is middle C. The table shows the note written on the part so that the instrum
 | E♭ baritone saxophone | A5 | an octave and a major sixth |
 | Horn in F | G4 | a perfect fifth |
 | Guitar and bass guitar | C5 | an octave |
-Tenor and alto do not move by the same distance: the tenor part is written a ninth higher, more than an octave, and the alto part a sixth higher. Guitar and bass are written an octave above what you hear, although their key does not change.
+Tenor sax and alto sax do not move by the same distance: the tenor part is written a ninth higher, more than an octave, and the alto part a sixth higher. Guitar and bass are written an octave above what you hear, although their key does not change.
 # Going back from your part to concert pitch
 Move the opposite way: from an alto part, go down a major sixth (a written A sounds as C); from a B♭ trumpet part, go down one tone; from a horn part, go down a fifth; from a tenor sax part, go down a major ninth; from a baritone sax part, go down an octave and a major sixth; from a clarinet in A part, go down a minor third. Some scores, especially older ones or brass band parts, use other conventions, so check the name at the top of the part.
 # Changing the recording instead

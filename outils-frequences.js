@@ -2,7 +2,7 @@
 Outil.monte('frequences', function (box, T) {
   const { el, hz, joue } = Outil;
   const table = box.parentNode.querySelector('table'); if (!table) return;
-  const champ = el('input', { type: 'number', min: '415', max: '466', step: '1', value: '440', inputmode: 'numeric' });
+  const champ = el('input', { type: 'number', min: '415', max: '466', step: 'any', value: '440', inputmode: 'numeric' });
   const dit = el('p', { class: 'resultat', role: 'status', text: T.aide });
   box.appendChild(el('label', {}, [el('span', { text: T.diapason }), champ]));
   box.appendChild(dit);
@@ -29,6 +29,6 @@ Outil.monte('frequences', function (box, T) {
   function dessine() {
     boutons.flat().forEach(b => { const v = ecrit(hz(Number(b.dataset.midi), la)); b.textContent = v; b.setAttribute('aria-label', b.dataset.note + ', ' + v + ' Hz'); });
   }
-  champ.addEventListener('change', () => { la = Math.min(466, Math.max(415, Number(champ.value) || 440)); champ.value = la; dessine(); dit.textContent = T.montre.replace('{n}', la); });
+  champ.addEventListener('change', () => { la = Math.min(466, Math.max(415, Number(champ.value) || 440)); champ.value = la; dessine(); dit.textContent = T.montre.replace('{n}', String(la).replace('.', T.decimale)); });
   dessine();
 });

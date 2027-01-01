@@ -15,9 +15,12 @@
 .outil .cordes button { min-height: 52px; min-width: 15em; padding: 0 16px; text-align: start; background: var(--champ); font-weight: 700; }
 .outil .cordes button:hover { filter: brightness(1.25); }
 .outil svg { display: block; margin-inline: auto; width: 100%; max-width: 26rem; }
-.defile { overflow-x: auto; margin: 0 0 18px; }
+/* tableau large : il défile, et une ombre à droite le montre tant qu'il reste des colonnes */
+.defile { overflow-x: auto; margin: 0 0 18px; background: linear-gradient(to left, var(--fond) 40%, transparent) 100% 0 / 56px 100% no-repeat local, linear-gradient(to left, rgb(255 255 255 / .28), transparent) 100% 0 / 28px 100% no-repeat scroll; }
 .guide .defile table { margin: 0; }
 .guide .defile :is(th, td) { white-space: nowrap; }
 .guide .defile :is(th, td):first-child { position: sticky; inset-inline-start: 0; z-index: 1; background: var(--fond); padding-inline-end: 12px; }
 .guide .defile td button { min-height: 44px; min-width: 44px; margin: -10px 0; font-variant-numeric: tabular-nums; }
 .guide .defile td button:is(:hover, :focus-visible) { text-decoration: underline; text-underline-offset: .25em; }
+/* sur grand écran les cases passent à la ligne plutôt que de sortir de la page */
+@media (min-width: 700px) { .guide .defile :is(th, td) { white-space: normal; } .guide .defile :is(th, td):not(:first-child) { padding-inline-end: 6px; } .guide .defile td button { white-space: nowrap; } }

@@ -5,7 +5,9 @@ Outil.monte('transposition', function (box, T) {
   const NOTE = ['C', 'C♯', 'D', 'E♭', 'E', 'F', 'F♯', 'G', 'A♭', 'A', 'B♭', 'B'];
   // demi-tons entre le son entendu et la note écrite
   const INSTRUMENTS = { trumpet: 2, soprano: 2, alto: 9, clarinet_a: 3, tenor: 14, baritone: 21, horn: 7, guitar: 12 };
-  const nom = n => Outil.nom(T, n);
+  // « D4 », « Dm » ; avec le solfège « Ré4 (D4) », « Ré m (Dm) »
+  const nom = (n, min, oct) => { const s = (min ? 'm' : '') + (oct === undefined ? '' : oct);
+    return T.solfege ? T.solfege[n[0]] + n.slice(1) + (min ? ' m' : '') + (oct === undefined ? '' : oct) + ' (' + n + s + ')' : n + s; };
   const inst = choix(T.instrument, Object.keys(INSTRUMENTS).map(k => [k, T.instruments[k]]), 'alto');
   const sens = choix(T.sens, [['ecrit', T.versPartie], ['reel', T.versReel]]);
   const quoi = choix(T.convertis, [['note', T.unenote], ['maj', T.majeure], ['min', T.mineure]]);
@@ -19,12 +21,13 @@ Outil.monte('transposition', function (box, T) {
     const d = INSTRUMENTS[inst.s.value], signe = sens.s.value === 'ecrit' ? 1 : -1, q = quoi.s.value, p = Number(note.s.value);
     const table = q === 'maj' ? MAJ : q === 'min' ? MIN : NOTE;
     octave.boite.hidden = ecoute.hidden = q !== 'note';
-    Array.from(note.s.options).forEach((o, i) => { o.textContent = nom(table[i]); });
-    let txt = nom(table[(p + signe * d + 120) % 12]);
+    Array.from(note.s.options).forEach((o, i) => { o.textContent = nom(table[i], q === 'min'); });
+    const res = table[(p + signe * d + 120) % 12];
+    let txt = nom(res, q === 'min');
     if (q === 'note') {
       const m = (Number(octave.s.value) + 1) * 12 + p, sortie = m + signe * d;
       reel = signe === 1 ? m : sortie;
-      txt += ' ' + (Math.floor(sortie / 12) - 1);
+      txt = nom(res, false, Math.floor(sortie / 12) - 1);
     }
     dit.textContent = (signe === 1 ? T.ecritsur : T.onentend).replace('{note}', txt);
   }
