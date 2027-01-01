@@ -99,6 +99,206 @@
 "ko": "크리스털 영상, 곡 전체, 트랙별 WAV로 내보내기",
 "zh-Hans": "导出水晶视频、整首歌或单独的 WAV 音轨"
 }
+},
+{
+"id": "premier-morceau-11",
+"texte": {
+"en": "Guided first loop: eight built-in rhythms, or \"No rhythm\"",
+"fr": "Premier morceau guidé : huit rythmes, ou « Sans rythme »",
+"de": "Erster Song mit Anleitung: acht Rhythmen oder „Ohne Rhythmus“",
+"es": "Primer tema guiado: ocho ritmos o «Sin ritmo»",
+"it": "Primo brano guidato: otto ritmi o «Senza ritmo»",
+"pt-BR": "Primeira música guiada: oito ritmos ou “Sem ritmo”",
+"nl": "Eerste nummer met uitleg: acht ritmes of “Zonder ritme”",
+"ja": "はじめての曲をガイド：8つのリズム、または「リズムなし」",
+"ko": "안내를 따라 만드는 첫 곡: 내장 리듬 8가지 또는 ‘리듬 없음’",
+"zh-Hans": "引导你完成第一首歌：内置八个节奏，或选“无节奏”",
+"id": "Lagu pertama dipandu: delapan ritme, atau “Tanpa ritme”",
+"ar": "أول مقطوعة بإرشاد: ثمانية إيقاعات مدمجة، أو «بدون إيقاع»",
+"tr": "Rehberli ilk parça: sekiz hazır ritim ya da “Ritimsiz”",
+"ru": "Первый трек с подсказками: восемь ритмов или «Без ритма»",
+"pl": "Pierwszy utwór krok po kroku: osiem rytmów lub „Bez rytmu”"
+}
+},
+{
+"id": "huit-voix-11",
+"texte": {
+"en": "Up to eight voices (was four), loops up to 8 bars",
+"fr": "Jusqu'à huit voix (au lieu de quatre), boucles jusqu'à 8 mesures",
+"de": "Bis zu acht Stimmen (statt vier), Loops bis 8 Takte",
+"es": "Hasta ocho voces (antes cuatro), bucles de hasta 8 compases",
+"it": "Fino a otto voci (erano quattro), loop fino a 8 battute",
+"pt-BR": "Até oito vozes (eram quatro), loops de até 8 compassos",
+"nl": "Tot acht stemmen (was vier), loops tot 8 maten",
+"ja": "ボイスは最大8（以前は4）、ループは最大8小節",
+"ko": "보이스 최대 8개(기존 4개), 루프 최대 8마디",
+"zh-Hans": "最多八个声部（原为四个），循环最长 8 小节",
+"id": "Hingga delapan suara (tadinya empat), loop hingga 8 birama",
+"ar": "حتى ثمانية أصوات (بدل أربعة)، وحلقات حتى 8 موازير",
+"tr": "Sekiz ses (önceden dört), 8 ölçüye kadar döngü",
+"ru": "До восьми голосов (было четыре), лупы до 8 тактов",
+"pl": "Do ośmiu głosów (było cztery), pętle do 8 taktów"
+}
+},
+{
+"id": "couleurs-voix-11",
+"texte": {
+"en": "Voice sounds, tuning, timing, stereo, bass and treble",
+"fr": "Couleurs de voix, justesse, calage, stéréo, graves, aigus",
+"de": "Stimmklänge, Tonhöhe, Timing, Stereo, Tiefen und Höhen",
+"es": "Sonidos de voz, afinación, sincronía, estéreo, graves y agudos",
+"it": "Suoni voce, intonazione, sincronia, stereo, bassi e alti",
+"pt-BR": "Sons de voz, afinação, sincronia, estéreo, graves e agudos",
+"nl": "Stemklanken, toonhoogte, timing, stereo, laag en hoog",
+"ja": "声の音色、音程、タイミング、左右、低音と高音",
+"ko": "보이스 음색, 음정, 타이밍, 스테레오, 저음과 고음",
+"zh-Hans": "人声音色、音准、对齐、左右声像、低音和高音",
+"id": "Warna suara, nada, pewaktuan, stereo, bass dan treble",
+"ar": "نمط الصوت، ودقة النغم، والتوقيت، والستيريو، والغليظ والحاد",
+"tr": "Ses türleri, akort, zamanlama, stereo, bas ve tiz",
+"ru": "Звучание, строй, сдвиг, стерео, низкие и высокие",
+"pl": "Brzmienia, strojenie, synchronizacja, stereo, niskie i wysokie"
+}
+},
+{
+"id": "rythme-balancement-11",
+"texte": {
+"en": "Rhythm swing and reply",
+"fr": "Balancement et réponse du rythme",
+"de": "Swing und Antwort des Rhythmus",
+"es": "Swing y respuesta del ritmo",
+"it": "Swing e risposta del ritmo",
+"pt-BR": "Suingue e resposta do ritmo",
+"nl": "Swing en antwoord van het ritme",
+"ja": "リズムのスウィングと応答",
+"ko": "리듬 스윙과 응답",
+"zh-Hans": "节奏的摇摆与应答",
+"id": "Swing dan jawaban ritme",
+"ar": "سوينغ الإيقاع ومجاوبته",
+"tr": "Ritimde swing ve karşılık verme",
+"ru": "Свинг и ответ ритма",
+"pl": "Swing i odpowiedź rytmu"
+}
+},
+{
+"id": "ecrans-11",
+"texte": {
+"en": "New screens, better with screen readers",
+"fr": "Écrans refaits, mieux lus par les lecteurs d'écran",
+"de": "Neue Ansichten, besser mit Screenreadern",
+"es": "Pantallas renovadas, mejor con lectores de pantalla",
+"it": "Schermate rifatte, meglio con gli screen reader",
+"pt-BR": "Telas novas, melhores com leitores de tela",
+"nl": "Nieuwe schermen, beter met schermlezers",
+"ja": "画面を一新、スクリーンリーダーにも対応を改善",
+"ko": "새로워진 화면, 화면 낭독기 지원 개선",
+"zh-Hans": "全新界面，对屏幕朗读更友好",
+"id": "Layar baru, lebih ramah pembaca layar",
+"ar": "شاشات جديدة، أوضح لقارئ الشاشة",
+"tr": "Yeni ekranlar, ekran okuyuculara daha uygun",
+"ru": "Новые экраны, удобнее для экранного диктора",
+"pl": "Nowe ekrany, lepsze dla czytników ekranu"
+}
+},
+{
+"id": "annuler-voix-11",
+"texte": {
+"en": "Undo after deleting a voice",
+"fr": "Annuler une voix effacée",
+"de": "Rückgängig nach dem Löschen einer Stimme",
+"es": "Deshacer al borrar una voz",
+"it": "Annulla dopo aver eliminato una voce",
+"pt-BR": "Desfazer depois de apagar uma voz",
+"nl": "Herstellen na het wissen van een stem",
+"ja": "ボイスの削除を元に戻せます",
+"ko": "보이스 삭제 후 실행 취소",
+"zh-Hans": "删除声部后可撤销",
+"id": "Urungkan setelah menghapus suara",
+"ar": "تراجع بعد حذف صوت",
+"tr": "Sildiğiniz sesi geri alabilirsiniz",
+"ru": "Удалённый голос можно вернуть",
+"pl": "Usunięty głos można przywrócić"
+}
+},
+{
+"id": "quinze-langues-11",
+"texte": {
+"en": "Now in 15 languages",
+"fr": "En 15 langues",
+"de": "In 15 Sprachen",
+"es": "En 15 idiomas",
+"it": "In 15 lingue",
+"pt-BR": "Em 15 idiomas",
+"nl": "In 15 talen",
+"ja": "15言語に対応",
+"ko": "15개 언어 지원",
+"zh-Hans": "现已支持 15 种语言",
+"id": "Kini dalam 15 bahasa",
+"ar": "متوفر الآن بـ 15 لغة",
+"tr": "Artık 15 dilde",
+"ru": "Теперь на 15 языках",
+"pl": "Teraz w 15 językach"
+}
+},
+{
+"id": "noter-autres-apps-11",
+"texte": {
+"en": "Rate the app, see our other apps",
+"fr": "Noter l'app, nos autres apps",
+"de": "App bewerten, unsere anderen Apps",
+"es": "Valora la app y ve nuestras otras apps",
+"it": "Valuta l'app, le nostre altre app",
+"pt-BR": "Avalie o app, veja nossos outros apps",
+"nl": "Beoordeel de app, onze andere apps",
+"ja": "アプリの評価、ほかのアプリ",
+"ko": "앱 평가, 다른 앱 보기",
+"zh-Hans": "给应用评分，查看我们的其他应用",
+"id": "Beri nilai, aplikasi kami lainnya",
+"ar": "قيّم التطبيق وتعرّف على تطبيقاتنا الأخرى",
+"tr": "Puan verme, diğer uygulamalarımız",
+"ru": "Оценка и другие наши приложения",
+"pl": "Ocena i nasze inne aplikacje"
+}
+},
+{
+"id": "micro-ferme-11",
+"texte": {
+"en": "Fixed: the microphone closes as soon as the take ends",
+"fr": "Corrigé : le micro se ferme dès la fin de prise",
+"de": "Behoben: Das Mikro schließt gleich nach der Aufnahme",
+"es": "Corregido: el micro se cierra al acabar la toma",
+"it": "Corretto: il microfono si chiude appena finisce la ripresa",
+"pt-BR": "Corrigido: o microfone fecha assim que a gravação termina",
+"nl": "Opgelost: de microfoon sluit zodra de opname stopt",
+"ja": "修正：テイクが終わるとすぐマイクを閉じます",
+"ko": "수정: 테이크가 끝나면 바로 마이크가 닫힙니다",
+"zh-Hans": "修复：录音一结束，麦克风立即关闭",
+"id": "Diperbaiki: mikrofon tertutup begitu rekaman selesai",
+"ar": "إصلاح: يُغلق الميكروفون فور انتهاء التسجيل",
+"tr": "Düzeltme: kayıt biter bitmez mikrofon kapanır",
+"ru": "Исправлено: микрофон выключается сразу после дубля",
+"pl": "Poprawka: mikrofon wyłącza się zaraz po nagraniu"
+}
+},
+{
+"id": "morceau-abime-11",
+"texte": {
+"en": "Fixed: a damaged song file no longer lets a take overwrite a voice; a missing voice file is flagged, the others play",
+"fr": "Corrigé : sur un morceau abîmé, une prise n'écrase plus de voix ; une voix manquante est signalée",
+"de": "Behoben: Ein defekter Song lässt keine Stimme mehr überschreiben; eine fehlende wird gemeldet",
+"es": "Corregido: una canción dañada ya no hace pisar una voz; se avisa si falta una voz y las demás suenan",
+"it": "Corretto: un brano danneggiato non fa più sovrascrivere una voce; se ne manca una, viene segnalata",
+"pt-BR": "Corrigido: uma música danificada não faz mais gravar por cima de uma voz; voz ausente é avisada",
+"nl": "Opgelost: een beschadigd nummer laat geen stem meer overschrijven; een ontbrekende wordt gemeld",
+"ja": "修正：曲のファイルが壊れていても声が上書きされません。見つからないボイスはお知らせし、ほかは再生します",
+"ko": "수정: 손상된 곡 파일 때문에 보이스가 덮어써지지 않습니다. 없는 보이스 파일은 알려 주고 나머지는 재생합니다",
+"zh-Hans": "修复：歌曲文件损坏时不再覆盖声部；缺失的声部文件会提示，其余照常播放",
+"id": "Diperbaiki: file lagu rusak tak lagi menimpa suara; suara hilang ditandai, lainnya diputar",
+"ar": "إصلاح: ملف مقطوعة تالف لم يعد يجعل تسجيلًا يحل محل صوت؛ ويُشار إلى الصوت المفقود وتعمل البقية",
+"tr": "Düzeltme: bozuk parça dosyası artık bir sesin üzerine kayıt yaptırmaz; eksik ses belirtilir, diğerleri çalar",
+"ru": "Исправлено: из-за повреждённого файла песни дубль больше не затирает голос; пропавший голос отмечается, остальные играют",
+"pl": "Poprawka: uszkodzony plik utworu nie nadpisuje już głosu; brakujący głos jest oznaczony, reszta gra"
+}
 }
 ],
 "tune": [

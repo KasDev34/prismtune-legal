@@ -644,5 +644,15 @@
 "“Undo” stays on screen longer: at least 30 seconds with TalkBack, or the time set on your phone": "‘되돌리기’가 더 오래 표시됩니다. TalkBack 사용 시 30초 이상 또는 휴대전화에 설정된 시간 동안 유지됩니다",
 "Very large text: player, speed, pitch, loop and tracks are better laid out": "글자를 아주 크게 했을 때 플레이어, 속도, 피치, 루프, 트랙 배치가 개선되었습니다",
 "A demo piece to try slowing down and looping right away": "느리게 재생과 반복을 바로 해 볼 수 있는 데모 곡",
-"More accurate loops on M4A and MP3 files; check the loops you’ve already saved": "M4A 및 MP3 파일에서 루프가 더 정확해졌습니다. 이미 저장한 루프를 확인해 주세요"
+"More accurate loops on M4A and MP3 files; check the loops you’ve already saved": "M4A 및 MP3 파일에서 루프가 더 정확해졌습니다. 이미 저장한 루프를 확인해 주세요",
+"Guided first loop: eight built-in rhythms, or \"No rhythm\"": "안내를 따라 만드는 첫 곡: 내장 리듬 8가지 또는 ‘리듬 없음’",
+"Up to eight voices (was four), loops up to 8 bars": "보이스 최대 8개(기존 4개), 루프 최대 8마디",
+"Voice sounds, tuning, timing, stereo, bass and treble": "보이스 음색, 음정, 타이밍, 스테레오, 저음과 고음",
+"Rhythm swing and reply": "리듬 스윙과 응답",
+"New screens, better with screen readers": "새로워진 화면, 화면 낭독기 지원 개선",
+"Undo after deleting a voice": "보이스 삭제 후 실행 취소",
+"Now in 15 languages": "15개 언어 지원",
+"Rate the app, see our other apps": "앱 평가, 다른 앱 보기",
+"Fixed: the microphone closes as soon as the take ends": "수정: 테이크가 끝나면 바로 마이크가 닫힙니다",
+"Fixed: a damaged song file no longer lets a take overwrite a voice; a missing voice file is flagged, the others play": "수정: 손상된 곡 파일 때문에 보이스가 덮어써지지 않습니다. 없는 보이스 파일은 알려 주고 나머지는 재생합니다"
 }

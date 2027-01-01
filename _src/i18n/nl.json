@@ -644,5 +644,15 @@
 "“Undo” stays on screen longer: at least 30 seconds with TalkBack, or the time set on your phone": "‘Ongedaan maken’ blijft langer in beeld: minstens 30 seconden met TalkBack, of zo lang als op je telefoon is ingesteld",
 "Very large text: player, speed, pitch, loop and tracks are better laid out": "Zeer grote tekst: speler, snelheid, toonhoogte, loop en sporen zijn beter ingedeeld",
 "A demo piece to try slowing down and looping right away": "Een voorbeeldnummer om vertragen en herhalen meteen uit te proberen",
-"More accurate loops on M4A and MP3 files; check the loops you’ve already saved": "Nauwkeurigere loops bij M4A- en MP3-bestanden; controleer de loops die je al hebt opgeslagen"
+"More accurate loops on M4A and MP3 files; check the loops you’ve already saved": "Nauwkeurigere loops bij M4A- en MP3-bestanden; controleer de loops die je al hebt opgeslagen",
+"Guided first loop: eight built-in rhythms, or \"No rhythm\"": "Eerste nummer met uitleg: acht ritmes of “Zonder ritme”",
+"Up to eight voices (was four), loops up to 8 bars": "Tot acht stemmen (was vier), loops tot 8 maten",
+"Voice sounds, tuning, timing, stereo, bass and treble": "Stemklanken, toonhoogte, timing, stereo, laag en hoog",
+"Rhythm swing and reply": "Swing en antwoord van het ritme",
+"New screens, better with screen readers": "Nieuwe schermen, beter met schermlezers",
+"Undo after deleting a voice": "Herstellen na het wissen van een stem",
+"Now in 15 languages": "In 15 talen",
+"Rate the app, see our other apps": "Beoordeel de app, onze andere apps",
+"Fixed: the microphone closes as soon as the take ends": "Opgelost: de microfoon sluit zodra de opname stopt",
+"Fixed: a damaged song file no longer lets a take overwrite a voice; a missing voice file is flagged, the others play": "Opgelost: een beschadigd nummer laat geen stem meer overschrijven; een ontbrekende wordt gemeld"
 }

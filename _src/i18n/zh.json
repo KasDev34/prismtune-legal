@@ -644,5 +644,15 @@
 "“Undo” stays on screen longer: at least 30 seconds with TalkBack, or the time set on your phone": "“撤销”显示时间更长：使用 TalkBack 时至少 30 秒，或按手机中设置的时间",
 "Very large text: player, speed, pitch, loop and tracks are better laid out": "使用超大字体时，播放器、速度、音高、循环和音轨的布局更合理",
 "A demo piece to try slowing down and looping right away": "新增示范曲，可立即体验放慢和循环播放",
-"More accurate loops on M4A and MP3 files; check the loops you’ve already saved": "M4A 和 MP3 文件的循环更精准了；请检查已保存的循环"
+"More accurate loops on M4A and MP3 files; check the loops you’ve already saved": "M4A 和 MP3 文件的循环更精准了；请检查已保存的循环",
+"Guided first loop: eight built-in rhythms, or \"No rhythm\"": "引导你完成第一首歌：内置八个节奏，或选“无节奏”",
+"Up to eight voices (was four), loops up to 8 bars": "最多八个声部（原为四个），循环最长 8 小节",
+"Voice sounds, tuning, timing, stereo, bass and treble": "人声音色、音准、对齐、左右声像、低音和高音",
+"Rhythm swing and reply": "节奏的摇摆与应答",
+"New screens, better with screen readers": "全新界面，对屏幕朗读更友好",
+"Undo after deleting a voice": "删除声部后可撤销",
+"Now in 15 languages": "现已支持 15 种语言",
+"Rate the app, see our other apps": "给应用评分，查看我们的其他应用",
+"Fixed: the microphone closes as soon as the take ends": "修复：录音一结束，麦克风立即关闭",
+"Fixed: a damaged song file no longer lets a take overwrite a voice; a missing voice file is flagged, the others play": "修复：歌曲文件损坏时不再覆盖声部；缺失的声部文件会提示，其余照常播放"
 }

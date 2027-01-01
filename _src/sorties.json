@@ -1,4 +1,5 @@
 [
+{"app": "encore", "version": "1.1", "date": "2027-01-01", "iphone": "live", "android": "test", "points": ["premier-morceau-11", "huit-voix-11", "couleurs-voix-11", "rythme-balancement-11", "ecrans-11", "annuler-voix-11", "quinze-langues-11", "noter-autres-apps-11", "micro-ferme-11", "morceau-abime-11"]},
 {"app": "practice", "version": "2.3.0", "date": "2027-01-01", "android": "live", "points": ["morceau-demo-230", "boucles-m4a-mp3-230"]},
 {"app": "practice", "version": "2.2.5", "date": "2026-12-31", "android": "live", "points": ["annuler-plus-long-225", "grand-texte-lecteur-225"]},
 {"app": "practice", "version": "2.2.4", "date": "2026-12-31", "android": "live", "points": ["annuler-repere-boucle-224", "grand-texte-boucle-224"]},
