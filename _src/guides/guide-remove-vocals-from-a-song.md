@@ -21,6 +21,7 @@ Loop the first line of the verse and sing it with the voice turned down, then at
 No method is perfect. Traces remain when the voice has a lot of echo or is not in the centre. For a really clean karaoke, an official instrumental version is still better.
 # What is free and what is not
 PrismPractice turns the voice down on your song. Premium, paid once, opens all your songs, adds the key change and exports the result as an audio file. No subscription is required and there is no account. The app does not open songs from Spotify, Apple Music or YouTube.
+Voice still there? See [why you can still hear the vocals](guide-why-you-still-hear-the-vocals.html).
 ? Can I remove the vocals without uploading the song?
 Yes. PrismPractice does the work on the phone itself, even in airplane mode. Many websites ask you to send them the file first.
 ? Can I separate the guitar or the piano on its own?
@@ -50,6 +51,7 @@ Bouclez la première phrase du couplet et chantez-la avec la voix atténuée, pu
 Aucune méthode n'est parfaite. Il reste des traces quand la voix a beaucoup d'écho ou n'est pas au centre. Pour un karaoké bien propre, une version instrumentale officielle reste préférable.
 # Ce qui est gratuit, ce qui ne l'est pas
 PrismPractice atténue la voix sur votre morceau. Premium, payé une seule fois, ouvre tous vos morceaux, ajoute la tonalité et exporte le résultat en fichier audio. Il n'y a ni abonnement obligatoire ni compte. L'app n'ouvre pas les morceaux de Spotify, d'Apple Music ou de YouTube.
+La voix reste ? Voyez [pourquoi on l'entend encore](guide-why-you-still-hear-the-vocals.html).
 ? Peut-on enlever la voix sans envoyer le morceau sur Internet ?
 Oui. PrismPractice fait le travail sur le téléphone, même en mode avion. Beaucoup de sites demandent d'abord de leur envoyer le fichier.
 ? Peut-on séparer la guitare ou le piano seuls ?

@@ -25,6 +25,7 @@ Phones keep the sound of each app separate, and songs from a subscription are pr
 - **Look for a way out.** Your playlists should export, for example as M3U files, so that you are never stuck.
 # What PrismTune does, and what it does not
 PrismTune plays MP3, AAC, ALAC, FLAC, WAV and AIFF files, offline, with no account and no ads. Six visualizers are free. Premium is a single payment that opens all 56. It does not play songs from a streaming subscription, and it does not download music for you.
+Curious about what moves the picture? See [how a music visualizer reacts to sound](guide-how-a-music-visualizer-works.html).
 ? Is there a free offline music player with a visualizer?
 Yes. In PrismTune, the player and six visualizers are free, without ads. The other visualizers are part of Premium, paid once.
 ? Why is one of my songs missing?
@@ -58,6 +59,7 @@ Le téléphone sépare le son de chaque app, et les morceaux d'un abonnement son
 - **Gardez une porte de sortie.** Vos playlists doivent pouvoir s'exporter, par exemple en M3U, pour ne jamais être coincé.
 # Ce que PrismTune fait, et ne fait pas
 PrismTune lit les fichiers MP3, AAC, ALAC, FLAC, WAV et AIFF, hors ligne, sans compte et sans publicité. Six visualizers sont gratuits. Premium se paie une seule fois et ouvre les 56. L'app ne lit pas les morceaux d'un abonnement de streaming et ne télécharge pas de musique à votre place.
+Curieux de ce qui fait bouger l'image ? Voyez [comment un visualizer réagit au son](guide-how-a-music-visualizer-works.html).
 ? Existe-t-il un lecteur hors ligne gratuit avec un visualizer ?
 Oui. Dans PrismTune, le lecteur et six visualizers sont gratuits, sans publicité. Les autres font partie de Premium, payé une seule fois.
 ? Pourquoi un de mes morceaux n'apparaît-il pas ?

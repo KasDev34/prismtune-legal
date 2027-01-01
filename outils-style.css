@@ -38,3 +38,5 @@
 .outil .temps span[data-a="2"] { box-shadow: inset 0 -14px var(--appui); }
 .outil .temps span.on { background: var(--texte); color: var(--fond); }
 .outil table { margin: 0 auto; width: auto; }
+/* outils de PrismTune : fond neutre */
+.js .outil.tune { background: #1d1512; --champ: #33241d; --appui: var(--ambre); }

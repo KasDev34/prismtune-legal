@@ -28,7 +28,7 @@ C major and A minor use exactly the same notes. They are called relative keys. K
 | E♭ | C minor | 3 flats
 | B♭ | G minor | 2 flats
 | F | D minor | 1 flat
-In this order each key is five notes of the scale above the one before: that is the circle of fifths. After F♯ comes C♯, written here as D♭: the same sound. Neighbours differ by one note only. If your answer almost works, try a neighbour.
+In this order each key is a fifth above the one before (G is a fifth above C): that is the circle of fifths. After F♯ comes C♯, written here as D♭: the same sound. Neighbours differ by one note only. If your answer almost works, try a neighbour.
 # Try it now, five minutes
 Goal: name the home note of one chorus. Play the last line three times and hum the note where it settles. Then try the drones until one matches your hum. It works when you stop the song halfway, sing your note, and it still sounds like a place to finish.
 # When it will not work

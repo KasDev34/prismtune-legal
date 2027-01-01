@@ -146,7 +146,7 @@ def lire(path):
 
 
 TEXTES = json.load(open(os.path.join(B.SRC, "outils.json"), encoding="utf-8"))
-OUTILS_APP = {n: "practice" for n in ("capo", "transposition", "bourdon", "bpm")}  # couleur du bloc ; les autres sont aux couleurs de PrismPitch
+OUTILS_APP = {**{n: "practice" for n in ("capo", "transposition", "bourdon", "bpm", "etirement", "centre")}, "aveugle": "tune", "analyse": "tune"}  # couleur du bloc ; les autres sont aux couleurs de PrismPitch
 
 
 CALCULS = ("ton", "bourdon", "groupes", "bpm")  # ces outils partagent outils-calculs.js (testé par _src/tests/test.js)

@@ -20,6 +20,7 @@ Look at what the player is sorting. A list sorted by filename can put 1, 10 and 
 If one song appears on an album of its own, compare its album title and album artist with the others. A guest singer in the artist field can be perfectly correct. Keep that credit. For a quick fix, put the songs in a playlist in the order you want.
 # What you need in PrismTune
 The free player reads MP3 and FLAC directly, works offline and includes playlists. Premium adds features such as automatic switching between equalizer settings for different audio outputs. It is optional for this task. PrismTune cannot turn a download locked inside a subscription service into a file in your library.
+Which format to keep? Take the [MP3 or FLAC blind test](guide-mp3-or-flac-blind-test.html).
 ? How do I check the album before a flight?
 Disconnect from Wi-Fi and mobile data. Start the last song, then try one in the middle that you have never played. Reconnect if either still needs downloading.
 ? Do I need to convert FLAC to MP3?
@@ -46,6 +47,7 @@ Regardez comment la liste est triée. Un classement par nom de fichier peut plac
 Un morceau se retrouve seul sur un autre album ? Comparez son titre d’album et son artiste d’album avec ceux des autres pistes. Le nom d’un invité dans le champ artiste peut être tout à fait correct. Gardez cette mention. Pour écouter le disque tout de suite, rangez les titres dans une playlist.
 # Ce qu’il faut dans PrismTune
 Le lecteur gratuit lit directement les MP3 et les FLAC hors ligne et permet de créer des playlists. Premium ajoute notamment le changement automatique de réglage de l’égaliseur selon la sortie audio. Vous pouvez vous en passer ici. PrismTune ne peut pas récupérer un téléchargement protégé à l’intérieur d’un service sur abonnement.
+Quel format garder ? Faites le [test à l'aveugle MP3 ou FLAC](guide-mp3-or-flac-blind-test.html).
 ? Comment vérifier l’album avant de prendre l’avion ?
 Coupez le Wi-Fi et les données mobiles. Lancez le dernier morceau, puis un titre du milieu encore jamais écouté. Reconnectez-vous si un téléchargement reste à faire.
 ? Faut-il convertir les FLAC en MP3 ?
