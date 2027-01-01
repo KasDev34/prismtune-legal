@@ -28,11 +28,16 @@ def outil(nom, lang):
     return {"code": lang, **{k: v for k, v in m["tables"].items() if k.startswith(("notes_", "accords_", "format_", "tonalites_", "acc_", "instr_")) or k in ("decimale", "baisser")}, **m["outils"][nom]}
 
 
+def sens(texte, lang):
+    """Page arabe : sans marque, « D♭ » s'affiche « ♭D » ; U+200E rattache le dièse ou le bémol à sa lettre."""
+    return re.sub(r"([A-G][♯♭#])", "\\1\u200e", texte) if lang == "ar" else texte
+
+
 def developpe(texte, lang):
     if "{{" not in texte:
         return texte
     w = mots(lang)["tables"]
-    iso = (lambda s: "\u2066" + s + "\u2069") if lang == "ar" else (lambda s: s)  # garde le sens gauche-droite dans une page arabe
+    iso = (lambda s: "\u2068" + s + "\u2069") if lang == "ar" else (lambda s: s)  # page arabe : le nom garde son sens, puis la lettre entre parenthèses
 
     def midi(n):
         m = re.match(r"([A-G])([♯♭]?)(\d)$", n)
@@ -76,7 +81,7 @@ def developpe(texte, lang):
             return table([[w["corde"], w["note"], w["hertz"], w["ecart_standard"]]] + [
                 [6 - i, note(n), nb(hz(midi(n))), w["inchangee"] if midi(n) == std[i] else pluriel(w["baisser"], std[i] - midi(n))] for i, n in enumerate(ACC[arg].split())])
         if quoi == "reperes":
-            lignes = [[w["accordage"]] + [iso(f"{s} → {s - 1}") for s in range(6, 1, -1)]]
+            lignes = [[w["accordage"]] + [f"\u2066{s} → {s - 1}\u2069" if lang == "ar" else f"{s} → {s - 1}" for s in range(6, 1, -1)]]
             for k, s in ACC.items():
                 m = [midi(n) for n in s.split()]
                 lignes.append([w["acc_" + k]] + [w["case_n"].format(n=m[i + 1] - m[i]) for i in range(5)])

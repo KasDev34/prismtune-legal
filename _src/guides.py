@@ -134,7 +134,7 @@ def lire(path):
     head, *parts = re.split(r"^== (\w+)\n", open(path, encoding="utf-8").read(), flags=re.M)
     g = {"slug": os.path.basename(path)[:-3], **dict(re.findall(r"^(\w+): *(.*)$", head, re.M))}
     for lang, body in zip(parts[::2], parts[1::2]):
-        body = tableaux.developpe(body, lang)
+        body = tableaux.sens(tableaux.developpe(body, lang), lang)
         d = {"sections": [], "faq": []}
         for line in body.strip().splitlines():
             m = re.match(r"(title|seo|desc|short): (.*)", line)

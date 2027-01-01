@@ -42,3 +42,4 @@
 .js .outil.tune { background: #1d1512; --champ: #33241d; --appui: var(--ambre); }
 /* page de droite à gauche : la première colonne reste à droite, l'ombre passe à gauche */
 [dir=rtl] .defile { background: linear-gradient(to right, var(--fond) 40%, transparent) 0 0 / 56px 100% no-repeat local, linear-gradient(to right, rgb(255 255 255 / .28), transparent) 0 0 / 28px 100% no-repeat scroll; }
+@media (max-width: 420px) { main table th { hyphens: auto; padding-inline: 5px; } }
