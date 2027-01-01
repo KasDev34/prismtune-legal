@@ -24,3 +24,17 @@
 .guide .defile td button:is(:hover, :focus-visible) { text-decoration: underline; text-underline-offset: .25em; }
 /* sur grand écran les cases passent à la ligne plutôt que de sortir de la page */
 @media (min-width: 700px) { .guide .defile :is(th, td) { white-space: normal; } .guide .defile :is(th, td):not(:first-child) { padding-inline-end: 6px; } .guide .defile td button { white-space: nowrap; } }
+/* cercle des quintes */
+.outil .cercle { position: relative; width: 100%; max-width: 28rem; aspect-ratio: 1; margin: 0 auto 14px; }
+.outil .cercle button { position: absolute; transform: translate(-50%, -50%); width: 19%; height: 19%; border-radius: 50%; background: var(--champ); font-size: clamp(.68rem, 2.6vw, .95rem); line-height: 1.15; }
+.outil .cercle b, .outil .cercle small { display: block; }
+.outil .cercle small { font-size: .8em; }
+.outil .cercle button[aria-pressed=true] { background: var(--texte); color: var(--fond); }
+.outil input[type=range] { width: 100%; min-width: 14em; accent-color: var(--appui); background: none; }
+/* temps d'une mesure */
+.outil .temps { display: flex; gap: 4px; margin: 0 0 14px; }
+.outil .temps span { flex: 1; min-width: 0; padding: 10px 0; text-align: center; background: var(--champ); font-weight: 700; }
+.outil .temps span[data-a="1"] { box-shadow: inset 0 -6px var(--appui); }
+.outil .temps span[data-a="2"] { box-shadow: inset 0 -14px var(--appui); }
+.outil .temps span.on { background: var(--texte); color: var(--fond); }
+.outil table { margin: 0 auto; width: auto; }

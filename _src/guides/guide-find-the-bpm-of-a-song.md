@@ -25,6 +25,7 @@ For rehearsal, choose the count everyone understands. If the drummer counts four
 # Check a file in PrismPractice
 Open the song at its original speed. Compare automatic tempo detection with tap tempo in the same chorus. Use the half or double control if the pulse is right but the number is off by a factor of two.
 New users can open one song of their choice for free. Earlier users retain their previous access. Premium opens all your songs and adds a click that follows the recording even at slower speeds. A single BPM number cannot describe every change in a live performance.
+For delay times, see [BPM to milliseconds](guide-bpm-to-milliseconds-and-tempo-words.html).
 ? Do I need the file to find the tempo?
 No. Count along with anything you can hear. For automatic analysis in PrismPractice, you need a recording the app can open.
 ? What if the click starts late but stays the same distance behind?
@@ -54,6 +55,7 @@ En répétition, prenez celle que tout le monde comprend. Si le batteur compte q
 # Vérifier un fichier dans PrismPractice
 Ouvrez le morceau à sa vitesse d’origine. Comparez la détection automatique au tempo que vous tapez sur le même refrain. Utilisez les commandes de division ou de multiplication par deux si la pulsation convient mais que le nombre passe du simple au double.
 Les nouveaux utilisateurs peuvent ouvrir gratuitement un morceau de leur choix. Les anciens gardent leurs accès. Premium ouvre tous les morceaux et ajoute un clic qui suit l’enregistrement, même au ralenti. Un seul nombre ne décrit pas toutes les variations de tempo d’un concert.
+Pour régler un delay, voyez [BPM en millisecondes](guide-bpm-to-milliseconds-and-tempo-words.html).
 ? Faut-il le fichier pour trouver le tempo ?
 Non. Vous pouvez compter sur tout ce que vous entendez. Pour l’analyse automatique, il faut un enregistrement que PrismPractice peut ouvrir.
 ? Le clic reste toujours un peu en retard, que faire ?

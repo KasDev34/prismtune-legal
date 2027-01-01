@@ -39,6 +39,7 @@ During each step, the app keeps the furthest note you held. If a growl or a nois
 Find the lowest and highest notes of the melody, by singing them into a tuner. If one is out of reach, sing it an octave higher or lower and change the number by one.
 Example. Your comfort range is A2 to D4. The melody goes from C3 to F4. The top is 3 semitones too high. Lower the whole song by 3: the melody now runs from A2 to D4 and fits.
 If the melody is wider than your comfort range, no key will place all of it in comfort. Choose which end you can stretch towards, or change one phrase. Our guide on [changing the key of a song](guide-change-the-key-of-a-song.html) shows how to shift a recording.
+With your range known, see [which key to sing a song in](guide-which-key-should-i-sing-in.html).
 ? Does my range change?
 It can move from day to day, and it often widens with regular, gentle practice. Measure again in a few weeks.
 ? My French teacher calls middle C "do 3". Who is right?
@@ -84,6 +85,7 @@ Vous obtenez les deux notes, l'écart entre elles et le type de voix le plus pro
 Cherchez la note la plus grave et la plus aiguë de la mélodie en les chantant devant un accordeur. Si l'une est hors de portée, chantez-la une octave plus haut ou plus bas et changez le chiffre d'une unité.
 Exemple. Votre confort va de La2 à Ré4. La mélodie va de Do3 à Fa4. Le haut dépasse de 3 demi-tons. Baissez tout le morceau de 3 : la mélodie va maintenant de La2 à Ré4, elle tient.
 Si la mélodie est plus large que votre confort, aucune tonalité ne la placera tout entière dedans. Choisissez de quel côté vous pouvez aller un peu plus loin, ou modifiez une phrase. Notre guide pour [changer la tonalité d'un morceau](guide-change-the-key-of-a-song.html) montre comment décaler un enregistrement.
+Votre tessiture connue, voyez [dans quel ton chanter une chanson](guide-which-key-should-i-sing-in.html).
 ? La tessiture change-t-elle ?
 Elle peut varier d'un jour à l'autre, et s'élargit souvent avec une pratique douce et régulière. Mesurez de nouveau dans quelques semaines.
 ? Mon professeur appelle « do 3 » le do du milieu. Qui a raison ?

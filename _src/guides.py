@@ -146,7 +146,10 @@ def lire(path):
 
 
 TEXTES = json.load(open(os.path.join(B.SRC, "outils.json"), encoding="utf-8"))
-OUTILS_APP = {"capo": "practice", "transposition": "practice"}  # couleur du bloc ; les autres sont aux couleurs de PrismPitch
+OUTILS_APP = {n: "practice" for n in ("capo", "transposition", "bourdon", "bpm")}  # couleur du bloc ; les autres sont aux couleurs de PrismPitch
+
+
+CALCULS = ("ton", "bourdon", "groupes", "bpm")  # ces outils partagent outils-calculs.js (testé par _src/tests/test.js)
 
 
 def outil(nom, lang):
@@ -246,7 +249,7 @@ def corps(g, lang, tous):
     s += f'<section class="onphone"><img src="{icon}" alt="" width="96" height="96"><div><h2>{titre}</h2><p>{u["free"]} <a href="{g["app"]}.html">{name}</a></p>{stores(g, lang)}</div></section>'
     s += f'<section class="others"><h2>{u["more"]}</h2><ul>' + "".join(f'<li><a href="{o["slug"]}.html">{ligne(o[lang]["title"])}</a></li>' for o in sorted(tous, key=lambda o: o["app"] != g["app"]) if o is not g and lang in o) + "</ul></section>"
     if noms:  # chargés seulement sur les pages qui ont un outil
-        s += '<link rel="stylesheet" href="outils-style.css?v=1">' + "".join(f'<script src="outils-{n}.js?v=1" defer></script>' for n in ["commun", *noms])
+        s += '<link rel="stylesheet" href="outils-style.css?v=1">' + "".join(f'<script src="outils-{n}.js?v=1" defer></script>' for n in ["commun", *(["calculs"] if set(noms) & set(CALCULS) else []), *noms])
     return s
 
 

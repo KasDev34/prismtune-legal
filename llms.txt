@@ -11,12 +11,15 @@
 
 ## Guides
 - [Which app should you use to slow down a song?](https://prismtunestudio.com/guide-best-apps-slow-down-music.html): Slow a song down without changing the notes and loop the hard part. What to know about 7 apps, ours included, before you pay for one.
+- [BPM to milliseconds, and what tempo words mean](https://prismtunestudio.com/guide-bpm-to-milliseconds-and-tempo-words.html): At 120 BPM a quarter note lasts 500 ms. Calculator with tap tempo for delay times, and tempo words such as allegro with ranges from two sources.
 - [Brown, pink or white noise: which one to choose?](https://prismtunestudio.com/guide-brown-white-pink-noise.html): What separates white, pink and brown noise, how each one sounds, and how to set the volume and a timer for the night or for work.
 - [Capo chart: what chord are you really playing?](https://prismtunestudio.com/guide-capo-chart.html): Each fret of the capo raises the sound by one semitone. Capo 3 turns a G shape into B♭. Chart for the common open chord shapes, frets 1 to 7.
 - [Change the key of a song without changing its speed](https://prismtunestudio.com/guide-change-the-key-of-a-song.html): Move a song up or down to fit your voice or your instrument. How many semitones to choose, a table for transposing instruments, and what happens to the sound.
 - [Check your guitar's intonation with your phone](https://prismtunestudio.com/guide-check-guitar-intonation.html): Compare the open string with the 12th fret, read the difference in cents and know which way the saddle has to move.
+- [How to count 5/4 and 7/8](https://prismtunestudio.com/guide-count-5-4-and-7-8.html): Count 7/8 as 2+2+3 or 3+2+2, and 5/4 as 3+2 or 2+3. Diagrams, a click player that accents each group, and a short exercise.
 - [Find the tempo of a song and check the BPM](https://prismtunestudio.com/guide-find-the-bpm-of-a-song.html): Count the beats for 30 seconds and double the number. Or tap along, or check the audio file. Then choose between a 70 and a 140 BPM reading.
 - [Find the chords of a song](https://prismtunestudio.com/guide-find-the-chords-of-a-song.html): Find the key from the bass, test six likely chords, or let an app read them from the audio file. How to check the result on guitar, piano or ukulele.
+- [Find the key of a song by ear](https://prismtunestudio.com/guide-find-the-key-of-a-song-by-ear.html): Find the note the melody comes to rest on, then check whether the third is major or minor. Twelve drones to try over your song, and the circle of fifths.
 - [Find your vocal range](https://prismtunestudio.com/guide-find-your-vocal-range.html): Find your lowest and highest notes without forcing, tell comfort from limit and use the result to choose the key of a song.
 - [Follow a breathing timer without counting](https://prismtunestudio.com/guide-follow-a-breathing-timer.html): Try one minute of guided breathing. Learn what the light, vibration and sound mean, and how to pick a cue you can follow with your eyes closed.
 - [Guitar tunings chart: half step down, DADGAD, open G, open D, drop C](https://prismtunestudio.com/guide-guitar-tunings-chart.html): Which strings to loosen, and by how much: half step down, DADGAD, open G, open D and drop C, with the note and frequency of every string.
@@ -40,6 +43,7 @@
 - [Tune a guitar to Drop D and back](https://prismtunestudio.com/guide-tune-a-guitar-to-drop-d.html): Lower only the thickest string, from E to D. Use a tuner or check it by ear against the other strings, then go back to standard tuning.
 - [Tune a guitar, bass or ukulele with your phone](https://prismtunestudio.com/guide-tune-a-guitar.html): Play one string at a time until the tuner shows its note at 0 cents. Notes and frequencies for guitar, bass and ukulele, and why strings drift.
 - [Finish one task with a 25-minute focus timer](https://prismtunestudio.com/guide-use-a-pomodoro-timer.html): Plan a 25-minute work session, take a five-minute break and leave yourself a useful starting point for the next round.
+- [Which key should you sing this song in?](https://prismtunestudio.com/guide-which-key-should-i-sing-in.html): Compare the song's highest and lowest notes with your own range, and get the number of semitones to move it, or learn that it will not fit.
 - [56 visualizers – PrismTune](https://prismtunestudio.com/visualizers.html): Six are free. Premium opens all of them for €4.99, paid once.
 - [Music and sound glossary – PrismTune Studio](https://prismtunestudio.com/glossary.html): The words you meet in our apps and guides, explained in two sentences.
 

@@ -33,6 +33,7 @@ Fifteen to twenty minutes a day are enough for a simple song. A long solo takes 
 - **Fingers that forget overnight.** Start the next day with the hard passage, not with the beginning.
 # What PrismPractice brings
 You mark A and B on the waveform, or loop by 1, 2, 4 or 8 bars. The app remembers the loop and the speed of each song. After each lap, it can leave a silence as long as the passage, so that you play it back from memory. The free version opens one song of your choice. Premium, paid once, opens them all and adds the chords, the markers and the guided session. It works offline on iPhone and Android.
+Start by [finding the key of the song](guide-find-the-key-of-a-song-by-ear.html).
 ? Can I learn by ear without knowing music theory?
 Yes. Singing a note and finding it on the instrument is enough to start. Theory only helps you guess the next chord faster.
 ? How long does it take to get better?
@@ -72,6 +73,7 @@ Quinze à vingt minutes par jour suffisent pour une chanson simple. Un long solo
 - **Des doigts qui oublient pendant la nuit.** Commencez le lendemain par le passage difficile, pas par le début.
 # Ce que PrismPractice apporte
 Vous placez A et B sur l'onde, ou vous bouclez par 1, 2, 4 ou 8 mesures. L'app retient la boucle et la vitesse de chaque morceau. Après chaque tour, elle peut laisser un silence aussi long que le passage, pour que vous le rejouiez de mémoire. La version gratuite ouvre un morceau de votre choix. Premium, payé une seule fois, les ouvre tous et ajoute les accords, les repères et la séance guidée. L'app marche hors ligne, sur iPhone et Android.
+Commencez par [trouver la tonalité de la chanson](guide-find-the-key-of-a-song-by-ear.html).
 ? Peut-on apprendre à l'oreille sans solfège ?
 Oui. Chanter une note et la retrouver sur l'instrument suffit pour commencer. Le solfège aide seulement à deviner plus vite l'accord suivant.
 ? Combien de temps faut-il pour progresser ?

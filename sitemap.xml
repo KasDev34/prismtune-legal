@@ -2700,7 +2700,7 @@
     <xhtml:link rel="alternate" hreflang="zh" href="https://prismtunestudio.com/zh/tuner.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://prismtunestudio.com/tuner.html"/>
   </url>
-  <url><loc>https://prismtunestudio.com/metronome.html</loc><lastmod>2026-12-25</lastmod>
+  <url><loc>https://prismtunestudio.com/metronome.html</loc><lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://prismtunestudio.com/metronome.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://prismtunestudio.com/fr/metronome.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://prismtunestudio.com/es/metronome.html"/>
@@ -2718,7 +2718,7 @@
     <xhtml:link rel="alternate" hreflang="zh" href="https://prismtunestudio.com/zh/metronome.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://prismtunestudio.com/metronome.html"/>
   </url>
-  <url><loc>https://prismtunestudio.com/fr/metronome.html</loc><lastmod>2026-12-25</lastmod>
+  <url><loc>https://prismtunestudio.com/fr/metronome.html</loc><lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://prismtunestudio.com/metronome.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://prismtunestudio.com/fr/metronome.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://prismtunestudio.com/es/metronome.html"/>
@@ -3514,6 +3514,16 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://prismtunestudio.com/ko/guide-best-apps-slow-down-music.html"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://prismtunestudio.com/zh/guide-best-apps-slow-down-music.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://prismtunestudio.com/guide-best-apps-slow-down-music.html"/>
+  </url>
+  <url><loc>https://prismtunestudio.com/guide-bpm-to-milliseconds-and-tempo-words.html</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prismtunestudio.com/guide-bpm-to-milliseconds-and-tempo-words.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prismtunestudio.com/fr/guide-bpm-to-milliseconds-and-tempo-words.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismtunestudio.com/guide-bpm-to-milliseconds-and-tempo-words.html"/>
+  </url>
+  <url><loc>https://prismtunestudio.com/fr/guide-bpm-to-milliseconds-and-tempo-words.html</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prismtunestudio.com/guide-bpm-to-milliseconds-and-tempo-words.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prismtunestudio.com/fr/guide-bpm-to-milliseconds-and-tempo-words.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismtunestudio.com/guide-bpm-to-milliseconds-and-tempo-words.html"/>
   </url>
   <url><loc>https://prismtunestudio.com/guide-brown-white-pink-noise.html</loc><lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://prismtunestudio.com/guide-brown-white-pink-noise.html"/>
@@ -4335,6 +4345,16 @@
     <xhtml:link rel="alternate" hreflang="zh" href="https://prismtunestudio.com/zh/guide-check-guitar-intonation.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://prismtunestudio.com/guide-check-guitar-intonation.html"/>
   </url>
+  <url><loc>https://prismtunestudio.com/guide-count-5-4-and-7-8.html</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prismtunestudio.com/guide-count-5-4-and-7-8.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prismtunestudio.com/fr/guide-count-5-4-and-7-8.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismtunestudio.com/guide-count-5-4-and-7-8.html"/>
+  </url>
+  <url><loc>https://prismtunestudio.com/fr/guide-count-5-4-and-7-8.html</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prismtunestudio.com/guide-count-5-4-and-7-8.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prismtunestudio.com/fr/guide-count-5-4-and-7-8.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismtunestudio.com/guide-count-5-4-and-7-8.html"/>
+  </url>
   <url><loc>https://prismtunestudio.com/guide-find-the-bpm-of-a-song.html</loc><lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://prismtunestudio.com/guide-find-the-bpm-of-a-song.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://prismtunestudio.com/fr/guide-find-the-bpm-of-a-song.html"/>
@@ -4874,6 +4894,16 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://prismtunestudio.com/ko/guide-find-the-chords-of-a-song.html"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://prismtunestudio.com/zh/guide-find-the-chords-of-a-song.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://prismtunestudio.com/guide-find-the-chords-of-a-song.html"/>
+  </url>
+  <url><loc>https://prismtunestudio.com/guide-find-the-key-of-a-song-by-ear.html</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prismtunestudio.com/guide-find-the-key-of-a-song-by-ear.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prismtunestudio.com/fr/guide-find-the-key-of-a-song-by-ear.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismtunestudio.com/guide-find-the-key-of-a-song-by-ear.html"/>
+  </url>
+  <url><loc>https://prismtunestudio.com/fr/guide-find-the-key-of-a-song-by-ear.html</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prismtunestudio.com/guide-find-the-key-of-a-song-by-ear.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prismtunestudio.com/fr/guide-find-the-key-of-a-song-by-ear.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismtunestudio.com/guide-find-the-key-of-a-song-by-ear.html"/>
   </url>
   <url><loc>https://prismtunestudio.com/guide-find-your-vocal-range.html</loc><lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://prismtunestudio.com/guide-find-your-vocal-range.html"/>
@@ -10304,6 +10334,16 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://prismtunestudio.com/ko/guide-use-a-pomodoro-timer.html"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://prismtunestudio.com/zh/guide-use-a-pomodoro-timer.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://prismtunestudio.com/guide-use-a-pomodoro-timer.html"/>
+  </url>
+  <url><loc>https://prismtunestudio.com/guide-which-key-should-i-sing-in.html</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prismtunestudio.com/guide-which-key-should-i-sing-in.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prismtunestudio.com/fr/guide-which-key-should-i-sing-in.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismtunestudio.com/guide-which-key-should-i-sing-in.html"/>
+  </url>
+  <url><loc>https://prismtunestudio.com/fr/guide-which-key-should-i-sing-in.html</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://prismtunestudio.com/guide-which-key-should-i-sing-in.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://prismtunestudio.com/fr/guide-which-key-should-i-sing-in.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://prismtunestudio.com/guide-which-key-should-i-sing-in.html"/>
   </url>
   <url><loc>https://prismtunestudio.com/guides.html</loc><lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://prismtunestudio.com/guides.html"/>

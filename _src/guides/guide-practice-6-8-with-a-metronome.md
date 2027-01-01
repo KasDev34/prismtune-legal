@@ -28,6 +28,7 @@ Both time signatures are free. Adding triplet clicks inside each beat of 2/4 use
 # From six clicks to two
 Start with every eighth note at a speed where the passage is clean. Play two bars while saying the six counts. Then switch to two clicks a bar: choose 2/4 and divide the number by three, so 150 becomes 50. The metronome stops at 40, so work up to at least 120 eighth notes before you switch. Keep the same speed in your hands. If the notes bunch up just before the click, go back to six clicks for a few bars.
 Try it first on one chord or one note. Strumming down on 1 and 4, then filling in the other counts, shows quickly whether the two halves of the bar are equal.
+For odd meters, see [how to count 5/4 and 7/8](guide-count-5-4-and-7-8.html).
 ? What about 12/8?
 It is four beats, each split into three eighth notes. A dotted quarter at 60 is again 180 eighth notes a minute.
 ? Why does 6/8 sound so fast on my metronome?
@@ -61,6 +62,7 @@ Ces deux mesures sont gratuites. Ajouter des clics de triolet à l'intérieur de
 # Passer de six clics à deux
 Commencez avec toutes les croches, à une vitesse où le passage est propre. Jouez deux mesures en disant les six chiffres. Passez ensuite à deux clics par mesure : choisissez 2/4 et divisez le nombre par trois, 150 devient 50. Le métronome s'arrête à 40 : montez au moins à 120 croches avant de changer. Vos mains gardent la même vitesse. Si les notes se tassent juste avant le clic, revenez à six clics pendant quelques mesures.
 Essayez d'abord sur un seul accord ou une seule note. Gratter vers le bas sur 1 et 4, puis remplir les autres chiffres, montre vite si les deux moitiés de la mesure sont égales.
+Pour les mesures impaires, voyez [comment compter un 5/4 et un 7/8](guide-count-5-4-and-7-8.html).
 ? Et pour le 12/8 ?
 Ce sont quatre temps, chacun divisé en trois croches. Une noire pointée à 60 donne là aussi 180 croches par minute.
 ? Pourquoi mon 6/8 va-t-il beaucoup trop vite ?
