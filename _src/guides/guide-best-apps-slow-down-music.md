@@ -4,9 +4,9 @@ date: 2026-12-28
 cree: 2026-12-25
 == en
 title: Which app should you use to slow down a song?
-seo: Best app to slow down music: PrismPractice compared
-desc: Slow down and loop a song for free, without ads. PrismPractice compared with six other apps: price and limits.
-short: To learn a song by ear on iPhone or Android, choose PrismPractice. You slow down without changing the notes and repeat the hard passage. One song of your choice is free, with no ads. Everything else unlocks with a single purchase, $4.99.
+seo: Apps to slow down a song: 7 options compared
+desc: Slow a song down without changing the notes and loop the hard part. What to know about 7 apps, ours included, before you pay for one.
+short: To learn a song by ear on iPhone or Android, choose PrismPractice. You slow down without changing the notes and repeat the hard passage. One song of your choice is free, with no ads. Everything else unlocks with a single purchase.
 # What you get for free
 You choose one song, and everything here works on it for as long as you like.
 - **The right speed.** From 25% to 200%, and the notes stay the same.
@@ -42,9 +42,9 @@ Your own audio files, such as MP3, M4A, WAV and AIFF, and the sound of your vide
 No. Everything happens on your phone.
 == fr
 title: Quelle app choisir pour ralentir un morceau ?
-seo: Quelle app pour ralentir une musique ? Le comparatif
-desc: Ralentir et boucler un morceau gratuitement, sans publicité. PrismPractice comparée à six autres apps : prix et limites.
-short: Pour apprendre un morceau à l'oreille sur iPhone ou Android, choisissez PrismPractice. Vous ralentissez sans changer les notes et vous répétez le passage difficile. Un morceau de votre choix est gratuit, sans publicité. Tout le reste se débloque avec un seul achat, 4,99 €.
+seo: Ralentir une chanson : 7 applications comparées
+desc: Ralentir sans changer les notes et répéter le passage difficile. Ce qu'il faut savoir sur 7 apps, dont la nôtre, avant d'en payer une.
+short: Pour apprendre un morceau à l'oreille sur iPhone ou Android, choisissez PrismPractice. Vous ralentissez sans changer les notes et vous répétez le passage difficile. Un morceau de votre choix est gratuit, sans publicité. Tout le reste se débloque avec un seul achat.
 # Ce que vous avez gratuitement
 Vous choisissez un morceau, et tout ceci marche dessus aussi longtemps que vous voulez.
 - **La bonne vitesse.** De 25 à 200 %, et les notes restent les mêmes.
@@ -80,9 +80,9 @@ Vos propres fichiers audio, par exemple MP3, M4A, WAV et AIFF, et le son de vos 
 Non. Tout se passe sur votre téléphone.
 == es
 title: ¿Qué app elegir para ralentizar una canción?
-seo: PrismPractice y otras apps para ralentizar música
-desc: Ralentizar y repetir una canción gratis, sin anuncios. PrismPractice comparada con otras seis apps: precio y límites.
-short: Para aprender una canción de oído en iPhone o Android, elige PrismPractice. Ralentizas sin cambiar las notas y repites el pasaje difícil. Una canción a tu elección es gratis, sin anuncios. Todo lo demás se desbloquea con una sola compra, 4,99 €.
+seo: Apps para ralentizar canciones: 7 opciones comparadas
+desc: Ralentiza sin cambiar las notas y repite el pasaje difícil. Qué saber de 7 apps, incluida la nuestra, antes de pagar por una.
+short: Para aprender una canción de oído en iPhone o Android, elige PrismPractice. Ralentizas sin cambiar las notas y repites el pasaje difícil. Una canción a tu elección es gratis, sin anuncios. Todo lo demás se desbloquea con una sola compra.
 # Qué puedes hacer gratis
 Elige una canción y usa todas estas funciones con ella durante el tiempo que quieras.
 - **Ajustar la velocidad.** Del 25 % al 200 % sin cambiar las notas.
@@ -118,9 +118,9 @@ Tus propios archivos de audio, como MP3, M4A, WAV y AIFF, y el audio de tus víd
 No. Todo ocurre en tu teléfono.
 == de
 title: Mit welcher App kannst du Musik langsamer abspielen?
-seo: Musik langsamer abspielen – PrismPractice im Vergleich
-desc: Einen Song gratis verlangsamen und wiederholen, ohne Werbung. PrismPractice im Vergleich mit sechs anderen Apps: Preis und Grenzen.
-short: Um einen Song nach Gehör auf iPhone oder Android zu lernen, nimm PrismPractice. Du verlangsamst, ohne die Töne zu ändern, und wiederholst die schwere Stelle. Ein Song deiner Wahl ist gratis, ohne Werbung. Alles andere schaltet ein einziger Kauf frei, 4,99 €.
+seo: Songs langsamer abspielen: 7 Apps im Vergleich
+desc: Bei gleicher Tonhöhe langsamer abspielen und die schwere Stelle wiederholen. Was du über 7 Apps, auch unsere, wissen solltest, bevor du für eine zahlst.
+short: Um einen Song nach Gehör auf iPhone oder Android zu lernen, nimm PrismPractice. Du verlangsamst, ohne die Töne zu ändern, und wiederholst die schwere Stelle. Ein Song deiner Wahl ist gratis, ohne Werbung. Alles andere schaltet ein einziger Kauf frei.
 # Was du kostenlos nutzen kannst
 Du suchst dir einen Song aus und kannst damit alle folgenden Funktionen so lange nutzen, wie du möchtest.
 - **Das passende Tempo.** Von 25 % bis 200 % bei gleichbleibender Tonhöhe.
@@ -156,9 +156,9 @@ Deine eigenen Audiodateien, etwa MP3, M4A, WAV und AIFF, sowie die Tonspur deine
 Nein. Alles passiert auf deinem Handy.
 == pt
 title: Qual é o melhor app para desacelerar uma música?
-seo: Melhor app para desacelerar músicas? Compare o PrismPractice
-desc: Desacelerar e repetir uma música de graça, sem anúncios. PrismPractice comparado a outros seis apps: preço e limites.
-short: Para aprender uma música de ouvido no iPhone ou no Android, escolha o PrismPractice. Você desacelera sem mudar as notas e repete o trecho difícil. Uma música à sua escolha é grátis, sem anúncios. Todo o resto é liberado com uma única compra, 4,99 €.
+seo: Apps para deixar a música mais lenta: 7 comparados
+desc: Desacelere sem mudar as notas e repita o trecho difícil. O que saber sobre 7 apps, incluindo o nosso, antes de pagar por um.
+short: Para aprender uma música de ouvido no iPhone ou no Android, escolha o PrismPractice. Você desacelera sem mudar as notas e repete o trecho difícil. Uma música à sua escolha é grátis, sem anúncios. Todo o resto é liberado com uma única compra.
 # O que é grátis
 Escolha uma música e use todos estes recursos nessa música pelo tempo que quiser.
 - **Velocidade na medida.** Vá de 25% a 200% sem mudar as notas.
@@ -194,9 +194,9 @@ Seus próprios arquivos de áudio, como MP3, M4A, WAV e AIFF, e o áudio dos seu
 Não. Tudo acontece no seu celular.
 == it
 title: Quale app scegliere per rallentare una canzone?
-seo: App per rallentare la musica, PrismPractice a confronto
-desc: Rallentare e ripetere un brano gratis, senza pubblicità. PrismPractice a confronto con altre sei app: prezzo e limiti.
-short: Per imparare un brano a orecchio su iPhone o Android, scegli PrismPractice. Rallenti senza cambiare le note e ripeti il passaggio difficile. Un brano a scelta è gratis, senza pubblicità. Tutto il resto si sblocca con un solo acquisto, 4,99 €.
+seo: App per rallentare un brano: 7 a confronto
+desc: Rallenta senza cambiare le note e ripeti il passaggio difficile. Cosa sapere su 7 app, compresa la nostra, prima di pagarne una.
+short: Per imparare un brano a orecchio su iPhone o Android, scegli PrismPractice. Rallenti senza cambiare le note e ripeti il passaggio difficile. Un brano a scelta è gratis, senza pubblicità. Tutto il resto si sblocca con un solo acquisto.
 # Cosa puoi fare gratis
 Su un brano a tua scelta puoi usare tutte queste funzioni senza limiti di tempo.
 - **La velocità giusta.** Dal 25% al 200%, le note restano le stesse.
@@ -232,9 +232,9 @@ Puoi aprire i tuoi file audio, per esempio MP3, M4A, WAV e AIFF, e ascoltare l�
 No. Tutto avviene sul tuo telefono.
 == ja
 title: 曲の再生速度を落とせるアプリはどれがいい？
-seo: 音楽をゆっくり再生できるアプリ比較｜PrismPractice
-desc: 広告なしで無料で曲をゆっくり再生し、ループする。PrismPracticeと他の6つのアプリの価格と制限を比較します。
-short: iPhoneやAndroidで曲を耳コピするなら、PrismPracticeがおすすめです。音程を変えずに遅くし、難しい区間を繰り返せます。選んだ1曲は広告なしで無料です。その他の機能は一度の購入（$4.99）で使えます。
+seo: 曲をゆっくり再生するアプリ7つを比較
+desc: 音程を変えずに遅くして、難しい区間を繰り返すには。当社のアプリを含む7つについて、課金する前に知っておきたい点をまとめました。
+short: iPhoneやAndroidで曲を耳コピするなら、PrismPracticeがおすすめです。音程を変えずに遅くし、難しい区間を繰り返せます。選んだ1曲は広告なしで無料です。その他の機能は一度の購入で使えます。
 # 無料でできること
 好きな1曲を選ぶと、次の機能を期限なしで使えます。
 - **弾きやすい速さに調整。** 音程はそのままで、再生速度を25%から200%まで変えられます。
@@ -270,9 +270,9 @@ iPhoneまたはAndroidでPrismPracticeをお試しください。選んだ1曲�
 いいえ。すべてスマートフォン上で処理されます。
 == ar
 title: أي تطبيق تختار لإبطاء الأغاني؟
-seo: أفضل تطبيق لإبطاء الموسيقى؟ مقارنة مع PrismPractice
-desc: أبطئ الأغنية وكرّرها مجانًا دون إعلانات. مقارنة PrismPractice بستة تطبيقات أخرى: السعر والحدود.
-short: لتعلّم أغنية بالسمع على iPhone أو Android، اختر PrismPractice. تُبطئ دون تغيير النغمات وتكرر المقطع الصعب. أغنية من اختيارك مجانية دون إعلانات. ويُفتح كل الباقي بعملية شراء واحدة، $4.99.
+seo: تطبيقات إبطاء الأغاني: مقارنة بين 7 تطبيقات
+desc: أبطئ الأغنية دون تغيير نغماتها وكرّر المقطع الصعب. ما يجب معرفته عن 7 تطبيقات، منها تطبيقنا، قبل الدفع لأي منها.
+short: لتعلّم أغنية بالسمع على iPhone أو Android، اختر PrismPractice. تُبطئ دون تغيير النغمات وتكرر المقطع الصعب. أغنية من اختيارك مجانية دون إعلانات. ويُفتح كل الباقي بعملية شراء واحدة.
 # ما الذي تحصل عليه مجانا؟
 اختر أغنية واحدة واستخدم معها كل هذه المزايا للمدة التي تريدها.
 - **السرعة التي تناسبك.** من 25% إلى 200%، وتبقى النغمات كما هي.
@@ -308,9 +308,9 @@ short: لتعلّم أغنية بالسمع على iPhone أو Android، اخت�
 لا. كل شيء يتم على هاتفك.
 == nl
 title: Wat is de beste app om muziek te vertragen?
-seo: Beste app om muziek te vertragen? PrismPractice vergeleken
-desc: Gratis een nummer vertragen en herhalen, zonder advertenties. PrismPractice vergeleken met zes andere apps: prijs en grenzen.
-short: Wil je op iPhone of Android een nummer op gehoor leren, kies dan PrismPractice. Je vertraagt zonder de noten te veranderen en herhaalt de lastige passage. Eén nummer naar keuze is gratis, zonder advertenties. Al het andere ontgrendel je met één aankoop, € 4,99.
+seo: Nummers vertragen: 7 apps vergeleken
+desc: Vertraag zonder de noten te veranderen en herhaal het lastige stuk. Wat je moet weten over 7 apps, ook de onze, voor je er een betaalt.
+short: Wil je op iPhone of Android een nummer op gehoor leren, kies dan PrismPractice. Je vertraagt zonder de noten te veranderen en herhaalt de lastige passage. Eén nummer naar keuze is gratis, zonder advertenties. Al het andere ontgrendel je met één aankoop.
 # Wat krijg je gratis?
 Je kiest één nummer en kunt alle functies hieronder op dat nummer gebruiken, zolang je wilt.
 - **De juiste snelheid.** Van 25% tot 200%, met behoud van de toonhoogte.
@@ -346,9 +346,9 @@ Je eigen audiobestanden, zoals MP3, M4A, WAV en AIFF, en het geluid van je video
 Nee. Alles gebeurt op je telefoon.
 == pl
 title: Jaką aplikację wybrać do zwalniania muzyki?
-seo: Aplikacje do zwalniania muzyki – PrismPractice i konkurencja
-desc: Zwalniaj i zapętlaj utwór za darmo, bez reklam. PrismPractice w porównaniu z sześcioma innymi aplikacjami: cena i ograniczenia.
-short: Aby uczyć się utworu ze słuchu na iPhonie lub Androidzie, wybierz PrismPractice. Zwalniasz bez zmiany dźwięków i powtarzasz trudny fragment. Jeden wybrany utwór jest darmowy, bez reklam. Całą resztę odblokowuje jeden zakup, 4,99 USD.
+seo: Zwalnianie piosenek: porównanie 7 aplikacji
+desc: Zwolnij bez zmiany dźwięków i zapętl trudny fragment. Co warto wiedzieć o 7 aplikacjach, w tym naszej, zanim za którąś zapłacisz.
+short: Aby uczyć się utworu ze słuchu na iPhonie lub Androidzie, wybierz PrismPractice. Zwalniasz bez zmiany dźwięków i powtarzasz trudny fragment. Jeden wybrany utwór jest darmowy, bez reklam. Całą resztę odblokowuje jeden zakup.
 # Co masz za darmo
 Wybierasz jeden utwór i korzystasz z tych funkcji tak długo, jak chcesz.
 - **Tempo dla siebie.** Od 25% do 200% bez zmiany wysokości dźwięków.
@@ -384,9 +384,9 @@ Własne pliki audio, takie jak MP3, M4A, WAV i AIFF, a także dźwięk z własny
 Nie. Wszystko dzieje się na twoim telefonie.
 == ru
 title: В каком приложении лучше замедлить песню?
-seo: Приложения для замедления музыки — PrismPractice и аналоги
-desc: Замедляйте и зацикливайте песню бесплатно, без рекламы. PrismPractice в сравнении с шестью другими приложениями: цена и ограничения.
-short: Чтобы разучить песню на слух на iPhone или Android, выбирайте PrismPractice. Вы замедляете, не меняя ноты, и повторяете трудный фрагмент. Одна песня на выбор бесплатна, без рекламы. Всё остальное открывает одна покупка, $4.99.
+seo: Замедлить песню: сравнение 7 приложений
+desc: Замедляйте без изменения нот и повторяйте трудный фрагмент. Что знать о 7 приложениях, включая наше, прежде чем платить за одно из них.
+short: Чтобы разучить песню на слух на iPhone или Android, выбирайте PrismPractice. Вы замедляете, не меняя ноты, и повторяете трудный фрагмент. Одна песня на выбор бесплатна, без рекламы. Всё остальное открывает одна покупка.
 # Что доступно бесплатно
 Для одной песни на ваш выбор все эти функции доступны без ограничения по времени.
 - **Удобная скорость.** От 25% до 200% без изменения высоты звука.
@@ -422,9 +422,9 @@ short: Чтобы разучить песню на слух на iPhone или A
 Нет. Всё происходит на вашем телефоне.
 == tr
 title: Şarkı yavaşlatmak için hangi uygulamayı seçmeli?
-seo: Şarkı yavaşlatma uygulamaları ve PrismPractice
-desc: Bir şarkıyı reklamsız ve ücretsiz yavaşlatın, döngüye alın. PrismPractice ve diğer altı uygulama: fiyat ve sınırlar.
-short: iPhone veya Android’de bir şarkıyı kulaktan öğrenmek için PrismPractice’i seçin. Notaları değiştirmeden yavaşlatır, zor bölümü tekrarlarsınız. Seçtiğiniz bir şarkı ücretsiz ve reklamsızdır. Geri kalan her şey tek bir satın almayla açılır, $4.99.
+seo: Şarkı yavaşlatma uygulamaları: 7 seçenek
+desc: Notaları değiştirmeden yavaşlatın, zor yeri tekrarlayın. Birine para ödemeden önce bizimki dahil 7 uygulama hakkında bilmeniz gerekenler.
+short: iPhone veya Android’de bir şarkıyı kulaktan öğrenmek için PrismPractice’i seçin. Notaları değiştirmeden yavaşlatır, zor bölümü tekrarlarsınız. Seçtiğiniz bir şarkı ücretsiz ve reklamsızdır. Geri kalan her şey tek bir satın almayla açılır.
 # Ücretsiz neler yapabilirsiniz?
 Bir şarkı seçin. Aşağıdaki özelliklerin hepsini o şarkıda dilediğiniz kadar kullanabilirsiniz.
 - **Size uygun hız.** Notalar değişmeden hızı %25 ile %200 arasında ayarlayın.
@@ -460,9 +460,9 @@ MP3, M4A, WAV ve AIFF gibi kendi ses dosyalarınızı ve videolarınızın sesin
 Hayır. Her şey telefonunuzda olur.
 == id
 title: Aplikasi apa yang cocok untuk memperlambat lagu?
-seo: PrismPractice vs aplikasi lain untuk memperlambat lagu
-desc: Perlambat dan ulangi lagu secara gratis, tanpa iklan. PrismPractice dibandingkan dengan enam aplikasi lain: harga dan batasan.
-short: Untuk belajar lagu dari pendengaran di iPhone atau Android, pilih PrismPractice. Anda memperlambat tanpa mengubah nada dan mengulang bagian yang sulit. Satu lagu pilihan gratis, tanpa iklan. Sisanya terbuka dengan satu kali pembelian, $4.99.
+seo: Aplikasi memperlambat lagu: 7 pilihan dibandingkan
+desc: Perlambat tanpa mengubah nada dan ulangi bagian sulit. Yang perlu diketahui tentang 7 aplikasi, termasuk buatan kami, sebelum membayar.
+short: Untuk belajar lagu dari pendengaran di iPhone atau Android, pilih PrismPractice. Anda memperlambat tanpa mengubah nada dan mengulang bagian yang sulit. Satu lagu pilihan gratis, tanpa iklan. Sisanya terbuka dengan satu kali pembelian.
 # Fitur gratis
 Pilih satu lagu dan gunakan semua fitur berikut pada lagu itu selama yang Anda mau.
 - **Kecepatan sesuai kebutuhan.** Dari 25% hingga 200%, nadanya tetap sama.
@@ -498,9 +498,9 @@ File audio milik Anda sendiri, seperti MP3, M4A, WAV, dan AIFF, serta audio dari
 Tidak. Semuanya terjadi di ponsel Anda.
 == ko
 title: 음악 재생 속도를 늦추려면 어떤 앱이 좋을까요?
-seo: 음악 속도 조절 앱 비교, PrismPractice와 다른 앱 6종
-desc: 광고 없이 무료로 노래를 느리게 하고 반복하세요. PrismPractice와 다른 여섯 앱의 가격과 제한을 비교합니다.
-short: iPhone이나 Android에서 귀로 곡을 익히려면 PrismPractice를 선택하세요. 음높이를 바꾸지 않고 느리게 하며 어려운 구간을 반복합니다. 원하는 노래 한 곡은 광고 없이 무료입니다. 나머지는 한 번의 구매로 모두 열립니다($4.99).
+seo: 노래를 느리게 듣는 앱 7가지 비교
+desc: 음높이를 바꾸지 않고 느리게 하고 어려운 구간을 반복하세요. 저희 앱을 포함한 7가지 앱을 결제하기 전에 알아둘 점.
+short: iPhone이나 Android에서 귀로 곡을 익히려면 PrismPractice를 선택하세요. 음높이를 바꾸지 않고 느리게 하며 어려운 구간을 반복합니다. 원하는 노래 한 곡은 광고 없이 무료입니다. 나머지는 한 번의 구매로 모두 열립니다.
 # 무료로 쓸 수 있는 기능
 원하는 한 곡을 고르면 그 곡에서는 아래 기능을 기한 없이 쓸 수 있어요.
 - **속도 조절.** 25%에서 200%까지 속도를 바꿔도 음높이는 그대로예요.
@@ -536,9 +536,9 @@ iPhone 또는 Android에서 PrismPractice를 써 보세요. 원하는 노래 한
 아니요. 모두 휴대폰에서 이루어집니다.
 == zh
 title: 给歌曲降速，用哪个 App 好？
-seo: 歌曲降速用什么 App？PrismPractice 横评
-desc: 免费放慢和循环歌曲，没有广告。PrismPractice 与另外六款应用对比：价格与限制。
-short: 想在 iPhone 或 Android 上靠听力学歌，选 PrismPractice。放慢速度而音高不变，反复练习难点段落。任选一首歌免费且无广告。其余功能一次购买即可全部解锁，$4.99。
+seo: 歌曲放慢 App：7 款对比
+desc: 放慢速度而音高不变，循环练习难点。付费之前，先了解这 7 款应用（含我们自己的）需要注意什么。
+short: 想在 iPhone 或 Android 上靠听力学歌，选 PrismPractice。放慢速度而音高不变，反复练习难点段落。任选一首歌免费且无广告。其余功能一次购买即可全部解锁。
 # 免费版能做什么
 自选 1 首歌，以下功能都能用，时间不限。
 - **调到合适的速度。** 速度可调至原速的 25% 到 200%，音高不变。

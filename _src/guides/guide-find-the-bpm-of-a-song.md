@@ -6,8 +6,8 @@ vue: 2
 
 == en
 title: Find the tempo of a song and check the BPM
-seo: How to find a song’s BPM and tell 70 from 140
-desc: Count beats, tap along or check an audio file. Find out why two tempo readings can differ by a factor of two and how to choose one for rehearsal.
+seo: How to find a song’s BPM: 70 or 140?
+desc: Count the beats for 30 seconds and double the number. Or tap along, or check the audio file. Then choose between a 70 and a 140 BPM reading.
 short: Find a steady part of the song, count the beats for 30 seconds and double the result. If you count 48 beats, the tempo is about 96 beats per minute, or BPM. For a quicker estimate, tap along with the song or open the recording in PrismPractice and check the detected tempo.
 # Start where the band settles in
 A singer might stretch the first words over a quiet guitar. Wait for a section where you can walk evenly to the music. Tap your foot several times before you start counting. Keep moving through the little gaps between drum hits.
@@ -35,8 +35,8 @@ Try both. If repeated counts differ, note a tempo for each section rather than a
 A steady 120 BPM recording plays at 90 BPM. Multiply the original tempo by 0.75 to get the pulse you hear.
 == fr
 title: Trouver le tempo d’un morceau et vérifier les BPM
-seo: Comment trouver les BPM d’une chanson et choisir entre 70 et 140
-desc: Comptez les temps, tapez la pulsation ou ouvrez le fichier audio. Comprenez pourquoi deux mesures du tempo peuvent donner 70 et 140 BPM.
+seo: Trouver les BPM d’une chanson : 70 ou 140 ?
+desc: Comptez les temps 30 secondes et doublez. Ou tapez la pulsation, ou analysez le fichier audio. Puis tranchez entre 70 et 140 BPM.
 short: Choisissez un passage régulier, comptez les temps pendant 30 secondes et multipliez le résultat par deux. Si vous comptez 48 temps, le tempo est d’environ 96 battements par minute, ou BPM. Pour aller plus vite, tapez la pulsation ou ouvrez l’enregistrement dans PrismPractice et vérifiez le tempo détecté.
 # Attendre que le groupe trouve son rythme
 Une voix peut étirer les premiers mots sur quelques notes de guitare. Attendez un passage sur lequel vous pourriez marcher à pas réguliers. Tapez du pied plusieurs fois avant de commencer à compter. Gardez le mouvement dans les petits silences entre les coups de batterie.
@@ -64,8 +64,8 @@ Essayez les deux. Si plusieurs essais confirment l’écart, notez un tempo par 
 Un morceau régulier à 120 BPM passe à 90 BPM. Multipliez le tempo initial par 0,75 pour obtenir la pulsation entendue.
 == es
 title: Encuentra el tempo de una canción y comprueba los BPM
-seo: Cómo hallar los BPM de una canción y distinguir 70 de 140
-desc: Cuenta pulsos, pulsa al ritmo o revisa un archivo. Descubre por qué dos lecturas pueden diferir por un factor de dos y cómo elegir una para el ensayo.
+seo: Cómo saber los BPM de una canción: ¿70 o 140?
+desc: Cuenta los pulsos 30 segundos y multiplica por dos. O marca el ritmo, o analiza el archivo. Luego elige entre 70 y 140 BPM.
 short: Busca una parte estable, cuenta los pulsos durante 30 segundos y multiplica por dos. Si cuentas 48 pulsos, el tempo es de unos 96 pulsos por minuto, o BPM. Para una estimación rápida, pulsa al ritmo de la canción o abre la grabación en PrismPractice y comprueba el tempo detectado.
 # Comienza donde se asienta la banda
 Un cantante puede alargar las primeras palabras sobre una guitarra tranquila. Espera a una sección donde puedas caminar con ritmo constante a la música. Marca el pulso con el pie varias veces antes de empezar a contar. Sigue moviéndote por los pequeños huecos entre los golpes de batería.
@@ -93,8 +93,8 @@ Prueba ambos. Si las cuentas repetidas difieren, anota un tempo para cada secci�
 Una grabación estable a 120 BPM se reproduce a 90 BPM. Multiplica el tempo original por 0,75 para obtener el pulso que oyes.
 == de
 title: Finde das Tempo eines Songs und prüfe die BPM
-seo: So findest du die BPM eines Songs und unterscheidest 70 von 140
-desc: Zähle Schläge, tippe mit oder prüfe eine Audiodatei. Finde heraus, warum zwei Tempoangaben um das Doppelte abweichen können und wie du für die Probe wählst.
+seo: BPM eines Songs herausfinden: 70 oder 140?
+desc: Zähle 30 Sekunden lang die Schläge und verdopple. Oder tippe mit oder prüfe die Audiodatei. Dann wähle zwischen 70 und 140 BPM.
 short: Finde einen gleichmäßigen Teil des Songs, zähle 30 Sekunden lang die Schläge und verdopple das Ergebnis. Bei 48 Schlägen sind es ca. 96 Beats pro Minute, also BPM. Für eine schnelle Schätzung tippe mit dem Song oder öffne die Aufnahme in PrismPractice und prüfe das erkannte Tempo.
 # Starte dort, wo die Band einsetzt
 Ein Sänger kann die ersten Worte über eine leise Gitarre ziehen. Warte auf einen Abschnitt, in dem du gleichmäßig zur Musik gehen kannst. Tippe mehrmals mit dem Fuß, bevor du zu zählen beginnst. Zähle auch in den kleinen Lücken zwischen den Schlagzeugschlägen weiter.
@@ -122,8 +122,8 @@ Versuche beides. Wenn wiederholte Zählungen abweichen, notiere ein Tempo für j
 Eine gleichmäßige 120-BPM-Aufnahme spielt mit 90 BPM. Multipliziere das Originaltempo mit 0,75, um den gehörten Puls zu erhalten.
 == it
 title: Trova il tempo di un brano e controlla i BPM
-seo: Come trovare i BPM di una canzone e distinguere 70 da 140
-desc: Conta i movimenti, batti il tempo o analizza un file audio. Scopri perché due letture possono differire di un fattore due e come scegliere quella per la prova.
+seo: Trovare i BPM di una canzone: 70 o 140?
+desc: Conta i battiti per 30 secondi e raddoppia. Oppure batti il tempo o analizza il file audio. Poi scegli tra 70 e 140 BPM.
 short: Trova una parte stabile, conta i movimenti per 30 secondi e raddoppia il risultato. Se conti 48 movimenti, il tempo è circa 96 battiti al minuto, o BPM. Per una stima veloce, batti il tempo con la canzone o apri la registrazione in PrismPractice e controlla il tempo rilevato.
 # Inizia quando la band si assesta
 Un cantante potrebbe allungare le prime parole su una chitarra tranquilla. Aspetta una sezione in cui puoi camminare a ritmo con la musica. Batti il piede alcune volte prima di iniziare a contare. Continua a muoverti nelle piccole pause tra i colpi di batteria.
@@ -151,8 +151,8 @@ Prova entrambi. Se i conteggi ripetuti differiscono, annota un tempo per ogni se
 Una registrazione stabile a 120 BPM suona a 90 BPM. Moltiplica il tempo originale per 0,75 per ottenere la pulsazione che senti.
 == pt
 title: Encontre o andamento de uma música e verifique o BPM
-seo: Como achar o BPM de uma música e distinguir 70 de 140
-desc: Conte os tempos, marque o pulso ou analise um arquivo. Entenda por que duas leituras podem diferir pelo dobro e como escolher para o ensaio.
+seo: Como descobrir o BPM de uma música: 70 ou 140?
+desc: Conte os tempos por 30 segundos e dobre. Ou marque o pulso, ou analise o arquivo de áudio. Depois escolha entre 70 e 140 BPM.
 short: Encontre uma parte estável, conte os tempos por 30 segundos e dobre o resultado. Se contar 48, o andamento é de cerca de 96 batidas por minuto, ou BPM. Para uma estimativa rápida, marque o pulso com a música ou abra a gravação no PrismPractice e veja o andamento detectado.
 # Comece onde a banda se estabelece
 Um cantor pode alongar as primeiras palavras sobre um violão suave. Aguarde uma seção onde você possa caminhar no ritmo da música. Bata o pé algumas vezes antes de começar a contar. Continue contando nos pequenos espaços entre as batidas da bateria.
@@ -180,8 +180,8 @@ Tente ambos. Se as contagens repetidas diferirem, anote um andamento para cada s
 Uma gravação estável de 120 BPM toca a 90 BPM. Multiplique o andamento original por 0,75 para obter o pulso que você ouve.
 == ar
 title: ابحث عن إيقاع الأغنية وتحقق من معدل النبضات في الدقيقة
-seo: كيفية تحديد BPM أغنية والتمييز بين 70 و140
-desc: احسب النبضات، أو انقر مع الإيقاع، أو افحص ملفاً صوتياً. اكتشف سبب اختلاف قراءتين للإيقاع بعامل اثنين، وكيفية اختيار أحدهما للتدريب.
+seo: كيف تعرف BPM أغنية: 70 أم 140؟
+desc: احسب النبضات 30 ثانية واضرب في اثنين، أو انقر مع الإيقاع، أو افحص الملف الصوتي. ثم اختر بين قراءة 70 و140 BPM.
 short: ابحث عن جزء مستقر من الأغنية، واحسب النبضات لمدة 30 ثانية ثم اضرب النتيجة في اثنين. إذا حسبت 48 نبضة، فإن الإيقاع حوالي 96 نبضة في الدقيقة (BPM). لتقدير أسرع، انقر مع الأغنية أو افتح التسجيل في PrismPractice وتحقق من الإيقاع المكتشف.
 # ابدأ حيث تستقر الفرقة
 قد يمدد المغني الكلمات الأولى على إيقاع جيتار هادئ. انتظر مقطعًا يمكنك فيه المشي بانتظام مع الموسيقى. انقر بقدمك عدة مرات قبل أن تبدأ العد. استمر في الحركة خلال الفجوات الصغيرة بين ضربات الطبل.
@@ -209,8 +209,8 @@ short: ابحث عن جزء مستقر من الأغنية، واحسب النب
 يعزف تسجيل ثابت بـ120 نبضة في الدقيقة بسرعة 90 نبضة في الدقيقة. اضرب الإيقاع الأصلي في 0.75 للحصول على النبضة التي تسمعها.
 == nl
 title: Vind het tempo van een nummer en controleer de BPM
-seo: Hoe vind je de BPM van een nummer? 70 of 140?
-desc: Tel de tellen, tik mee of analyseer een audiobestand. Ontdek waarom twee metingen een factor twee kunnen verschillen en hoe je kiest voor de repetitie.
+seo: De BPM van een nummer vinden: 70 of 140?
+desc: Tel 30 seconden de tellen en verdubbel. Of tik mee, of analyseer het audiobestand. Kies daarna tussen 70 en 140 BPM.
 short: Zoek een stabiel deel, tel 30 seconden en verdubbel het resultaat. Tel je 48 tellen, dan is het tempo ongeveer 96 BPM. Tik mee of open de opname in PrismPractice voor een directe meting.
 # Begin waar de band op gang is
 Een zanger kan de eerste woorden rekken over een rustige gitaar. Wacht op een deel waarin je gelijkmatig op het ritme kunt lopen. Tik meerdere keren met je voet voordat je begint te tellen. Blijf bewegen door de kleine pauzes tussen de drumslagen heen.
@@ -238,8 +238,8 @@ Probeer beide. Als herhaalde tellingen verschillen, noteer dan een tempo voor el
 Een stabiele 120 BPM-opname speelt bij 90 BPM. Vermenigvuldig het oorspronkelijke tempo met 0,75 om de gehoorde puls te krijgen.
 == pl
 title: Znajdź tempo utworu i sprawdź BPM
-seo: Jak znaleźć BPM utworu i odróżnić 70 od 140
-desc: Policz uderzenia, stukaj w rytm lub sprawdź plik audio. Dowiedz się, dlaczego dwa odczyty tempa mogą różnić się dwukrotnie i jak wybrać ten do prób.
+seo: Jak sprawdzić BPM utworu: 70 czy 140?
+desc: Licz uderzenia przez 30 sekund i pomnóż przez dwa. Możesz też stukać w rytm lub sprawdzić plik. Potem wybierz 70 albo 140 BPM.
 short: Znajdź stabilną część utworu, policz uderzenia przez 30 sekund i pomnóż wynik przez dwa. Jeśli policzysz 48 uderzeń, tempo wynosi około 96 uderzeń na minutę, czyli BPM. Dla szybszej oceny stukaj w rytm utworu lub otwórz nagranie w PrismPractice i sprawdź wykryte tempo.
 # Zacznij tam, gdzie zespół się ustala
 Śpiewak może rozciągnąć pierwsze słowa na cichej gitarze. Poczekaj na fragment, w którym możesz równomiernie chodzić do muzyki. Stuknij nogą kilka razy przed rozpoczęciem liczenia. Licz dalej także w krótkich przerwach między uderzeniami perkusji.
@@ -267,8 +267,8 @@ Spróbuj obu. Jeśli powtarzane liczenia się różnią, zapisz tempo dla każde
 Stabilne nagranie 120 BPM odtwarza się z prędkością 90 BPM. Pomnóż oryginalne tempo przez 0,75, aby uzyskać słyszany puls.
 == ru
 title: Найдите темп песни и проверьте BPM
-seo: Как найти BPM песни и отличить 70 от 140
-desc: Считайте доли, тапайте в ритм или анализируйте файл. Узнайте, почему показания темпа могут отличаться вдвое и как выбрать значение для репетиции.
+seo: Как узнать BPM песни: 70 или 140?
+desc: Считайте доли 30 секунд и умножьте на два. Или отстучите ритм, или проверьте аудиофайл. Затем выберите между 70 и 140 BPM.
 short: Найдите стабильную часть песни, посчитайте доли за 30 секунд и умножьте результат на два. Если вы насчитали 48 долей, темп около 96 ударов в минуту (BPM). Для быстрой оценки тапайте в ритм песни или откройте запись в PrismPractice и проверьте обнаруженный темп.
 # Начните там, где группа укладывается в ритм
 Вокалист может растянуть первые слова под тихую гитару. Дождитесь фрагмента, где можно ровно шагать в такт музыке. Постучите ногой несколько раз перед тем, как начать считать. Продолжайте движение в небольшие паузы между ударами барабана.
@@ -296,8 +296,8 @@ short: Найдите стабильную часть песни, посчита
 Стабильная запись 120 BPM воспроизводится со скоростью 90 BPM. Умножьте оригинальный темп на 0,75, чтобы получить слышимый пульс.
 == tr
 title: Şarkının temposunu bul ve BPM'i kontrol et
-seo: Şarkının BPM’ini bul, 70 ile 140 arasındaki farkı anla
-desc: Vuruşları say, eşlik et veya ses dosyasını kontrol et. İki tempo ölçümünün neden iki katı farkla sonuçlanabileceğini ve provada hangisini seçeceğinizi öğrenin.
+seo: Şarkının BPM’i nasıl bulunur: 70 mi 140 mı?
+desc: 30 saniye boyunca vuruşları sayıp ikiyle çarpın. Ya da ritme göre dokunun veya ses dosyasını inceleyin. Sonra 70 ile 140 BPM arasında seçin.
 short: Şarkının istikrarlı bir bölümünü bul, 30 saniye boyunca vuruşları say ve sonucu ikiyle çarp. 48 vuruş saydıysan tempo dakikada yaklaşık 96 vuruştur, yani BPM. Daha hızlı bir tahmin için şarkıya eşlik ederek dokun veya kaydı PrismPractice'te açıp algılanan tempoyu kontrol et.
 # Grup oturduğunda başla
 Bir şarkıcı, sessiz bir gitar üzerinde ilk sözleri uzatabilir. Müziğe eşlik edebildiğin bir bölüme kadar bekle. Saymaya başlamadan önce birkaç kez ayağını yere vur. Davul vuruşları arasındaki küçük boşluklarda hareketini sürdür.
@@ -325,8 +325,8 @@ Her ikisini de dene. Tekrarlanan sayılar farklıysa, ortalamalarını almak yer
 Dakikada 120 BPM'lik sabit bir kayıt, dakikada 90 BPM'de çalar. Duyduğunuz temel ritmi bulmak için orijinal tempoyu 0,75 ile çarpın.
 == id
 title: Temukan tempo lagu dan periksa BPM-nya
-seo: Cara menemukan BPM lagu dan membedakan 70 dari 140
-desc: Hitung ketukan, ketuk mengikuti lagu, atau periksa file audio. Ketahui mengapa dua pembacaan tempo bisa berbeda faktor dua dan cara memilihnya untuk latihan.
+seo: Cara mencari BPM lagu: 70 atau 140?
+desc: Hitung ketukan 30 detik lalu kalikan dua. Atau ketuk mengikuti lagu, atau periksa file audionya. Lalu pilih antara 70 dan 140 BPM.
 short: Temukan bagian lagu yang stabil, hitung ketukan selama 30 detik dan gandakan hasilnya. Jika Anda menghitung 48 ketukan, temponya sekitar 96 ketukan per menit, atau BPM. Untuk estimasi lebih cepat, ketuk mengikuti lagu atau buka rekaman di PrismPractice dan periksa tempo yang terdeteksi.
 # Mulai saat band sudah stabil
 Penyanyi mungkin mengulurkan kata pertama di atas gitar yang tenang. Tunggu bagian di mana Anda bisa berjalan sesuai irama musik. Ketukkan kaki beberapa kali sebelum mulai menghitung. Terus bergerak melalui celah kecil antara pukulan drum.
@@ -354,8 +354,8 @@ Coba keduanya. Jika hitungan berulang berbeda, catat tempo untuk setiap bagian d
 Rekaman 120 BPM yang stabil diputar pada 90 BPM. Kalikan tempo asli dengan 0,75 untuk mendapatkan denyut yang Anda dengar.
 == ja
 title: 曲のテンポを調べてBPMを確かめる
-seo: 曲のBPMの調べ方と70と140の見分け方
-desc: 拍を数える、タップする、音声ファイルを調べる。テンポが2倍違って出る理由と、練習での選び方を説明します。
+seo: 曲のBPMの調べ方：70と140はどちら？
+desc: 30秒間の拍を数えて2倍にします。曲に合わせてタップする、音声ファイルを調べる方法もあります。70と140の選び方も説明します。
 short: 曲の安定した部分で30秒間拍を数え、2倍にします。48拍なら、テンポは約96 BPM（1分間の拍数）です。手早く知りたいときは、曲に合わせてタップするか、PrismPracticeで録音を開いて検出されたテンポを確認します。
 # バンドが安定したところから始める
 歌い手が静かなギターに乗せて、出だしの言葉を伸ばすことがあります。音楽に合わせて一定の歩調で歩ける部分を待ちましょう。数え始める前に、何回か足で拍を取ります。ドラムの音の小さなすき間でも止まらずに続けてください。
@@ -383,8 +383,8 @@ short: 曲の安定した部分で30秒間拍を数え、2倍にします。48�
 120 BPMで安定した録音は90 BPMで再生されます。聞こえる拍を知るには、元のテンポに0.75を掛けます。
 == ko
 title: 곡의 템포를 찾고 BPM을 확인하세요
-seo: 곡의 BPM을 찾는 법과 70, 140을 구분하는 방법
-desc: 박자를 세거나 탭으로 맞추고, 오디오 파일을 확인하세요. 두 템포 판독값이 2배 차이나는 이유와 리허설용 선택 방법을 알아보세요.
+seo: 곡의 BPM 찾는 법: 70일까 140일까?
+desc: 30초 동안 박자를 세어 두 배로 하세요. 곡에 맞춰 탭하거나 오디오 파일을 확인해도 됩니다. 70과 140 중 고르는 법도 알아보세요.
 short: 곡의 일정한 부분을 찾아 30초 동안 박자를 세고 결과를 두 배로 하세요. 48박을 세면 약 96 BPM입니다. 더 빠르게 추정하려면 곡에 맞춰 탭하거나 PrismPractice에서 녹음을 열어 감지된 템포를 확인하세요.
 # 밴드가 안정되는 부분부터 시작하세요
 가수가 잔잔한 기타 위에 첫 음을 늘릴 수 있습니다. 음악에 맞춰 고르게 걸을 수 있는 구간을 기다리세요. 세기 시작하기 전에 발을 여러 번 구르세요. 드럼 타격 사이의 작은 틈도 계속 움직이세요.
@@ -412,8 +412,8 @@ short: 곡의 일정한 부분을 찾아 30초 동안 박자를 세고 결과를
 일정한 120 BPM 녹음이 90 BPM으로 재생됩니다. 들리는 박자를 얻으려면 원래 템포에 0.75를 곱하세요.
 == zh
 title: 查找歌曲的节拍并检查BPM
-seo: 如何找到歌曲的BPM并区分70和140
-desc: 数拍子、跟着打拍子或检查音频文件。了解为什么两个节拍读数可能相差两倍，以及如何为排练选择一个。
+seo: 怎么查歌曲的 BPM：70 还是 140？
+desc: 数 30 秒的拍子再乘以二，也可以跟着打拍子或检查音频文件。最后在 70 和 140 BPM 之间做出选择。
 short: 找到歌曲中稳定的部分，数30秒的拍子并将结果乘以二。如果你数到48拍，速度大约是每分钟96拍，或BPM。为了快速估算，可以跟着歌曲打拍子，或在PrismPractice中打开录音并检查检测到的速度。
 # 在乐队稳定下来的地方开始
 歌手可能会把第一个词拉长，配上安静的吉他。等待一个你可以均匀地跟着音乐走的部分。在开始数拍子之前，先跺几次脚。在鼓击之间的微小间隙中保持移动。

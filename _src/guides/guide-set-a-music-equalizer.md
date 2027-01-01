@@ -4,8 +4,8 @@ date: 2026-12-28
 cree: 2026-12-27
 == en
 title: Set your equalizer by ear
-seo: How to set an equalizer for clearer vocals and better bass
-desc: Try small changes to bass, midrange and treble on headphones. Compare the same chorus at a similar volume and learn when to lower the preamp.
+seo: Equalizer settings for clearer vocals and tighter bass
+desc: Vocals buried or bass too heavy? Which band to lower or raise first, how far, and when to turn down the preamp. Test it on a chorus you know.
 short: Start with the equalizer flat. Pick a familiar chorus, turn down the band nearest the sound that bothers you by about 2 dB and listen again. Compare at roughly the same loudness. If the words become easier to follow and the bass still has weight, stop there.
 # Choose one thing to listen for
 Imagine a singer whose words are easy to hear in the verse. As soon as the bass and guitars come in, you lose the ends of the words. It is tempting to push up every high slider. Before you do, listen to the bass. Can you follow individual notes, or do they run together in a low hum?
@@ -33,8 +33,8 @@ A little extra volume can make details easier to hear. Turn that version down un
 An equaliser also changes the instruments that share the same frequencies. To lower the singing, see [how to turn the voice down](guide-remove-vocals-from-a-song.html).
 == fr
 title: Régler son égaliseur à l’oreille
-seo: Comment régler un égaliseur pour les voix et les basses
-desc: Des réglages simples pour distinguer la voix, calmer des basses envahissantes et savoir quand baisser le préampli au casque.
+seo: Réglage égaliseur : voix plus claire, basses nettes
+desc: Voix noyée ou basses trop lourdes ? Quelle bande baisser ou monter en premier, de combien, et quand réduire le préampli. À tester sur un refrain connu.
 short: Partez d’un égaliseur à plat. Choisissez un refrain que vous connaissez bien, baissez d’environ 2 dB la bande la plus proche du son gênant et réécoutez. Comparez à volume perçu égal. Si vous comprenez mieux les paroles et que la basse garde du corps, arrêtez-vous là.
 # Choisir ce qu’on veut mieux entendre
 Au couplet, vous comprenez chaque mot. Dès que la basse et les guitares entrent, vous perdez les fins de phrase. Le premier réflexe serait de monter tous les aigus. Écoutez d’abord la basse. Arrivez-vous à suivre les notes une par une ou entendez-vous un bourdonnement continu ?
@@ -62,8 +62,8 @@ Un peu de volume en plus peut faire ressortir les détails. Baissez cette versio
 L’égaliseur modifie aussi les instruments qui partagent les mêmes fréquences. Pour baisser le chant, voyez [comment atténuer la voix](guide-remove-vocals-from-a-song.html).
 == es
 title: Ajusta tu ecualizador de oído
-seo: Cómo ecualizar para oír mejor la voz y los graves
-desc: Prueba cambios pequeños en graves, medios y agudos con auriculares. Compara el mismo estribillo a volumen parecido y aprende cuándo bajar el preamplificador.
+seo: Ajustes del ecualizador: voz clara y graves limpios
+desc: ¿La voz se pierde o los graves retumban? Qué banda bajar o subir primero, cuánto y cuándo bajar el preamplificador. Pruébalo con un estribillo conocido.
 short: Empieza con el ecualizador plano. Elige un estribillo conocido, baja unos 2 dB la banda más cercana al sonido que te molesta y vuelve a escuchar. Compara a un volumen parecido. Si la letra se sigue mejor y los graves conservan cuerpo, déjalo ahí.
 # Elige una sola cosa que escuchar
 Imagina un cantante al que se le entiende bien en la estrofa. En cuanto entran el bajo y las guitarras, pierdes el final de las palabras. Da ganas de subir todos los controles agudos. Antes de hacerlo, escucha el bajo. ¿Puedes seguir cada nota o se juntan en un zumbido grave?
@@ -91,8 +91,8 @@ Un poco más de volumen hace que los detalles se oigan mejor. Baja esa versión 
 El ecualizador también modifica los instrumentos que comparten las mismas frecuencias. Para bajar el canto, mira [cómo reducir la voz](guide-remove-vocals-from-a-song.html).
 == de
 title: Stelle deinen Equalizer nach Gehör ein
-seo: Equalizer einstellen für klare Stimmen und besseren Bass
-desc: Probiere kleine Änderungen an Bässen, Mitten und Höhen mit Kopfhörern. Vergleiche denselben Refrain gleich laut und lerne, wann der Vorverstärker runter muss.
+seo: Equalizer einstellen: klare Stimme, sauberer Bass
+desc: Stimme untergegangen, Bass zu schwer? Welches Band du zuerst senkst oder anhebst, wie stark, und wann der Vorverstärker runter muss.
 short: Beginne mit einem linearen Equalizer. Wähle einen vertrauten Refrain, senke das Band, das dem störenden Klang am nächsten liegt, um etwa 2 dB und hör noch einmal hin. Vergleiche bei ungefähr gleicher Lautstärke. Wenn man den Text besser versteht und der Bass noch Gewicht hat, hör dort auf.
 # Achte immer nur auf eine Sache
 Stell dir eine Stimme vor, die man in der Strophe gut versteht. Sobald Bass und Gitarren einsetzen, gehen die Wortenden verloren. Man möchte dann alle hohen Regler hochschieben. Hör vorher auf den Bass. Kannst du einzelne Töne verfolgen, oder verschwimmen sie zu einem tiefen Brummen?
@@ -120,8 +120,8 @@ Etwas mehr Lautstärke macht Details leichter hörbar. Dreh diese Version leiser
 Ein Equalizer verändert auch Instrumente im selben Frequenzbereich. Um den Gesang abzusenken, siehe [Gesang reduzieren](guide-remove-vocals-from-a-song.html).
 == it
 title: Regola l'equalizzatore a orecchio
-seo: Come regolare l'equalizzatore per voce chiara e bassi
-desc: Prova piccole modifiche a bassi, medi e acuti in cuffia. Confronta lo stesso ritornello a volume simile e scopri quando abbassare il preamplificatore.
+seo: Impostare l’equalizzatore: voce chiara, bassi puliti
+desc: Voce coperta o bassi pesanti? Quale banda abbassare o alzare per prima, di quanto, e quando ridurre il preamplificatore.
 short: Parti con l'equalizzatore piatto. Scegli un ritornello che conosci, abbassa di circa 2 dB la banda più vicina al suono che ti disturba e riascolta. Confronta a volume più o meno uguale. Se le parole si seguono meglio e il basso ha ancora corpo, fermati lì.
 # Scegli una sola cosa da ascoltare
 Immagina un cantante che nella strofa si capisce bene. Appena entrano basso e chitarre, perdi la fine delle parole. Viene voglia di alzare tutti i cursori degli acuti. Prima di farlo, ascolta il basso. Riesci a seguire le singole note o si fondono in un ronzio grave?
@@ -149,8 +149,8 @@ Un po' di volume in più rende i dettagli più facili da sentire. Abbassa quella
 L'equalizzatore modifica anche gli strumenti nelle stesse frequenze. Per abbassare il canto, vedi [come ridurre la voce](guide-remove-vocals-from-a-song.html).
 == pt
 title: Ajuste o equalizador de ouvido
-seo: Como equalizar para ouvir melhor a voz e o grave
-desc: Teste pequenas mudanças em graves, médios e agudos com fones. Compare o mesmo refrão em volume parecido e saiba quando baixar o pré-amplificador.
+seo: Ajuste do equalizador: voz clara e grave definido
+desc: Voz escondida ou grave pesado? Qual banda baixar ou subir primeiro, quanto, e quando reduzir o pré-amplificador. Teste num refrão conhecido.
 short: Comece com o equalizador plano. Escolha um refrão conhecido, baixe cerca de 2 dB na banda mais próxima do som que incomoda e ouça de novo. Compare em volume mais ou menos igual. Se a letra ficar mais fácil de acompanhar e o grave ainda tiver peso, pare aí.
 # Escolha uma coisa só para ouvir
 Imagine um cantor que dá para entender bem na estrofe. Quando o baixo e as guitarras entram, você perde o fim das palavras. Dá vontade de subir todos os controles agudos. Antes disso, ouça o baixo. Você consegue acompanhar as notas ou elas se juntam num zumbido grave?
@@ -178,8 +178,8 @@ Um pouco mais de volume deixa os detalhes mais fáceis de ouvir. Baixe essa vers
 O equalizador também altera os instrumentos nas mesmas frequências. Para baixar o canto, veja [como reduzir a voz](guide-remove-vocals-from-a-song.html).
 == ar
 title: اضبط المعادل بأذنك
-seo: كيف تضبط المعادل لصوت غناء أوضح وباص أفضل؟
-desc: جرّب تغييرات صغيرة على الباص والترددات المتوسطة والحادة بالسماعات. قارن اللازمة نفسها بمستوى صوت متقارب، واعرف متى تخفض التضخيم الأولي.
+seo: ضبط المعادل: غناء أوضح وباص أنقى
+desc: الغناء مختفٍ أو الباص ثقيل؟ أي نطاق تخفضه أو ترفعه أولاً، وبكم، ومتى تخفض التضخيم الأولي. جرّب على لازمة تعرفها.
 short: ابدأ والمعادل مستوٍ. اختر لازمة تعرفها، واخفض النطاق الأقرب إلى الصوت الذي يزعجك بنحو 2 dB ثم استمع من جديد. قارن بمستوى صوت متقارب. إذا صارت الكلمات أسهل متابعةً وبقي للباص ثقله، فتوقف هنا.
 # اختر أمرًا واحدًا تستمع إليه
 تخيّل مغنيًا تسمع كلماته بسهولة في المقطع. وما إن يدخل الباص والغيتارات حتى تضيع نهايات الكلمات. قد يغريك أن ترفع كل منزلقات الترددات العالية. قبل أن تفعل، استمع إلى الباص. هل تستطيع تتبّع نغماته واحدة واحدة، أم تتداخل في طنين منخفض؟
@@ -207,8 +207,8 @@ short: ابدأ والمعادل مستوٍ. اختر لازمة تعرفها، 
 يغيّر معادل الصوت أيضًا الآلات التي تشترك في الترددات نفسها. لخفض الغناء، راجع [كيف تخفض صوت المغني](guide-remove-vocals-from-a-song.html).
 == nl
 title: Stel je equalizer in op gehoor
-seo: Equalizer instellen voor heldere zang en betere bas
-desc: Probeer kleine aanpassingen aan laag, midden en hoog met een koptelefoon. Vergelijk hetzelfde refrein even hard en leer wanneer de voorversterker omlaag moet.
+seo: Equalizer instellen: heldere zang, strakke bas
+desc: Zang ondergesneeuwd of bas te zwaar? Welke band je eerst verlaagt of verhoogt, hoeveel, en wanneer de voorversterker omlaag moet.
 short: Begin met een vlakke equalizer. Kies een bekend refrein, zet de band die het dichtst bij het storende geluid ligt ongeveer 2 dB lager en luister opnieuw. Vergelijk op ongeveer dezelfde geluidssterkte. Is de tekst beter te volgen en heeft de bas nog gewicht, stop dan daar.
 # Kies één ding om op te letten
 Stel je een zanger voor die je in het couplet goed verstaat. Zodra bas en gitaren inzetten, raak je de uiteinden van de woorden kwijt. Het is verleidelijk om alle hoge schuiven omhoog te duwen. Luister eerst naar de bas. Kun je losse noten volgen, of lopen ze door elkaar tot een lage brom?
@@ -236,8 +236,8 @@ Iets meer volume maakt details makkelijker te horen. Zet die versie zachter tot 
 Een equalizer verandert ook instrumenten in dezelfde frequenties. Om de zang te verlagen, zie [de zang zachter zetten](guide-remove-vocals-from-a-song.html).
 == pl
 title: Ustaw korektor na słuch
-seo: Jak ustawić korektor dla czystego wokalu i lepszego basu?
-desc: Wypróbuj w słuchawkach małe zmiany basu, środka i góry. Porównaj ten sam refren przy podobnej głośności i zobacz, kiedy ściszyć przedwzmacniacz.
+seo: Ustawienia korektora: czysty wokal i zwarty bas
+desc: Wokal ginie albo bas przytłacza? Które pasmo obniżyć lub podnieść najpierw, o ile i kiedy ściszyć przedwzmacniacz.
 short: Zacznij od płaskiego korektora. Wybierz znany refren, obniż o około 2 dB pasmo najbliższe dźwiękowi, który ci przeszkadza, i posłuchaj znowu. Porównuj przy mniej więcej tej samej głośności. Jeśli słowa łatwiej zrozumieć, a bas nadal ma ciężar, na tym poprzestań.
 # Wybierz jedną rzecz do słuchania
 Wyobraź sobie wokalistę, którego słowa w zwrotce słychać bez trudu. Gdy tylko wchodzą bas i gitary, giną końcówki słów. Kusi, żeby podnieść wszystkie suwaki wysokich tonów. Zanim to zrobisz, posłuchaj basu. Czy da się śledzić pojedyncze dźwięki, czy zlewają się w niskie buczenie?
@@ -265,8 +265,8 @@ Odrobina dodatkowej głośności ułatwia wychwycenie szczegółów. Ścisz tę 
 Korektor zmienia też instrumenty w tych samych częstotliwościach. Aby ściszyć śpiew, zobacz, [jak przyciszyć wokal](guide-remove-vocals-from-a-song.html).
 == ru
 title: Настройте эквалайзер на слух
-seo: Как настроить эквалайзер для чёткого вокала и баса
-desc: Попробуйте небольшие изменения баса, середины и верхов в наушниках. Сравните один припев на близкой громкости и узнайте, когда убавить предусиление.
+seo: Настройка эквалайзера: чистый вокал и ровный бас
+desc: Вокал тонет или бас давит? Какую полосу убавить или поднять первой, на сколько и когда уменьшить предусиление.
 short: Начните с ровного эквалайзера. Возьмите знакомый припев, убавьте примерно на 2 dB полосу, ближайшую к мешающему звуку, и послушайте снова. Сравнивайте примерно на одной громкости. Если слова стали разборчивее, а бас сохранил вес, на этом остановитесь.
 # Выберите, что именно слушать
 Представьте певца, чьи слова в куплете слышны легко. Но как только вступают бас и гитары, концы слов пропадают. Хочется поднять все верхние ползунки. Прежде чем это делать, послушайте бас. Различаете ли вы отдельные ноты или они сливаются в низкий гул?
@@ -294,8 +294,8 @@ short: Начните с ровного эквалайзера. Возьмите
 Эквалайзер меняет и инструменты на тех же частотах. Чтобы убавить пение, см. [как приглушить вокал](guide-remove-vocals-from-a-song.html).
 == tr
 title: Ekolayzeri kulağınızla ayarlayın
-seo: Net vokal ve iyi bas için ekolayzer ayarı nasıl yapılır?
-desc: Kulaklıkla bas, orta ve tizde küçük değişiklikler deneyin. Aynı nakaratı yakın ses düzeyinde karşılaştırın ve preamp'ı ne zaman kısacağınızı öğrenin.
+seo: Ekolayzer ayarı: net vokal, temiz bas
+desc: Vokal geride mi, bas çok mu ağır? Önce hangi bandı ne kadar kısacağınızı veya açacağınızı ve preamp'ı ne zaman düşüreceğinizi görün.
 short: Ekolayzer düz konumdayken başlayın. Bildiğiniz bir nakarat seçin, sizi rahatsız eden sese en yakın bandı yaklaşık 2 dB kısın ve yeniden dinleyin. Aşağı yukarı aynı ses yüksekliğinde karşılaştırın. Sözleri takip etmek kolaylaştıysa ve bas hâlâ doluysa orada durun.
 # Dinleyeceğiniz tek bir şey seçin
 Kıtada sözleri rahatça anlaşılan bir şarkıcı düşünün. Bas ve gitarlar girer girmez sözcük sonları kayboluyor. Bütün tiz sürgülerini yukarı itmek cazip gelir. Bunu yapmadan önce bası dinleyin. Notaları tek tek takip edebiliyor musunuz, yoksa pes bir uğultu içinde birbirine mi karışıyorlar?
@@ -323,8 +323,8 @@ Biraz fazla ses, ayrıntıları duymayı kolaylaştırabilir. O sürümü, söyl
 Ekolayzer aynı frekanslardaki enstrümanları da değiştirir. Vokali kısmak için [vokal sesini azaltma](guide-remove-vocals-from-a-song.html) sayfasına bakın.
 == id
 title: Atur equalizer dengan telinga
-seo: Cara mengatur equalizer agar vokal jelas dan bas mantap
-desc: Coba ubah sedikit bass, midrange, dan treble lewat headphone. Bandingkan reff yang sama pada volume setara dan pahami kapan menurunkan preamp.
+seo: Setelan equalizer: vokal jelas, bas lebih rapi
+desc: Vokal tenggelam atau bas terlalu berat? Band mana yang diturunkan atau dinaikkan dulu, seberapa, dan kapan preamp perlu dikecilkan.
 short: Mulai dengan equalizer rata. Pilih reff yang sudah akrab, turunkan sekitar 2 dB band yang paling dekat dengan bunyi yang mengganggu, lalu dengarkan lagi. Bandingkan pada kekerasan yang kurang lebih sama. Kalau lirik jadi lebih mudah diikuti dan bas tetap berbobot, cukup sampai di situ.
 # Pilih satu hal untuk didengarkan
 Bayangkan penyanyi yang liriknya jelas di bait. Begitu bass dan gitar masuk, ujung katanya hilang. Rasanya ingin menaikkan semua slider tinggi. Sebelum itu, dengarkan bass. Bisakah Anda mengikuti nadanya satu per satu, atau semuanya melebur jadi dengung rendah?
@@ -352,8 +352,8 @@ Volume sedikit lebih tinggi membuat detail lebih mudah terdengar. Kecilkan versi
 Ekualiser juga mengubah instrumen pada frekuensi yang sama. Untuk mengecilkan nyanyian, lihat [cara mengurangi vokal](guide-remove-vocals-from-a-song.html).
 == ja
 title: イコライザーは耳で合わせる
-seo: ボーカルと低音を聴きやすくするEQ設定
-desc: ヘッドホンで低音・中音・高音を少しずつ調整します。同じサビを同じ音量で比べ、プリアンプを下げる場面も学びます。
+seo: イコライザー設定：ボーカルを明瞭に、低音をすっきり
+desc: 声が埋もれる、低音が重い。まず下げる（上げる）帯域とその量、プリアンプを下げる場面を解説。知っているサビで試せます。
 short: イコライザーをフラットにして始めます。聴き慣れたサビを選び、気になる音に近い帯域を約2 dB下げて、もう一度聴きます。だいたい同じ音量で比べます。言葉が聞き取りやすくなり、低音の厚みも残っていれば、そこで完了です。
 # 聴くポイントを1つに絞る
 Aメロでは歌詞がよく聞こえる歌手を想像してください。ベースとギターが入ると、言葉の終わりが聞こえなくなります。高域のスライダーを全部上げたくなりますが、その前にベースを聴きましょう。音を1つずつ追えますか、それとも低いうなりに溶けていますか？
@@ -381,8 +381,8 @@ Aメロでは歌詞がよく聞こえる歌手を想像してください。ベ�
 イコライザーは同じ周波数帯の楽器も変化させます。歌声を下げたいときは[ボーカルを低減する方法](guide-remove-vocals-from-a-song.html)をご覧ください。
 == ko
 title: 이퀄라이저, 귀로 맞추기
-seo: 보컬과 저음을 살리는 이퀄라이저 설정법
-desc: 헤드폰으로 저음·중음·고음을 조금씩 바꿔 보세요. 같은 후렴을 비슷한 음량으로 비교하고 프리앰프를 내릴 때도 알아봅니다.
+seo: 이퀄라이저 설정: 선명한 보컬, 깔끔한 저음
+desc: 보컬이 묻히거나 저음이 무겁나요? 어떤 대역을 먼저 얼마나 내리거나 올릴지, 프리앰프는 언제 낮출지 알아보세요.
 short: 이퀄라이저를 플랫으로 두고 시작하세요. 익숙한 후렴을 골라, 거슬리는 소리에 가장 가까운 대역을 약 2 dB 내리고 다시 들어 봅니다. 비슷한 음량으로 비교하세요. 가사가 더 잘 들리고 저음의 무게감도 남아 있다면 거기서 멈춥니다.
 # 들을 것 하나만 정하기
 벌스에서는 가사가 잘 들리는 가수를 떠올려 보세요. 베이스와 기타가 들어오면 단어 끝이 묻힙니다. 고음 슬라이더를 전부 올리고 싶어지지만, 그 전에 베이스를 들어 보세요. 음 하나하나를 따라갈 수 있나요, 아니면 낮은 웅웅거림으로 뭉치나요?
@@ -410,8 +410,8 @@ short: 이퀄라이저를 플랫으로 두고 시작하세요. 익숙한 후렴�
 이퀄라이저는 같은 주파수의 악기도 함께 바꿉니다. 노래 소리를 낮추려면 [보컬 줄이는 방법](guide-remove-vocals-from-a-song.html)을 참고하세요.
 == zh
 title: 用耳朵调均衡器
-seo: 怎样调均衡器让人声更清、低音更好
-desc: 戴耳机对低音、中音和高音做小幅调整，用相近音量比较同一段副歌，并了解何时该降低前级增益。
+seo: 均衡器设置：人声更清楚，低音更干净
+desc: 人声被盖住或低音太重？先降低或提升哪个频段、调多少、什么时候降低前级增益，用一段熟悉的副歌来试。
 short: 从均衡器全部归零开始。选一段熟悉的副歌，把最接近干扰声的频段降低约2 dB，再听一遍。用大致相同的音量比较。如果歌词更容易听清，低音也还有分量，就到此为止。
 # 一次只听一件事
 想象一位歌手，主歌里字字清楚。贝斯和吉他一进来，句尾就听不见了。你可能想把高频滑块全推上去。动手之前，先听听贝斯：能跟得上一个个音吗，还是糊成一片低沉的嗡嗡声？

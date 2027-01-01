@@ -4,8 +4,8 @@ date: 2026-12-28
 cree: 2026-12-27
 == en
 title: Tune a guitar to Drop D and back
-seo: How to tune to Drop D with a tuner or by ear
-desc: Lower the sixth string from E to D, check it against two open strings and learn why familiar guitar shapes sound different in Drop D.
+seo: How to tune a guitar to Drop D, step by step
+desc: Lower only the thickest string, from E to D. Use a tuner or check it by ear against the other strings, then go back to standard tuning.
 short: Start from standard guitar tuning. Lower the thickest string by one whole tone, from E to D. Leave the other five strings where they are. From thickest to thinnest, Drop D is D A D G B E. The two open D strings should sound an octave apart.
 # Find the right peg
 Trace the thickest string from the nut, the small strip at the end of the fingerboard, to its tuning peg. Pluck that string by itself. Turn the peg a little and listen. If the pitch goes up, turn the other way. The direction depends on the way the string is wound.
@@ -30,8 +30,8 @@ Yes. The change in tension can move them slightly, especially on a guitar with a
 Raise the sixth string slowly to E2, about 82.4 Hz. Its fifth fret should now match the open A string. Check all six strings once more.
 == fr
 title: Passer en Drop D à la guitare et revenir en accordage standard
-seo: Comment accorder sa guitare en Drop D à l’oreille ou à l’accordeur
-desc: Descendez le mi grave en ré, vérifiez-le avec deux cordes à vide et découvrez pourquoi certains accords changent de son en Drop D.
+seo: Accorder sa guitare en Drop D, étape par étape
+desc: Ne descendez que la corde la plus grosse, de mi à ré. À l’accordeur ou à l’oreille avec les autres cordes, puis retour à l’accordage standard.
 short: Partez de l’accordage standard. Descendez la corde la plus épaisse d’un ton, de mi à ré. Gardez les cinq autres cordes telles quelles. De la plus épaisse à la plus fine, le Drop D donne ré la ré sol si mi. Les deux ré à vide doivent sonner à une octave d’écart.
 # Trouver la bonne mécanique
 Suivez la corde la plus épaisse depuis le sillet, la petite barrette au bout du manche, jusqu’à sa mécanique. Pincez cette corde seule. Tournez un peu la clé et écoutez. Si le son monte, tournez dans l’autre sens. La direction dépend de l’enroulement de la corde.
@@ -56,8 +56,8 @@ Oui. Le changement de tension peut les faire bouger légèrement, surtout avec u
 Remontez doucement la sixième corde jusqu’au mi grave, E2, vers 82,4 Hz. Sa cinquième case doit à nouveau donner le la de la corde voisine à vide. Vérifiez les six cordes.
 == es
 title: Afina la guitarra en Drop D y vuelve al estándar
-seo: Cómo afinar en Drop D con afinador o de oído
-desc: Baja la sexta cuerda de Mi a Re, compruébala con dos cuerdas al aire y descubre por qué las posturas de siempre suenan distinto en Drop D.
+seo: Cómo afinar la guitarra en Drop D, paso a paso
+desc: Baja solo la cuerda más gruesa, de Mi a Re. Con afinador o de oído con las otras cuerdas, y luego vuelve a la afinación estándar.
 short: Parte de la afinación estándar. Baja un tono entero la cuerda más gruesa, de Mi (E) a Re (D). Deja las otras cinco como están. De la más gruesa a la más fina, Drop D es D A D G B E. Las dos cuerdas al aire en D deben sonar con una octava de diferencia.
 # Busca la clavija correcta
 Sigue la cuerda más gruesa desde la cejuela, la pequeña pieza al final del diapasón, hasta su clavija. Pulsa esa cuerda sola. Gira un poco la clavija y escucha. Si el tono sube, gira hacia el otro lado. El sentido depende de cómo esté enrollada la cuerda.
@@ -82,8 +82,8 @@ Sí. El cambio de tensión puede moverlas un poco, sobre todo en una guitarra co
 Sube despacio la sexta cuerda hasta E2, unos 82,4 Hz. Su quinto traste debe coincidir ahora con la cuerda La al aire. Revisa las seis cuerdas una vez más.
 == de
 title: Gitarre auf Drop D stimmen und wieder zurück
-seo: Drop D stimmen mit Stimmgerät oder nach Gehör
-desc: Stimme die tiefe E-Saite auf D, prüfe sie mit zwei leeren Saiten und erfahre, warum vertraute Griffe in Drop D anders klingen.
+seo: Gitarre auf Drop D stimmen, Schritt für Schritt
+desc: Nur die dickste Saite von E auf D stimmen. Mit Stimmgerät oder nach Gehör mit den anderen Saiten, danach zurück zur Standardstimmung.
 short: Geh von der Standardstimmung aus. Stimme die dickste Saite einen Ganzton tiefer, von E auf D. Lass die anderen fünf Saiten, wie sie sind. Von der dicksten zur dünnsten lautet Drop D: D A D G B E (B entspricht dem deutschen H). Die beiden leeren D-Saiten sollten eine Oktave auseinander klingen.
 # Die richtige Mechanik finden
 Verfolge die dickste Saite vom Sattel, der schmalen Leiste am oberen Ende des Griffbretts, bis zu ihrer Mechanik. Zupfe nur diese Saite. Dreh den Wirbel ein wenig und hör hin. Geht der Ton nach oben, dreh in die andere Richtung. Das hängt davon ab, wie die Saite aufgewickelt ist.
@@ -108,8 +108,8 @@ Ja. Die geänderte Spannung kann sie leicht verstimmen, besonders bei einer Gita
 Stimme die sechste Saite langsam hoch bis E2, etwa 82,4 Hz. Ihr fünfter Bund sollte dann zur leeren A-Saite passen. Prüfe alle sechs Saiten noch einmal.
 == it
 title: Accordare la chitarra in Drop D e tornare indietro
-seo: Come accordare in Drop D con l'accordatore o a orecchio
-desc: Abbassa la sesta corda da Mi a Re, verificala con due corde a vuoto e scopri perché le solite posizioni suonano diverse in Drop D.
+seo: Accordare la chitarra in Drop D, passo per passo
+desc: Abbassa solo la corda più grossa, da Mi a Re. Con l’accordatore o a orecchio con le altre corde, poi torna all’accordatura standard.
 short: Parti dall'accordatura standard. Abbassa di un tono la corda più grossa, da Mi (E) a Re (D). Lascia le altre cinque come sono. Dalla più grossa alla più sottile, il Drop D è D A D G B E. Le due corde a vuoto in D devono suonare a un'ottava di distanza.
 # Trova la meccanica giusta
 Segui la corda più grossa dal capotasto, la barretta in fondo alla tastiera, fino alla sua meccanica. Pizzica solo quella corda. Gira un poco la chiavetta e ascolta. Se la nota sale, gira dall'altra parte. Il verso dipende da come è avvolta la corda.
@@ -134,8 +134,8 @@ Sì. La variazione di tensione può spostarle un poco, soprattutto su una chitar
 Alza lentamente la sesta corda fino a E2, circa 82,4 Hz. Il suo quinto tasto deve ora corrispondere al La a vuoto. Ricontrolla tutte e sei le corde.
 == pt
 title: Afine o violão em Drop D e volte ao padrão
-seo: Como afinar em Drop D com afinador ou de ouvido
-desc: Abaixe a sexta corda de Mi para Ré, confira com duas cordas soltas e entenda por que os desenhos de sempre soam diferentes em Drop D.
+seo: Como afinar o violão em Drop D, passo a passo
+desc: Abaixe só a corda mais grossa, de Mi para Ré. Com afinador ou de ouvido com as outras cordas, e depois volte à afinação padrão.
 short: Comece pela afinação padrão. Abaixe a corda mais grossa em um tom inteiro, de Mi (E) para Ré (D). Deixe as outras cinco como estão. Da mais grossa à mais fina, o Drop D é D A D G B E. As duas cordas soltas em D devem soar com uma oitava de diferença.
 # Ache a tarraxa certa
 Siga a corda mais grossa da pestana, a pecinha no fim da escala, até a tarraxa dela. Toque só essa corda. Gire um pouco a tarraxa e ouça. Se o som subir, gire para o outro lado. O sentido depende de como a corda está enrolada.
@@ -160,8 +160,8 @@ Sim. A mudança de tensão pode mexer um pouco nelas, principalmente numa guitar
 Suba devagar a sexta corda até E2, cerca de 82,4 Hz. A quinta casa dela deve então bater com o Lá solto. Confira as seis cordas mais uma vez.
 == ar
 title: ضبط الغيتار على Drop D ثم العودة
-seo: كيف تضبط الغيتار على Drop D بالموالف أو بالأذن؟
-desc: اخفض الوتر السادس من E إلى D، وتحقق منه بوترين مطلقين، واعرف لماذا تبدو أشكال الكوردات المألوفة مختلفة في Drop D.
+seo: ضبط الغيتار على Drop D خطوة بخطوة
+desc: اخفض أسمك وتر فقط من E إلى D، بالموالف أو بالأذن مع الأوتار الأخرى، ثم عُد إلى الضبط القياسي.
 short: ابدأ من الضبط القياسي للغيتار. اخفض أسمك وتر نغمة كاملة، من E إلى D. واترك الأوتار الخمسة الأخرى كما هي. من الأسمك إلى الأرفع، يكون ضبط Drop D هكذا: D A D G B E. ويجب أن يُسمع وترا D المطلقان بفارق أوكتاف.
 # اعثر على المفتاح الصحيح
 تتبّع أسمك وتر من العتبة العليا، وهي الشريط الصغير في نهاية لوحة الأصابع، حتى مفتاح ضبطه. انقر ذلك الوتر وحده. أدر المفتاح قليلًا واستمع. إذا ارتفعت النغمة، فأدره في الاتجاه المعاكس. ويعتمد الاتجاه على طريقة لف الوتر.
@@ -186,8 +186,8 @@ short: ابدأ من الضبط القياسي للغيتار. اخفض أسمك
 ارفع الوتر السادس ببطء إلى E2، أي نحو 82.4 Hz. يجب أن يطابق الآن عند الدستان الخامس وتر A المطلق. تحقق من الأوتار الستة مرة أخرى.
 == nl
 title: Een gitaar in Drop D stemmen en weer terug
-seo: Stemmen naar Drop D met een stemapparaat of op gehoor
-desc: Stem de zesde snaar van E naar D, controleer met twee open snaren en ontdek waarom vertrouwde grepen in Drop D anders klinken.
+seo: Gitaar naar Drop D stemmen, stap voor stap
+desc: Stem alleen de dikste snaar van E naar D. Met een stemapparaat of op gehoor met de andere snaren, daarna terug naar de standaardstemming.
 short: Begin vanuit de standaardstemming. Stem de dikste snaar een hele toon lager, van E naar D. Laat de andere vijf snaren zoals ze zijn. Van dik naar dun is Drop D: D A D G B E. De twee open D-snaren horen een octaaf uit elkaar te klinken.
 # Zoek de juiste stemknop
 Volg de dikste snaar vanaf de topkam, het smalle strookje aan het eind van de toets, tot aan zijn stemmechaniek. Sla alleen die snaar aan. Draai een beetje aan de knop en luister. Gaat de toon omhoog, draai dan de andere kant op. De richting hangt af van hoe de snaar gewikkeld is.
@@ -212,8 +212,8 @@ Ja. Door de andere spanning kunnen ze een beetje verschuiven, vooral op een gita
 Stem de zesde snaar langzaam omhoog tot E2, ongeveer 82,4 Hz. De vijfde fret moet dan gelijk klinken met de open A-snaar. Controleer alle zes snaren nog eens.
 == pl
 title: Nastrój gitarę do Drop D i z powrotem
-seo: Jak nastroić gitarę do Drop D stroikiem lub ze słuchu?
-desc: Obniż szóstą strunę z E do D, sprawdź ją dwiema pustymi strunami i zobacz, czemu znane chwyty brzmią w Drop D inaczej.
+seo: Strojenie gitary do Drop D krok po kroku
+desc: Obniż tylko najgrubszą strunę z E do D. Stroikiem lub ze słuchu względem innych strun, a potem wróć do stroju standardowego.
 short: Zacznij od standardowego stroju gitary. Obniż najgrubszą strunę o cały ton, z E do D. Pozostałych pięciu strun nie ruszaj. Od najgrubszej do najcieńszej strój Drop D to D A D G H E. Dwie puste struny D powinny brzmieć w odstępie oktawy.
 # Znajdź właściwy klucz
 Prześledź najgrubszą strunę od siodełka górnego, małej listwy na końcu podstrunnicy, do jej klucza. Szarpnij tylko tę strunę. Obróć trochę klucz i słuchaj. Jeśli dźwięk się podnosi, kręć w drugą stronę. Kierunek zależy od tego, jak struna jest nawinięta.
@@ -238,8 +238,8 @@ Tak. Zmiana naciągu może je lekko rozstroić, zwłaszcza w gitarze z ruchomym 
 Powoli podnieś szóstą strunę do E2, około 82,4 Hz. Na piątym progu powinna teraz brzmieć jak pusta struna A. Sprawdź jeszcze raz wszystkie sześć strun.
 == ru
 title: Настройте гитару в Drop D и верните обратно
-seo: Как настроить гитару в Drop D по тюнеру или на слух
-desc: Опустите шестую струну с E до D, проверьте её по двум открытым струнам и узнайте, почему привычные аппликатуры в Drop D звучат иначе.
+seo: Настройка гитары в Drop D по шагам
+desc: Опустите только самую толстую струну с E до D: по тюнеру или на слух по другим струнам. Затем вернитесь к стандартному строю.
 short: Начните со стандартного строя гитары. Опустите самую толстую струну на тон, с E до D. Остальные пять струн не трогайте. От самой толстой к самой тонкой строй Drop D — это D A D G B E. Две открытые струны D должны звучать с разницей в октаву.
 # Найдите нужный колок
 Проследите за самой толстой струной от верхнего порожка, узкой планки в конце накладки грифа, до её колка. Извлеките звук только из этой струны. Немного поверните колок и прислушайтесь. Если нота повышается, крутите в другую сторону. Направление зависит от того, как намотана струна.
@@ -264,8 +264,8 @@ short: Начните со стандартного строя гитары. О�
 Медленно поднимите шестую струну до E2, около 82,4 Гц. Теперь на пятом ладу она должна совпадать с открытой струной A. Ещё раз проверьте все шесть струн.
 == tr
 title: Gitarı Drop D'ye akortlayın ve geri dönün
-seo: Akort aletiyle veya kulakla Drop D akordu nasıl yapılır?
-desc: Altıncı teli E'den D'ye indirin, iki boş telle kontrol edin ve tanıdık gitar şekillerinin Drop D'de neden farklı duyulduğunu öğrenin.
+seo: Gitarda Drop D akordu, adım adım
+desc: Yalnızca en kalın teli E'den D'ye indirin. Akort aletiyle ya da kulakla diğer tellerden kontrol edin, sonra standart akorda dönün.
 short: Standart gitar akordundan başlayın. En kalın teli E'den D'ye, yani bir tam ses indirin. Diğer beş tele dokunmayın. En kalından en inceye Drop D akordu D A D G B E şeklindedir. İki boş D teli arasında bir oktav fark duyulmalıdır.
 # Doğru burguyu bulun
 En kalın teli, klavyenin ucundaki küçük şerit olan üst eşikten burgusuna kadar izleyin. Yalnızca o teli çalın. Burguyu biraz çevirip dinleyin. Ses tizleşiyorsa ters yöne çevirin. Yön, telin burguya nasıl sarıldığına bağlıdır.
@@ -290,8 +290,8 @@ Evet. Gerginlikteki değişim onları hafifçe oynatabilir, özellikle hareketli
 Altıncı teli yavaşça E2'ye, yaklaşık 82.4 Hz'ye çıkarın. Beşinci perdesi artık boş A teliyle aynı sesi vermelidir. Altı telin hepsini bir kez daha kontrol edin.
 == id
 title: Setel gitar ke drop D, lalu kembalikan
-seo: Cara setel drop D dengan tuner atau dengan telinga
-desc: Turunkan senar keenam dari E ke D, cocokkan dengan dua senar lepas, dan pahami mengapa bentuk kord yang biasa terdengar beda di drop D.
+seo: Cara stem gitar ke Drop D, langkah demi langkah
+desc: Turunkan hanya senar paling tebal dari E ke D. Pakai tuner atau telinga dengan senar lain, lalu kembali ke setelan standar.
 short: Mulai dari setelan standar gitar. Turunkan senar paling tebal satu nada penuh, dari E ke D. Biarkan lima senar lainnya. Dari paling tebal ke paling tipis, drop D adalah D A D G B E. Dua senar D yang dibunyikan lepas harus berjarak satu oktaf.
 # Cari pasak yang tepat
 Telusuri senar paling tebal dari nut, bilah kecil di ujung fingerboard, sampai ke pasak setelnya. Petik senar itu saja. Putar pasaknya sedikit sambil mendengarkan. Kalau nadanya naik, putar ke arah sebaliknya. Arah putaran tergantung cara senar digulung.
@@ -316,8 +316,8 @@ Perlu. Perubahan tegangan bisa sedikit menggesernya, terutama pada gitar dengan 
 Naikkan senar keenam perlahan ke E2, sekitar 82,4 Hz. Nada di fret kelimanya sekarang harus cocok dengan senar A lepas. Cek lagi keenam senarnya.
 == ja
 title: ギターをドロップDに下げて、また戻す
-seo: ドロップDチューニングの合わせ方
-desc: 6弦をEからDに下げ、2本の開放弦で確かめます。おなじみのフォームの響きが変わる理由もわかります。
+seo: ドロップDチューニングのやり方
+desc: 下げるのはいちばん太い弦だけ、EからDへ。チューナーでも、ほかの弦を使って耳でも確認できます。レギュラーへの戻し方もわかります。
 short: レギュラーチューニングから始めます。いちばん太い弦を全音下げて、EからDにします。ほかの5本はそのままです。太い弦から順に、ドロップDはD A D G B Eです。2本のD開放弦は、1オクターブ離れて聞こえるはずです。
 # 正しいペグを見つける
 いちばん太い弦を、指板の端にある小さな部品、ナットからペグまでたどります。その弦だけを弾きます。ペグを少し回して聴きましょう。音が上がったら、逆に回します。回す向きは弦の巻き方で変わります。
@@ -342,8 +342,8 @@ short: レギュラーチューニングから始めます。いちばん太い�
 6弦をゆっくりE2、約82.4 Hzまで上げます。6弦の5フレットが5弦の開放Aと合うようになります。最後に6本すべてをもう一度確認しましょう。
 == ko
 title: 기타를 드롭 D로 튜닝하고 되돌리기
-seo: 튜너나 귀로 드롭 D 튜닝하는 법
-desc: 6번 줄을 E에서 D로 내리고 두 개방현으로 확인하세요. 익숙한 코드 폼의 소리가 달라지는 이유도 알아봅니다.
+seo: 드롭 D 튜닝하는 법, 단계별 안내
+desc: 가장 굵은 줄만 E에서 D로 내리세요. 튜너로 맞추거나 다른 줄과 귀로 비교한 뒤, 표준 튜닝으로 돌아가는 법까지 알아봅니다.
 short: 표준 튜닝에서 시작합니다. 가장 굵은 줄을 온음 내려 E에서 D로 맞춥니다. 나머지 다섯 줄은 그대로 둡니다. 굵은 줄부터 차례로 드롭 D는 D A D G B E입니다. 두 개의 D 개방현은 한 옥타브 차이로 들려야 합니다.
 # 맞는 줄감개 찾기
 가장 굵은 줄을 지판 끝의 작은 부품인 너트에서 줄감개까지 따라가 보세요. 그 줄만 퉁깁니다. 줄감개를 조금 돌리며 들어 보세요. 음이 올라가면 반대로 돌립니다. 돌리는 방향은 줄이 감긴 방식에 따라 다릅니다.
@@ -368,8 +368,8 @@ short: 표준 튜닝에서 시작합니다. 가장 굵은 줄을 온음 내려 E
 6번 줄을 천천히 E2, 약 82.4 Hz까지 올립니다. 6번 줄 5프렛 음이 A 개방현과 맞아야 합니다. 마지막으로 여섯 줄을 모두 다시 확인하세요.
 == zh
 title: 把吉他调成 Drop D，再调回来
-seo: 怎样用调音器或耳朵调 Drop D
-desc: 把第六弦从E降到D，用两根空弦核对，并了解熟悉的和弦指型在 Drop D 里为什么听起来不一样。
+seo: 吉他调 Drop D 的步骤
+desc: 只把最粗的弦从 E 降到 D。用调音器或对照其他弦凭耳朵核对，之后再调回标准调弦。
 short: 从标准调弦开始。把最粗的弦降一个全音，从E降到D。其余五根弦保持不动。从最粗到最细，Drop D 是 D A D G B E。两根D空弦应相差一个八度。
 # 找对弦钮
 从上弦枕（指板尽头的小条）顺着最粗的弦找到它的弦钮。单独弹这根弦。把弦钮拧一点，听一听。如果音变高了，就往反方向拧。拧的方向取决于琴弦的缠绕方式。

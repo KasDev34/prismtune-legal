@@ -4,8 +4,8 @@ date: 2026-12-26
 cree: 2026-12-25
 == en
 title: Tune a guitar, bass or ukulele with your phone
-seo: How to tune a guitar with your phone: notes, Hz and cents
-desc: Standard tuning for guitar, bass and ukulele with the frequency of each string, what cents mean, and why a string goes out of tune again.
+seo: How to tune a guitar with your phone: E A D G B E
+desc: Play one string at a time until the tuner shows its note at 0 cents. Notes and frequencies for guitar, bass and ukulele, and why strings drift.
 short: Put the phone near the instrument, play one string at a time and turn the peg until the tuner shows the right note at 0 cents. Always finish by tightening the string, never by loosening it. Standard guitar tuning, from the thickest string, is E A D G B E.
 # The notes and their frequencies
 These values are for A = 440 Hz, the most common reference.
@@ -45,8 +45,8 @@ Use 440 Hz to play with others or along with most recordings. Another reference 
 That is usually intonation. Here is [how to check it at the 12th fret](guide-check-guitar-intonation.html).
 == fr
 title: Accorder une guitare, une basse ou un ukulélé avec son téléphone
-seo: Accorder sa guitare avec son téléphone : notes, Hz et cents
-desc: L'accordage standard de la guitare, de la basse et du ukulélé avec la fréquence de chaque corde, le sens des cents, et pourquoi une corde se désaccorde.
+seo: Accorder sa guitare au téléphone : mi la ré sol si mi
+desc: Jouez une corde à la fois jusqu’à lire sa note à 0 cent. Notes et fréquences pour guitare, basse et ukulélé, et pourquoi une corde se désaccorde.
 short: Posez le téléphone près de l'instrument, jouez une corde à la fois et tournez la mécanique jusqu'à lire la bonne note à 0 cent. Terminez toujours en tendant la corde, jamais en la détendant. L'accordage standard de la guitare, depuis la corde la plus grosse, est mi la ré sol si mi.
 # Les notes et leurs fréquences
 Ces valeurs sont données pour un la à 440 Hz, la référence la plus courante.
@@ -86,8 +86,8 @@ Prenez 440 Hz pour jouer avec d'autres ou sur la plupart des enregistrements. Un
 C'est en général un défaut de justesse. Voici [comment la vérifier à la 12e case](guide-check-guitar-intonation.html).
 == es
 title: Cómo afinar la guitarra, el bajo o el ukelele con el móvil
-seo: Cómo afinar la guitarra con el móvil (notas, Hz y cents)
-desc: Afinación estándar de guitarra, bajo y ukelele, con la frecuencia de cada cuerda. Qué son los cents y por qué se vuelve a desafinar una cuerda.
+seo: Afinar la guitarra con el móvil: Mi La Re Sol Si Mi
+desc: Toca una cuerda cada vez hasta ver su nota a 0 cents. Notas y frecuencias de guitarra, bajo y ukelele, y por qué una cuerda se desafina.
 short: Acerca el móvil al instrumento, toca las cuerdas de una en una y gira la clavija hasta que el afinador marque la nota correcta a 0 cents. Termina siempre de afinar tensando la cuerda, nunca aflojándola. La afinación estándar de la guitarra, desde la cuerda más gruesa, es Mi La Re Sol Si Mi.
 # Las notas y sus frecuencias
 Estos valores corresponden a La = 440 Hz, la referencia más habitual.
@@ -125,8 +125,8 @@ Las cuerdas nuevas se estiran durante unos días y la madera se mueve con los ca
 Usa 440 Hz para tocar con otras personas o acompañar la mayoría de las grabaciones. Otra referencia solo sirve si todo el mundo usa la misma.
 == de
 title: Gitarre, Bass oder Ukulele mit dem Handy stimmen
-seo: Gitarre mit dem Handy stimmen – Töne, Hz und Cent
-desc: Standardstimmung für Gitarre, Bass und Ukulele mit den Frequenzen aller Saiten. Was Cent bedeuten und warum sich eine Saite wieder verstimmt.
+seo: Gitarre mit dem Handy stimmen: E A D G H E
+desc: Spiel jede Saite einzeln, bis ihr Ton bei 0 Cent steht. Töne und Frequenzen für Gitarre, Bass und Ukulele, und warum Saiten sich verstimmen.
 short: Leg das Handy neben dein Instrument. Spiel jede Saite einzeln an und dreh am Wirbel, bis das Stimmgerät den richtigen Ton bei 0 Cent anzeigt. Beim letzten Dreh am Wirbel solltest du die Saite immer spannen und nie lockern. In der Standardstimmung der Gitarre heißen die Töne von der dicksten Saite aus E A D G H E.
 # Die Töne und ihre Frequenzen
 Diese Werte gelten für den üblichen Kammerton A = 440 Hz.
@@ -164,8 +164,8 @@ Neue Saiten dehnen sich ein paar Tage lang. Bei Änderungen der Temperatur oder 
 Nimm 440 Hz, wenn du mit anderen oder zu den meisten Aufnahmen spielst. Ein anderer Kammerton ist nur sinnvoll, wenn alle denselben verwenden.
 == pt
 title: Como afinar violão, baixo ou ukulele pelo celular
-seo: Como afinar o violão pelo celular usando notas, Hz e cents
-desc: Veja a afinação padrão do violão, do baixo e do ukulele, a frequência de cada corda, o que são cents e por que uma corda volta a desafinar.
+seo: Afinar o violão pelo celular: E A D G B E
+desc: Toque uma corda por vez até ver a nota em 0 cents. Notas e frequências de violão, baixo e ukulele, e por que uma corda desafina.
 short: Aproxime o celular do instrumento, toque uma corda por vez e gire a tarraxa até o afinador mostrar a nota certa em 0 cents. Termine sempre apertando a corda, nunca afrouxando. A afinação padrão do violão, da corda mais grossa para a mais fina, é E A D G B E.
 # As notas e suas frequências
 Estes valores usam A = 440 Hz, a referência mais comum.
@@ -203,8 +203,8 @@ Cordas novas esticam por alguns dias, e mudanças de temperatura ou umidade faze
 Use 440 Hz para tocar com outras pessoas ou acompanhar a maioria das gravações. Outra referência só é útil se todos usarem a mesma.
 == it
 title: Come accordare chitarra, basso o ukulele con il telefono
-seo: Accordare la chitarra con il telefono, note, Hz e cent
-desc: L’accordatura standard di chitarra, basso e ukulele, le frequenze delle corde, cosa sono i cent e perché una corda si scorda di nuovo.
+seo: Accordare la chitarra col telefono: Mi La Re Sol Si Mi
+desc: Suona una corda alla volta finché vedi la sua nota a 0 cent. Note e frequenze di chitarra, basso e ukulele, e perché una corda si scorda.
 short: Metti il telefono vicino allo strumento, suona una corda alla volta e gira la chiavetta finché l’accordatore non indica la nota giusta a 0 cent. Arriva sempre alla nota tendendo la corda, mai allentandola. L’accordatura standard della chitarra, a partire dalla corda più grossa, è Mi La Re Sol Si Mi.
 # Le note e le loro frequenze
 Questi valori si riferiscono al La a 440 Hz, il riferimento più comune.
@@ -242,8 +242,8 @@ Le corde nuove si allungano per qualche giorno e il legno si muove al variare de
 Usa 440 Hz per suonare con altri o insieme alla maggior parte delle registrazioni. Un riferimento diverso è utile solo se lo usano tutti.
 == ja
 title: スマホでギター・ベース・ウクレレをチューニングする方法
-seo: スマホでギターをチューニング｜各弦の音名・周波数とセント
-desc: ギター、ベース、ウクレレのレギュラーチューニングと各弦の周波数を一覧で紹介します。セントの意味や、合わせたばかりの弦がまた狂う理由も解説します。
+seo: スマホでギターをチューニング：E A D G B E
+desc: 弦を1本ずつ鳴らし、目標の音が0セントになるまで合わせます。ギター・ベース・ウクレレの音名と周波数、狂う理由も紹介します。
 short: スマホを楽器の近くに置き、弦を1本ずつ鳴らします。チューナーに目標の音名が表示され、0セントになるまでペグを回します。最後の微調整では弦を緩めず、必ず締める方向に回して合わせます。ギターのレギュラーチューニングは太い弦から順にE A D G B Eです。
 # 各弦の音名と周波数
 最も一般的な基準音、A = 440 Hzでの値です。
@@ -281,8 +281,8 @@ PrismPitchはギター、ベース、ウクレレ、バイオリンの各モー�
 ほかの人と演奏するときや、一般的な録音に合わせて弾くときは440 Hzを使います。別の基準音を使う意味があるのは、全員が同じ基準に合わせる場合だけです。
 == ar
 title: ضبط أوتار الغيتار أو الباس أو اليوكليلي بالهاتف
-seo: كيف تضبط أوتار الغيتار بالهاتف؟ النغمات والهرتز والسنت
-desc: تعرّف على الضبط القياسي للغيتار والباس واليوكليلي وتردد كل وتر، وما تعنيه وحدة السنت، ولماذا يختل ضبط الوتر من جديد.
+seo: ضبط الغيتار بالهاتف: E A D G B E
+desc: اعزف وتراً واحداً كل مرة حتى تظهر نغمته عند 0 سنت. نغمات وترددات الغيتار والباس واليوكليلي، ولماذا يختل الضبط.
 short: ضع الهاتف قرب الآلة واعزف على وتر واحد في كل مرة. أدر مفتاح الضبط حتى يعرض الموالف النغمة المطلوبة عند 0 سنت. اجعل آخر حركة دائما شدّ الوتر، ولا تُنهِ الضبط بإرخائه. الضبط القياسي للغيتار بدءا من أسمك وتر هو E A D G B E.
 # النغمات وتردداتها
 تعتمد هذه القيم على التردد المرجعي الأكثر شيوعا، وهو A = 440 Hz.
@@ -320,8 +320,8 @@ PrismPitch موالف كروماتي يضم أوضاعا للغيتار والب
 استخدم 440 Hz للعزف مع الآخرين أو مع معظم التسجيلات. لا يفيد اختيار تردد مرجعي آخر إلا إذا استخدمه الجميع.
 == nl
 title: Je gitaar, basgitaar of ukelele stemmen met je telefoon
-seo: Gitaar stemmen met je telefoon in Hz en cents
-desc: De standaardstemming voor gitaar, basgitaar en ukelele met de frequentie per snaar. Wat zijn cents en waarom raakt een snaar weer ontstemd?
+seo: Gitaar stemmen met je telefoon: E A D G B E
+desc: Sla één snaar tegelijk aan tot de noot op 0 cents staat. Noten en frequenties voor gitaar, bas en ukelele, en waarom snaren ontstemmen.
 short: Leg je telefoon dicht bij je instrument. Sla één snaar tegelijk aan en draai aan de stemknop tot het stemapparaat de juiste noot aangeeft met een afwijking van 0 cents. Zorg dat je de snaar bij de laatste draai altijd strakker zet en nooit losser. De standaardstemming van een gitaar is vanaf de dikste snaar E A D G B E.
 # De noten en hun frequenties
 Deze waarden gelden voor A = 440 Hz, de meest gebruikte referentietoon.
@@ -359,8 +359,8 @@ Nieuwe snaren rekken een paar dagen uit. Het hout werkt door veranderingen in te
 Gebruik 440 Hz als je met anderen speelt of met de meeste opnamen wilt meespelen. Een andere referentietoon heeft alleen zin als iedereen diezelfde toon gebruikt.
 == pl
 title: Jak nastroić gitarę, bas lub ukulele telefonem?
-seo: Jak nastroić gitarę telefonem? Dźwięki, Hz i centy
-desc: Standardowy strój gitary, basu i ukulele oraz częstotliwości poszczególnych strun. Co oznaczają centy i dlaczego struna znów się rozstraja?
+seo: Strojenie gitary telefonem: E A D G H E
+desc: Graj po jednej strunie, aż stroik pokaże dźwięk i 0 centów. Dźwięki i częstotliwości gitary, basu i ukulele oraz powody rozstrajania.
 short: Połóż telefon blisko instrumentu. Szarpnij jedną strunę i obracaj kluczem, aż stroik pokaże właściwy dźwięk i 0 centów. Powtórz to z każdą struną. Strojenie zawsze kończ naciąganiem struny, nigdy jej luzowaniem. Standardowy strój gitary od najgrubszej struny to E A D G H E.
 # Dźwięki i ich częstotliwości
 Podane wartości dotyczą najczęściej stosowanego stroju odniesienia A = 440 Hz.
@@ -398,8 +398,8 @@ Nowe struny rozciągają się przez kilka dni, a drewno pracuje pod wpływem zmi
 Wybierz 440 Hz, jeśli grasz z innymi lub z większością nagrań. Inna częstotliwość odniesienia ma sens tylko wtedy, gdy wszyscy używają tej samej.
 == ru
 title: Как настроить гитару, бас-гитару или укулеле с помощью телефона
-seo: Как настроить гитару на телефоне — ноты, герцы и центы
-desc: Стандартный строй гитары, бас-гитары и укулеле, частоты всех струн. Что означают центы на тюнере и почему струны снова расстраиваются.
+seo: Настроить гитару телефоном: E A D G B E
+desc: Играйте по одной струне, пока нота не встанет на 0 центов. Ноты и частоты гитары, баса и укулеле и почему струны расстраиваются.
 short: Положите телефон рядом с инструментом. Извлекайте звук из каждой струны по очереди и поворачивайте колок, пока тюнер не покажет нужную ноту с отклонением 0 центов. Последним движением колка всегда подтягивайте струну и никогда не ослабляйте её. Стандартный строй гитары от самой толстой струны — E A D G B E.
 # Ноты и их частоты
 За основу взята самая распространённая опорная частота A = 440 Гц.
@@ -437,8 +437,8 @@ PrismPitch — хроматический тюнер с режимами для 
 Для игры с другими музыкантами или под большинство записей выбирайте 440 Гц. Другая опорная частота имеет смысл, только если все пользуются ею.
 == tr
 title: Telefonla gitar, bas gitar veya ukulele nasıl akort edilir?
-seo: Telefonla gitar akordu nasıl yapılır? Notalar, Hz ve sent
-desc: Gitar, bas gitar ve ukulele için standart akort, her telin frekansı, sentin anlamı ve bir telin akordunun neden yeniden bozulduğu.
+seo: Telefonla gitar akordu: E A D G B E
+desc: Her seferinde tek tel çalın, notası 0 sentte görünene kadar ayarlayın. Gitar, bas ve ukulele frekansları ve akordun neden bozulduğu.
 short: Telefonu enstrümanın yakınına koyun. Her seferinde tek bir tel çalın ve akort aleti doğru notayı 0 sentte gösterene kadar burguyu çevirin. Akordu her zaman teli gererek bitirin, gevşeterek değil. Gitarın standart akordu en kalın telden başlayarak E A D G B E şeklindedir.
 # Notalar ve frekansları
 Bu değerler en yaygın referans olan A = 440 Hz içindir.
@@ -476,8 +476,8 @@ Yeni teller birkaç gün boyunca esner, sıcaklık ve nem de ahşabı oynatır. 
 Başkalarıyla veya çoğu kayıtla birlikte çalmak için 440 Hz kullanın. Başka bir referans yalnızca herkes aynısını kullanıyorsa işe yarar.
 == id
 title: Cara menyetem gitar, bas, atau ukulele dengan HP
-seo: Cara menyetem gitar dengan HP, dari nada dan Hz hingga cent
-desc: Kenali setelan standar gitar, bas, dan ukulele, frekuensi tiap senar, arti satuan cent, dan penyebab senar kembali fals setelah disetem.
+seo: Cara stem gitar pakai HP: E A D G B E
+desc: Petik satu senar demi satu sampai nadanya tampil pada 0 cent. Nada dan frekuensi gitar, bas, ukulele, serta penyebab senar fals.
 short: Letakkan ponsel di dekat alat musik Anda. Petik senar satu per satu dan putar pasak penyetem sampai tuner menunjukkan nada yang tepat pada 0 cent. Selalu akhiri dengan mengencangkan senar, jangan mengendurkannya. Urutan nada gitar dengan setelan standar dari senar paling tebal adalah E A D G B E.
 # Nada dan frekuensinya
 Angka di bawah ini menggunakan acuan yang paling umum, yaitu A = 440 Hz.
@@ -515,8 +515,8 @@ Senar baru terus meregang selama beberapa hari. Perubahan suhu atau kelembapan j
 Gunakan 440 Hz untuk bermain bersama orang lain atau mengikuti sebagian besar rekaman. Acuan lain hanya berguna jika semua pemain memakai acuan yang sama.
 == ko
 title: 휴대폰으로 기타, 베이스, 우쿨렐레 튜닝하는 법
-seo: 휴대폰으로 기타 튜닝하는 법, 음이름과 Hz, 센트
-desc: 기타, 베이스, 우쿨렐레의 표준 튜닝과 줄마다 다른 주파수, 센트의 뜻, 맞춘 줄이 다시 풀리는 이유를 알아보세요.
+seo: 휴대폰으로 기타 튜닝: E A D G B E
+desc: 한 번에 한 줄씩 퉁겨 음이 0센트가 될 때까지 맞추세요. 기타, 베이스, 우쿨렐레의 음과 주파수, 줄이 풀리는 이유도 알려드려요.
 short: 휴대폰을 악기 가까이에 두고 한 번에 한 줄씩 퉁기세요. 튜너에 맞는 음이 0센트로 표시될 때까지 줄감개를 돌리세요. 마지막에는 항상 줄을 조이면서 맞추고, 풀면서 끝내지 마세요. 기타의 표준 튜닝은 가장 굵은 줄부터 E A D G B E예요.
 # 음이름과 주파수
 가장 널리 쓰는 기준인 A = 440 Hz로 계산한 값이에요.
@@ -554,8 +554,8 @@ PrismPitch는 기타, 베이스, 우쿨렐레, 바이올린 모드가 있는 크
 다른 사람과 함께 연주하거나 대부분의 음원에 맞춰 연주하려면 440 Hz를 쓰세요. 다른 기준음은 모두가 같은 기준을 쓸 때만 의미가 있어요.
 == zh
 title: 怎么用手机给吉他、贝斯或尤克里里调音？
-seo: 手机怎么给吉他调音？标准音、频率和音分详解
-desc: 吉他、贝斯和尤克里里怎么按标准定弦调音？每根弦的频率是多少？音分是什么意思？为什么刚调准的弦又跑音了？
+seo: 用手机给吉他调音：E A D G B E
+desc: 每次拨一根弦，直到音名显示且偏差为 0 音分。附吉他、贝斯、尤克里里的音名与频率，以及跑音的原因。
 short: 把手机放在乐器旁边，每次只拨 1 根弦。转动弦钮，直到调音器显示正确的音名，偏差为 0 音分。最后一下要往拧紧的方向调，别往松的方向调。吉他的标准定弦从最粗的弦开始依次是 E A D G B E。
 # 各弦的音名和频率
 下表采用最常用的标准音 A = 440 Hz。
