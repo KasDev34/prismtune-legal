@@ -312,7 +312,7 @@ def main():
     for p, n, _, ios, android in studio.APPS_LIST:
         txt.append(f"- [{n}]({B.url('en', p)}): {B.META[p]['en'][1]}" + (" iPhone: coming soon" if studio.fiche(p).get("bientot") else f" App Store: https://apps.apple.com/app/{ios}") + (f" Google Play: https://play.google.com/store/apps/details?id={android}" if android else " Android: in testing"))
     txt += ["", "## Guides"] + [f"- [{g['en']['title']}]({B.url('en', g['slug'])}): {g['en']['desc']}" for g in tous] + [f"- [{metas[p]('en')[0]}]({B.url('en', p)}): {metas[p]('en')[1]}" for p in ("visualizers", "glossary")]
-    txt += ["", "## Free tools", *[f"- [{studio.t('nav.' + p, 'en')}]({B.url('en', p)})" for p in studio.TOOLS], "", "## Contact", "- contact@prismtunestudio.com"]
+    txt += ["", "## Free tools", *[f"- [{studio.t('nav.' + p, 'en')}]({B.url('en', p)})" for p in studio.TOOLS], "", "## Contact", "- Help and support: support@prismtunestudio.com", "- Press: press@prismtunestudio.com", "- Partnerships: partners@prismtunestudio.com", "- Anything else: contact@prismtunestudio.com"]
     open(os.path.join(B.OUTPUT, "llms.txt"), "w", encoding="utf-8").write("\n".join(txt) + "\n")
     introuvable()
     dates()

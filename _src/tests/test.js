@@ -32,4 +32,12 @@ let essais = 0;
   }
 });
 assert.strictEqual(essais, 15 * 24 * 121);
+// Aide et contact : la page d'accueil, dans chaque langue, ne propose que l'adresse d'aide.
+['', 'fr/', 'es/', 'de/', 'it/', 'pt/', 'ar/', 'nl/', 'pl/', 'ru/', 'tr/', 'id/', 'ja/', 'ko/', 'zh/'].forEach(d => {
+  const page = lire(d + 'index.html');
+  ['faq', 'contact'].forEach(id => {
+    const bloc = page.split('<section id="' + id + '"')[1].split('</section>')[0];
+    assert.deepStrictEqual([...new Set(bloc.match(/[a-z]+@prismtunestudio\.com/g))], ['support@prismtunestudio.com']);
+  });
+});
 console.log('Calculs : tout est bon.');

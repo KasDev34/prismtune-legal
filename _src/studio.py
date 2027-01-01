@@ -99,6 +99,7 @@ def footer(page, lang):
     links = lambda items: "".join(f'<li><a href="{h}">{e(k, lang)}</a></li>' for h, k in items)
     guides = f'<li><a href="guides.html">{GUIDE_NOM.get(lang, "Guides")}</a></li>' if lang in GUIDE_LANGS else ""
     policies = "".join(f'<li><a href="{fiche(p)["politique"]}.html">{n}</a></li>' for p, n, *_ in APPS_LIST)
+    adresse = ("press" if page == "press" else "support") + "@prismtunestudio.com"  # journalistes : press@ ; partout ailleurs : l'aide
     return f'''<footer>
     <div class="foot">
       <div class="who">
@@ -112,7 +113,7 @@ def footer(page, lang):
       <div><h2>{e("foot.studio", lang)}</h2><ul>{links([("news.html", "nav.news"), ("videos.html", "nav.videos"), ("press.html", "nav.press")])}{guides}{links([("./#contact", "nav.contact")])}</ul></div>
       <div><h2>{e("foot.privacy", lang)}</h2><ul>{policies}</ul></div>
     </div>
-    <p class="mentions"><a href="mailto:contact@prismtunestudio.com">contact@prismtunestudio.com</a><br>{e("foot.hosting", lang)}<br>© 2026 PrismTune Studio. {e("foot.marks", lang)}</p>
+    <p class="mentions"><a href="mailto:{adresse}">{adresse}</a><br>{e("foot.hosting", lang)}<br>© 2026 PrismTune Studio. {e("foot.marks", lang)}</p>
   </footer>'''
 
 
