@@ -1,5 +1,5 @@
 app: prismencore
-related: prismencore
+related: guide-sing-in-tune-with-a-tuner guide-find-your-vocal-range guide-which-key-should-i-sing-in guide-practice-with-a-metronome
 date: 2027-01-01
 cree: 2026-12-27
 == en

@@ -1,5 +1,6 @@
 app: prismpractice
-related: guide-slow-down-a-song
+related: guide-speed-up-a-hard-passage guide-slow-down-a-song guide-learn-a-song-by-ear guide-best-apps-slow-down-music
+tool: slowdown
 date: 2026-12-28
 cree: 2026-12-27
 == en

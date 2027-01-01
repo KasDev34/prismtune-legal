@@ -1,5 +1,5 @@
 app: prismpractice
-related: guide-change-the-key-of-a-song
+related: guide-change-the-key-of-a-song guide-capo-chart guide-find-the-key-of-a-song-by-ear guide-note-frequency-chart
 date: 2027-01-01
 cree: 2027-01-01
 vue: hauteur

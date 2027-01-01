@@ -40,4 +40,23 @@ assert.strictEqual(essais, 15 * 24 * 121);
     assert.deepStrictEqual([...new Set(bloc.match(/[a-z]+@prismtunestudio\.com/g))], ['support@prismtunestudio.com']);
   });
 });
+// Bas des guides : « À lire ensuite ». Liens vers des guides présents, jamais vers soi, chacun cité au moins 3 fois, tous dans guides.html.
+const noms = page => [...new Set(page.match(/href="(?:\.\.\/)?guide-[\w-]+\.html/g).map(h => h.replace(/^href="(\.\.\/)?|\.html$/g, '')))];
+const tousGuides = noms(lire('guides.html').split('<main>')[1].split('</main>')[0]);
+assert.strictEqual(tousGuides.length >= 38, true);
+['', 'fr/', 'es/', 'de/', 'it/', 'pt/', 'ar/', 'nl/', 'pl/', 'ru/', 'tr/', 'id/', 'ja/', 'ko/', 'zh/'].forEach(d => {
+  const liste = noms(lire(d + 'guides.html').split('<main>')[1].split('</main>')[0]);
+  assert.deepStrictEqual(tousGuides.filter(g => !liste.includes(g)), []);
+  const cite = {};
+  liste.forEach(g => {
+    const bas = lire(d + g + '.html').split('<section class="suite"')[1].split('</section>')[0];
+    const lies = bas.split('<div class="a-cote">')[0].match(/href="(?:\.\.\/)?guide-[\w-]+\.html/g).map(h => h.replace(/^href="(\.\.\/)?|\.html$/g, ''));
+    assert.strictEqual(lies.length >= 3 && lies.length <= 4 && new Set(lies).size === lies.length, true);
+    assert.deepStrictEqual(lies.filter(x => x === g || !liste.includes(x)), []);
+    assert.strictEqual(bas.split('href="guides.html"').length, 2);
+    assert.strictEqual(bas.includes(String(liste.length)), true);
+    lies.forEach(x => { cite[x] = (cite[x] || 0) + 1; });
+  });
+  assert.deepStrictEqual(liste.filter(g => !(cite[g] >= 3)), []);
+});
 console.log('Calculs : tout est bon.');

@@ -1,5 +1,6 @@
 app: prismpractice
-related: guide-slow-down-a-song
+related: guide-slow-down-a-song guide-loop-part-of-a-song guide-why-slowed-music-sounds-strange guide-speed-up-a-hard-passage
+tool: slowdown
 date: 2026-12-28
 cree: 2026-12-25
 == en

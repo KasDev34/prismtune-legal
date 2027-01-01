@@ -1,5 +1,6 @@
 app: prismpractice
-related: guide-slow-down-a-song
+related: guide-slow-down-a-song guide-best-apps-slow-down-music guide-loop-part-of-a-song guide-why-you-still-hear-the-vocals
+tool: slowdown
 date: 2027-01-01
 cree: 2027-01-01
 vue: 2

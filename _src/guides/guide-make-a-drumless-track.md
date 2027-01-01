@@ -1,5 +1,6 @@
 app: prismpractice
-related: guide-loop-part-of-a-song
+related: guide-practice-with-a-metronome guide-remove-vocals-from-a-song guide-speed-up-a-hard-passage guide-why-you-still-hear-the-vocals
+tool: slowdown
 date: 2026-12-28
 cree: 2026-12-28
 vue: 3

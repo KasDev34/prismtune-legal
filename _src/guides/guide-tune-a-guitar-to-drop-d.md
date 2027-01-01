@@ -1,5 +1,6 @@
 app: prismpitch
-related: guide-tune-a-guitar
+related: guide-guitar-tunings-chart guide-tune-a-guitar guide-check-guitar-intonation guide-capo-chart
+tool: tuner
 date: 2026-12-28
 cree: 2026-12-27
 == en

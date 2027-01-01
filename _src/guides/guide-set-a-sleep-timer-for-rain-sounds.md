@@ -1,5 +1,5 @@
 app: prismflow
-related: guide-brown-white-pink-noise
+related: guide-brown-white-pink-noise guide-follow-a-breathing-timer guide-use-a-pomodoro-timer
 date: 2026-12-28
 cree: 2026-12-27
 == en

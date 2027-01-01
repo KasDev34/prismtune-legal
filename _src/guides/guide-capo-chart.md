@@ -1,5 +1,6 @@
 app: prismpractice
-related: guide-find-the-chords-of-a-song
+related: guide-find-the-chords-of-a-song guide-change-the-key-of-a-song guide-find-the-key-of-a-song-by-ear guide-which-key-should-i-sing-in
+tool: tuner
 date: 2027-01-01
 cree: 2027-01-01
 vue: 4

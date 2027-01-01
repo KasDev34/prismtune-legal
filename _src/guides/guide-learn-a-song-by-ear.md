@@ -1,5 +1,6 @@
 app: prismpractice
-related: guide-slow-down-a-song
+related: guide-slow-down-a-song guide-loop-part-of-a-song guide-find-the-chords-of-a-song guide-find-the-key-of-a-song-by-ear
+tool: slowdown
 date: 2026-12-28
 vue: 3
 == en

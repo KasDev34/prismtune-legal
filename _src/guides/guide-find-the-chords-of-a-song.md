@@ -1,5 +1,6 @@
 app: prismpractice
-related: guide-learn-a-song-by-ear
+related: guide-find-the-key-of-a-song-by-ear guide-learn-a-song-by-ear guide-capo-chart guide-isolate-the-bass-in-a-song
+tool: slowdown
 date: 2026-12-26
 vue: 4
 == en

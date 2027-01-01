@@ -1,5 +1,6 @@
 app: prismpitch
-related: guide-practice-with-a-metronome
+related: guide-practice-with-a-metronome guide-count-5-4-and-7-8 guide-find-the-bpm-of-a-song guide-bpm-to-milliseconds-and-tempo-words
+tool: metronome
 date: 2026-12-28
 cree: 2026-12-28
 vue: 3

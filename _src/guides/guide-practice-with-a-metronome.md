@@ -1,5 +1,6 @@
 app: prismpitch
-related: metronome
+related: guide-speed-up-a-hard-passage guide-practice-6-8-with-a-metronome guide-count-5-4-and-7-8 guide-make-a-drumless-track
+tool: metronome
 date: 2026-12-26
 == en
 title: Practise with a metronome without rushing

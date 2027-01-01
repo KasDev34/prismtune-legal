@@ -1,5 +1,6 @@
 app: prismpractice
-related: metronome
+related: guide-practice-with-a-metronome guide-bpm-to-milliseconds-and-tempo-words guide-speed-up-a-hard-passage guide-practice-6-8-with-a-metronome
+tool: metronome
 date: 2026-12-28
 cree: 2026-12-27
 vue: 2

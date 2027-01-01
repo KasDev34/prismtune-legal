@@ -1,5 +1,5 @@
 app: prismpractice
-related: guide-find-the-chords-of-a-song
+related: guide-which-key-should-i-sing-in guide-transposing-instruments guide-capo-chart guide-find-the-key-of-a-song-by-ear
 date: 2026-12-26
 vue: hauteur
 == en

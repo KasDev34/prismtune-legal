@@ -1,5 +1,6 @@
 app: prismpractice
-related: guide-remove-vocals-from-a-song
+related: guide-find-the-chords-of-a-song guide-learn-a-song-by-ear guide-slow-down-a-song guide-remove-vocals-from-a-song
+tool: slowdown
 date: 2026-12-28
 vue: son
 == en

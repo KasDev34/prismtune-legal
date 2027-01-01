@@ -1,5 +1,6 @@
 app: prismpitch
-related: guide-tune-a-guitar
+related: guide-tune-a-guitar guide-guitar-tunings-chart guide-tune-a-guitar-to-drop-d guide-note-frequency-chart
+tool: tuner
 date: 2026-12-28
 cree: 2026-12-28
 == en

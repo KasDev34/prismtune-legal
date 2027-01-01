@@ -1,5 +1,6 @@
 app: prismpractice
-related: guide-find-the-bpm-of-a-song
+related: guide-find-the-bpm-of-a-song guide-practice-with-a-metronome guide-practice-6-8-with-a-metronome guide-count-5-4-and-7-8
+tool: metronome
 date: 2027-01-01
 cree: 2027-01-01
 == en

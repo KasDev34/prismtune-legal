@@ -1,5 +1,5 @@
 app: prismtune
-related: guide-offline-music-visualizer
+related: guide-offline-music-visualizer guide-mp3-or-flac-blind-test guide-set-a-music-equalizer guide-how-a-music-visualizer-works
 date: 2026-12-28
 cree: 2026-12-27
 == en

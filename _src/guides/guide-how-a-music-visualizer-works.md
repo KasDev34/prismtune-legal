@@ -1,5 +1,5 @@
 app: prismtune
-related: guide-offline-music-visualizer
+related: guide-offline-music-visualizer guide-set-a-music-equalizer guide-mp3-or-flac-blind-test guide-play-mp3-flac-from-iphone-files
 date: 2027-01-01
 cree: 2027-01-01
 todo: es, de, it, pt, ar, nl, pl, ru, tr, id, ja, ko, zh

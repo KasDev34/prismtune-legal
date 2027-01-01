@@ -3,7 +3,7 @@ Un guide n'est publié que dans les langues qu'il contient : on peut l'écrire e
 guides.html = centre d'aide rangé par app, avec recherche ; visualizers.html (visualizers.json, 15 langues) et glossary.html (glossaire.md) sont faits ici aussi.
 Usage (après build.py) : python3 -I _src/guides.py   → pages guide-*.html, guides.html, fr/…, sitemap.xml et llms.txt.
 Outil dans un guide : une ligne « @outil nom » dans une section ; script outils-nom.js, textes dans mots/<langue>.json.
-Format : « app: », « related: », puis « == langue » avec title, seo, desc, short, « # section », « - **mot** texte », « | tableau | », « ? question ».
+Format : « app: », « related: » (guides à lire ensuite, dans l'ordre ; le premier s'affiche en grand), « tool: » (outil gratuit, facultatif : tuner, metronome ou slowdown), puis « == langue » avec title, seo, desc, short, « # section », « - **mot** texte », « | tableau | », « ? question ».
 """
 import datetime, glob, hashlib, html, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -13,28 +13,28 @@ import tableaux  # noqa: E402
 
 DATE = "2026-12-25"
 LANGS = studio.GUIDE_LANGS
-UI = {"en": {"h": "Guides", "sub": "Clear answers about music, practice, tuning and calm sounds.", "short": "The short answer", "faq": "Questions", "more": "Other guides", "get": "Try {}",
+UI = {"en": {"h": "Guides", "sub": "Clear answers about music, practice, tuning and calm sounds.", "short": "The short answer", "faq": "Questions", "get": "Try {}",
              "free": "Free, no account, no ads.", "by": "Written by PrismTune Studio, the makers of {}. Updated {}.", "seo": "Guides: music, practice, tuning, calm sounds – PrismTune Studio"},
-      "fr": {"h": "Guides", "sub": "Des réponses claires sur la musique, le travail d'un morceau, l'accordage et les sons calmes.", "short": "La réponse courte", "faq": "Questions", "more": "Les autres guides", "get": "Essayer {}",
+      "fr": {"h": "Guides", "sub": "Des réponses claires sur la musique, le travail d'un morceau, l'accordage et les sons calmes.", "short": "La réponse courte", "faq": "Questions", "get": "Essayer {}",
              "free": "Gratuit, sans compte, sans publicité.", "by": "Écrit par PrismTune Studio, qui fabrique {}. Mis à jour le {}.", "seo": "Guides : musique, travail, accordage, sons calmes – PrismTune Studio"},
-      "es": {"h": "Guías", "sub": "Respuestas claras sobre música, práctica, afinación y sonidos tranquilos.", "short": "La respuesta corta", "faq": "Preguntas", "more": "Otras guías", "get": "Prueba {}",
+      "es": {"h": "Guías", "sub": "Respuestas claras sobre música, práctica, afinación y sonidos tranquilos.", "short": "La respuesta corta", "faq": "Preguntas", "get": "Prueba {}",
              "free": "Gratis, sin cuenta y sin anuncios.", "by": "Escrito por PrismTune Studio, creador de {}. Actualizado el {}.", "seo": "Guías: música, práctica, afinación y sonidos – PrismTune Studio"},
-      "de": {"h": "Ratgeber", "sub": "Klare Antworten rund um Musik, Üben, Stimmen und ruhige Klänge.", "short": "Kurz gesagt", "faq": "Fragen", "more": "Weitere Ratgeber", "get": "{} ausprobieren",
+      "de": {"h": "Ratgeber", "sub": "Klare Antworten rund um Musik, Üben, Stimmen und ruhige Klänge.", "short": "Kurz gesagt", "faq": "Fragen", "get": "{} ausprobieren",
              "free": "Kostenlos, ohne Konto, ohne Werbung.", "by": "Von PrismTune Studio, den Machern von {}. Aktualisiert am {}.", "seo": "Ratgeber: Musik, Üben, Stimmen, Klänge – PrismTune Studio"},
-      "it": {"h": "Guide", "sub": "Risposte chiare su musica, studio, accordatura e suoni rilassanti.", "short": "La risposta breve", "faq": "Domande", "more": "Altre guide", "get": "Prova {}",
+      "it": {"h": "Guide", "sub": "Risposte chiare su musica, studio, accordatura e suoni rilassanti.", "short": "La risposta breve", "faq": "Domande", "get": "Prova {}",
              "free": "Gratis, senza account, senza pubblicità.", "by": "Scritto da PrismTune Studio, che realizza {}. Aggiornato il {}.", "seo": "Guide: musica, studio, accordatura, suoni – PrismTune Studio"},
-      "pt": {"h": "Guias", "sub": "Respostas claras sobre música, estudo, afinação e sons calmos.", "short": "A resposta curta", "faq": "Perguntas", "more": "Outros guias", "get": "Experimente o {}",
+      "pt": {"h": "Guias", "sub": "Respostas claras sobre música, estudo, afinação e sons calmos.", "short": "A resposta curta", "faq": "Perguntas", "get": "Experimente o {}",
              "free": "Grátis, sem conta, sem anúncios.", "by": "Escrito pelo PrismTune Studio, criador do {}. Atualizado em {}.", "seo": "Guias: música, estudo, afinação e sons – PrismTune Studio"},
-      "ja": {"h": "ガイド", "sub": "音楽、練習、チューニング、静かな音についての、わかりやすい答え。", "short": "結論", "faq": "よくある質問", "more": "ほかのガイド", "get": "{}を試す",
+      "ja": {"h": "ガイド", "sub": "音楽、練習、チューニング、静かな音についての、わかりやすい答え。", "short": "結論", "faq": "よくある質問", "get": "{}を試す",
              "free": "無料。アカウントも広告もありません。", "by": "執筆：PrismTune Studio（{}の開発元）。更新日：{}", "seo": "ガイド：音楽・練習・チューニング・静かな音 – PrismTune Studio"},
-      "ar": {"h": "الأدلة", "sub": "إجابات واضحة عن الموسيقى والتدريب والدوزان والأصوات الهادئة.", "short": "الإجابة المختصرة", "faq": "أسئلة", "more": "أدلة أخرى", "get": "جرّب {}", "free": "مجاني، بلا حساب وبلا إعلانات.", "by": "بقلم PrismTune Studio، مطوّر {}. آخر تحديث: {}.", "seo": "أدلة: الموسيقى والتدريب والدوزان – PrismTune Studio"},
-      "nl": {"h": "Gidsen", "sub": "Heldere antwoorden over muziek, oefenen, stemmen en rustige geluiden.", "short": "Het korte antwoord", "faq": "Vragen", "more": "Andere gidsen", "get": "Probeer {}", "free": "Gratis, zonder account, zonder reclame.", "by": "Geschreven door PrismTune Studio, de makers van {}. Bijgewerkt op {}.", "seo": "Gidsen: muziek, oefenen, stemmen – PrismTune Studio"},
-      "pl": {"h": "Poradniki", "sub": "Jasne odpowiedzi o muzyce, ćwiczeniu, strojeniu i spokojnych dźwiękach.", "short": "Krótka odpowiedź", "faq": "Pytania", "more": "Inne poradniki", "get": "Wypróbuj {}", "free": "Za darmo, bez konta, bez reklam.", "by": "Autor: PrismTune Studio, twórcy {}. Aktualizacja: {}.", "seo": "Poradniki: muzyka, ćwiczenie, strojenie – PrismTune Studio"},
-      "ru": {"h": "Руководства", "sub": "Понятные ответы о музыке, занятиях, настройке и спокойных звуках.", "short": "Коротко", "faq": "Вопросы", "more": "Другие руководства", "get": "Попробуйте {}", "free": "Бесплатно, без аккаунта и рекламы.", "by": "Автор: PrismTune Studio, разработчик {}. Обновлено {}.", "seo": "Руководства: музыка, занятия, настройка – PrismTune Studio"},
-      "tr": {"h": "Rehberler", "sub": "Müzik, çalışma, akort ve sakin sesler hakkında net yanıtlar.", "short": "Kısa yanıt", "faq": "Sorular", "more": "Diğer rehberler", "get": "{} uygulamasını deneyin", "free": "Ücretsiz, hesapsız, reklamsız.", "by": "Yazan: PrismTune Studio, {} geliştiricisi. Güncelleme: {}.", "seo": "Rehberler: müzik, çalışma, akort – PrismTune Studio"},
-      "id": {"h": "Panduan", "sub": "Jawaban jelas tentang musik, latihan, penyeteman, dan suara tenang.", "short": "Jawaban singkat", "faq": "Pertanyaan", "more": "Panduan lainnya", "get": "Coba {}", "free": "Gratis, tanpa akun, tanpa iklan.", "by": "Ditulis oleh PrismTune Studio, pembuat {}. Diperbarui {}.", "seo": "Panduan: musik, latihan, penyeteman – PrismTune Studio"},
-      "ko": {"h": "가이드", "sub": "음악, 연습, 조율, 편안한 소리에 관한 명확한 답변입니다.", "short": "짧은 답변", "faq": "자주 묻는 질문", "more": "다른 가이드", "get": "{} 사용해 보기", "free": "무료이며 계정도 광고도 없습니다.", "by": "작성: PrismTune Studio({} 개발사). 업데이트: {}", "seo": "가이드: 음악, 연습, 조율 – PrismTune Studio"},
-      "zh": {"h": "指南", "sub": "关于音乐、练习、调音和舒缓声音的清晰解答。", "short": "简短回答", "faq": "常见问题", "more": "其他指南", "get": "试试 {}", "free": "免费，无需账号，没有广告。", "by": "作者：PrismTune Studio（{} 的开发者）。更新于 {}", "seo": "指南：音乐、练习、调音 – PrismTune Studio"}}
+      "ar": {"h": "الأدلة", "sub": "إجابات واضحة عن الموسيقى والتدريب والدوزان والأصوات الهادئة.", "short": "الإجابة المختصرة", "faq": "أسئلة", "get": "جرّب {}", "free": "مجاني، بلا حساب وبلا إعلانات.", "by": "بقلم PrismTune Studio، مطوّر {}. آخر تحديث: {}.", "seo": "أدلة: الموسيقى والتدريب والدوزان – PrismTune Studio"},
+      "nl": {"h": "Gidsen", "sub": "Heldere antwoorden over muziek, oefenen, stemmen en rustige geluiden.", "short": "Het korte antwoord", "faq": "Vragen", "get": "Probeer {}", "free": "Gratis, zonder account, zonder reclame.", "by": "Geschreven door PrismTune Studio, de makers van {}. Bijgewerkt op {}.", "seo": "Gidsen: muziek, oefenen, stemmen – PrismTune Studio"},
+      "pl": {"h": "Poradniki", "sub": "Jasne odpowiedzi o muzyce, ćwiczeniu, strojeniu i spokojnych dźwiękach.", "short": "Krótka odpowiedź", "faq": "Pytania", "get": "Wypróbuj {}", "free": "Za darmo, bez konta, bez reklam.", "by": "Autor: PrismTune Studio, twórcy {}. Aktualizacja: {}.", "seo": "Poradniki: muzyka, ćwiczenie, strojenie – PrismTune Studio"},
+      "ru": {"h": "Руководства", "sub": "Понятные ответы о музыке, занятиях, настройке и спокойных звуках.", "short": "Коротко", "faq": "Вопросы", "get": "Попробуйте {}", "free": "Бесплатно, без аккаунта и рекламы.", "by": "Автор: PrismTune Studio, разработчик {}. Обновлено {}.", "seo": "Руководства: музыка, занятия, настройка – PrismTune Studio"},
+      "tr": {"h": "Rehberler", "sub": "Müzik, çalışma, akort ve sakin sesler hakkında net yanıtlar.", "short": "Kısa yanıt", "faq": "Sorular", "get": "{} uygulamasını deneyin", "free": "Ücretsiz, hesapsız, reklamsız.", "by": "Yazan: PrismTune Studio, {} geliştiricisi. Güncelleme: {}.", "seo": "Rehberler: müzik, çalışma, akort – PrismTune Studio"},
+      "id": {"h": "Panduan", "sub": "Jawaban jelas tentang musik, latihan, penyeteman, dan suara tenang.", "short": "Jawaban singkat", "faq": "Pertanyaan", "get": "Coba {}", "free": "Gratis, tanpa akun, tanpa iklan.", "by": "Ditulis oleh PrismTune Studio, pembuat {}. Diperbarui {}.", "seo": "Panduan: musik, latihan, penyeteman – PrismTune Studio"},
+      "ko": {"h": "가이드", "sub": "음악, 연습, 조율, 편안한 소리에 관한 명확한 답변입니다.", "short": "짧은 답변", "faq": "자주 묻는 질문", "get": "{} 사용해 보기", "free": "무료이며 계정도 광고도 없습니다.", "by": "작성: PrismTune Studio({} 개발사). 업데이트: {}", "seo": "가이드: 음악, 연습, 조율 – PrismTune Studio"},
+      "zh": {"h": "指南", "sub": "关于音乐、练习、调音和舒缓声音的清晰解答。", "short": "简短回答", "faq": "常见问题", "get": "试试 {}", "free": "免费，无需账号，没有广告。", "by": "作者：PrismTune Studio（{} 的开发者）。更新于 {}", "seo": "指南：音乐、练习、调音 – PrismTune Studio"}}
 MOIS = {"fr": "janvier février mars avril mai juin juillet août septembre octobre novembre décembre",
         "es": "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre",
         "de": "Januar Februar März April Mai Juni Juli August September Oktober November Dezember",
@@ -47,6 +47,34 @@ MOIS = {"fr": "janvier février mars avril mai juin juillet août septembre octo
         "tr": "Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık",
         "id": "Januari Februari Maret April Mei Juni Juli Agustus September Oktober November Desember"}
 DATES = {"fr": "{j} {m} {a}", "es": "{j} de {m} de {a}", "de": "{j}. {m} {a}", "it": "{j} {m} {a}", "pt": "{j} de {m} de {a}", "ja": "{a}年{n}月{j}日", "zh": "{a}年{n}月{j}日", "ko": "{a}년 {n}월 {j}일", **dict.fromkeys(("ar", "nl", "pl", "ru", "tr", "id"), "{j} {m} {a}")}
+
+
+# bas des guides : « À lire ensuite » et le lien vers tous les guides (pluriels du polonais et du russe selon le nombre)
+SUITE = {
+    'en': ('Read next', 'All {n} guides, by topic'),
+    'fr': ('À lire ensuite', 'Les {n} guides, rangés par thème'),
+    'es': ('Para seguir leyendo', 'Las {n} guías, ordenadas por tema'),
+    'de': ('Als Nächstes lesen', 'Alle {n} Ratgeber, nach Themen'),
+    'it': ('Da leggere dopo', 'Tutte le {n} guide, per argomento'),
+    'pt': ('Leia em seguida', 'Os {n} guias, organizados por tema'),
+    'ar': ('اقرأ بعد ذلك', 'كل الأدلة الـ{n} مرتبة حسب الموضوع'),
+    'nl': ('Lees hierna', 'Alle {n} gidsen, per onderwerp'),
+    'pl': ('Czytaj dalej', {'one': '{n} poradnik według tematów', 'few': 'Wszystkie {n} poradniki według tematów', 'many': 'Wszystkie {n} poradników według tematów'}),
+    'ru': ('Читайте далее', {'one': 'Все {n} руководство по темам', 'few': 'Все {n} руководства по темам', 'many': 'Все {n} руководств по темам'}),
+    'tr': ('Sırada okuyun', '{n} rehberin tümü, konuya göre'),
+    'id': ('Baca selanjutnya', 'Semua {n} panduan, menurut topik'),
+    'ja': ('次に読む', '全{n}本のガイドをテーマ別に'),
+    'ko': ('다음에 읽기', '주제별 가이드 {n}개 모두 보기'),
+    'zh': ('接下来阅读', '全部 {n} 篇指南（按主题）'),
+}
+
+
+def nombre(forme, lang, n):
+    if isinstance(forme, str):
+        return forme.format(n=n)
+    d, c = n % 10, n % 100
+    cle = "few" if 2 <= d <= 4 and not 12 <= c <= 14 else "one" if n == 1 or (lang == "ru" and d == 1 and c != 11) else "many"
+    return forme[cle].format(n=n)
 
 
 def jour(d, lang):
@@ -235,6 +263,22 @@ def dates():
 VUES = {"son": "shot.practice.son", "1": "shot.practice.boucle", "2": "shot.practice.vitesse", "3": "shot.practice.boucle", "4": "shot.practice.accords", "hauteur": "shot.practice.hauteur"}
 
 
+def suite(g, lang, tous):
+    """Bas d'un guide : le guide conseillé en grand, les suivants, l'outil gratuit et le lien vers tous les guides."""
+    par = {o["slug"]: o for o in tous if lang in o}
+    lies = g.get("related", "").split()
+    faux = [x for x in lies if x not in par or x == g["slug"]]
+    if len(lies) < 3 or faux:
+        raise SystemExit(f"{g['slug']} ({lang}) : « related: » demande au moins 3 guides existants, autres que lui-même ; à corriger : {faux or lies}")
+    tete, autres = par[lies[0]][lang], lies[1:]
+    outil = g.get("tool")
+    s = (f'<section class="suite" aria-labelledby="suite"><h2 id="suite">{SUITE[lang][0]}</h2><a class="tete-lu" href="{lies[0]}.html"><h3>{ligne(tete["title"])}</h3><p>{ligne(tete["desc"])}</p></a><ul>'
+         + "".join(f'<li><a href="{x}.html">{ligne(par[x][lang]["title"])}</a></li>' for x in autres) + '</ul><div class="a-cote">')
+    if outil:
+        s += f'<p>{ligne(studio.t("nav.tools", lang))}</p><a class="outil-lien" href="{outil}.html">{ligne(studio.t("nav." + outil, lang))}</a>'
+    return s + f'<a href="guides.html">{nombre(SUITE[lang][1], lang, len(par))}</a></div></section>'
+
+
 def corps(g, lang, tous):
     d, u = g[lang], UI[lang]
     name = studio.NAME[g["app"]]
@@ -248,7 +292,7 @@ def corps(g, lang, tous):
     s += f'<section><h2>{u["faq"]}</h2><div>' + "".join(f"<h3>{ligne(q)}</h3><p>{ligne(a)}</p>" for q, a in d["faq"]) + "</div></section></div>"
     titre = studio.t("more", lang) + " " + name if studio.fiche(g["app"]).get("bientot") else u["get"].format(name)  # pas encore sortie : « Découvrir »
     s += f'<section class="onphone"><img src="{icon}" alt="" width="96" height="96"><div><h2>{titre}</h2><p>{u["free"]} <a href="{g["app"]}.html">{name}</a></p>{stores(g, lang)}</div></section>'
-    s += f'<section class="others"><h2>{u["more"]}</h2><ul>' + "".join(f'<li><a href="{o["slug"]}.html">{ligne(o[lang]["title"])}</a></li>' for o in sorted(tous, key=lambda o: o["app"] != g["app"]) if o is not g and lang in o) + "</ul></section>"
+    s += suite(g, lang, tous)
     if noms:  # chargés seulement sur les pages qui ont un outil
         s += '<link rel="stylesheet" href="outils-style.css?v=5">' + "".join(f'<script src="outils-{n}.js?v=5" defer></script>' for n in ["commun", *(["calculs"] if set(noms) & set(CALCULS) else []), *noms])
     return s

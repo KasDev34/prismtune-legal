@@ -1,5 +1,5 @@
 app: prismflow
-related: prismflow
+related: guide-set-a-sleep-timer-for-rain-sounds guide-brown-white-pink-noise guide-use-a-pomodoro-timer
 date: 2026-12-28
 cree: 2026-12-27
 == en

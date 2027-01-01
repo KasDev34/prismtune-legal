@@ -1,5 +1,6 @@
 app: prismpitch
-related: guide-find-your-vocal-range
+related: guide-find-your-vocal-range guide-change-the-key-of-a-song guide-sing-in-tune-with-a-tuner guide-capo-chart
+tool: tuner
 date: 2027-01-01
 cree: 2027-01-01
 == en

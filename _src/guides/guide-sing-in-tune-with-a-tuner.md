@@ -1,5 +1,6 @@
 app: prismpitch
-related: tuner
+related: guide-find-your-vocal-range guide-which-key-should-i-sing-in guide-layer-your-voice-on-a-phone guide-note-frequency-chart
+tool: tuner
 date: 2026-12-28
 cree: 2026-12-27
 == en

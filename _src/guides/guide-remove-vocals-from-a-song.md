@@ -1,5 +1,5 @@
 app: prismpractice
-related: guide-isolate-the-bass-in-a-song
+related: guide-why-you-still-hear-the-vocals guide-make-a-drumless-track guide-which-key-should-i-sing-in guide-layer-your-voice-on-a-phone
 date: 2026-12-28
 vue: son
 == en

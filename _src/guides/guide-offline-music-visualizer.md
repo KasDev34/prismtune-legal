@@ -1,5 +1,5 @@
 app: prismtune
-related: tuner
+related: guide-play-mp3-flac-from-iphone-files guide-how-a-music-visualizer-works guide-mp3-or-flac-blind-test guide-set-a-music-equalizer
 date: 2026-12-26
 cree: 2026-12-25
 == en

@@ -1,5 +1,6 @@
 app: prismpitch
-related: guide-sing-in-tune-with-a-tuner
+related: guide-which-key-should-i-sing-in guide-sing-in-tune-with-a-tuner guide-change-the-key-of-a-song guide-layer-your-voice-on-a-phone
+tool: tuner
 date: 2026-12-28
 cree: 2026-12-28
 == en

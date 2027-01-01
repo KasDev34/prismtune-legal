@@ -1,5 +1,6 @@
 app: prismpitch
-related: glossary
+related: guide-tune-a-guitar guide-guitar-tunings-chart guide-find-your-vocal-range guide-transposing-instruments
+tool: tuner
 date: 2027-01-01
 cree: 2027-01-01
 todo: es, de, it, pt, ar, nl, pl, ru, tr, id, ja, ko, zh

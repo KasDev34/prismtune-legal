@@ -1,5 +1,6 @@
 app: prismpractice
-related: guide-learn-a-song-by-ear
+related: guide-find-the-chords-of-a-song guide-change-the-key-of-a-song guide-transposing-instruments guide-learn-a-song-by-ear
+tool: slowdown
 date: 2027-01-01
 cree: 2027-01-01
 == en

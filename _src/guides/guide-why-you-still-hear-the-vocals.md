@@ -1,5 +1,5 @@
 app: prismpractice
-related: guide-remove-vocals-from-a-song
+related: guide-remove-vocals-from-a-song guide-make-a-drumless-track guide-why-slowed-music-sounds-strange guide-isolate-the-bass-in-a-song
 date: 2027-01-01
 cree: 2027-01-01
 vue: son

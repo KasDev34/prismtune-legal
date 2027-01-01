@@ -1,5 +1,6 @@
 app: prismpractice
-related: guide-slow-down-a-song
+related: guide-practice-with-a-metronome guide-slow-down-a-song guide-loop-part-of-a-song guide-bpm-to-milliseconds-and-tempo-words
+tool: slowdown
 date: 2026-12-28
 cree: 2026-12-28
 == en
