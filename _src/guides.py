@@ -49,23 +49,23 @@ MOIS = {"fr": "janvier février mars avril mai juin juillet août septembre octo
 DATES = {"fr": "{j} {m} {a}", "es": "{j} de {m} de {a}", "de": "{j}. {m} {a}", "it": "{j} {m} {a}", "pt": "{j} de {m} de {a}", "ja": "{a}年{n}月{j}日", "zh": "{a}年{n}月{j}日", "ko": "{a}년 {n}월 {j}일", **dict.fromkeys(("ar", "nl", "pl", "ru", "tr", "id"), "{j} {m} {a}")}
 
 
-# bas des guides : « À lire ensuite » et le lien vers tous les guides (pluriels du polonais et du russe selon le nombre)
+# bas des guides : « À lire ensuite », le lien vers tous les guides (pluriels du polonais et du russe selon le nombre), « L'outil gratuit »
 SUITE = {
-    'en': ('Read next', 'All {n} guides, by topic'),
-    'fr': ('À lire ensuite', 'Les {n} guides, rangés par thème'),
-    'es': ('Para seguir leyendo', 'Las {n} guías, ordenadas por tema'),
-    'de': ('Als Nächstes lesen', 'Alle {n} Ratgeber, nach Themen'),
-    'it': ('Da leggere dopo', 'Tutte le {n} guide, per argomento'),
-    'pt': ('Leia em seguida', 'Os {n} guias, organizados por tema'),
-    'ar': ('اقرأ بعد ذلك', 'كل الأدلة الـ{n} مرتبة حسب الموضوع'),
-    'nl': ('Lees hierna', 'Alle {n} gidsen, per onderwerp'),
-    'pl': ('Czytaj dalej', {'one': '{n} poradnik według tematów', 'few': 'Wszystkie {n} poradniki według tematów', 'many': 'Wszystkie {n} poradników według tematów'}),
-    'ru': ('Читайте далее', {'one': 'Все {n} руководство по темам', 'few': 'Все {n} руководства по темам', 'many': 'Все {n} руководств по темам'}),
-    'tr': ('Sırada okuyun', '{n} rehberin tümü, konuya göre'),
-    'id': ('Baca selanjutnya', 'Semua {n} panduan, menurut topik'),
-    'ja': ('次に読む', '全{n}本のガイドをテーマ別に'),
-    'ko': ('다음에 읽기', '주제별 가이드 {n}개 모두 보기'),
-    'zh': ('接下来阅读', '全部 {n} 篇指南（按主题）'),
+    'en': ('Read next', 'All {n} guides, by topic', 'Free tool'),
+    'fr': ('À lire ensuite', 'Les {n} guides, rangés par thème', 'L’outil gratuit'),
+    'es': ('Para seguir leyendo', 'Las {n} guías, ordenadas por tema', 'La herramienta gratis'),
+    'de': ('Als Nächstes lesen', 'Alle {n} Ratgeber, nach Themen', 'Das Gratis-Tool'),
+    'it': ('Da leggere dopo', 'Tutte le {n} guide, per argomento', 'Lo strumento gratuito'),
+    'pt': ('Leia em seguida', 'Os {n} guias, organizados por tema', 'A ferramenta grátis'),
+    'ar': ('اقرأ بعد ذلك', 'كل الأدلة الـ{n} مرتبة حسب الموضوع', 'الأداة المجانية'),
+    'nl': ('Lees hierna', 'Alle {n} gidsen, per onderwerp', 'De gratis tool'),
+    'pl': ('Czytaj dalej', {'one': '{n} poradnik według tematów', 'few': 'Wszystkie {n} poradniki według tematów', 'many': 'Wszystkie {n} poradników według tematów'}, 'Darmowe narzędzie'),
+    'ru': ('Читайте далее', {'one': 'Все {n} руководство по темам', 'few': 'Все {n} руководства по темам', 'many': 'Все {n} руководств по темам'}, 'Бесплатный инструмент'),
+    'tr': ('Sırada okuyun', '{n} rehberin tümü, konuya göre', 'Ücretsiz araç'),
+    'id': ('Baca selanjutnya', 'Semua {n} panduan, menurut topik', 'Alat gratis'),
+    'ja': ('次に読む', '全{n}本のガイドをテーマ別に', '無料ツール'),
+    'ko': ('다음에 읽기', '주제별 가이드 {n}개 모두 보기', '무료 도구'),
+    'zh': ('接下来阅读', '全部 {n} 篇指南（按主题）', '免费工具'),
 }
 
 
@@ -234,6 +234,7 @@ def introuvable():
     s = re.sub(r"<title>.*?</script>\n", '<base href="/">\n<title>Page not found – PrismTune Studio</title>\n<meta name="robots" content="noindex">\n', s, count=1, flags=re.S)
     s = s.replace(' data-root="1"', "", 1)
     apps = "".join(f'<li><a href="{p}.html">{n}</a></li>' for p, n, *_ in studio.APPS_LIST)
+    s = s.replace("press@prismtunestudio.com", "support@prismtunestudio.com")  # adresse perdue : l'aide, pas la presse
     s = re.sub(r"<main>.*?</main>", '<main><div class="title"><h1>This page does not exist.</h1><p class="lead">Cette page n’existe pas.</p></div>'
                f'<ul class="points"><li><a href="./">PrismTune Studio</a></li>{apps}<li><a href="guides.html">Guides</a></li></ul></main>', s, flags=re.S)
     open(os.path.join(B.OUTPUT, "404.html"), "w", encoding="utf-8").write(s)
@@ -275,7 +276,7 @@ def suite(g, lang, tous):
     s = (f'<section class="suite" aria-labelledby="suite"><h2 id="suite">{SUITE[lang][0]}</h2><a class="tete-lu" href="{lies[0]}.html"><h3>{ligne(tete["title"])}</h3><p>{ligne(tete["desc"])}</p></a><ul>'
          + "".join(f'<li><a href="{x}.html">{ligne(par[x][lang]["title"])}</a></li>' for x in autres) + '</ul><div class="a-cote">')
     if outil:
-        s += f'<p>{ligne(studio.t("nav.tools", lang))}</p><a class="outil-lien" href="{outil}.html">{ligne(studio.t("nav." + outil, lang))}</a>'
+        s += f'<p>{SUITE[lang][2]}</p><a class="outil-lien" href="{outil}.html">{ligne(studio.t("nav." + outil, lang))}</a>'
     return s + f'<a href="guides.html">{nombre(SUITE[lang][1], lang, len(par))}</a></div></section>'
 
 
@@ -294,7 +295,7 @@ def corps(g, lang, tous):
     s += f'<section class="onphone"><img src="{icon}" alt="" width="96" height="96"><div><h2>{titre}</h2><p>{u["free"]} <a href="{g["app"]}.html">{name}</a></p>{stores(g, lang)}</div></section>'
     s += suite(g, lang, tous)
     if noms:  # chargés seulement sur les pages qui ont un outil
-        s += '<link rel="stylesheet" href="outils-style.css?v=5">' + "".join(f'<script src="outils-{n}.js?v=6" defer></script>' for n in ["compte", "commun", *(["calculs"] if set(noms) & set(CALCULS) else []), *noms])
+        s += '<link rel="stylesheet" href="outils-style.css?v=5">' + "".join(f'<script src="outils-{n}.js?v=7" defer></script>' for n in ["compte", "commun", *(["calculs"] if set(noms) & set(CALCULS) else []), *noms])
     return s
 
 

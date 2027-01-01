@@ -69,7 +69,7 @@ Tanpa aplikasi, buka [tuner online](tuner.html) kami dan pilih "Semua nada". Ber
 Isi juga nada dasar aslinya, dan kalkulator akan menyebutkan yang baru: lagu di G yang diturunkan 3 semitone menjadi E.
 # Menghitung sendiri
 Misalkan Anda nyaman dari A2 sampai E4, dan melodinya dari D3 sampai G4. Angka setelah huruf adalah nomor oktaf.
-| | Terendah | Tertinggi
+| Nada | Terendah | Tertinggi
 | Lagu | D3 | G4
 | Suara Anda | A2 | E4
 | Syarat ujung ini | turun paling banyak 5 | turun paling sedikit 3
@@ -95,7 +95,7 @@ short: 曲の最低音と最高音を、自分が楽に歌える最低音と最�
 原曲のキーも入れると、新しいキーの名前が出ます。Gの曲を半音3つ下げるとEです。
 # 手で計算する
 楽に出せるのがA2からE4、メロディーがD3からG4だとします。アルファベットの後ろの数字はオクターブ番号です。
-| | 最低音 | 最高音
+| 音 | 最低音 | 最高音
 | 曲 | D3 | G4
 | 自分の声 | A2 | E4
 | この端の条件 | 下げは5まで | 3以上下げる
@@ -121,7 +121,7 @@ short: 노래의 최저음과 최고음을 내가 편하게 내는 최저음, �
 원래 키도 입력하면 새 키 이름을 알려 줘요. G 키 노래를 반음 3개 내리면 E 키예요.
 # 직접 계산하기
 A2부터 E4까지가 편하고, 멜로디는 D3부터 G4까지라고 해 볼게요. 알파벳 뒤의 숫자는 옥타브 번호예요.
-| | 최저음 | 최고음
+| 음 | 최저음 | 최고음
 | 노래 | D3 | G4
 | 내 목소리 | A2 | E4
 | 이쪽 끝의 조건 | 최대 5 내림 | 최소 3 내림
@@ -147,7 +147,7 @@ short: 把歌曲的最低音和最高音，跟你能轻松唱出的最低音和�
 再填上原调，计算器会告诉你新调的名字：G 调的歌降 3 个半音就是 E 调。
 # 手动计算
 假设你唱 A2 到 E4 比较舒服，旋律从 D3 到 G4。字母后的数字表示第几个八度。
-| | 最低音 | 最高音
+| 音符 | 最低音 | 最高音
 | 歌曲 | D3 | G4
 | 你的声音 | A2 | E4
 | 这一头的要求 | 最多降 5 | 至少降 3
@@ -173,7 +173,7 @@ short: قارن أخفض وأعلى نغمة في الأغنية بأخفض وأ
 أدخل السلّم الأصلي أيضًا، وستسمّي الحاسبة السلّم الجديد: أغنية في صول ماجور تُنقل 3 أنصاف تون إلى الأسفل تصبح في مي ماجور.
 # الحساب باليد
 لنفترض أنك مرتاح من لا2 (A2) إلى مي4 (E4)، وأن اللحن يمتد من ري3 (D3) إلى صول4 (G4). الرقم بعد النغمة هو رقم الأوكتاف.
-| | الأخفض | الأعلى
+| النغمات | الأخفض | الأعلى
 | الأغنية | ري3 (D3) | صول4 (G4)
 | صوتك | لا2 (A2) | مي4 (E4)
 | ما يقوله هذا الطرف | انزل 5 على الأكثر | انزل 3 على الأقل
@@ -199,7 +199,7 @@ Bez aplikacji otwórz nasz [tuner online](tuner.html) w trybie „Każdy dźwię
 Podaj też tonację oryginału, a kalkulator nazwie nową: piosenka w G-dur obniżona o 3 półtony jest w E-dur.
 # Obliczenie ręczne
 Załóżmy, że wygodnie śpiewasz od A (A2) do e1 (E4), a melodia idzie od d (D3) do g1 (G4). W nawiasie numer oktawy w zapisie międzynarodowym; środkowe C to c1 (C4).
-| | Najniższy | Najwyższy
+| Nuty | Najniższy | Najwyższy
 | Piosenka | d (D3) | g1 (G4)
 | Twój głos | A (A2) | e1 (E4)
 | Co mówi ten koniec | w dół najwyżej o 5 | w dół co najmniej o 3
@@ -225,7 +225,7 @@ short: Сравните самую низкую и самую высокую н�
 Укажите и исходную тональность — калькулятор назовёт новую: песня в соль мажоре, опущенная на 3 полутона, окажется в ми мажоре.
 # Расчёт вручную
 Допустим, вам удобно от ля большой октавы (A2) до ми первой октавы (E4), а мелодия идёт от ре малой октавы (D3) до соль первой (G4). Цифра после буквы — номер октавы по международной системе.
-| | Самая низкая | Самая высокая
+| Ноты | Самая низкая | Самая высокая
 | Песня | ре малой (D3) | соль первой (G4)
 | Ваш голос | ля большой (A2) | ми первой (E4)
 | Что говорит этот край | вниз не больше чем на 5 | вниз не меньше чем на 3
@@ -251,7 +251,7 @@ Uygulama olmadan: [çevrimiçi akort aletimizi](tuner.html) “Tüm notalar” s
 Şarkının asıl tonunu da girin, hesaplayıcı yenisini söylesin: Sol majör bir şarkı 3 yarım ton indirilince Mi majör olur.
 # Elle hesap
 La2 (A2) ile Mi4 (E4) arasında rahat söylediğinizi, melodinin de Re3 (D3) ile Sol4 (G4) arasında gezdiğini varsayalım. Harften sonraki sayı oktavdır.
-| | En pes | En tiz
+| Notalar | En pes | En tiz
 | Şarkı | Re3 (D3) | Sol4 (G4)
 | Sesiniz | La2 (A2) | Mi4 (E4)
 | Bu uç ne diyor | en fazla 5 indir | en az 3 indir
@@ -277,7 +277,7 @@ Ohne App öffnest du unser [Online-Stimmgerät](tuner.html) mit der Einstellung 
 Gib auch die Originaltonart an, dann nennt der Rechner die neue: Ein Song in G-Dur, 3 Halbtöne tiefer, steht in E-Dur.
 # Die Rechnung von Hand
 Angenommen, du singst bequem von A (A2) bis e1 (E4), und die Melodie geht von d (D3) bis g1 (G4). Die Zahl in Klammern ist die internationale Oktave; das mittlere C am Klavier ist c1 (C4).
-| | Tiefster Ton | Höchster Ton
+| Noten | Tiefster Ton | Höchster Ton
 | Der Song | d (D3) | g1 (G4)
 | Deine Stimme | A (A2) | e1 (E4)
 | Was dieses Ende sagt | höchstens 5 tiefer | mindestens 3 tiefer
@@ -303,7 +303,7 @@ Sin ninguna app, abre nuestro [afinador online](tuner.html) en Cualquier nota. C
 Indica también la tonalidad original y la calculadora te dirá la nueva: una canción en Sol bajada 3 semitonos queda en Mi.
 # El cálculo, a mano
 Supongamos que vas cómodo desde La2 (A2) hasta Mi4 (E4) y que la melodía va de Re3 (D3) a Sol4 (G4). El número indica la octava; el Do central del piano es Do4. En la numeración tradicional del solfeo se cuenta una octava menos (La3 = 440 Hz).
-| | Más grave | Más aguda
+| Notas | Más grave | Más aguda
 | La canción | Re3 (D3) | Sol4 (G4)
 | Tu voz | La2 (A2) | Mi4 (E4)
 | Lo que dice este extremo | bajar 5 como máximo | bajar 3 como mínimo
@@ -329,7 +329,7 @@ Senza app, apri il nostro [accordatore online](tuner.html) su Tutte le note. Can
 Indica anche la tonalità originale e il calcolatore ti dice la nuova: un brano in Sol abbassato di 3 semitoni va in Mi.
 # Il calcolo a mano
 Mettiamo che tu stia comodo da La2 (A2) a Mi4 (E4) e che la melodia vada da Re3 (D3) a Sol4 (G4). Il numero è l’ottava; il Do centrale del pianoforte è Do4. Nella numerazione tradizionale italiana si conta un’ottava in meno (La3 = 440 Hz).
-| | Più grave | Più acuta
+| Note | Più grave | Più acuta
 | Il brano | Re3 (D3) | Sol4 (G4)
 | La tua voce | La2 (A2) | Mi4 (E4)
 | Cosa dice questo estremo | scendere di 5 al massimo | scendere di 3 almeno
@@ -355,7 +355,7 @@ Zonder app open je ons [online stemapparaat](tuner.html) op Alle noten. Zing oml
 Geef ook de oorspronkelijke toonsoort op, dan noemt de rekenhulp de nieuwe: een nummer in G, 3 halve tonen omlaag, staat in E.
 # De berekening met de hand
 Stel dat je makkelijk zingt van A2 tot E4 en dat de melodie van D3 tot G4 loopt. Het cijfer is het octaaf; de centrale C van de piano is C4.
-| | Laagste | Hoogste
+| Noten | Laagste | Hoogste
 | Het nummer | D3 | G4
 | Jouw stem | A2 | E4
 | Wat dit uiteinde zegt | hooguit 5 omlaag | minstens 3 omlaag
@@ -381,7 +381,7 @@ Sem nenhum app, abra nosso [afinador online](tuner.html) em Qualquer nota. Cante
 Informe também o tom original e a calculadora diz o novo: uma música em Sol (G) descida 3 semitons fica em Mi (E).
 # A conta, à mão
 Digamos que você está confortável do Lá2 (A2) ao Mi4 (E4) e a melodia vai do Ré3 (D3) ao Sol4 (G4). O número indica a oitava; o Dó central do piano é o Dó4. Em muitos livros de teoria conta-se uma oitava a menos (Lá3 = 440 Hz).
-| | Mais grave | Mais aguda
+| Notas | Mais grave | Mais aguda
 | A música | Ré3 (D3) | Sol4 (G4)
 | Sua voz | Lá2 (A2) | Mi4 (E4)
 | O que esta ponta diz | descer no máximo 5 | descer no mínimo 3
