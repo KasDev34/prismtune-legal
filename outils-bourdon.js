@@ -24,7 +24,7 @@ Outil.monte('bourdon', function (box, T) {
   }
   for (let i = 0; i < 12; i++) {
     const pc = i * 7 % 12, mineur = T.tonalites_mineures[C.relative(pc)], ligne = T.format_tonalite_mineure.replace('{nom}', mineur), a = i / 12 * 2 * Math.PI, n = i <= 6 ? i : 12 - i;
-    const armure = i === 0 ? T.aucune : (i <= 6 ? (n === 1 ? T.diese1 : T.dieseN) : (n === 1 ? T.bemol1 : T.bemolN)).replace('{n}', n);
+    const armure = i === 0 ? T.aucune : Outil.pluriel(i <= 6 ? T.diese : T.bemol, n);
     const b = el('button', { type: 'button', 'aria-pressed': 'false' }, [el('b', { text: nom(NOTE[pc]) }), el('small', { text: ligne })]);
     b.style.left = 50 + 41 * Math.sin(a) + '%'; b.style.top = 50 - 41 * Math.cos(a) + '%';
     b.addEventListener('click', () => { dit.textContent = T.info.replace('{M}', nom(NOTE[pc])).replace('{m}', mineur).replace('{s}', armure); joue(pc, b); });

@@ -8,7 +8,7 @@ Outil.monte('bpm', function (box, T) {
   function montre() {
     const bpm = Number(champ.value), ok = bpm >= 20 && bpm <= 400;
     dit.textContent = ok ? '' : T.faux; corps.textContent = '';
-    if (ok) Object.entries(C.durations(bpm)).forEach(([k, v]) => corps.appendChild(el('tr', {}, [el('th', { scope: 'row', text: T.noms[k] }), el('td', { text: Math.round(v) + ' ms' })])));
+    if (ok) Object.entries(C.durations(bpm)).forEach(([k, v]) => corps.appendChild(el('tr', {}, [el('th', { scope: 'row', text: T.noms[k] }), el('td', { text: '\u200e' + Math.round(v) + ' ms' })])));
   }
   // « click » couvre le doigt, la souris, Entrée et Espace ; une pause de 2,5 s recommence la mesure
   frappe.addEventListener('click', () => {

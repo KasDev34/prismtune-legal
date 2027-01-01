@@ -60,12 +60,20 @@
   "format_note": "{nom}{octave}",
   "format_ligne_frequence": "{nom}",
   "format_corde_hz": "{note}: {hz}",
-  "separateur_liste": "; "
+  "separateur_liste": "; ",
+  "tonalites_majeures": ["C", "Des", "D", "Es", "E", "F", "Fis", "G", "As", "A", "B", "H"],
+  "tonalites_mineures": ["c", "cis", "d", "dis", "e", "f", "fis", "g", "gis", "a", "b", "h"],
+  "format_tonalite_majeure": "{nom}-dur",
+  "format_tonalite_mineure": "{nom}-moll"
  },
  "outils": {
   "frequences": {"diapason": "Strój odniesienia (a1 = A4, w Hz, od 415 do 466)", "aide": "Dotknij pola w tabeli, aby usłyszeć dźwięk. Strzałki na klawiaturze przenoszą między polami.", "montre": "Tabela dla A4 = {n} Hz."},
   "accordages": {"accordage": "Strój", "corde": "Struna {n}: {note}", "garder": "bez zmian"},
   "capo": {"cherche": "Szukam", "entendu": "akordu, który brzmi", "ajouer": "chwytu do zagrania", "forme": "Grany chwyt", "voulu": "Potrzebny akord", "capocase": "Kapodaster na progu", "sans": "bez kapodastera", "capoen": "Kapodaster na {n}. progu", "onentend": "Brzmi: {accord}", "avec": "{forme}, kapodaster na {n}. progu", "avecsans": "{forme}, bez kapodastera", "aucune": "Żaden z tych otwartych chwytów do 7. progu."},
-  "transposition": {"instrument": "Instrument", "sens": "Kierunek", "versPartie": "z brzmienia na mój głos", "versReel": "z mojego głosu na brzmienie", "convertis": "Przeliczam", "unenote": "dźwięk", "majeure": "tonację durową", "mineure": "tonację molową", "note": "Dźwięk", "octave": "Oktawa", "ecouter": "Posłuchaj brzmiącego dźwięku", "ecritsur": "Zapis w głosie: {note}", "onentend": "Brzmi: {note}"}
+  "transposition": {"instrument": "Instrument", "sens": "Kierunek", "versPartie": "z brzmienia na mój głos", "versReel": "z mojego głosu na brzmienie", "convertis": "Przeliczam", "unenote": "dźwięk", "majeure": "tonację durową", "mineure": "tonację molową", "note": "Dźwięk", "octave": "Oktawa", "ecouter": "Posłuchaj brzmiącego dźwięku", "ecritsur": "Zapis w głosie: {note}", "onentend": "Brzmi: {note}"},
+  "ton": {"listes": ["Piosenka, najniższy dźwięk", "Piosenka, najwyższy dźwięk", "Twój głos, najniższy wygodny dźwięk", "Twój głos, najwyższy wygodny dźwięk"], "origine": "Tonacja oryginału (opcjonalnie)", "inconnue": "Nie podano", "nouvelle": "Nowa tonacja: {ton}.", "ordre": "Niski dźwięk musi być niżej niż wysoki.", "depasse": {"1": "Nie mieści się: melodia jest szersza niż Twoja skala o {n} półton.", "2-4": "Nie mieści się: melodia jest szersza niż Twoja skala o {n} półtony.", "5+": "Nie mieści się: melodia jest szersza niż Twoja skala o {n} półtonów."}, "garder": "Zostań w tonacji oryginału.", "descendez": {"1": "Obniż o {n} półton.", "2-4": "Obniż o {n} półtony.", "5+": "Obniż o {n} półtonów."}, "montez": {"1": "Podwyższ o {n} półton.", "2-4": "Podwyższ o {n} półtony.", "5+": "Podwyższ o {n} półtonów."}, "possibles": "Możliwe przesunięcia: od {a} do {b}."},
+  "bourdon": {"volume": "Głośność", "arreter": "Stop", "aide": "Dotknij dźwięku, aby go usłyszeć, i ponownie, aby zatrzymać.", "info": "{M}-dur, tonacja równoległa: {m}-moll, znaki: {s}.", "aucune": "brak", "diese": {"1": "{n} krzyżyk", "2-4": "{n} krzyżyki", "5+": "{n} krzyżyków"}, "bemol": {"1": "{n} bemol", "2-4": "{n} bemole", "5+": "{n} bemoli"}},
+  "bpm": {"bpm": "BPM (ćwierćnuta)", "frapper": "Wystukaj tempo", "faux": "Wpisz liczbę od 20 do 400.", "noms": {"whole": "Cała nuta", "half": "Półnuta", "quarter": "Ćwierćnuta", "dottedEighth": "Ósemka z kropką", "eighth": "Ósemka", "tripletEighth": "Ósemka triolowa", "sixteenth": "Szesnastka"}},
+  "groupes": {"groupement": "Grupowanie", "tempo": "Kliknięcia na minutę", "demarrer": "Start", "arreter": "Stop", "croches": "ósemki", "noires": "ćwierćnuty", "ligne": "{m}: {g} ({u})"}
  }
 }

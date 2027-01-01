@@ -8,13 +8,13 @@ Outil.monte('ton', function (box, T) {
   const dit = el('p', { class: 'resultat', role: 'status' });
   [...choisis.map(c => c.boite), cle.boite, dit].forEach(e => box.appendChild(e));
   const signe = n => n > 0 ? '+' + n : String(n).replace('-', '−');
-  const demi = (un, plusieurs, n) => (n === 1 ? un : plusieurs).replace('{n}', n);
+  const demi = Outil.pluriel; // formes par nombre : le russe, le polonais et l'arabe en ont plus de deux
   function montre() {
     const r = C.transpose(...choisis.map(c => Number(c.s.value)));
     if (r.error) dit.textContent = T.ordre;
-    else if (!r.fits) dit.textContent = demi(T.depasse1, T.depasseN, r.over);
+    else if (!r.fits) dit.textContent = demi(T.depasse, r.over);
     else {
-      const pas = r.best ? demi(r.best < 0 ? T.descendez1 : T.montez1, r.best < 0 ? T.descendezN : T.montezN, Math.abs(r.best)) : T.garder;
+      const pas = r.best ? demi(r.best < 0 ? T.descendez : T.montez, Math.abs(r.best)) : T.garder;
       dit.textContent = pas + ' ' + T.possibles.replace('{a}', signe(r.min)).replace('{b}', signe(r.max)) + (cle.s.value === '' ? '' : ' ' + T.nouvelle.replace('{ton}', ton(Number(cle.s.value), r.best)));
     }
   }

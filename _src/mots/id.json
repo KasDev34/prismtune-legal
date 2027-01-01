@@ -60,12 +60,20 @@
   "format_note": "{nom}{octave}",
   "format_ligne_frequence": "{nom}",
   "format_corde_hz": "{note}: {hz}",
-  "separateur_liste": "; "
+  "separateur_liste": "; ",
+  "tonalites_majeures": ["C", "D♭", "D", "E♭", "E", "F", "F♯", "G", "A♭", "A", "B♭", "B"],
+  "tonalites_mineures": ["C", "C♯", "D", "D♯", "E", "F", "F♯", "G", "G♯", "A", "B♭", "B"],
+  "format_tonalite_majeure": "{nom} mayor",
+  "format_tonalite_mineure": "{nom} minor"
  },
  "outils": {
   "frequences": {"diapason": "Nada acuan (A4, dalam Hz, 415 sampai 466)", "aide": "Ketuk kotak di tabel untuk mendengar nadanya. Tombol panah memindahkan antarkotak.", "montre": "Tabel untuk A4 = {n} Hz."},
   "accordages": {"accordage": "Stem", "corde": "Senar {n}: {note}", "garder": "biarkan"},
   "capo": {"cherche": "Saya ingin mencari", "entendu": "kunci yang terdengar", "ajouer": "bentuk yang dimainkan", "forme": "Bentuk yang dimainkan", "voulu": "Kunci yang diinginkan", "capocase": "Capo di fret", "sans": "tanpa capo", "capoen": "Capo di fret {n}", "onentend": "Terdengar sebagai: {accord}", "avec": "{forme}, capo di fret {n}", "avecsans": "{forme}, tanpa capo", "aucune": "Tidak ada dari bentuk terbuka ini sampai fret 7."},
-  "transposition": {"instrument": "Alat musik", "sens": "Arah", "versPartie": "bunyi asli ke partitur saya", "versReel": "partitur saya ke bunyi asli", "convertis": "Yang dikonversi", "unenote": "satu nada", "majeure": "nada dasar mayor", "mineure": "nada dasar minor", "note": "Nada", "octave": "Oktaf", "ecouter": "Dengarkan bunyi aslinya", "ecritsur": "Tertulis di partitur: {note}", "onentend": "Terdengar sebagai: {note}"}
+  "transposition": {"instrument": "Alat musik", "sens": "Arah", "versPartie": "bunyi asli ke partitur saya", "versReel": "partitur saya ke bunyi asli", "convertis": "Yang dikonversi", "unenote": "satu nada", "majeure": "nada dasar mayor", "mineure": "nada dasar minor", "note": "Nada", "octave": "Oktaf", "ecouter": "Dengarkan bunyi aslinya", "ecritsur": "Tertulis di partitur: {note}", "onentend": "Terdengar sebagai: {note}"},
+  "ton": {"listes": ["Lagu, nada terendah", "Lagu, nada tertinggi", "Suara Anda, nada terendah yang nyaman", "Suara Anda, nada tertinggi yang nyaman"], "origine": "Nada dasar asli (opsional)", "inconnue": "Tidak diisi", "nouvelle": "Nada dasar baru: {ton}.", "ordre": "Nada rendah harus berada di bawah nada tinggi.", "depasse": {"1": "Tidak muat: melodinya melebihi jangkauan Anda sebanyak {n} semitone.", "2+": "Tidak muat: melodinya melebihi jangkauan Anda sebanyak {n} semitone."}, "garder": "Pakai nada dasar aslinya.", "descendez": {"1": "Turunkan {n} semitone.", "2+": "Turunkan {n} semitone."}, "montez": {"1": "Naikkan {n} semitone.", "2+": "Naikkan {n} semitone."}, "possibles": "Pergeseran yang bisa dipakai: {a} sampai {b}."},
+  "bourdon": {"volume": "Volume", "arreter": "Berhenti", "aide": "Ketuk sebuah nada untuk mendengarnya, ketuk lagi untuk menghentikan.", "info": "{M} mayor, relatif {m} minor, tanda mula: {s}.", "aucune": "tidak ada", "diese": {"1": "{n} kres", "2+": "{n} kres"}, "bemol": {"1": "{n} mol", "2+": "{n} mol"}},
+  "bpm": {"bpm": "BPM (not seperempat)", "frapper": "Tap tempo", "faux": "Masukkan angka dari 20 sampai 400.", "noms": {"whole": "Not penuh", "half": "Not setengah", "quarter": "Not seperempat", "dottedEighth": "Seperdelapan bertitik", "eighth": "Not seperdelapan", "tripletEighth": "Triplet seperdelapan", "sixteenth": "Not seperenam belas"}},
+  "groupes": {"groupement": "Pengelompokan", "tempo": "Klik per menit", "demarrer": "Mulai", "arreter": "Berhenti", "croches": "not seperdelapan", "noires": "not seperempat", "ligne": "{m}: {g} ({u})"}
  }
 }

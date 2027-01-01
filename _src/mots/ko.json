@@ -60,12 +60,20 @@
   "format_note": "{nom}{octave}",
   "format_ligne_frequence": "{nom}",
   "format_corde_hz": "{note}: {hz}",
-  "separateur_liste": "; "
+  "separateur_liste": "; ",
+  "tonalites_majeures": ["C", "D♭", "D", "E♭", "E", "F", "F♯", "G", "A♭", "A", "B♭", "B"],
+  "tonalites_mineures": ["C", "C♯", "D", "D♯", "E", "F", "F♯", "G", "G♯", "A", "B♭", "B"],
+  "format_tonalite_majeure": "{nom} 장조",
+  "format_tonalite_mineure": "{nom} 단조"
  },
  "outils": {
   "frequences": {"diapason": "기준음 (A4, Hz, 415~466)", "aide": "표의 칸을 누르면 음이 들려요. 방향키로 칸을 옮길 수 있어요.", "montre": "A4 = {n} Hz 기준 표예요."},
   "accordages": {"accordage": "튜닝", "corde": "{n}번 줄: {note}", "garder": "그대로 두기"},
   "capo": {"cherche": "찾고 싶은 것", "entendu": "실제로 들리는 코드", "ajouer": "잡을 코드 폼", "forme": "잡는 폼", "voulu": "원하는 코드", "capocase": "카포 위치", "sans": "카포 없음", "capoen": "카포 {n}프렛", "onentend": "실제 소리: {accord}", "avec": "{forme} 폼, 카포 {n}프렛", "avecsans": "{forme} 폼, 카포 없음", "aucune": "7프렛까지 이 오픈 폼으로는 낼 수 없어요."},
-  "transposition": {"instrument": "악기", "sens": "변환 방향", "versPartie": "실음을 내 파트보로", "versReel": "내 파트보를 실음으로", "convertis": "변환할 것", "unenote": "음 하나", "majeure": "장조", "mineure": "단조", "note": "음", "octave": "옥타브", "ecouter": "실음 듣기", "ecritsur": "파트보 표기: {note}", "onentend": "실음: {note}"}
+  "transposition": {"instrument": "악기", "sens": "변환 방향", "versPartie": "실음을 내 파트보로", "versReel": "내 파트보를 실음으로", "convertis": "변환할 것", "unenote": "음 하나", "majeure": "장조", "mineure": "단조", "note": "음", "octave": "옥타브", "ecouter": "실음 듣기", "ecritsur": "파트보 표기: {note}", "onentend": "실음: {note}"},
+  "ton": {"listes": ["노래의 최저음", "노래의 최고음", "편하게 내는 최저음", "편하게 내는 최고음"], "origine": "원래 키 (선택)", "inconnue": "선택 안 함", "nouvelle": "새 키: {ton}.", "ordre": "낮은 음은 높은 음보다 아래여야 해요.", "depasse": {"1": "안 들어와요: 멜로디가 음역을 반음 {n}개 넘어요.", "2+": "안 들어와요: 멜로디가 음역을 반음 {n}개 넘어요."}, "garder": "원래 키 그대로 부르세요.", "descendez": {"1": "반음 {n}개 내리세요.", "2+": "반음 {n}개 내리세요."}, "montez": {"1": "반음 {n}개 올리세요.", "2+": "반음 {n}개 올리세요."}, "possibles": "가능한 이동 폭: {a}~{b}."},
+  "bourdon": {"volume": "음량", "arreter": "정지", "aide": "음을 누르면 들리고, 다시 누르면 멈춰요.", "info": "{M} 장조, 나란한조 {m} 단조, 조표: {s}.", "aucune": "없음", "diese": {"1": "♯ {n}개", "2+": "♯ {n}개"}, "bemol": {"1": "♭ {n}개", "2+": "♭ {n}개"}},
+  "bpm": {"bpm": "BPM (4분음표)", "frapper": "탭 템포", "faux": "20~400 사이의 숫자를 입력하세요.", "noms": {"whole": "온음표", "half": "2분음표", "quarter": "4분음표", "dottedEighth": "점8분음표", "eighth": "8분음표", "tripletEighth": "8분 셋잇단음표", "sixteenth": "16분음표"}},
+  "groupes": {"groupement": "묶음", "tempo": "분당 클릭 수", "demarrer": "시작", "arreter": "정지", "croches": "8분음표", "noires": "4분음표", "ligne": "{m}: {g} ({u})"}
  }
 }

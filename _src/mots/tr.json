@@ -60,12 +60,20 @@
   "format_note": "{nom}{octave} ({lettre}{octave})",
   "format_ligne_frequence": "{nom} ({lettre})",
   "format_corde_hz": "{note}: {hz}",
-  "separateur_liste": "; "
+  "separateur_liste": "; ",
+  "tonalites_majeures": ["Do", "Re♭", "Re", "Mi♭", "Mi", "Fa", "Fa♯", "Sol", "La♭", "La", "Si♭", "Si"],
+  "tonalites_mineures": ["Do", "Do♯", "Re", "Re♯", "Mi", "Fa", "Fa♯", "Sol", "Sol♯", "La", "Si♭", "Si"],
+  "format_tonalite_majeure": "{nom} majör",
+  "format_tonalite_mineure": "{nom} minör"
  },
  "outils": {
   "frequences": {"diapason": "Referans sesi (La4, Hz olarak, 415-466 arası)", "aide": "Notayı duymak için tabloda bir hücreye dokunun. Ok tuşlarıyla hücreler arasında gezinebilirsiniz.", "montre": "Tablo La4 = {n} Hz için gösteriliyor."},
   "accordages": {"accordage": "Akort düzeni", "corde": "{n}. tel: {note}", "garder": "dokunmayın"},
   "capo": {"cherche": "Bulmak istediğim", "entendu": "duyulan akor", "ajouer": "basılacak şekil", "forme": "Bastığınız şekil", "voulu": "İstediğiniz akor", "capocase": "Kapo perdesi", "sans": "kapo yok", "capoen": "Kapo {n}. perdede", "onentend": "Duyulan: {accord}", "avec": "{forme}, kapo {n}. perdede", "avecsans": "{forme}, kaposuz", "aucune": "7. perdeye kadar bu açık basışların hiçbiri uymuyor."},
-  "transposition": {"instrument": "Çalgı", "sens": "Yön", "versPartie": "duyulan sesten partime", "versReel": "partimden duyulan sese", "convertis": "Çevireceğim", "unenote": "bir nota", "majeure": "majör bir ton", "mineure": "minör bir ton", "note": "Nota", "octave": "Oktav", "ecouter": "Duyulan sesi dinle", "ecritsur": "Partide yazılan: {note}", "onentend": "Duyulan: {note}"}
+  "transposition": {"instrument": "Çalgı", "sens": "Yön", "versPartie": "duyulan sesten partime", "versReel": "partimden duyulan sese", "convertis": "Çevireceğim", "unenote": "bir nota", "majeure": "majör bir ton", "mineure": "minör bir ton", "note": "Nota", "octave": "Oktav", "ecouter": "Duyulan sesi dinle", "ecritsur": "Partide yazılan: {note}", "onentend": "Duyulan: {note}"},
+  "ton": {"listes": ["Şarkı, en pes nota", "Şarkı, en tiz nota", "Sesiniz, en pes rahat nota", "Sesiniz, en tiz rahat nota"], "origine": "Asıl ton (isteğe bağlı)", "inconnue": "Belirtilmedi", "nouvelle": "Yeni ton: {ton}.", "ordre": "Pes nota, tiz notanın altında olmalı.", "depasse": {"1": "Sığmıyor: melodi ses aralığınızdan {n} yarım ton daha geniş.", "2+": "Sığmıyor: melodi ses aralığınızdan {n} yarım ton daha geniş."}, "garder": "Asıl tonda kalın.", "descendez": {"1": "{n} yarım ton indirin.", "2+": "{n} yarım ton indirin."}, "montez": {"1": "{n} yarım ton çıkarın.", "2+": "{n} yarım ton çıkarın."}, "possibles": "Olası kaydırmalar: {a} ile {b} arası."},
+  "bourdon": {"volume": "Ses düzeyi", "arreter": "Durdur", "aide": "Duymak için bir notaya dokunun, durdurmak için yeniden dokunun.", "info": "{M} majör, ilgili ton: {m} minör, donanım: {s}.", "aucune": "yok", "diese": {"1": "{n} diyez", "2+": "{n} diyez"}, "bemol": {"1": "{n} bemol", "2+": "{n} bemol"}},
+  "bpm": {"bpm": "BPM (dörtlük)", "frapper": "Tempoyu tuşlayın", "faux": "20 ile 400 arasında bir sayı girin.", "noms": {"whole": "Birlik", "half": "İkilik", "quarter": "Dörtlük", "dottedEighth": "Noktalı sekizlik", "eighth": "Sekizlik", "tripletEighth": "Üçleme sekizliği", "sixteenth": "On altılık"}},
+  "groupes": {"groupement": "Gruplama", "tempo": "Dakikadaki vuruş", "demarrer": "Başlat", "arreter": "Durdur", "croches": "sekizlikler", "noires": "dörtlükler", "ligne": "{m}: {g} ({u})"}
  }
 }

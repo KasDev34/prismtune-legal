@@ -60,12 +60,20 @@
   "format_note": "{nom}{octave}",
   "format_ligne_frequence": "{nom}",
   "format_corde_hz": "{note}：{hz}",
-  "separateur_liste": "；"
+  "separateur_liste": "；",
+  "tonalites_majeures": ["C", "D♭", "D", "E♭", "E", "F", "F♯", "G", "A♭", "A", "B♭", "B"],
+  "tonalites_mineures": ["C", "C♯", "D", "D♯", "E", "F", "F♯", "G", "G♯", "A", "B♭", "B"],
+  "format_tonalite_majeure": "{nom}メジャー",
+  "format_tonalite_mineure": "{nom}マイナー"
  },
  "outils": {
   "frequences": {"diapason": "基準ピッチ（A4、Hz、415～466）", "aide": "表のマスをタップすると音が鳴ります。矢印キーでマスを移動できます。", "montre": "A4 = {n} Hzの表を表示中です。"},
   "accordages": {"accordage": "チューニング", "corde": "{n}弦：{note}", "garder": "そのまま"},
   "capo": {"cherche": "調べたいこと", "entendu": "実際に鳴るコード", "ajouer": "押さえるフォーム", "forme": "押さえるフォーム", "voulu": "鳴らしたいコード", "capocase": "カポのフレット", "sans": "カポなし", "capoen": "カポ{n}フレット", "onentend": "実際の音：{accord}", "avec": "{forme}のフォーム、カポ{n}フレット", "avecsans": "{forme}のフォーム、カポなし", "aucune": "7フレットまでのこれらのオープンフォームでは出せません。"},
-  "transposition": {"instrument": "楽器", "sens": "変換の向き", "versPartie": "実音から自分のパート譜へ", "versReel": "パート譜から実音へ", "convertis": "変換するもの", "unenote": "単音", "majeure": "長調", "mineure": "短調", "note": "音名", "octave": "オクターブ", "ecouter": "実音を聴く", "ecritsur": "パート譜の表記：{note}", "onentend": "実音：{note}"}
+  "transposition": {"instrument": "楽器", "sens": "変換の向き", "versPartie": "実音から自分のパート譜へ", "versReel": "パート譜から実音へ", "convertis": "変換するもの", "unenote": "単音", "majeure": "長調", "mineure": "短調", "note": "音名", "octave": "オクターブ", "ecouter": "実音を聴く", "ecritsur": "パート譜の表記：{note}", "onentend": "実音：{note}"},
+  "ton": {"listes": ["曲の最低音", "曲の最高音", "楽に出せる最低音", "楽に出せる最高音"], "origine": "原曲のキー（任意）", "inconnue": "指定なし", "nouvelle": "新しいキー：{ton}。", "ordre": "低い音は高い音より下にしてください。", "depasse": {"1": "収まりません：メロディーが声域を半音{n}つ分超えています。", "2+": "収まりません：メロディーが声域を半音{n}つ分超えています。"}, "garder": "原曲のキーのままで大丈夫です。", "descendez": {"1": "半音{n}つ下げましょう。", "2+": "半音{n}つ下げましょう。"}, "montez": {"1": "半音{n}つ上げましょう。", "2+": "半音{n}つ上げましょう。"}, "possibles": "選べる移調幅：{a}～{b}。"},
+  "bourdon": {"volume": "音量", "arreter": "停止", "aide": "音をタップすると鳴り、もう一度タップすると止まります。", "info": "{M}メジャー、平行調は{m}マイナー、調号：{s}。", "aucune": "なし", "diese": {"1": "♯{n}つ", "2+": "♯{n}つ"}, "bemol": {"1": "♭{n}つ", "2+": "♭{n}つ"}},
+  "bpm": {"bpm": "BPM（4分音符）", "frapper": "タップテンポ", "faux": "20～400の数字を入力してください。", "noms": {"whole": "全音符", "half": "2分音符", "quarter": "4分音符", "dottedEighth": "付点8分音符", "eighth": "8分音符", "tripletEighth": "8分3連符", "sixteenth": "16分音符"}},
+  "groupes": {"groupement": "分け方", "tempo": "1分間のクリック数", "demarrer": "スタート", "arreter": "停止", "croches": "8分音符", "noires": "4分音符", "ligne": "{m}: {g} ({u})"}
  }
 }
