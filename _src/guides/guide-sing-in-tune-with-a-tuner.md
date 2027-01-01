@@ -21,6 +21,7 @@ Once the name matches, look at the cents. There are 100 cents in a semitone. A r
 Take one word you often miss. Sing its vowel alone on the target note. Add the consonants, then the word before it. If the note slips only when you add that earlier word, practise the move between the two vowels. Finally sing the line without looking at the tuner.
 # What PrismPitch can tell you
 The free chromatic tuner works with your voice and shows the note and cents. Premium includes sustained-note exercises and a reference tone you can listen to. A tuner cannot know which melody you intended to sing. For a quick check, try the [online tuner](tuner.html).
+The [note frequency chart](guide-note-frequency-chart.html) plays every note, as a reference.
 ? Do I need to stay at zero cents throughout?
 No. Look for a repeatable pitch in the steady part of the vowel. Consonants and changes between notes can make the reading jump.
 ? Why am I in tune but an octave away?
@@ -48,6 +49,7 @@ Une fois le nom correct, regardez les cents. Un demi-ton contient 100 cents. Si 
 Prenez un mot que vous manquez souvent. Chantez sa voyelle seule sur la note visée. Ajoutez les consonnes, puis le mot précédent. Si la note dérape seulement quand vous ajoutez ce premier mot, travaillez le passage entre les deux voyelles. Chantez enfin la phrase sans regarder l’accordeur.
 # Ce que PrismPitch peut vous dire
 L’accordeur chromatique gratuit fonctionne avec la voix et affiche la note et les cents. Premium comprend les exercices de notes tenues et une note de référence à écouter. Un accordeur ne peut pas deviner la mélodie que vous aviez en tête. Pour un essai rapide, ouvrez [l’accordeur en ligne](tuner.html).
+Le [tableau des fréquences](guide-note-frequency-chart.html) fait entendre chaque note, comme repère.
 ? Faut-il rester à zéro cent tout le temps ?
 Non. Cherchez une hauteur que vous retrouvez sur la partie stable de la voyelle. Les consonnes et les transitions peuvent faire sauter l’affichage.
 ? Pourquoi suis-je juste mais à une octave d’écart ?

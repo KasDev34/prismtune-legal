@@ -27,6 +27,7 @@ A song in E flat is hard with open chords. Put a capo on fret 1 and play as if i
 Open the song file and go to Chords. PrismPractice shows the key, the chord being played and the next one, and the grid of the whole song. Tap a chord to jump to it. The fingering appears for guitar and ukulele. It works offline, and the song stays on your phone.
 # Where the app can be wrong
 It recognises major and minor chords. A G7 is shown as G, and an Am7 as Am. Songs built on two notes, heavy distortion or very fast changes can mislead it. If a chord sounds wrong, slow the passage down, listen to the bass, then touch and hold that chord to correct it. The grid keeps your correction.
+Playing with a capo? The [capo chart](guide-capo-chart.html) gives the chord that sounds.
 ? Can I find the chords of a YouTube video?
 Not with PrismPractice, which reads files stored on your phone. A song you bought or recorded yourself works.
 ? Is it free?
@@ -60,6 +61,7 @@ Une chanson en mi bémol est difficile avec des accords ouverts. Mettez un capo 
 Ouvrez le fichier du morceau et allez dans Accords. PrismPractice montre la tonalité, l'accord joué, le suivant et la grille de tout le morceau. Touchez un accord pour y aller. La position des doigts s'affiche pour la guitare et le ukulélé. Tout marche hors ligne, et le morceau reste sur votre téléphone.
 # Là où l'app peut se tromper
 Elle reconnaît les accords majeurs et mineurs. Un sol 7 s'affiche sol, et un la mineur 7 s'affiche la mineur. Un morceau bâti sur deux notes, une forte distorsion ou des changements très rapides peuvent la tromper. Si un accord sonne faux, ralentissez le passage, écoutez la basse, puis gardez le doigt sur l'accord pour le corriger. La grille retient votre correction.
+Vous jouez avec un capo ? Le [tableau du capodastre](guide-capo-chart.html) donne l'accord que l'on entend.
 ? Peut-on trouver les accords d'une vidéo YouTube ?
 Pas avec PrismPractice, qui lit les fichiers enregistrés sur votre téléphone. Un morceau acheté, ou enregistré par vous, convient.
 ? Est-ce gratuit ?

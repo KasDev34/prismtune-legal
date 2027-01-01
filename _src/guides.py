@@ -2,6 +2,7 @@
 Un guide n'est publié que dans les langues qu'il contient : on peut l'écrire en anglais et français, puis ajouter les autres.
 guides.html = centre d'aide rangé par app, avec recherche ; visualizers.html (visualizers.json, 15 langues) et glossary.html (glossaire.md) sont faits ici aussi.
 Usage (après build.py) : python3 -I _src/guides.py   → pages guide-*.html, guides.html, fr/…, sitemap.xml et llms.txt.
+Outil dans un guide : une ligne « @outil nom » dans une section ; script outils-nom.js, textes dans outils.json.
 Format : « app: », « related: », puis « == langue » avec title, seo, desc, short, « # section », « - **mot** texte », « | tableau | », « ? question ».
 """
 import datetime, glob, hashlib, html, json, os, re, sys
@@ -142,24 +143,39 @@ def lire(path):
     return g
 
 
+TEXTES = json.load(open(os.path.join(B.SRC, "outils.json"), encoding="utf-8"))
+OUTILS_APP = {"capo": "practice", "transposition": "practice"}  # couleur du bloc ; les autres sont aux couleurs de PrismPitch
+
+
+def outil(nom, lang):
+    """Bloc vide que le script de l'outil remplit ; une langue sans textes arrête la fabrication."""
+    t = {**TEXTES[lang].get("commun", {}), **TEXTES[lang][nom]}
+    return f'<div class="bench outil {OUTILS_APP.get(nom, "")}" data-outil="{nom}" data-textes="{html.escape(json.dumps(t, ensure_ascii=False))}"></div>'
+
+
 def ligne(s):
     s = html.escape(s, quote=False)
     s = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", s)
     return re.sub(r"\[(.+?)\]\((.+?)\)", r'<a href="\2">\1</a>', s)
 
 
-def bloc(lines):
+def bloc(lines, lang, titre):
     out, i = [], 0
     while i < len(lines):
         k = lines[i][:2]
+        if lines[i].startswith("@outil "):
+            out.append(outil(lines[i][7:].strip(), lang)); i += 1
+            continue
         if k in ("- ", "| "):
             j = i
             while j < len(lines) and lines[j][:2] == k: j += 1
             if k == "- ": out.append("<ul>" + "".join(f"<li>{ligne(x[2:])}</li>" for x in lines[i:j]) + "</ul>")
             else:
                 rows = [[ligne(c.strip()) for c in x.strip("| ").split(" | ")] for x in lines[i:j]]
-                out.append("<table><thead><tr>" + "".join(f'<th scope="col">{c}</th>' for c in rows[0]) + "</tr></thead><tbody>"
+                table = ("<table><thead><tr>" + "".join(f'<th scope="col">{c}</th>' for c in rows[0]) + "</tr></thead><tbody>"
                            + "".join(f'<tr><th scope="row">{r[0]}</th>' + "".join(f"<td>{c}</td>" for c in r[1:]) + "</tr>" for r in rows[1:]) + "</tbody></table>")
+                # tableau large : il défile, la première colonne reste en place
+                out.append(f'<div class="defile" role="region" tabindex="0" aria-label="{html.escape(titre)}">{table}</div>' if len(rows[0]) > 5 else table)
             i = j
         else:
             out.append(f"<p>{ligne(lines[i])}</p>"); i += 1
@@ -221,11 +237,14 @@ def corps(g, lang, tous):
     s += f'<section class="answer"><h2>{u["short"]}</h2><div><p>{ligne(d["short"])}</p></div></section>'
     for k, (t, lines) in enumerate(d["sections"]):
         vue = f'<figure><img src="{ecran(g["app"], lang, g.get("vue", "1"))}" alt="{name} : {html.escape(studio.t(VUES[g.get("vue", "1")], lang) if g["app"] == "prismpractice" else d["title"])}" loading="lazy" width="552" height="1200"></figure>' if k == len(d["sections"]) - 1 else ""
-        s += f"<section><h2>{ligne(t)}</h2><div>{vue}{bloc(lines)}</div></section>"
+        s += f"<section><h2>{ligne(t)}</h2><div>{vue}{bloc(lines, lang, t)}</div></section>"
     s += f'<section><h2>{u["faq"]}</h2><div>' + "".join(f"<h3>{ligne(q)}</h3><p>{ligne(a)}</p>" for q, a in d["faq"]) + "</div></section></div>"
     titre = studio.t("more", lang) + " " + name if studio.fiche(g["app"]).get("bientot") else u["get"].format(name)  # pas encore sortie : « Découvrir »
     s += f'<section class="onphone"><img src="{icon}" alt="" width="96" height="96"><div><h2>{titre}</h2><p>{u["free"]} <a href="{g["app"]}.html">{name}</a></p>{stores(g, lang)}</div></section>'
     s += f'<section class="others"><h2>{u["more"]}</h2><ul>' + "".join(f'<li><a href="{o["slug"]}.html">{ligne(o[lang]["title"])}</a></li>' for o in sorted(tous, key=lambda o: o["app"] != g["app"]) if o is not g and lang in o) + "</ul></section>"
+    noms = list(dict.fromkeys(x[7:].strip() for _, lines in d["sections"] for x in lines if x.startswith("@outil ")))
+    if noms:  # chargés seulement sur les pages qui ont un outil
+        s += '<link rel="stylesheet" href="outils-style.css?v=1">' + "".join(f'<script src="outils-{n}.js?v=1" defer></script>' for n in ["commun", *noms])
     return s
 
 

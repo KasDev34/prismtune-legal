@@ -20,6 +20,7 @@ If you go a little too far, tighten back up to D. Read the tuner after the initi
 Play just the three thickest strings open. You hear D, A and D, a D power chord. Lay one finger across those same strings at the second fret and you get E, B and E. A shape that used to put the bass on the sixth string now gives you a different bass note. Shapes that avoid that string still work as before.
 # What PrismPitch can check
 The free chromatic tuner shows the note and the distance from it in cents. You can follow the steps above manually. The dedicated Drop D tuning and other alternate tunings are part of Premium. The tuner hears pitch through the microphone. It cannot tell which peg you are holding.
+Half step down, DADGAD, open G, open D and drop C are in the [guitar tunings chart](guide-guitar-tunings-chart.html).
 ? Is Drop D the same as D standard?
 No. In D standard all six strings go down a whole tone to D G C F A D.
 ? Why does my tuner show two different frequencies for D?
@@ -46,6 +47,7 @@ Si vous descendez un peu trop, remontez jusqu’au ré. Lisez l’accordeur just
 Jouez uniquement les trois cordes les plus épaisses à vide. Vous entendez ré, la et ré, un accord de puissance de ré. Barrez ces trois cordes à la deuxième case avec un doigt et vous obtenez mi, si et mi. Une position qui utilisait la sixième corde donne désormais une basse différente. Les positions qui évitent cette corde restent valables.
 # Ce que vérifie PrismPitch
 L’accordeur chromatique gratuit affiche la note et l’écart en cents. Il suffit pour suivre la méthode à la main. Le réglage dédié au Drop D et les autres accordages alternatifs font partie de Premium. L’accordeur entend la hauteur au micro. Il ignore quelle mécanique vous tenez.
+Un demi-ton plus bas, DADGAD, open G, open D et drop C sont dans le [tableau des accordages de guitare](guide-guitar-tunings-chart.html).
 ? Le Drop D correspond-il à l’accordage standard en ré ?
 Non. En standard en ré, les six cordes descendent d’un ton et donnent ré sol do fa la ré.
 ? Pourquoi l’accordeur affiche-t-il deux fréquences pour ré ?

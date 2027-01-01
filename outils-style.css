@@ -1,0 +1,23 @@
+/* Outils placés dans les guides : les mêmes fonds, boutons et champs que l'accordeur et le métronome. */
+.outil { display: none; }
+.js .outil { display: block; margin: 6px 0 26px; padding: 22px clamp(16px, 3vw, 30px); border-radius: 4px 18px; background: #3a0a1b; --champ: #5c1830; --appui: var(--rose); }
+.js .outil.practice { background: #3a150c; --champ: #5a2113; --appui: var(--corail); }
+.guide section > div { min-width: 0; }
+.outil label { display: inline-block; vertical-align: top; max-width: 100%; margin: 0 14px 14px 0; margin-inline: 0 14px; }
+.outil label span { display: block; margin-bottom: 4px; font-size: .9rem; font-weight: 700; }
+.outil :is(select, input) { font: inherit; color: var(--texte); background: var(--champ); border: 0; border-radius: 4px 12px; min-height: 48px; max-width: 100%; padding: 0 14px; }
+.outil input { width: 7em; }
+.outil [hidden] { display: none; }
+.outil .resultat { margin: 4px 0 10px; font-size: 1.3rem; font-weight: 700; }
+.outil .go-btn { background: var(--appui); }
+.outil .cordes { list-style: none; margin: 0; padding: 0; }
+.outil .cordes li { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 4px 14px; margin: 0 0 6px; }
+.outil .cordes button { min-height: 52px; min-width: 15em; padding: 0 16px; text-align: start; background: var(--champ); font-weight: 700; }
+.outil .cordes button:hover { filter: brightness(1.25); }
+.outil svg { display: block; margin-inline: auto; width: 100%; max-width: 26rem; }
+.defile { overflow-x: auto; margin: 0 0 18px; }
+.guide .defile table { margin: 0; }
+.guide .defile :is(th, td) { white-space: nowrap; }
+.guide .defile :is(th, td):first-child { position: sticky; inset-inline-start: 0; z-index: 1; background: var(--fond); padding-inline-end: 12px; }
+.guide .defile td button { min-height: 44px; min-width: 44px; margin: -10px 0; font-variant-numeric: tabular-nums; }
+.guide .defile td button:is(:hover, :focus-visible) { text-decoration: underline; text-underline-offset: .25em; }

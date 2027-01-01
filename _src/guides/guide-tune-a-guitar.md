@@ -29,6 +29,7 @@ Check the reference first: 440 Hz on one tuner and 442 on another are about 8 ce
 - **Violin.** Tune the A first, then D, G and E. Use the fine tuners for small corrections. If you turn a peg, push it gently inwards so that it holds, and never jump far above the note.
 # What PrismPitch does, and what it does not
 PrismPitch is a chromatic tuner with modes for guitar, bass, ukulele and violin, a reference from 415 to 466 Hz and a metronome. All of that is free, without ads, and the microphone sound stays on the phone. Tunings such as Drop D or DADGAD are part of Premium, paid once. On a noisy stage, a clip-on tuner that feels the vibration is still a better choice.
+For other tunings, see the [guitar tunings chart](guide-guitar-tunings-chart.html); for every note in hertz, the [note frequency chart](guide-note-frequency-chart.html).
 ? My tuner says +12 cents. Should I tighten or loosen the string?
 Loosen it. A plus sign means the note is too high, a minus sign means it is too low. Go slightly below the note, then tighten until you reach 0.
 ? Why does the needle jump?
@@ -70,6 +71,7 @@ Vérifiez d'abord la référence : entre 440 Hz sur un accordeur et 442 sur un a
 - **Violon.** Accordez d'abord le la, puis le ré, le sol et le mi. Servez-vous des tendeurs fins pour les petites corrections. Si vous tournez une cheville, poussez-la doucement vers l'intérieur pour qu'elle tienne, et ne dépassez jamais la note de beaucoup.
 # Ce que PrismPitch fait, et ne fait pas
 PrismPitch est un accordeur chromatique avec des modes guitare, basse, ukulélé et violon, une référence réglable de 415 à 466 Hz et un métronome. Tout cela est gratuit, sans publicité, et le son du micro reste sur le téléphone. Les accordages comme Drop D ou DADGAD font partie de Premium, payé une seule fois. Sur une scène bruyante, un accordeur à pince, qui sent la vibration, reste un meilleur choix.
+Pour d'autres accordages, voyez le [tableau des accordages de guitare](guide-guitar-tunings-chart.html) ; pour toutes les notes en hertz, le [tableau des fréquences](guide-note-frequency-chart.html).
 ? L'accordeur affiche +12 cents : faut-il tendre ou détendre ?
 Détendre. Le signe plus indique une note trop haute, le signe moins une note trop basse. Descendez un peu sous la note, puis retendez jusqu'à 0.
 ? Pourquoi l'aiguille saute-t-elle ?

@@ -26,6 +26,7 @@ With each of these, you finger a C and it matches the recording.
 Voices show it first. Up 4 or 5 semitones, a singer starts to sound small and bright; down as much, slow and heavy. Drums change too, since a snare has a pitch of its own. If the song only accompanies you, turn the original voice down and you can go further.
 # In PrismPractice
 Open a song file and move Pitch from minus 12 to plus 12 semitones, with a fine setting in cents for a recording that is slightly off. The speed does not move, and the chords on screen follow the new key. Each song remembers its setting. Changing the key is part of Premium, paid once. The app works offline, on iPhone and Android.
+For sax, trumpet, clarinet or horn, see [which key your instrument reads](guide-transposing-instruments.html).
 ? Is transposing the same as using a capo?
 For the ear, yes: a capo on fret 2 raises everything by 2 semitones. The capo moves your guitar, transposing moves the recording.
 ? Can I change the key of a song on Spotify or YouTube?
@@ -58,6 +59,7 @@ Dans chaque cas, vous jouez un do avec vos doigtés et il tombe juste avec l'enr
 Les voix le montrent en premier. À 4 ou 5 demi-tons plus haut, un chanteur devient petit et brillant ; autant plus bas, lent et lourd. La batterie change aussi, car une caisse claire a sa propre hauteur. Si le morceau sert seulement à vous accompagner, baissez la voix d'origine : vous pourrez aller plus loin.
 # Dans PrismPractice
 Ouvrez un fichier et réglez la hauteur de moins 12 à plus 12 demi-tons, avec un réglage fin pour un enregistrement un peu faux. La vitesse ne bouge pas, et les accords affichés suivent la nouvelle tonalité. Chaque morceau retient son réglage. Changer la tonalité fait partie de Premium, payé une seule fois. L'app marche hors ligne, sur iPhone et Android.
+Pour le sax, la trompette, la clarinette ou le cor, voyez [dans quel ton lit votre instrument](guide-transposing-instruments.html).
 ? Est-ce la même chose qu'un capo ?
 Pour l'oreille, oui : un capo en case 2 monte tout de 2 demi-tons. Le capo déplace votre guitare, la transposition déplace l'enregistrement.
 ? Peut-on changer la tonalité sur Spotify ou YouTube ?
