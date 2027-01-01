@@ -640,5 +640,9 @@
 "The review request and Premium page wait for a quiet moment, with a 24-hour break after a review": "Prośba o opinię i strona Premium czekają na spokojną chwilę, a po opinii jest 24 godziny przerwy",
 "Had the app before 2.1? You keep unlimited listening even after clearing its data": "Korzystasz z aplikacji od czasów przed wersją 2.1? Słuchanie bez limitu zostaje nawet po wyczyszczeniu jej danych",
 "“Undo” after deleting a marker or a loop": "„Cofnij” po usunięciu znacznika lub pętli",
-"Very large text: the number of beats in a loop stays on one line": "Bardzo duży tekst: liczba miar w pętli mieści się w jednym wierszu"
+"Very large text: the number of beats in a loop stays on one line": "Bardzo duży tekst: liczba miar w pętli mieści się w jednym wierszu",
+"“Undo” stays on screen longer: at least 30 seconds with TalkBack, or the time set on your phone": "„Cofnij” pozostaje dłużej na ekranie: co najmniej 30 sekund z TalkBack lub tyle, ile ustawiono w telefonie",
+"Very large text: player, speed, pitch, loop and tracks are better laid out": "Bardzo duży tekst: lepszy układ odtwarzacza, szybkości, wysokości, pętli i ścieżek",
+"A demo piece to try slowing down and looping right away": "Utwór demonstracyjny, by od razu wypróbować zwalnianie i zapętlanie",
+"More accurate loops on M4A and MP3 files; check the loops you’ve already saved": "Dokładniejsze pętle w plikach M4A i MP3; sprawdź już zapisane pętle"
 }

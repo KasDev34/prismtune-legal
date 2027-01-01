@@ -1463,6 +1463,46 @@
 "ru": "Очень крупный шрифт: плеер, скорость, высота тона, петля и дорожки расположены удобнее",
 "pl": "Bardzo duży tekst: lepszy układ odtwarzacza, szybkości, wysokości, pętli i ścieżek"
 }
+},
+{
+"id": "morceau-demo-230",
+"texte": {
+"en": "A demo piece to try slowing down and looping right away",
+"fr": "Un morceau de démo pour ralentir et mettre en boucle tout de suite",
+"de": "Ein Beispielstück, um Verlangsamen und Loopen gleich auszuprobieren",
+"es": "Una pieza de ejemplo para ralentizar y repetir en bucle desde el primer momento",
+"it": "Un brano demo per provare subito a rallentare e ripetere in loop",
+"pt-BR": "Uma música de exemplo para desacelerar e repetir em loop na hora",
+"nl": "Een voorbeeldnummer om vertragen en herhalen meteen uit te proberen",
+"ja": "スロー再生とループをすぐに試せるデモ曲を追加しました",
+"ko": "느리게 재생과 반복을 바로 해 볼 수 있는 데모 곡",
+"zh-Hans": "新增示范曲，可立即体验放慢和循环播放",
+"id": "Lagu demo untuk langsung mencoba memperlambat dan mengulang",
+"ar": "مقطوعة توضيحية لتجربة الإبطاء والتكرار فورًا",
+"tr": "Yavaşlatmayı ve döngüyü hemen denemek için örnek bir parça",
+"ru": "Демо-пьеса, чтобы сразу попробовать замедление и повтор",
+"pl": "Utwór demonstracyjny, by od razu wypróbować zwalnianie i zapętlanie"
+}
+},
+{
+"id": "boucles-m4a-mp3-230",
+"texte": {
+"en": "More accurate loops on M4A and MP3 files; check the loops you’ve already saved",
+"fr": "Boucles plus précises sur les fichiers M4A et MP3 ; vérifiez vos boucles déjà enregistrées",
+"de": "Präzisere Schleifen bei M4A- und MP3-Dateien: Prüfe deine bereits gespeicherten Schleifen",
+"es": "Bucles más precisos en archivos M4A y MP3; revisa los bucles que ya habías guardado",
+"it": "Loop più precisi sui file M4A e MP3; controlla i loop che hai già salvato",
+"pt-BR": "Loops mais precisos em arquivos M4A e MP3; confira os loops que você já salvou",
+"nl": "Nauwkeurigere loops bij M4A- en MP3-bestanden; controleer de loops die je al hebt opgeslagen",
+"ja": "M4AとMP3ファイルのループがより正確になりました。保存済みのループをご確認ください",
+"ko": "M4A 및 MP3 파일에서 루프가 더 정확해졌습니다. 이미 저장한 루프를 확인해 주세요",
+"zh-Hans": "M4A 和 MP3 文件的循环更精准了；请检查已保存的循环",
+"id": "Loop lebih presisi pada file M4A dan MP3; periksa loop yang sudah Anda simpan",
+"ar": "حلقات أدق في ملفات M4A وMP3؛ تحقّق من الحلقات التي حفظتها سابقًا",
+"tr": "M4A ve MP3 dosyalarında döngüler artık daha hassas; daha önce kaydettiğiniz döngüleri kontrol edin",
+"ru": "Петли в файлах M4A и MP3 стали точнее; проверьте уже сохранённые петли",
+"pl": "Dokładniejsze pętle w plikach M4A i MP3; sprawdź już zapisane pętle"
+}
 }
 ],
 "pitch": [

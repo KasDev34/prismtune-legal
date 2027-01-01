@@ -640,5 +640,9 @@
 "The review request and Premium page wait for a quiet moment, with a 24-hour break after a review": "Просьба об отзыве и страница Premium ждут спокойного момента, а после отзыва — пауза 24 часа",
 "Had the app before 2.1? You keep unlimited listening even after clearing its data": "Приложение было у вас до версии 2.1? Прослушивание без ограничений остаётся даже после очистки его данных",
 "“Undo” after deleting a marker or a loop": "«Отменить» после удаления маркера или петли",
-"Very large text: the number of beats in a loop stays on one line": "Очень крупный шрифт: число долей в петле остаётся на одной строке"
+"Very large text: the number of beats in a loop stays on one line": "Очень крупный шрифт: число долей в петле остаётся на одной строке",
+"“Undo” stays on screen longer: at least 30 seconds with TalkBack, or the time set on your phone": "«Отменить» дольше остаётся на экране: не менее 30 секунд с TalkBack или столько, сколько задано в телефоне",
+"Very large text: player, speed, pitch, loop and tracks are better laid out": "Очень крупный шрифт: плеер, скорость, высота тона, петля и дорожки расположены удобнее",
+"A demo piece to try slowing down and looping right away": "Демо-пьеса, чтобы сразу попробовать замедление и повтор",
+"More accurate loops on M4A and MP3 files; check the loops you’ve already saved": "Петли в файлах M4A и MP3 стали точнее; проверьте уже сохранённые петли"
 }

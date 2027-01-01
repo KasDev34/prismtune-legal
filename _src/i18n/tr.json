@@ -640,5 +640,9 @@
 "The review request and Premium page wait for a quiet moment, with a 24-hour break after a review": "Değerlendirme isteği ve Premium sayfası sakin bir anı bekler; değerlendirmeden sonra 24 saat ara verilir",
 "Had the app before 2.1? You keep unlimited listening even after clearing its data": "Uygulama 2.1 sürümünden önce de sende miydi? Verilerini sildikten sonra bile sınırsız dinleme sende kalır",
 "“Undo” after deleting a marker or a loop": "Bir işaret veya döngü sildikten sonra “Geri al”",
-"Very large text: the number of beats in a loop stays on one line": "Çok büyük yazıda döngünün vuruş sayısı tek satırda kalır"
+"Very large text: the number of beats in a loop stays on one line": "Çok büyük yazıda döngünün vuruş sayısı tek satırda kalır",
+"“Undo” stays on screen longer: at least 30 seconds with TalkBack, or the time set on your phone": "“Geri al” ekranda daha uzun kalır: TalkBack ile en az 30 saniye veya telefonda ayarlanan süre kadar",
+"Very large text: player, speed, pitch, loop and tracks are better laid out": "Çok büyük yazıda oynatıcı, hız, perde, döngü ve parçalar daha düzgün yerleşir",
+"A demo piece to try slowing down and looping right away": "Yavaşlatmayı ve döngüyü hemen denemek için örnek bir parça",
+"More accurate loops on M4A and MP3 files; check the loops you’ve already saved": "M4A ve MP3 dosyalarında döngüler artık daha hassas; daha önce kaydettiğiniz döngüleri kontrol edin"
 }

@@ -640,5 +640,9 @@
 "The review request and Premium page wait for a quiet moment, with a 24-hour break after a review": "De vraag om een beoordeling en de Premium-pagina wachten op een rustig moment, met 24 uur pauze erna",
 "Had the app before 2.1? You keep unlimited listening even after clearing its data": "Had je de app al vóór 2.1? Onbeperkt luisteren blijft, ook na het wissen van de gegevens",
 "“Undo” after deleting a marker or a loop": "‘Ongedaan maken’ na het verwijderen van een marker of loop",
-"Very large text: the number of beats in a loop stays on one line": "Zeer grote tekst: het aantal tellen van een loop blijft op één regel"
+"Very large text: the number of beats in a loop stays on one line": "Zeer grote tekst: het aantal tellen van een loop blijft op één regel",
+"“Undo” stays on screen longer: at least 30 seconds with TalkBack, or the time set on your phone": "‘Ongedaan maken’ blijft langer in beeld: minstens 30 seconden met TalkBack, of zo lang als op je telefoon is ingesteld",
+"Very large text: player, speed, pitch, loop and tracks are better laid out": "Zeer grote tekst: speler, snelheid, toonhoogte, loop en sporen zijn beter ingedeeld",
+"A demo piece to try slowing down and looping right away": "Een voorbeeldnummer om vertragen en herhalen meteen uit te proberen",
+"More accurate loops on M4A and MP3 files; check the loops you’ve already saved": "Nauwkeurigere loops bij M4A- en MP3-bestanden; controleer de loops die je al hebt opgeslagen"
 }

@@ -640,5 +640,9 @@
 "The review request and Premium page wait for a quiet moment, with a 24-hour break after a review": "评分请求和 Premium 页面只在空闲时出现，发表评价后 24 小时内不打扰",
 "Had the app before 2.1? You keep unlimited listening even after clearing its data": "2.1 版之前就在用？即使清除应用数据，无限收听依然保留",
 "“Undo” after deleting a marker or a loop": "删除标记点或循环后，可以“撤销”",
-"Very large text: the number of beats in a loop stays on one line": "使用超大字体时，循环的拍数仍显示在一行"
+"Very large text: the number of beats in a loop stays on one line": "使用超大字体时，循环的拍数仍显示在一行",
+"“Undo” stays on screen longer: at least 30 seconds with TalkBack, or the time set on your phone": "“撤销”显示时间更长：使用 TalkBack 时至少 30 秒，或按手机中设置的时间",
+"Very large text: player, speed, pitch, loop and tracks are better laid out": "使用超大字体时，播放器、速度、音高、循环和音轨的布局更合理",
+"A demo piece to try slowing down and looping right away": "新增示范曲，可立即体验放慢和循环播放",
+"More accurate loops on M4A and MP3 files; check the loops you’ve already saved": "M4A 和 MP3 文件的循环更精准了；请检查已保存的循环"
 }

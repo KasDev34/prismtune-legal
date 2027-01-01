@@ -640,5 +640,9 @@
 "The review request and Premium page wait for a quiet moment, with a 24-hour break after a review": "Permintaan ulasan dan halaman Premium menunggu saat tenang, dengan jeda 24 jam setelah ulasan",
 "Had the app before 2.1? You keep unlimited listening even after clearing its data": "Memakai aplikasinya sebelum versi 2.1? Dengar tanpa batas tetap ada meski data aplikasi dihapus",
 "“Undo” after deleting a marker or a loop": "“Urungkan” setelah menghapus penanda atau loop",
-"Very large text: the number of beats in a loop stays on one line": "Teks sangat besar: jumlah ketukan dalam loop tetap dalam satu baris"
+"Very large text: the number of beats in a loop stays on one line": "Teks sangat besar: jumlah ketukan dalam loop tetap dalam satu baris",
+"“Undo” stays on screen longer: at least 30 seconds with TalkBack, or the time set on your phone": "“Urungkan” tampil lebih lama: minimal 30 detik dengan TalkBack, atau sesuai waktu yang diatur di ponsel",
+"Very large text: player, speed, pitch, loop and tracks are better laid out": "Teks sangat besar: tata letak pemutar, kecepatan, nada, loop, dan trek lebih baik",
+"A demo piece to try slowing down and looping right away": "Lagu demo untuk langsung mencoba memperlambat dan mengulang",
+"More accurate loops on M4A and MP3 files; check the loops you’ve already saved": "Loop lebih presisi pada file M4A dan MP3; periksa loop yang sudah Anda simpan"
 }

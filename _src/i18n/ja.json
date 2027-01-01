@@ -640,5 +640,9 @@
 "The review request and Premium page wait for a quiet moment, with a 24-hour break after a review": "レビュー依頼とPremiumの画面は落ち着いたときに。レビュー後は24時間お休みします",
 "Had the app before 2.1? You keep unlimited listening even after clearing its data": "バージョン2.1より前からお使いの方へ：アプリのデータを消しても、無制限の再生はそのままです",
 "“Undo” after deleting a marker or a loop": "マーカーやループを削除したあと、「元に戻す」で取り消せます",
-"Very large text: the number of beats in a loop stays on one line": "文字を特大にしても、ループの拍数は1行で表示されます"
+"Very large text: the number of beats in a loop stays on one line": "文字を特大にしても、ループの拍数は1行で表示されます",
+"“Undo” stays on screen longer: at least 30 seconds with TalkBack, or the time set on your phone": "「元に戻す」の表示時間が長くなりました。TalkBack使用時は30秒以上、またはスマートフォンで設定した時間",
+"Very large text: player, speed, pitch, loop and tracks are better laid out": "文字を特大にしたときの、プレーヤー、速度、ピッチ、ループ、トラックのレイアウトを改善しました",
+"A demo piece to try slowing down and looping right away": "スロー再生とループをすぐに試せるデモ曲を追加しました",
+"More accurate loops on M4A and MP3 files; check the loops you’ve already saved": "M4AとMP3ファイルのループがより正確になりました。保存済みのループをご確認ください"
 }

@@ -1,4 +1,5 @@
 [
+{"app": "practice", "version": "2.3.0", "date": "2027-01-01", "android": "live", "points": ["morceau-demo-230", "boucles-m4a-mp3-230"]},
 {"app": "practice", "version": "2.2.5", "date": "2026-12-31", "android": "live", "points": ["annuler-plus-long-225", "grand-texte-lecteur-225"]},
 {"app": "practice", "version": "2.2.4", "date": "2026-12-31", "android": "live", "points": ["annuler-repere-boucle-224", "grand-texte-boucle-224"]},
 {"app": "pitch", "version": "2.3.2", "date": "2026-12-31", "android": "live", "points": ["scene-annuler-232", "moment-calme-232", "avis-24h-232", "ecrire-studio-232", "grand-texte-accordeur-232"]},
