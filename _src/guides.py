@@ -177,8 +177,8 @@ def bloc(lines, lang, titre):
             while j < len(lines) and lines[j][:2] == k: j += 1
             if k == "- ": out.append("<ul>" + "".join(f"<li>{ligne(x[2:])}</li>" for x in lines[i:j]) + "</ul>")
             else:
-                rows = [[ligne(c.strip()) for c in x.strip("| ").split(" | ")] for x in lines[i:j]]
-                table = ("<table><thead><tr>" + "".join(f'<th scope="col">{c}</th>' for c in rows[0]) + "</tr></thead><tbody>"
+                rows = [[ligne(c.strip()) for c in re.sub(r"^\s*\||\|\s*$", "", x).split(" | ")] for x in lines[i:j]]  # une case vide reste une case
+                table = ("<table><thead><tr>" + "".join(f'<th scope="col">{c}</th>' if c else "<td></td>" for c in rows[0]) + "</tr></thead><tbody>"
                            + "".join(f'<tr><th scope="row">{r[0]}</th>' + "".join(f"<td>{c}</td>" for c in r[1:]) + "</tr>" for r in rows[1:]) + "</tbody></table>")
                 # tableau large : il défile, la première colonne reste en place
                 out.append(f'<div class="defile" role="region" tabindex="0" aria-label="{html.escape(titre)}">{table}</div>' if len(rows[0]) > 5 else table)
@@ -250,7 +250,7 @@ def corps(g, lang, tous):
     s += f'<section class="onphone"><img src="{icon}" alt="" width="96" height="96"><div><h2>{titre}</h2><p>{u["free"]} <a href="{g["app"]}.html">{name}</a></p>{stores(g, lang)}</div></section>'
     s += f'<section class="others"><h2>{u["more"]}</h2><ul>' + "".join(f'<li><a href="{o["slug"]}.html">{ligne(o[lang]["title"])}</a></li>' for o in sorted(tous, key=lambda o: o["app"] != g["app"]) if o is not g and lang in o) + "</ul></section>"
     if noms:  # chargés seulement sur les pages qui ont un outil
-        s += '<link rel="stylesheet" href="outils-style.css?v=4">' + "".join(f'<script src="outils-{n}.js?v=4" defer></script>' for n in ["commun", *(["calculs"] if set(noms) & set(CALCULS) else []), *noms])
+        s += '<link rel="stylesheet" href="outils-style.css?v=5">' + "".join(f'<script src="outils-{n}.js?v=5" defer></script>' for n in ["commun", *(["calculs"] if set(noms) & set(CALCULS) else []), *noms])
     return s
 
 

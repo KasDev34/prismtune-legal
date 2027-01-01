@@ -14,6 +14,12 @@
   const keyName = (pc, minor, lang) => KEYS[lang === 'fr' ? 'fr' : 'en'][minor ? 'minor' : 'major'][((pc % 12) + 12) % 12];
   const relative = pc => (pc + 9) % 12;
 
+  // Nom d'une tonalité (v : 0 à 11 majeures, 12 à 23 mineures) déplacée de « pas » demi-tons, avec les mots T de la langue.
+  const keyLabel = (T, v, pas) => {
+    const q = v >= 12 ? 'mineure' : 'majeure';
+    return T['format_tonalite_' + q].replace('{nom}', T['tonalites_' + q + 's'][(((v % 12 + pas) % 12) + 12) % 12]);
+  };
+
   // Décalages qui font rentrer la chanson [songLow, songHigh] dans la voix [voiceLow, voiceHigh].
   function transpose(songLow, songHigh, voiceLow, voiceHigh) {
     if (songLow > songHigh || voiceLow > voiceHigh) return { error: 'order' };
@@ -38,6 +44,6 @@
     return out;
   }
 
-  const api = { EN, FR, midi, name, freq, transpose, durations, tapBpm, accents, keyName, relative };
+  const api = { EN, FR, midi, name, freq, transpose, durations, tapBpm, accents, keyName, relative, keyLabel };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.Calc = api;
 })(this);

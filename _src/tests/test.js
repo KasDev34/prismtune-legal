@@ -20,4 +20,16 @@ assert.deepStrictEqual(cercle.map(p => C.keyName(p, false, 'en') + ' ' + C.keyNa
   ['C A', 'G E', 'D B', 'A F♯', 'E C♯', 'B G♯', 'F♯ D♯', 'D♭ B♭', 'A♭ F', 'E♭ C', 'B♭ G', 'F D']);
 assert.deepStrictEqual(cercle.map(p => C.keyName(C.relative(p), true, 'fr')), ['la', 'mi', 'si', 'fa♯', 'do♯', 'sol♯', 'ré♯', 'si♭', 'fa', 'do', 'sol', 'ré']);
 assert.strictEqual(C.keyName(7 - 3, false, 'fr'), 'mi'); assert.strictEqual(C.keyName(0 - 3, false, 'en'), 'A');
+// Toutes les tonalités, déplacées de tous les écarts possibles, dans les 15 langues : jamais de nom manquant.
+const lire = typeof readFile === 'function' ? readFile : f => require('fs').readFileSync(f, 'utf8');
+let essais = 0;
+'en fr es pt de it nl zh ja ko id ru tr pl ar'.split(' ').forEach(l => {
+  const T = JSON.parse(lire('_src/mots/' + l + '.json')).tables;
+  for (let v = 0; v < 24; v++) for (let pas = -60; pas <= 60; pas++, essais++) {
+    const nom = C.keyLabel(T, v, pas);
+    assert.strictEqual(/undefined|\{/.test(nom) || nom === '', false);
+    assert.strictEqual(nom, C.keyLabel(T, v, pas + 120)); // douze demi-tons de plus : même tonalité
+  }
+});
+assert.strictEqual(essais, 15 * 24 * 121);
 console.log('Calculs : tout est bon.');

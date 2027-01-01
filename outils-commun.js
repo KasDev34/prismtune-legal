@@ -22,7 +22,15 @@ window.Outil = (function () {
     // « E♭ » dans la langue de la page : accord (mineur ou non) ou note avec son octave ; les mots viennent de _src/mots
     accord: (T, n, mineur) => T[mineur ? 'format_accord_mineur' : 'format_accord'].replace(/\{nom\}/g, dit(T, 'notes', n)).replace(/\{lettre\}/g, dit(T, 'accords', n)),
     note: (T, n, octave) => { const s = T.format_note.replace(/\{nom\}/g, dit(T, 'notes', n)).replace(/\{lettre\}/g, dit(T, 'accords', n)).replace(/\{octave\}/g, octave); return T.code === 'ar' ? '\u2068' + s + '\u2069' : s; },
-    pluriel: (formes, n) => { const k = Object.keys(formes).find(c => { const [a, b] = c.replace('+', '').split('-').map(Number); return a === n || (b && n >= a && n <= b) || (c.endsWith('+') && n >= a); }); return formes[k].replace('{n}', n); },
+    pluriel: (formes, n) => {
+      let r = n;
+      if (formes['2-4']) { // russe et polonais : la forme suit les derniers chiffres (22, 23, 24 comme 2 ; en russe, 21 comme 1)
+        const d = n % 10, c = n % 100;
+        r = d >= 2 && d <= 4 && (c < 12 || c > 14) ? 2 : n === 1 || (document.documentElement.lang === 'ru' && d === 1 && c !== 11) ? 1 : 5;
+      }
+      const k = Object.keys(formes).find(x => { const [a, b] = x.replace('+', '').split('-').map(Number); return a === r || (b && r >= a && r <= b) || (x.endsWith('+') && r >= a); });
+      return formes[k].replace('{n}', n);
+    },
     hz: function (midi, la) { return (la || 440) * Math.pow(2, (midi - 69) / 12); },
     midi: function (n) { const m = /^([A-G])(♯|♭)?(\d)$/.exec(n); return (Number(m[3]) + 1) * 12 + NOTES[m[1]] + (m[2] === '♯' ? 1 : m[2] ? -1 : 0); },
     joue: function (hz) {

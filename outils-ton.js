@@ -3,7 +3,7 @@ Outil.monte('ton', function (box, T) {
   const { el, choix } = Outil, C = window.Calc, notes = [];
   for (let m = C.midi(0, 2); m <= C.midi(0, 6); m++) notes.push([m, Outil.note(T, C.EN[m % 12], Math.floor(m / 12) - 1)]);
   const choisis = [C.midi(2, 3), C.midi(7, 4), C.midi(9, 2), C.midi(4, 4)].map((defaut, i) => choix(T.listes[i], notes, defaut));
-  const ton = (v, pas) => { const q = v >= 12 ? 'mineure' : 'majeure'; return T['format_tonalite_' + q].replace('{nom}', T['tonalites_' + q + 's'][(v % 12 + pas + 12) % 12]); };
+  const ton = (v, pas) => C.keyLabel(T, v, pas);
   const cle = choix(T.origine, [['', T.inconnue], ...Array.from({ length: 24 }, (_, v) => [v, ton(v, 0)])], '');
   const dit = el('p', { class: 'resultat', role: 'status' });
   [...choisis.map(c => c.boite), cle.boite, dit].forEach(e => box.appendChild(e));
